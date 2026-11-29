@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「内存溢出和内存泄漏到底有什么区别？」教程要点：内存溢出和内存泄漏到底有什么区别 → 很多人把这两个词混着用 → 甚至以为只是翻译不同 → 其实一个说的是当下内存不够用；详见正文。">
+<title>内存溢出和内存泄漏到底有什么区别？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>内存溢出和内存泄漏到底有什么区别？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分59秒</span>
+    <span class="meta-tag tag-topic">科技 · 原理 · 硬核</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/7mOLNb9pScA" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">内存溢出和内存泄漏到底有什么区别</a>
+<a href="#ch2">只要这条引用链不断</a>
+<a href="#ch3">随着请求增加</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「内存溢出和内存泄漏到底有什么区别？」教程要点：内存溢出和内存泄漏到底有什么区别 → 很多人把这两个词混着用 → 甚至以为只是翻译不同 → 其实一个说的是当下内存不够用；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:27]</span><div><strong>内存溢出和内存泄漏到底有什么区别</strong><p>内存溢出和内存泄漏到底有什么区别</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:26–02:47]</span><div><strong>只要这条引用链不断</strong><p>只要这条引用链不断</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:46–03:58]</span><div><strong>随着请求增加</strong><p>随着请求增加</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>内存溢出和内存泄漏到底有什么区别</li><li>很多人把这两个词混着用</li><li>甚至以为只是翻译不同</li><li>其实一个说的是当下内存不够用</li><li>另一个说的是内存被占着不还</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>内存溢出和内存泄漏到底有什么区别</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:27</span>内存溢出和内存泄漏到底有什么区别</h2><p>内存溢出和内存泄漏到底有什么区别；很多人把这两个词混着用；甚至以为只是翻译不同；其实一个说的是当下内存不够用；另一个说的是内存被占着不还；这期就讲清他们的定义；发生条件 因果关系；以及为什么内存泄漏经常是内存溢出的前奏；先看内存溢出；它对应英文out of memory；简称UMM；判断标准很直接；程序向系统申请一块内存；但当前剩余内存满足不了这次申请；分配失败；比如你要一次读入10GB文件；但进程最多只能用2GB堆内存；这时代码写的再正确也会溢出；所以内存溢出是瞬间结果；表示需求超过了可用上限；实际系统里堆空间不足；占空间不足；直接内存不够都可能爆UMM；核心都是申请那一颗余量不够；再看内存泄漏；它重点不是一次要太多；而是用完不还；程序创建了对象 数组或连接；用完后本该让垃圾回收器回收；或者手动释放；但因为某个引用一直存在；系统认为它还有用；就不能把这块内存重新分配；于是这块内存逻辑上已经没用；物理上却一直站着；一次漏几个字节不可怕；但如果每次请求都漏一点；运行时间一长；可用内存就持续下降；为什么有垃圾回收机制；内存泄漏仍然会发生；因为垃圾回收只回收不可达的对象；而泄漏对象；通常还有一条看似有效的引用链；比如被静态集合；全局缓存监听器列表；或现成局部变量引用</p><figure><img src="assets/b71-92572fcc/shot-01.jpg" alt="内存溢出和内存泄漏到底有什么区别" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 内存溢出和内存泄漏到底有什么区别</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4480d069dcbf.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/4480d069dcbf.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-92572fcc/shot-02.jpg" alt="很多人把这两个词混着用" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:02] 很多人把这两个词混着用</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8d63154eb135.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/8d63154eb135.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:26–02:47</span>只要这条引用链不断</h2><p>只要这条引用链不断；垃圾回收器就认为对象还活着；永远不会回收它；所以；泄漏不是垃圾回收器坏了；而是程序逻辑；让无用对象保持了可达状态；这里要澄清一个常见误解；内存泄漏不会直接爆泄漏错误；它没有独立爆错类型；泄漏的后果是缓慢的；垃圾回收越来越频繁；CPU占用升高；接口变慢；当可用内存被蚕食到临界点；再遇到一次稍大的申请；就会突然变成内存溢出；所以在生产环境里；内存溢出常常是表象；内存泄漏是根因之一；再反过来；内存溢出不一定是泄漏造成的；这是两者最关键的区别；内存溢出可能只因为单次请求太大；对内存参数配的太小；加载数据量超过设计容量；或者短时间创建大量临时对象；换句话说；泄漏会导致溢出；但溢出不等于一定有泄漏；排查时不能一看到；哦我们就断定代码有泄漏；可以用一个生活化画面区分；内存溢出像你往杯子里一次倒一整壶水；水直接满出来；内存泄漏则像杯底有个小裂缝；水一滴一滴漏走；但漏掉的水收不回来；等你想喝水时；杯子已经空了；前者的核心是顺时需求过大；后者的核心是资源只占用不归还；钱落到真实场景；判断方式也不一样；判断内存泄漏；通常看内存曲线；程序刚启动时占用稳定</p><figure><img src="assets/b71-92572fcc/shot-03.jpg" alt="只要这条引用链不断" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:26] 只要这条引用链不断</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/14fff004fef9.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/14fff004fef9.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-92572fcc/shot-04.jpg" alt="垃圾回收器就认为对象还活着" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:28] 垃圾回收器就认为对象还活着</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/590b44d8f049.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/590b44d8f049.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:46–03:58</span>随着请求增加</h2><p>随着请求增加；内存只生不降；业务空闲后也不回落；这就是典型泄漏特征；而内存溢出更容易在日志里看到；比如Java程序抛出；Out of memory error；或系统提示；Cannot allocate memory；但看到这个错误；只能说明分配失败；不能直接定位原因；再看两个例子；一个Java web应用每次请求；都把用户数据放进静态集合；请求结束也不删除；这是泄漏；白天用户少；系统正常；晚上集合越积越大；最终触发OM；另一个批处理任务要生成超大Excel；一次性把所有单元格放进内存；进程直接溢出；但代码里没有泄漏；两个案例放在一起差异很清楚；一个是攒着不还；一个是一口吃不下；最后总结；内存溢出是分配结果；失败；发生在申请内存那一刻；关键变量是余量够不够；内存泄漏是资源管理问题；发生在对象生命周期结束后；关键变量是该释放的有没有释放；他们不在同一层面；溢出是现象；泄漏是常见诱因；理解这对概念；是为了排查故障时少走弯路；遇到Om先问三个问题；是单次请求太大；还是堆本身就小；还是内存被长期占用不还；第三个问题；才指向内存泄漏</p><figure><img src="assets/b71-92572fcc/shot-05.jpg" alt="随着请求增加" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:46] 随着请求增加</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/950352df7e54.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/950352df7e54.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-92572fcc/shot-06.jpg" alt="内存只生不降" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:47] 内存只生不降</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/78472d3f2a58.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/78472d3f2a58.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-92572fcc/shot-07.jpg" alt="才指向内存泄漏" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:13] 才指向内存泄漏</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a843c0bba4b3.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/a843c0bba4b3.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-92572fcc/shot-08.jpg" alt="才指向内存泄漏" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:43] 才指向内存泄漏</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a843c0bba4b3.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/a843c0bba4b3.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（141段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>内存溢出和内存泄漏到底有什么区别</p></div>
+<div class="transcript-row"><time>00:02</time><p>很多人把这两个词混着用</p></div>
+<div class="transcript-row"><time>00:04</time><p>甚至以为只是翻译不同</p></div>
+<div class="transcript-row"><time>00:06</time><p>其实一个说的是当下内存不够用</p></div>
+<div class="transcript-row"><time>00:08</time><p>另一个说的是内存被占着不还</p></div>
+<div class="transcript-row"><time>00:10</time><p>这期就讲清他们的定义</p></div>
+<div class="transcript-row"><time>00:12</time><p>发生条件 因果关系</p></div>
+<div class="transcript-row"><time>00:13</time><p>以及为什么内存泄漏经常是内存溢出的前奏</p></div>
+<div class="transcript-row"><time>00:17</time><p>先看内存溢出</p></div>
+<div class="transcript-row"><time>00:18</time><p>它对应英文out of memory</p></div>
+<div class="transcript-row"><time>00:20</time><p>简称UMM</p></div>
+<div class="transcript-row"><time>00:21</time><p>判断标准很直接</p></div>
+<div class="transcript-row"><time>00:22</time><p>程序向系统申请一块内存</p></div>
+<div class="transcript-row"><time>00:24</time><p>但当前剩余内存满足不了这次申请</p></div>
+<div class="transcript-row"><time>00:27</time><p>分配失败</p></div>
+<div class="transcript-row"><time>00:28</time><p>比如你要一次读入10GB文件</p></div>
+<div class="transcript-row"><time>00:30</time><p>但进程最多只能用2GB堆内存</p></div>
+<div class="transcript-row"><time>00:32</time><p>这时代码写的再正确也会溢出</p></div>
+<div class="transcript-row"><time>00:35</time><p>所以内存溢出是瞬间结果</p></div>
+<div class="transcript-row"><time>00:37</time><p>表示需求超过了可用上限</p></div>
+<div class="transcript-row"><time>00:39</time><p>实际系统里堆空间不足</p></div>
+<div class="transcript-row"><time>00:41</time><p>占空间不足</p></div>
+<div class="transcript-row"><time>00:42</time><p>直接内存不够都可能爆UMM</p></div>
+<div class="transcript-row"><time>00:44</time><p>核心都是申请那一颗余量不够</p></div>
+<div class="transcript-row"><time>00:46</time><p>再看内存泄漏</p></div>
+<div class="transcript-row"><time>00:47</time><p>它重点不是一次要太多</p></div>
+<div class="transcript-row"><time>00:49</time><p>而是用完不还</p></div>
+<div class="transcript-row"><time>00:50</time><p>程序创建了对象 数组或连接</p></div>
+<div class="transcript-row"><time>00:53</time><p>用完后本该让垃圾回收器回收</p></div>
+<div class="transcript-row"><time>00:55</time><p>或者手动释放</p></div>
+<div class="transcript-row"><time>00:56</time><p>但因为某个引用一直存在</p></div>
+<div class="transcript-row"><time>00:58</time><p>系统认为它还有用</p></div>
+<div class="transcript-row"><time>01:00</time><p>就不能把这块内存重新分配</p></div>
+<div class="transcript-row"><time>01:02</time><p>于是这块内存逻辑上已经没用</p></div>
+<div class="transcript-row"><time>01:04</time><p>物理上却一直站着</p></div>
+<div class="transcript-row"><time>01:05</time><p>一次漏几个字节不可怕</p></div>
+<div class="transcript-row"><time>01:07</time><p>但如果每次请求都漏一点</p></div>
+<div class="transcript-row"><time>01:09</time><p>运行时间一长</p></div>
+<div class="transcript-row"><time>01:10</time><p>可用内存就持续下降</p></div>
+<div class="transcript-row"><time>01:12</time><p>为什么有垃圾回收机制</p></div>
+<div class="transcript-row"><time>01:14</time><p>内存泄漏仍然会发生</p></div>
+<div class="transcript-row"><time>01:15</time><p>因为垃圾回收只回收不可达的对象</p></div>
+<div class="transcript-row"><time>01:18</time><p>而泄漏对象</p></div>
+<div class="transcript-row"><time>01:19</time><p>通常还有一条看似有效的引用链</p></div>
+<div class="transcript-row"><time>01:21</time><p>比如被静态集合</p></div>
+<div class="transcript-row"><time>01:23</time><p>全局缓存监听器列表</p></div>
+<div class="transcript-row"><time>01:24</time><p>或现成局部变量引用</p></div>
+<div class="transcript-row"><time>01:26</time><p>只要这条引用链不断</p></div>
+<div class="transcript-row"><time>01:28</time><p>垃圾回收器就认为对象还活着</p></div>
+<div class="transcript-row"><time>01:30</time><p>永远不会回收它</p></div>
+<div class="transcript-row"><time>01:32</time><p>所以</p></div>
+<div class="transcript-row"><time>01:32</time><p>泄漏不是垃圾回收器坏了</p></div>
+<div class="transcript-row"><time>01:34</time><p>而是程序逻辑</p></div>
+<div class="transcript-row"><time>01:35</time><p>让无用对象保持了可达状态</p></div>
+<div class="transcript-row"><time>01:38</time><p>这里要澄清一个常见误解</p></div>
+<div class="transcript-row"><time>01:40</time><p>内存泄漏不会直接爆泄漏错误</p></div>
+<div class="transcript-row"><time>01:42</time><p>它没有独立爆错类型</p></div>
+<div class="transcript-row"><time>01:44</time><p>泄漏的后果是缓慢的</p></div>
+<div class="transcript-row"><time>01:46</time><p>垃圾回收越来越频繁</p></div>
+<div class="transcript-row"><time>01:47</time><p>CPU占用升高</p></div>
+<div class="transcript-row"><time>01:49</time><p>接口变慢</p></div>
+<div class="transcript-row"><time>01:50</time><p>当可用内存被蚕食到临界点</p></div>
+<div class="transcript-row"><time>01:52</time><p>再遇到一次稍大的申请</p></div>
+<div class="transcript-row"><time>01:53</time><p>就会突然变成内存溢出</p></div>
+<div class="transcript-row"><time>01:55</time><p>所以在生产环境里</p></div>
+<div class="transcript-row"><time>01:57</time><p>内存溢出常常是表象</p></div>
+<div class="transcript-row"><time>01:59</time><p>内存泄漏是根因之一</p></div>
+<div class="transcript-row"><time>02:01</time><p>再反过来</p></div>
+<div class="transcript-row"><time>02:01</time><p>内存溢出不一定是泄漏造成的</p></div>
+<div class="transcript-row"><time>02:03</time><p>这是两者最关键的区别</p></div>
+<div class="transcript-row"><time>02:05</time><p>内存溢出可能只因为单次请求太大</p></div>
+<div class="transcript-row"><time>02:08</time><p>对内存参数配的太小</p></div>
+<div class="transcript-row"><time>02:09</time><p>加载数据量超过设计容量</p></div>
+<div class="transcript-row"><time>02:11</time><p>或者短时间创建大量临时对象</p></div>
+<div class="transcript-row"><time>02:14</time><p>换句话说</p></div>
+<div class="transcript-row"><time>02:15</time><p>泄漏会导致溢出</p></div>
+<div class="transcript-row"><time>02:16</time><p>但溢出不等于一定有泄漏</p></div>
+<div class="transcript-row"><time>02:18</time><p>排查时不能一看到</p></div>
+<div class="transcript-row"><time>02:19</time><p>哦我们就断定代码有泄漏</p></div>
+<div class="transcript-row"><time>02:21</time><p>可以用一个生活化画面区分</p></div>
+<div class="transcript-row"><time>02:23</time><p>内存溢出像你往杯子里一次倒一整壶水</p></div>
+<div class="transcript-row"><time>02:26</time><p>水直接满出来</p></div>
+<div class="transcript-row"><time>02:27</time><p>内存泄漏则像杯底有个小裂缝</p></div>
+<div class="transcript-row"><time>02:29</time><p>水一滴一滴漏走</p></div>
+<div class="transcript-row"><time>02:30</time><p>但漏掉的水收不回来</p></div>
+<div class="transcript-row"><time>02:32</time><p>等你想喝水时</p></div>
+<div class="transcript-row"><time>02:33</time><p>杯子已经空了</p></div>
+<div class="transcript-row"><time>02:34</time><p>前者的核心是顺时需求过大</p></div>
+<div class="transcript-row"><time>02:36</time><p>后者的核心是资源只占用不归还</p></div>
+<div class="transcript-row"><time>02:39</time><p>钱落到真实场景</p></div>
+<div class="transcript-row"><time>02:40</time><p>判断方式也不一样</p></div>
+<div class="transcript-row"><time>02:42</time><p>判断内存泄漏</p></div>
+<div class="transcript-row"><time>02:43</time><p>通常看内存曲线</p></div>
+<div class="transcript-row"><time>02:44</time><p>程序刚启动时占用稳定</p></div>
+<div class="transcript-row"><time>02:46</time><p>随着请求增加</p></div>
+<div class="transcript-row"><time>02:47</time><p>内存只生不降</p></div>
+<div class="transcript-row"><time>02:49</time><p>业务空闲后也不回落</p></div>
+<div class="transcript-row"><time>02:50</time><p>这就是典型泄漏特征</p></div>
+<div class="transcript-row"><time>02:52</time><p>而内存溢出更容易在日志里看到</p></div>
+<div class="transcript-row"><time>02:54</time><p>比如Java程序抛出</p></div>
+<div class="transcript-row"><time>02:56</time><p>Out of memory error</p></div>
+<div class="transcript-row"><time>02:57</time><p>或系统提示</p></div>
+<div class="transcript-row"><time>02:58</time><p>Cannot allocate memory</p></div>
+<div class="transcript-row"><time>03:00</time><p>但看到这个错误</p></div>
+<div class="transcript-row"><time>03:01</time><p>只能说明分配失败</p></div>
+<div class="transcript-row"><time>03:02</time><p>不能直接定位原因</p></div>
+<div class="transcript-row"><time>03:04</time><p>再看两个例子</p></div>
+<div class="transcript-row"><time>03:05</time><p>一个Java web应用每次请求</p></div>
+<div class="transcript-row"><time>03:07</time><p>都把用户数据放进静态集合</p></div>
+<div class="transcript-row"><time>03:09</time><p>请求结束也不删除</p></div>
+<div class="transcript-row"><time>03:11</time><p>这是泄漏</p></div>
+<div class="transcript-row"><time>03:11</time><p>白天用户少</p></div>
+<div class="transcript-row"><time>03:13</time><p>系统正常</p></div>
+<div class="transcript-row"><time>03:13</time><p>晚上集合越积越大</p></div>
+<div class="transcript-row"><time>03:15</time><p>最终触发OM</p></div>
+<div class="transcript-row"><time>03:16</time><p>另一个批处理任务要生成超大Excel</p></div>
+<div class="transcript-row"><time>03:19</time><p>一次性把所有单元格放进内存</p></div>
+<div class="transcript-row"><time>03:21</time><p>进程直接溢出</p></div>
+<div class="transcript-row"><time>03:22</time><p>但代码里没有泄漏</p></div>
+<div class="transcript-row"><time>03:24</time><p>两个案例放在一起差异很清楚</p></div>
+<div class="transcript-row"><time>03:26</time><p>一个是攒着不还</p></div>
+<div class="transcript-row"><time>03:27</time><p>一个是一口吃不下</p></div>
+<div class="transcript-row"><time>03:28</time><p>最后总结</p></div>
+<div class="transcript-row"><time>03:29</time><p>内存溢出是分配结果</p></div>
+<div class="transcript-row"><time>03:31</time><p>失败</p></div>
+<div class="transcript-row"><time>03:32</time><p>发生在申请内存那一刻</p></div>
+<div class="transcript-row"><time>03:33</time><p>关键变量是余量够不够</p></div>
+<div class="transcript-row"><time>03:35</time><p>内存泄漏是资源管理问题</p></div>
+<div class="transcript-row"><time>03:37</time><p>发生在对象生命周期结束后</p></div>
+<div class="transcript-row"><time>03:39</time><p>关键变量是该释放的有没有释放</p></div>
+<div class="transcript-row"><time>03:42</time><p>他们不在同一层面</p></div>
+<div class="transcript-row"><time>03:43</time><p>溢出是现象</p></div>
+<div class="transcript-row"><time>03:44</time><p>泄漏是常见诱因</p></div>
+<div class="transcript-row"><time>03:46</time><p>理解这对概念</p></div>
+<div class="transcript-row"><time>03:47</time><p>是为了排查故障时少走弯路</p></div>
+<div class="transcript-row"><time>03:49</time><p>遇到Om先问三个问题</p></div>
+<div class="transcript-row"><time>03:51</time><p>是单次请求太大</p></div>
+<div class="transcript-row"><time>03:52</time><p>还是堆本身就小</p></div>
+<div class="transcript-row"><time>03:54</time><p>还是内存被长期占用不还</p></div>
+<div class="transcript-row"><time>03:56</time><p>第三个问题</p></div>
+<div class="transcript-row"><time>03:57</time><p>才指向内存泄漏</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

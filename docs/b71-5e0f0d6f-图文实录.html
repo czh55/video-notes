@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「创作幕后｜如何从0到1创作一条高质量vlog？」教程要点：当我们想拍一条vlog的时候 → 第一想到的就是拿起相机就拍 → 但又不知道从哪儿开始 → 要不要写脚本写个大概就行；详见正文。">
+<title>创作幕后｜如何从0到1创作一条高质量vlog？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>创作幕后｜如何从0到1创作一条高质量vlog？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">6分22秒</span>
+    <span class="meta-tag tag-topic">视频 · 创作 · 技巧</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/3tXnQUrRkYc" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">当我们想拍一条vlog的时候</a>
+<a href="#ch2">我就会去学习和仿拍</a>
+<a href="#ch3">有没有对焦到人的脸上</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「创作幕后｜如何从0到1创作一条高质量vlog？」教程要点：当我们想拍一条vlog的时候 → 第一想到的就是拿起相机就拍 → 但又不知道从哪儿开始 → 要不要写脚本写个大概就行；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–02:05]</span><div><strong>当我们想拍一条vlog的时候</strong><p>当我们想拍一条vlog的时候</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:04–04:04]</span><div><strong>我就会去学习和仿拍</strong><p>我就会去学习和仿拍</p></div></div>
+<div class="summary-row"><span class="time-marker">[04:03–06:21]</span><div><strong>有没有对焦到人的脸上</strong><p>有没有对焦到人的脸上</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>当我们想拍一条vlog的时候</li><li>第一想到的就是拿起相机就拍</li><li>但又不知道从哪儿开始</li><li>要不要写脚本写个大概就行</li><li>还是每句话都写</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>当我们想拍一条vlog的时候</p></div>
+  <div class="bound"><strong>适用边界</strong>：影像创作经验向；机身/软件参数以实机为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–02:05</span>当我们想拍一条vlog的时候</h2><p>当我们想拍一条vlog的时候；第一想到的就是拿起相机就拍；但又不知道从哪儿开始；要不要写脚本写个大概就行；还是每句话都写；下一个镜头是；从这儿往那边拍；定位一下自己的姿态和构图；就往这边走；风镜到底是临时想；还是提前设计好的；这些问题曾经也一直困扰着我；最近有很多朋友说；杰米你能不能分享一些；幕后创作的视频；正好我最近拍了一些素材；想给大家分享一下；我是怎么用产品思维；从零到一去创作一篇视频的；用了哪些小巧思；第一步肯定是要先写脚本；这里我要额外提嘴；那选题是怎么来的呢；我自己是有一个选题的灵感库；然后分成大类；除了生活上的灵感；我会根据自己近期视频的数据表现；来决定自己的想法；就像我现在分享的创作技巧；就是我的一条内容主线；就以我上一次讲风镜的这一篇爆款为例；我会先通写一篇大纲；类似这种干货类的视频；都是比较结构化的；我就会按照为什么怎么做；如何提升这样的逻辑去写；这三个点就足够撑起一篇视频了；接下来就是打磨成详细的风镜脚本；我会把大纲拆成一个个一群；然后在这个后面根据一句话的时长；去匹配三到五个字；然后再把这三个字；这里面有一个小技巧；我们在讲口播内容的时候；未必所有的内容都有合适的画面；所以要给自己偷个懒；选择性的去穿插口播；我会给口播打上一个紫色的标签；这样我就可以一目了然的看到；目前口播和壁肉大概的比例是多少；因为我发现长时间的口播；一定会伴随着用户的流失；那风镜要怎么匹配是凭空想象的吗；大部分的时候是；我之前有分享过这一篇；大部分的时候是；我之前有分享过这一篇；关于风镜的匹配思路；那为了保证我的想象和出片是比较一致的；在这个基础上；我其实是有一个；构图学习的资产库</p><figure><img src="assets/b71-5e0f0d6f/shot-01.jpg" alt="当我们想拍一条vlog的时候" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 当我们想拍一条vlog的时候</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/d5d0957b2258.mp3" type="button" aria-label="Play English audio">🔊</button><span>vlog</span></div>
+<audio class="cap-audio" src="audio/d5d0957b2258.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-5e0f0d6f/shot-02.jpg" alt="第一想到的就是拿起相机就拍" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:01] 第一想到的就是拿起相机就拍</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/488c8fec914f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/488c8fec914f.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">02:04–04:04</span>我就会去学习和仿拍</h2><p>我就会去学习和仿拍；我想要风镜的感觉；但别人拍的和我们自己拍的；肯定是不一样的；就需要反复的去尝试；那接下来就到了拍摄的阶段；室内我觉得比较复杂的部分就是打光；我的第一个口播位置是在这里；然后背景是电脑；在监看器里先给自己个定位；然后看一下布景；有没有特别突兀的颜色；需要把它去掉；在摄影里面有一个词叫色彩归笼；这个就是我们看到一个画面舒服的原因；然后我会用聚光筒打一个噪音灯；我比较喜欢用的是树影；它不光是打在背景上好看；而且它打在人的脸上也好看；我大部分的视频；几乎都是在白天拍摄；因为我希望有一点自然光的参与；因为在后期的时候调色是完全不一样的；口播的话；我原来都是用这个柔光球多一点；但是当我搬到新家之后；我发现我们家都是以白色的家具为主；它就会把我的环境照得哪哪都亮；连噪音灯的氛围也减少了很多；我个人觉得会缺少一点质感；最近我发现用这个八角柔光箱；可以把人照得比较立体；而且后面又不会很亮；如果室内自然光太强；我还会带上剪光镜；这个时候我的脚本就拍上用场了；我会把iPad放在旁边；紫色的部分我就对着镜头；黑色的部分我就大大方方的念稿；这样就很高效；我没有用提词器；因为眼神一点点的细微差距；都会让你的口播完全不一样；所有的口播拍完；接下来拍v-roll的部分；先从室内的部分开始；一个人完成；我主要用的就是三脚架监看器；遥控器还有手机APP；有的时候拍特写；又想在画面里加一些动作的变化；特别容易跑焦；这个时候我一般会调到手动对焦的模式；锁定对焦；这样就避免拍好几条；都是废的；如果一个人想拍远景；不看镜头怎么构图呢；我是用相机自带的APP；也有一些第三方的远程连接；你看这个镜头看似是在玩手机；实则是在调整画面</p><figure><img src="assets/b71-5e0f0d6f/shot-03.jpg" alt="我就会去学习和仿拍" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:04] 我就会去学习和仿拍</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9cb251fba20f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/9cb251fba20f.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-5e0f0d6f/shot-04.jpg" alt="我想要风镜的感觉" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:05] 我想要风镜的感觉</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ab82bdf635bc.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ab82bdf635bc.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">04:03–06:21</span>有没有对焦到人的脸上</h2><p>有没有对焦到人的脸上；包括一些电影镜头；像这种切换焦点；都是可以自己一个人完成的；拍完分镜我就会在脚本上打勾；我这个脚本真的是从头用到尾；户外的拍摄不分前后主要是看天气；像这次的开头；我脑子里面是有一个画面；但是不好去表达；我有的时候自己会简单的画一下；我想要的画面；然后让AI帮我去生成一组模拟的分镜；然后开始摇人；我上一次商单的开头也是简单的画了一下；因为没有稳定器不确定效果；我是先用了Action去做了自行车的特写跟拍；然后又跟相机的镜头做了一个衔接；这种尝试一般都会在写脚本之前；我要确定能把它拍出来之后；再写到脚本里；这里给你们看一个小细节；这两段我们在前期拍的时候；其实因为景别没有拍好；导致它这个衔接其实是非常的不丝滑的；你看 感受一下；所以我们在剪辑的时候；我后期就给它改变了一下；这个特写然后再去接后面的中景；就好很多；现在所有的剪辑工作都是杨仔老师完成的；我会跟他去做前期的脚本沟通；所以我的脚本会写得非常的细；哪个地方需要一个气口；哪个地方需要不冒个花字；但即使是这样；你拍剪分开还是会丧失很多剪辑上的灵感；蒋芬靖的这个视频剪完之后；我觉得这个开头不行；因为我想营造一个前后的反差感；结果我觉得前面太美了；画面不够碎；而且节奏感也不够强；所以几轮推翻之后；前面又重新剪又补了镜头；才跟后面的故事感形成了对比；我觉得自媒体就是自己是自己视频的导演；如果你想要达到你追求的效果和节奏；那就免不了要自己去上手调整；那涉及到剪辑可以讲的就太多了；就不慢慢展开了；其实今天主要给大家分享的；就是口播加闭肉这种脚本形式的创作流程；那对于真实的vlog；像我前段时间去沙米岛的旅行；曼谷生活；哪些镜头是需要特意设计的；还有我们自己重新演绎的故事短片；那不同类型的视频创作流程；是完全不一样的；不知道大家对哪种更感兴趣；之后会给大家再分享一下</p><figure><img src="assets/b71-5e0f0d6f/shot-05.jpg" alt="有没有对焦到人的脸上" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:03] 有没有对焦到人的脸上</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8dc82492bcb4.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/8dc82492bcb4.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-5e0f0d6f/shot-06.jpg" alt="包括一些电影镜头" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:04] 包括一些电影镜头</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/26098fc61197.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/26098fc61197.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-5e0f0d6f/shot-07.jpg" alt="之后会给大家再分享一下" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[05:10] 之后会给大家再分享一下</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/863c19982f9a.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/863c19982f9a.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-5e0f0d6f/shot-08.jpg" alt="之后会给大家再分享一下" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[05:57] 之后会给大家再分享一下</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/863c19982f9a.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/863c19982f9a.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（186段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>当我们想拍一条vlog的时候</p></div>
+<div class="transcript-row"><time>00:01</time><p>第一想到的就是拿起相机就拍</p></div>
+<div class="transcript-row"><time>00:04</time><p>但又不知道从哪儿开始</p></div>
+<div class="transcript-row"><time>00:05</time><p>要不要写脚本写个大概就行</p></div>
+<div class="transcript-row"><time>00:07</time><p>还是每句话都写</p></div>
+<div class="transcript-row"><time>00:09</time><p>下一个镜头是</p></div>
+<div class="transcript-row"><time>00:11</time><p>从这儿往那边拍</p></div>
+<div class="transcript-row"><time>00:13</time><p>定位一下自己的姿态和构图</p></div>
+<div class="transcript-row"><time>00:16</time><p>就往这边走</p></div>
+<div class="transcript-row"><time>00:21</time><p>风镜到底是临时想</p></div>
+<div class="transcript-row"><time>00:23</time><p>还是提前设计好的</p></div>
+<div class="transcript-row"><time>00:24</time><p>这些问题曾经也一直困扰着我</p></div>
+<div class="transcript-row"><time>00:30</time><p>最近有很多朋友说</p></div>
+<div class="transcript-row"><time>00:31</time><p>杰米你能不能分享一些</p></div>
+<div class="transcript-row"><time>00:33</time><p>幕后创作的视频</p></div>
+<div class="transcript-row"><time>00:34</time><p>正好我最近拍了一些素材</p></div>
+<div class="transcript-row"><time>00:36</time><p>想给大家分享一下</p></div>
+<div class="transcript-row"><time>00:37</time><p>我是怎么用产品思维</p></div>
+<div class="transcript-row"><time>00:38</time><p>从零到一去创作一篇视频的</p></div>
+<div class="transcript-row"><time>00:41</time><p>用了哪些小巧思</p></div>
+<div class="transcript-row"><time>00:44</time><p>第一步肯定是要先写脚本</p></div>
+<div class="transcript-row"><time>00:46</time><p>这里我要额外提嘴</p></div>
+<div class="transcript-row"><time>00:47</time><p>那选题是怎么来的呢</p></div>
+<div class="transcript-row"><time>00:49</time><p>我自己是有一个选题的灵感库</p></div>
+<div class="transcript-row"><time>00:50</time><p>然后分成大类</p></div>
+<div class="transcript-row"><time>00:52</time><p>除了生活上的灵感</p></div>
+<div class="transcript-row"><time>00:53</time><p>我会根据自己近期视频的数据表现</p></div>
+<div class="transcript-row"><time>00:56</time><p>来决定自己的想法</p></div>
+<div class="transcript-row"><time>00:57</time><p>就像我现在分享的创作技巧</p></div>
+<div class="transcript-row"><time>00:59</time><p>就是我的一条内容主线</p></div>
+<div class="transcript-row"><time>01:00</time><p>就以我上一次讲风镜的这一篇爆款为例</p></div>
+<div class="transcript-row"><time>01:03</time><p>我会先通写一篇大纲</p></div>
+<div class="transcript-row"><time>01:05</time><p>类似这种干货类的视频</p></div>
+<div class="transcript-row"><time>01:06</time><p>都是比较结构化的</p></div>
+<div class="transcript-row"><time>01:07</time><p>我就会按照为什么怎么做</p></div>
+<div class="transcript-row"><time>01:09</time><p>如何提升这样的逻辑去写</p></div>
+<div class="transcript-row"><time>01:11</time><p>这三个点就足够撑起一篇视频了</p></div>
+<div class="transcript-row"><time>01:14</time><p>接下来就是打磨成详细的风镜脚本</p></div>
+<div class="transcript-row"><time>01:16</time><p>我会把大纲拆成一个个一群</p></div>
+<div class="transcript-row"><time>01:19</time><p>然后在这个后面根据一句话的时长</p></div>
+<div class="transcript-row"><time>01:21</time><p>去匹配三到五个字</p></div>
+<div class="transcript-row"><time>01:23</time><p>然后再把这三个字</p></div>
+<div class="transcript-row"><time>01:24</time><p>这里面有一个小技巧</p></div>
+<div class="transcript-row"><time>01:26</time><p>我们在讲口播内容的时候</p></div>
+<div class="transcript-row"><time>01:27</time><p>未必所有的内容都有合适的画面</p></div>
+<div class="transcript-row"><time>01:30</time><p>所以要给自己偷个懒</p></div>
+<div class="transcript-row"><time>01:31</time><p>选择性的去穿插口播</p></div>
+<div class="transcript-row"><time>01:34</time><p>我会给口播打上一个紫色的标签</p></div>
+<div class="transcript-row"><time>01:36</time><p>这样我就可以一目了然的看到</p></div>
+<div class="transcript-row"><time>01:38</time><p>目前口播和壁肉大概的比例是多少</p></div>
+<div class="transcript-row"><time>01:41</time><p>因为我发现长时间的口播</p></div>
+<div class="transcript-row"><time>01:42</time><p>一定会伴随着用户的流失</p></div>
+<div class="transcript-row"><time>01:45</time><p>那风镜要怎么匹配是凭空想象的吗</p></div>
+<div class="transcript-row"><time>01:48</time><p>大部分的时候是</p></div>
+<div class="transcript-row"><time>01:50</time><p>我之前有分享过这一篇</p></div>
+<div class="transcript-row"><time>01:52</time><p>大部分的时候是</p></div>
+<div class="transcript-row"><time>01:53</time><p>我之前有分享过这一篇</p></div>
+<div class="transcript-row"><time>01:55</time><p>关于风镜的匹配思路</p></div>
+<div class="transcript-row"><time>01:56</time><p>那为了保证我的想象和出片是比较一致的</p></div>
+<div class="transcript-row"><time>02:00</time><p>在这个基础上</p></div>
+<div class="transcript-row"><time>02:01</time><p>我其实是有一个</p></div>
+<div class="transcript-row"><time>02:02</time><p>构图学习的资产库</p></div>
+<div class="transcript-row"><time>02:04</time><p>我就会去学习和仿拍</p></div>
+<div class="transcript-row"><time>02:05</time><p>我想要风镜的感觉</p></div>
+<div class="transcript-row"><time>02:07</time><p>但别人拍的和我们自己拍的</p></div>
+<div class="transcript-row"><time>02:09</time><p>肯定是不一样的</p></div>
+<div class="transcript-row"><time>02:10</time><p>就需要反复的去尝试</p></div>
+<div class="transcript-row"><time>02:12</time><p>那接下来就到了拍摄的阶段</p></div>
+<div class="transcript-row"><time>02:15</time><p>室内我觉得比较复杂的部分就是打光</p></div>
+<div class="transcript-row"><time>02:18</time><p>我的第一个口播位置是在这里</p></div>
+<div class="transcript-row"><time>02:20</time><p>然后背景是电脑</p></div>
+<div class="transcript-row"><time>02:22</time><p>在监看器里先给自己个定位</p></div>
+<div class="transcript-row"><time>02:24</time><p>然后看一下布景</p></div>
+<div class="transcript-row"><time>02:25</time><p>有没有特别突兀的颜色</p></div>
+<div class="transcript-row"><time>02:26</time><p>需要把它去掉</p></div>
+<div class="transcript-row"><time>02:28</time><p>在摄影里面有一个词叫色彩归笼</p></div>
+<div class="transcript-row"><time>02:30</time><p>这个就是我们看到一个画面舒服的原因</p></div>
+<div class="transcript-row"><time>02:33</time><p>然后我会用聚光筒打一个噪音灯</p></div>
+<div class="transcript-row"><time>02:36</time><p>我比较喜欢用的是树影</p></div>
+<div class="transcript-row"><time>02:37</time><p>它不光是打在背景上好看</p></div>
+<div class="transcript-row"><time>02:39</time><p>而且它打在人的脸上也好看</p></div>
+<div class="transcript-row"><time>02:42</time><p>我大部分的视频</p></div>
+<div class="transcript-row"><time>02:43</time><p>几乎都是在白天拍摄</p></div>
+<div class="transcript-row"><time>02:45</time><p>因为我希望有一点自然光的参与</p></div>
+<div class="transcript-row"><time>02:48</time><p>因为在后期的时候调色是完全不一样的</p></div>
+<div class="transcript-row"><time>02:51</time><p>口播的话</p></div>
+<div class="transcript-row"><time>02:52</time><p>我原来都是用这个柔光球多一点</p></div>
+<div class="transcript-row"><time>02:55</time><p>但是当我搬到新家之后</p></div>
+<div class="transcript-row"><time>02:57</time><p>我发现我们家都是以白色的家具为主</p></div>
+<div class="transcript-row"><time>03:01</time><p>它就会把我的环境照得哪哪都亮</p></div>
+<div class="transcript-row"><time>03:03</time><p>连噪音灯的氛围也减少了很多</p></div>
+<div class="transcript-row"><time>03:05</time><p>我个人觉得会缺少一点质感</p></div>
+<div class="transcript-row"><time>03:08</time><p>最近我发现用这个八角柔光箱</p></div>
+<div class="transcript-row"><time>03:10</time><p>可以把人照得比较立体</p></div>
+<div class="transcript-row"><time>03:12</time><p>而且后面又不会很亮</p></div>
+<div class="transcript-row"><time>03:13</time><p>如果室内自然光太强</p></div>
+<div class="transcript-row"><time>03:15</time><p>我还会带上剪光镜</p></div>
+<div class="transcript-row"><time>03:17</time><p>这个时候我的脚本就拍上用场了</p></div>
+<div class="transcript-row"><time>03:19</time><p>我会把iPad放在旁边</p></div>
+<div class="transcript-row"><time>03:21</time><p>紫色的部分我就对着镜头</p></div>
+<div class="transcript-row"><time>03:23</time><p>黑色的部分我就大大方方的念稿</p></div>
+<div class="transcript-row"><time>03:25</time><p>这样就很高效</p></div>
+<div class="transcript-row"><time>03:26</time><p>我没有用提词器</p></div>
+<div class="transcript-row"><time>03:27</time><p>因为眼神一点点的细微差距</p></div>
+<div class="transcript-row"><time>03:29</time><p>都会让你的口播完全不一样</p></div>
+<div class="transcript-row"><time>03:31</time><p>所有的口播拍完</p></div>
+<div class="transcript-row"><time>03:32</time><p>接下来拍v-roll的部分</p></div>
+<div class="transcript-row"><time>03:34</time><p>先从室内的部分开始</p></div>
+<div class="transcript-row"><time>03:36</time><p>一个人完成</p></div>
+<div class="transcript-row"><time>03:37</time><p>我主要用的就是三脚架监看器</p></div>
+<div class="transcript-row"><time>03:39</time><p>遥控器还有手机APP</p></div>
+<div class="transcript-row"><time>03:41</time><p>有的时候拍特写</p></div>
+<div class="transcript-row"><time>03:42</time><p>又想在画面里加一些动作的变化</p></div>
+<div class="transcript-row"><time>03:44</time><p>特别容易跑焦</p></div>
+<div class="transcript-row"><time>03:46</time><p>这个时候我一般会调到手动对焦的模式</p></div>
+<div class="transcript-row"><time>03:49</time><p>锁定对焦</p></div>
+<div class="transcript-row"><time>03:49</time><p>这样就避免拍好几条</p></div>
+<div class="transcript-row"><time>03:51</time><p>都是废的</p></div>
+<div class="transcript-row"><time>03:52</time><p>如果一个人想拍远景</p></div>
+<div class="transcript-row"><time>03:53</time><p>不看镜头怎么构图呢</p></div>
+<div class="transcript-row"><time>03:54</time><p>我是用相机自带的APP</p></div>
+<div class="transcript-row"><time>03:56</time><p>也有一些第三方的远程连接</p></div>
+<div class="transcript-row"><time>03:58</time><p>你看这个镜头看似是在玩手机</p></div>
+<div class="transcript-row"><time>04:01</time><p>实则是在调整画面</p></div>
+<div class="transcript-row"><time>04:03</time><p>有没有对焦到人的脸上</p></div>
+<div class="transcript-row"><time>04:04</time><p>包括一些电影镜头</p></div>
+<div class="transcript-row"><time>04:06</time><p>像这种切换焦点</p></div>
+<div class="transcript-row"><time>04:08</time><p>都是可以自己一个人完成的</p></div>
+<div class="transcript-row"><time>04:09</time><p>拍完分镜我就会在脚本上打勾</p></div>
+<div class="transcript-row"><time>04:12</time><p>我这个脚本真的是从头用到尾</p></div>
+<div class="transcript-row"><time>04:17</time><p>户外的拍摄不分前后主要是看天气</p></div>
+<div class="transcript-row"><time>04:20</time><p>像这次的开头</p></div>
+<div class="transcript-row"><time>04:21</time><p>我脑子里面是有一个画面</p></div>
+<div class="transcript-row"><time>04:23</time><p>但是不好去表达</p></div>
+<div class="transcript-row"><time>04:25</time><p>我有的时候自己会简单的画一下</p></div>
+<div class="transcript-row"><time>04:26</time><p>我想要的画面</p></div>
+<div class="transcript-row"><time>04:27</time><p>然后让AI帮我去生成一组模拟的分镜</p></div>
+<div class="transcript-row"><time>04:31</time><p>然后开始摇人</p></div>
+<div class="transcript-row"><time>04:33</time><p>我上一次商单的开头也是简单的画了一下</p></div>
+<div class="transcript-row"><time>04:35</time><p>因为没有稳定器不确定效果</p></div>
+<div class="transcript-row"><time>04:37</time><p>我是先用了Action去做了自行车的特写跟拍</p></div>
+<div class="transcript-row"><time>04:41</time><p>然后又跟相机的镜头做了一个衔接</p></div>
+<div class="transcript-row"><time>04:44</time><p>这种尝试一般都会在写脚本之前</p></div>
+<div class="transcript-row"><time>04:46</time><p>我要确定能把它拍出来之后</p></div>
+<div class="transcript-row"><time>04:48</time><p>再写到脚本里</p></div>
+<div class="transcript-row"><time>04:52</time><p>这里给你们看一个小细节</p></div>
+<div class="transcript-row"><time>04:54</time><p>这两段我们在前期拍的时候</p></div>
+<div class="transcript-row"><time>04:57</time><p>其实因为景别没有拍好</p></div>
+<div class="transcript-row"><time>05:00</time><p>导致它这个衔接其实是非常的不丝滑的</p></div>
+<div class="transcript-row"><time>05:04</time><p>你看 感受一下</p></div>
+<div class="transcript-row"><time>05:05</time><p>所以我们在剪辑的时候</p></div>
+<div class="transcript-row"><time>05:07</time><p>我后期就给它改变了一下</p></div>
+<div class="transcript-row"><time>05:10</time><p>这个特写然后再去接后面的中景</p></div>
+<div class="transcript-row"><time>05:13</time><p>就好很多</p></div>
+<div class="transcript-row"><time>05:16</time><p>现在所有的剪辑工作都是杨仔老师完成的</p></div>
+<div class="transcript-row"><time>05:19</time><p>我会跟他去做前期的脚本沟通</p></div>
+<div class="transcript-row"><time>05:21</time><p>所以我的脚本会写得非常的细</p></div>
+<div class="transcript-row"><time>05:23</time><p>哪个地方需要一个气口</p></div>
+<div class="transcript-row"><time>05:25</time><p>哪个地方需要不冒个花字</p></div>
+<div class="transcript-row"><time>05:27</time><p>但即使是这样</p></div>
+<div class="transcript-row"><time>05:28</time><p>你拍剪分开还是会丧失很多剪辑上的灵感</p></div>
+<div class="transcript-row"><time>05:32</time><p>蒋芬靖的这个视频剪完之后</p></div>
+<div class="transcript-row"><time>05:34</time><p>我觉得这个开头不行</p></div>
+<div class="transcript-row"><time>05:35</time><p>因为我想营造一个前后的反差感</p></div>
+<div class="transcript-row"><time>05:38</time><p>结果我觉得前面太美了</p></div>
+<div class="transcript-row"><time>05:40</time><p>画面不够碎</p></div>
+<div class="transcript-row"><time>05:41</time><p>而且节奏感也不够强</p></div>
+<div class="transcript-row"><time>05:43</time><p>所以几轮推翻之后</p></div>
+<div class="transcript-row"><time>05:44</time><p>前面又重新剪又补了镜头</p></div>
+<div class="transcript-row"><time>05:46</time><p>才跟后面的故事感形成了对比</p></div>
+<div class="transcript-row"><time>05:48</time><p>我觉得自媒体就是自己是自己视频的导演</p></div>
+<div class="transcript-row"><time>05:51</time><p>如果你想要达到你追求的效果和节奏</p></div>
+<div class="transcript-row"><time>05:54</time><p>那就免不了要自己去上手调整</p></div>
+<div class="transcript-row"><time>05:56</time><p>那涉及到剪辑可以讲的就太多了</p></div>
+<div class="transcript-row"><time>05:58</time><p>就不慢慢展开了</p></div>
+<div class="transcript-row"><time>05:59</time><p>其实今天主要给大家分享的</p></div>
+<div class="transcript-row"><time>06:01</time><p>就是口播加闭肉这种脚本形式的创作流程</p></div>
+<div class="transcript-row"><time>06:04</time><p>那对于真实的vlog</p></div>
+<div class="transcript-row"><time>06:06</time><p>像我前段时间去沙米岛的旅行</p></div>
+<div class="transcript-row"><time>06:08</time><p>曼谷生活</p></div>
+<div class="transcript-row"><time>06:09</time><p>哪些镜头是需要特意设计的</p></div>
+<div class="transcript-row"><time>06:11</time><p>还有我们自己重新演绎的故事短片</p></div>
+<div class="transcript-row"><time>06:14</time><p>那不同类型的视频创作流程</p></div>
+<div class="transcript-row"><time>06:16</time><p>是完全不一样的</p></div>
+<div class="transcript-row"><time>06:17</time><p>不知道大家对哪种更感兴趣</p></div>
+<div class="transcript-row"><time>06:19</time><p>之后会给大家再分享一下</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

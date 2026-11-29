@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「每日芯知 75 -- 交换机深度拆解」教程要点：之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。 → 也拆过光模块,把电变成光,送进光纤。 → 可一个AI机房,有几万颗GPU,分在几百上千个柜子里。 → 柜子">
+<title>每日芯知 75 -- 交换机深度拆解｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>每日芯知 75 -- 交换机深度拆解</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">5分15秒</span>
+    <span class="meta-tag tag-topic">科技 · 原理 · 硬核</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/791Y6wYBI7j" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">之前我们拆过一柜GB300,72颗GPU,靠柜子</a>
+<a href="#ch2">难就难在几,两个口同时要往同一个口送,总有一个要</a>
+<a href="#ch3">往里,是处理包头的流水线,先拆包头,再查表。</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「每日芯知 75 -- 交换机深度拆解」教程要点：之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。 → 也拆过光模块,把电变成光,送进光纤。 → 可一个AI机房,有几万颗GPU,分在几百上千个柜子里。 → 柜子</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:30]</span><div><strong>之前我们拆过一柜GB300,72颗GPU,靠柜子</strong><p>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:35–03:22]</span><div><strong>难就难在几,两个口同时要往同一个口送,总有一个要</strong><p>难就难在几,两个口同时要往同一个口送,总有一个要等。</p></div></div>
+<div class="summary-row"><span class="time-marker">[03:29–05:15]</span><div><strong>往里,是处理包头的流水线,先拆包头,再查表。</strong><p>往里,是处理包头的流水线,先拆包头,再查表。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</li><li>也拆过光模块,把电变成光,送进光纤。</li><li>可一个AI机房,有几万颗GPU,分在几百上千个柜子里。</li><li>柜子和柜子之间,数据怎么找到对方?</li><li>靠的是这种不起眼的铁盒子,交换机。</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:30</span>之前我们拆过一柜GB300,72颗GPU,靠柜子</h2><p>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。；也拆过光模块,把电变成光,送进光纤。；可一个AI机房,有几万颗GPU,分在几百上千个柜子里。；柜子和柜子之间,数据怎么找到对方?；靠的是这种不起眼的铁盒子,交换机。；今天把它拆开,看三件事,为什么需要它,它怎么干活,里面到底装了什么。；先问一个问题,为什么不把机器两两直接连起来?；四台机器两两相连,要六根线,32台就要496根,1万台要将近5000万根,而且每台机器都得有将近1万个口。；交换机的办法是,每台机器只拉一根线到交换机,32台就是32根。；谁要找谁,交给交换机去转。；就像寄快递,不是每两户人家之间修一条路,而是所有包裹,先送到分解中心。；那交换机怎么转?数据在网络里,是切成一个个小包发的。；每个包前面有一段包头,写着要去哪,就像快递的面单。；包一进门,交换机先看面单,再查一张表,这个地址该从几号口出去。；查到了,就从那个口送走。；这一套,交换芯片不到400纳秒就做完,按最小的包算,它一秒要转40多一个。</p><figure><img src="assets/b71-7654d1ab/shot-01.jpg" alt="之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/47a01c24c5e5.mp3" type="button" aria-label="Play English audio">🔊</button><span>GB300,72 GPU, , 。</span></div>
+<audio class="cap-audio" src="audio/47a01c24c5e5.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7654d1ab/shot-02.jpg" alt="也拆过光模块,把电变成光,送进光纤。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:08] 也拆过光模块,把电变成光,送进光纤。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2964cc1e41c7.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/2964cc1e41c7.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:35–03:22</span>难就难在几,两个口同时要往同一个口送,总有一个要</h2><p>难就难在几,两个口同时要往同一个口送,总有一个要等。；芯片里有一块缓存,先把它存起来排队,缓存也满了,包就只能丢掉,让对方重发。；AI训练最怕这个。；几万颗GPU,每算一步都要把结果对一遍账,只要一个口堵住,所有人都得等它。；拿一台很典型的交换机来拆,数据中心里最常见的那种,它的设计规格,公开在开放计算项目上。；一个扁扁的铁盒子,只占机柜一格,宽44厘米,高只有4.4厘米。；前面板,32个口,每个口插一个100G的光模块,就是我们拆过的那种,一头接光纤,一头出电信号。；先开盖子,正中间那块散热片下面,是整台机器的核心,交换芯片,；博通的Tomahawk,一颗芯片,每秒能交换3.2TB的数据。；32个口的信号,从口里直接走陷进这颗芯片,中间不经过别的芯片,延迟和功耗都更低。；后面一块小板,一颗普通的电脑处理器,加上内存和固态盘。；它不碰数据包,只干一件事,把那张地址表算出来,写进交换芯片。；所以,交换积分两半,交换芯片是分减线,一秒处理几十亿个包,处理器是调度式,负责画地图。；再往后,是六组风扇,画一组也不怕,两个电源,一用一备,画了都能不停机更换。；不算光模块,整机平时的功耗,大约310瓦。；再放大这颗交换芯片,四周一圈,是128条高速收发通道,每条每秒25G,四条拼成一个100G的口。</p><figure><img src="assets/b71-7654d1ab/shot-03.jpg" alt="难就难在几,两个口同时要往同一个口送,总有一个要等。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:35] 难就难在几,两个口同时要往同一个口送,总有一个要等。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ae819c42d82a.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ae819c42d82a.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7654d1ab/shot-04.jpg" alt="芯片里有一块缓存,先把它存起来排队,缓存也满了,包就只能丢掉,让对方重发。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:40] 芯片里有一块缓存,先把它存起来排队,缓存也满了,包就只能丢掉,让对方重发。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ef6b8a587492.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ef6b8a587492.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">03:29–05:15</span>往里,是处理包头的流水线,先拆包头,再查表。</h2><p>往里,是处理包头的流水线,先拆包头,再查表。；正中间是缓存,一共16兆,要出门的包在这里排队,轮到谁,就从哪个口送出去。；一颗指甲盖大的芯片,就是一个微缩的分减中心。；一台32口的交换机,最多接32台机器。；AI机房要接几万颗GPU,只能把交换机一层一层叠起来。；拿今天常见的64口交换计算,两层,最多接2000多台,三层,就能接65000多台。；可层数越多,交换机越多,光模块也越多,数据每过一层,就要从光变成电,再从电变回光。；所以,交换芯片拼命变大,2014年,这颗是3.2T,2022年,到了51.2T,去年出货的最新一代是102.4T。；11年,翻了32倍。芯片越大,一台能接的口越多,层数就能越少。；回到GB300,柜子中间那九个交换托盘,也是交换机,只是专给柜子里72颗GPU用,走铜线。；柜子之外,就是今天这种交换机加光模块的天下。；最后留一个问题,最上面一层交换机,几乎不干别的,只负责把下面的交换机连起来,；可数据每过它一次,就要光变电,电变光。有没有可能,这一层干脆不变电?；谷歌的答案,是一排装满小镜子的盒子。；下期,我们把它拆开。这里是心智研究所,我们下期见。；请不吝点赞,订阅,转发、打赏支持明镜与点点栏目。</p><figure><img src="assets/b71-7654d1ab/shot-05.jpg" alt="往里,是处理包头的流水线,先拆包头,再查表。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:29] 往里,是处理包头的流水线,先拆包头,再查表。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f96678d1cdf9.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/f96678d1cdf9.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7654d1ab/shot-06.jpg" alt="正中间是缓存,一共16兆,要出门的包在这里排队,轮到谁,就从哪个口送出去。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:34] 正中间是缓存,一共16兆,要出门的包在这里排队,轮到谁,就从哪个口送出去。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/eb81f952432a.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/eb81f952432a.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7654d1ab/shot-07.jpg" alt="请不吝点赞,订阅,转发、打赏支持明镜与点点栏目。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:16] 请不吝点赞,订阅,转发、打赏支持明镜与点点栏目。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/295bcc6fd7e7.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/295bcc6fd7e7.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7654d1ab/shot-08.jpg" alt="请不吝点赞,订阅,转发、打赏支持明镜与点点栏目。" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:55] 请不吝点赞,订阅,转发、打赏支持明镜与点点栏目。</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/295bcc6fd7e7.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/295bcc6fd7e7.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（48段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</p></div>
+<div class="transcript-row"><time>00:08</time><p>也拆过光模块,把电变成光,送进光纤。</p></div>
+<div class="transcript-row"><time>00:12</time><p>可一个AI机房,有几万颗GPU,分在几百上千个柜子里。</p></div>
+<div class="transcript-row"><time>00:18</time><p>柜子和柜子之间,数据怎么找到对方?</p></div>
+<div class="transcript-row"><time>00:21</time><p>靠的是这种不起眼的铁盒子,交换机。</p></div>
+<div class="transcript-row"><time>00:25</time><p>今天把它拆开,看三件事,为什么需要它,它怎么干活,里面到底装了什么。</p></div>
+<div class="transcript-row"><time>00:32</time><p>先问一个问题,为什么不把机器两两直接连起来?</p></div>
+<div class="transcript-row"><time>00:37</time><p>四台机器两两相连,要六根线,32台就要496根,1万台要将近5000万根,而且每台机器都得有将近1万个口。</p></div>
+<div class="transcript-row"><time>00:49</time><p>交换机的办法是,每台机器只拉一根线到交换机,32台就是32根。</p></div>
+<div class="transcript-row"><time>00:56</time><p>谁要找谁,交给交换机去转。</p></div>
+<div class="transcript-row"><time>01:00</time><p>就像寄快递,不是每两户人家之间修一条路,而是所有包裹,先送到分解中心。</p></div>
+<div class="transcript-row"><time>01:07</time><p>那交换机怎么转?数据在网络里,是切成一个个小包发的。</p></div>
+<div class="transcript-row"><time>01:12</time><p>每个包前面有一段包头,写着要去哪,就像快递的面单。</p></div>
+<div class="transcript-row"><time>01:18</time><p>包一进门,交换机先看面单,再查一张表,这个地址该从几号口出去。</p></div>
+<div class="transcript-row"><time>01:24</time><p>查到了,就从那个口送走。</p></div>
+<div class="transcript-row"><time>01:27</time><p>这一套,交换芯片不到400纳秒就做完,按最小的包算,它一秒要转40多一个。</p></div>
+<div class="transcript-row"><time>01:35</time><p>难就难在几,两个口同时要往同一个口送,总有一个要等。</p></div>
+<div class="transcript-row"><time>01:40</time><p>芯片里有一块缓存,先把它存起来排队,缓存也满了,包就只能丢掉,让对方重发。</p></div>
+<div class="transcript-row"><time>01:48</time><p>AI训练最怕这个。</p></div>
+<div class="transcript-row"><time>01:50</time><p>几万颗GPU,每算一步都要把结果对一遍账,只要一个口堵住,所有人都得等它。</p></div>
+<div class="transcript-row"><time>01:58</time><p>拿一台很典型的交换机来拆,数据中心里最常见的那种,它的设计规格,公开在开放计算项目上。</p></div>
+<div class="transcript-row"><time>02:07</time><p>一个扁扁的铁盒子,只占机柜一格,宽44厘米,高只有4.4厘米。</p></div>
+<div class="transcript-row"><time>02:13</time><p>前面板,32个口,每个口插一个100G的光模块,就是我们拆过的那种,一头接光纤,一头出电信号。</p></div>
+<div class="transcript-row"><time>02:23</time><p>先开盖子,正中间那块散热片下面,是整台机器的核心,交换芯片,</p></div>
+<div class="transcript-row"><time>02:30</time><p>博通的Tomahawk,一颗芯片,每秒能交换3.2TB的数据。</p></div>
+<div class="transcript-row"><time>02:36</time><p>32个口的信号,从口里直接走陷进这颗芯片,中间不经过别的芯片,延迟和功耗都更低。</p></div>
+<div class="transcript-row"><time>02:44</time><p>后面一块小板,一颗普通的电脑处理器,加上内存和固态盘。</p></div>
+<div class="transcript-row"><time>02:50</time><p>它不碰数据包,只干一件事,把那张地址表算出来,写进交换芯片。</p></div>
+<div class="transcript-row"><time>02:56</time><p>所以,交换积分两半,交换芯片是分减线,一秒处理几十亿个包,处理器是调度式,负责画地图。</p></div>
+<div class="transcript-row"><time>03:06</time><p>再往后,是六组风扇,画一组也不怕,两个电源,一用一备,画了都能不停机更换。</p></div>
+<div class="transcript-row"><time>03:14</time><p>不算光模块,整机平时的功耗,大约310瓦。</p></div>
+<div class="transcript-row"><time>03:19</time><p>再放大这颗交换芯片,四周一圈,是128条高速收发通道,每条每秒25G,四条拼成一个100G的口。</p></div>
+<div class="transcript-row"><time>03:29</time><p>往里,是处理包头的流水线,先拆包头,再查表。</p></div>
+<div class="transcript-row"><time>03:34</time><p>正中间是缓存,一共16兆,要出门的包在这里排队,轮到谁,就从哪个口送出去。</p></div>
+<div class="transcript-row"><time>03:42</time><p>一颗指甲盖大的芯片,就是一个微缩的分减中心。</p></div>
+<div class="transcript-row"><time>03:47</time><p>一台32口的交换机,最多接32台机器。</p></div>
+<div class="transcript-row"><time>03:51</time><p>AI机房要接几万颗GPU,只能把交换机一层一层叠起来。</p></div>
+<div class="transcript-row"><time>03:57</time><p>拿今天常见的64口交换计算,两层,最多接2000多台,三层,就能接65000多台。</p></div>
+<div class="transcript-row"><time>04:06</time><p>可层数越多,交换机越多,光模块也越多,数据每过一层,就要从光变成电,再从电变回光。</p></div>
+<div class="transcript-row"><time>04:15</time><p>所以,交换芯片拼命变大,2014年,这颗是3.2T,2022年,到了51.2T,去年出货的最新一代是102.4T。</p></div>
+<div class="transcript-row"><time>04:27</time><p>11年,翻了32倍。芯片越大,一台能接的口越多,层数就能越少。</p></div>
+<div class="transcript-row"><time>04:34</time><p>回到GB300,柜子中间那九个交换托盘,也是交换机,只是专给柜子里72颗GPU用,走铜线。</p></div>
+<div class="transcript-row"><time>04:44</time><p>柜子之外,就是今天这种交换机加光模块的天下。</p></div>
+<div class="transcript-row"><time>04:49</time><p>最后留一个问题,最上面一层交换机,几乎不干别的,只负责把下面的交换机连起来,</p></div>
+<div class="transcript-row"><time>04:57</time><p>可数据每过它一次,就要光变电,电变光。有没有可能,这一层干脆不变电?</p></div>
+<div class="transcript-row"><time>05:04</time><p>谷歌的答案,是一排装满小镜子的盒子。</p></div>
+<div class="transcript-row"><time>05:08</time><p>下期,我们把它拆开。这里是心智研究所,我们下期见。</p></div>
+<div class="transcript-row"><time>05:14</time><p>请不吝点赞,订阅,转发、打赏支持明镜与点点栏目。</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

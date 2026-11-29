@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「为了让一部楼梯足够简单，苹果到底做了什么？」教程要点：摩天的楼梯 → 我给你今天看一看这里面的旗舰 → 它付出了多大的代价 → 好；详见正文。">
+<title>为了让一部楼梯足够简单，苹果到底做了什么？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>为了让一部楼梯足够简单，苹果到底做了什么？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分02秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/7OsPMfPllHc" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">摩天的楼梯</a>
+<a href="#ch2">没有断哦</a>
+<a href="#ch3">然后一直到了室外</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「为了让一部楼梯足够简单，苹果到底做了什么？」教程要点：摩天的楼梯 → 我给你今天看一看这里面的旗舰 → 它付出了多大的代价 → 好；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–00:53]</span><div><strong>摩天的楼梯</strong><p>摩天的楼梯</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:50–01:54]</span><div><strong>没有断哦</strong><p>没有断哦</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:52–03:01]</span><div><strong>然后一直到了室外</strong><p>然后一直到了室外</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>摩天的楼梯</li><li>我给你今天看一看这里面的旗舰</li><li>它付出了多大的代价</li><li>好</li><li>所有的材料</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>摩天的楼梯</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频/图文速览；细节以原笔记为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:53</span>摩天的楼梯</h2><p>摩天的楼梯；我给你今天看一看这里面的旗舰；它付出了多大的代价；好；所有的材料；石头；顶面的木；然后还有一块玻璃；就这三种材料；然后你再过来看这个；整块石材；雕出来的一个端头的一个副手；是吧；嗯；这两个石材是一样的材质对不对；对；这个石材是一个麻面的糙面的；你摸的并不是很舒服；然后这个石材你再摸一下；有没有那种日的温润；哦；它把这个石材表面受了一些光面的处理；这上面肯定还做了封闭；做了抗污；所以你手摸上去；是不会把这个石材铺染掉；所以你看同样的材质；它就是不同的面；稍微有那么一点点的细节对比；就让你感觉；摘这下就高级了；而且呢；苹果说这个东西真的是下水本在做；你看；这是一整块的石材；然后为了对缝；从这儿切断了；然后再到这里来；你看；从这里到这里；将近有一米八；这么长的一段石头；也是一整块石材；看到吗</p><figure><img src="assets/b71-08e00931/shot-01.jpg" alt="摩天的楼梯" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 摩天的楼梯</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/49919711ba5c.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/49919711ba5c.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-08e00931/shot-02.jpg" alt="我给你今天看一看这里面的旗舰" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 我给你今天看一看这里面的旗舰</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1d3360bf7425.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1d3360bf7425.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:50–01:54</span>没有断哦</h2><p>没有断哦；哦；我看出来了；你看对缝在这里全部都是基础要求；中缝一直对墙面的缝；对天花；是吧；然后你看这边；台阶的边缘线；对缝；一直往上；对五步台阶；对一整块石材；对一整块扶手；嗯；然后再到上面；变态的来了；那个缝一直跟最顶上的小木条的缝；它跟那个木条是对齐的；对；太讲究了；这是个强迫症也好；对啊；所以我说这是个自制强迫症的地方；一般我们做楼梯踏步的时候；是不是因为这一块特别厚；我们一般就用两块石材去拼它；上面会盖在下面这个；然后这一块稍微倒一个角；你看它用的是一整块石材；台阶在往下走的时候；担心别人可能会不注意这地方有高差；所以大家都会通常拉一条草；一般大家做法都可能把这个草拉好几个；会比较粗；对；或者是上面凸几个码点；你踩上去你脚不舒服；可是这个你脚踩一踩；你感觉不出来的；非常的平；但是它又提示了你这一块是台阶的边缘；你看啊；室内的地砖的缝</p><figure><img src="assets/b71-08e00931/shot-03.jpg" alt="没有断哦" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:50] 没有断哦</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/cc081b3becaa.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/cc081b3becaa.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-08e00931/shot-04.jpg" alt="哦" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:51] 哦</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f4312ea8f6bd.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/f4312ea8f6bd.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">01:52–03:01</span>然后一直到了室外</h2><p>然后一直到了室外；跟室外的缝全是通着的；再到栏杆的缝；也是全是通着的；你看这么大一个楼梯间；它要完成所有的对缝；其实真的还是很有难度的；你在设计之初就要考虑到所有的模块；我觉得可以大家来找查；看看苹果店到底有没有没对缝的地方；我是找了半天我没发现；一般我们在做玻璃跟墙面交界的时候；你能看到有一个金属框在这对不对；对；它没有金属框；它直接把玻璃埋进了墙里面；然后跟墙里面的保温；跟里面的浓度都连上；我来瞧一瞧；你再看看地面；地面通常大家都会有一个；高处地面的一些金属框对不对；对；然后这里金属框不要了；就直接埋在了地面；这是一个非常非常难的做法；它要求室内和室外是一样平的一个地面；延伸出去；然后你看它的室内用的是种老黄色的食材；到了室外一样延伸出去了；单东白马地面；然后一直延伸到室外；也一样的食材地面；没有断；包括顶面室内的木头；室外的木头；然后贯穿过去了；你回头看一眼；很漂亮的角度；哇塞；我感觉我现在不是在逛博物馆；这是它室内的楼梯；我再你看看它室外的楼梯；好</p><figure><img src="assets/b71-08e00931/shot-05.jpg" alt="然后一直到了室外" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:52] 然后一直到了室外</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/520689cb4c3f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/520689cb4c3f.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-08e00931/shot-06.jpg" alt="跟室外的缝全是通着的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:54] 跟室外的缝全是通着的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b1b22c9ab370.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/b1b22c9ab370.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-08e00931/shot-07.jpg" alt="好" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:27] 好</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ac2c8f13c6e6.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ac2c8f13c6e6.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-08e00931/shot-08.jpg" alt="好" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:50] 好</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ac2c8f13c6e6.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ac2c8f13c6e6.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（132段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>摩天的楼梯</p></div>
+<div class="transcript-row"><time>00:00</time><p>我给你今天看一看这里面的旗舰</p></div>
+<div class="transcript-row"><time>00:02</time><p>它付出了多大的代价</p></div>
+<div class="transcript-row"><time>00:03</time><p>好</p></div>
+<div class="transcript-row"><time>00:04</time><p>所有的材料</p></div>
+<div class="transcript-row"><time>00:05</time><p>石头</p></div>
+<div class="transcript-row"><time>00:05</time><p>顶面的木</p></div>
+<div class="transcript-row"><time>00:06</time><p>然后还有一块玻璃</p></div>
+<div class="transcript-row"><time>00:07</time><p>就这三种材料</p></div>
+<div class="transcript-row"><time>00:09</time><p>然后你再过来看这个</p></div>
+<div class="transcript-row"><time>00:10</time><p>整块石材</p></div>
+<div class="transcript-row"><time>00:11</time><p>雕出来的一个端头的一个副手</p></div>
+<div class="transcript-row"><time>00:12</time><p>是吧</p></div>
+<div class="transcript-row"><time>00:13</time><p>嗯</p></div>
+<div class="transcript-row"><time>00:13</time><p>这两个石材是一样的材质对不对</p></div>
+<div class="transcript-row"><time>00:15</time><p>对</p></div>
+<div class="transcript-row"><time>00:15</time><p>这个石材是一个麻面的糙面的</p></div>
+<div class="transcript-row"><time>00:17</time><p>你摸的并不是很舒服</p></div>
+<div class="transcript-row"><time>00:19</time><p>然后这个石材你再摸一下</p></div>
+<div class="transcript-row"><time>00:20</time><p>有没有那种日的温润</p></div>
+<div class="transcript-row"><time>00:21</time><p>哦</p></div>
+<div class="transcript-row"><time>00:22</time><p>它把这个石材表面受了一些光面的处理</p></div>
+<div class="transcript-row"><time>00:25</time><p>这上面肯定还做了封闭</p></div>
+<div class="transcript-row"><time>00:26</time><p>做了抗污</p></div>
+<div class="transcript-row"><time>00:27</time><p>所以你手摸上去</p></div>
+<div class="transcript-row"><time>00:28</time><p>是不会把这个石材铺染掉</p></div>
+<div class="transcript-row"><time>00:30</time><p>所以你看同样的材质</p></div>
+<div class="transcript-row"><time>00:31</time><p>它就是不同的面</p></div>
+<div class="transcript-row"><time>00:32</time><p>稍微有那么一点点的细节对比</p></div>
+<div class="transcript-row"><time>00:33</time><p>就让你感觉</p></div>
+<div class="transcript-row"><time>00:34</time><p>摘这下就高级了</p></div>
+<div class="transcript-row"><time>00:36</time><p>而且呢</p></div>
+<div class="transcript-row"><time>00:37</time><p>苹果说这个东西真的是下水本在做</p></div>
+<div class="transcript-row"><time>00:38</time><p>你看</p></div>
+<div class="transcript-row"><time>00:39</time><p>这是一整块的石材</p></div>
+<div class="transcript-row"><time>00:41</time><p>然后为了对缝</p></div>
+<div class="transcript-row"><time>00:42</time><p>从这儿切断了</p></div>
+<div class="transcript-row"><time>00:43</time><p>然后再到这里来</p></div>
+<div class="transcript-row"><time>00:43</time><p>你看</p></div>
+<div class="transcript-row"><time>00:44</time><p>从这里到这里</p></div>
+<div class="transcript-row"><time>00:45</time><p>将近有一米八</p></div>
+<div class="transcript-row"><time>00:47</time><p>这么长的一段石头</p></div>
+<div class="transcript-row"><time>00:48</time><p>也是一整块石材</p></div>
+<div class="transcript-row"><time>00:50</time><p>看到吗</p></div>
+<div class="transcript-row"><time>00:50</time><p>没有断哦</p></div>
+<div class="transcript-row"><time>00:51</time><p>哦</p></div>
+<div class="transcript-row"><time>00:51</time><p>我看出来了</p></div>
+<div class="transcript-row"><time>00:53</time><p>你看对缝在这里全部都是基础要求</p></div>
+<div class="transcript-row"><time>00:55</time><p>中缝一直对墙面的缝</p></div>
+<div class="transcript-row"><time>00:56</time><p>对天花</p></div>
+<div class="transcript-row"><time>00:57</time><p>是吧</p></div>
+<div class="transcript-row"><time>00:58</time><p>然后你看这边</p></div>
+<div class="transcript-row"><time>00:59</time><p>台阶的边缘线</p></div>
+<div class="transcript-row"><time>01:01</time><p>对缝</p></div>
+<div class="transcript-row"><time>01:02</time><p>一直往上</p></div>
+<div class="transcript-row"><time>01:02</time><p>对五步台阶</p></div>
+<div class="transcript-row"><time>01:04</time><p>对一整块石材</p></div>
+<div class="transcript-row"><time>01:06</time><p>对一整块扶手</p></div>
+<div class="transcript-row"><time>01:07</time><p>嗯</p></div>
+<div class="transcript-row"><time>01:09</time><p>然后再到上面</p></div>
+<div class="transcript-row"><time>01:10</time><p>变态的来了</p></div>
+<div class="transcript-row"><time>01:11</time><p>那个缝一直跟最顶上的小木条的缝</p></div>
+<div class="transcript-row"><time>01:12</time><p>它跟那个木条是对齐的</p></div>
+<div class="transcript-row"><time>01:14</time><p>对</p></div>
+<div class="transcript-row"><time>01:15</time><p>太讲究了</p></div>
+<div class="transcript-row"><time>01:17</time><p>这是个强迫症也好</p></div>
+<div class="transcript-row"><time>01:18</time><p>对啊</p></div>
+<div class="transcript-row"><time>01:18</time><p>所以我说这是个自制强迫症的地方</p></div>
+<div class="transcript-row"><time>01:21</time><p>一般我们做楼梯踏步的时候</p></div>
+<div class="transcript-row"><time>01:22</time><p>是不是因为这一块特别厚</p></div>
+<div class="transcript-row"><time>01:24</time><p>我们一般就用两块石材去拼它</p></div>
+<div class="transcript-row"><time>01:26</time><p>上面会盖在下面这个</p></div>
+<div class="transcript-row"><time>01:27</time><p>然后这一块稍微倒一个角</p></div>
+<div class="transcript-row"><time>01:29</time><p>你看它用的是一整块石材</p></div>
+<div class="transcript-row"><time>01:30</time><p>台阶在往下走的时候</p></div>
+<div class="transcript-row"><time>01:32</time><p>担心别人可能会不注意这地方有高差</p></div>
+<div class="transcript-row"><time>01:34</time><p>所以大家都会通常拉一条草</p></div>
+<div class="transcript-row"><time>01:36</time><p>一般大家做法都可能把这个草拉好几个</p></div>
+<div class="transcript-row"><time>01:39</time><p>会比较粗</p></div>
+<div class="transcript-row"><time>01:39</time><p>对</p></div>
+<div class="transcript-row"><time>01:40</time><p>或者是上面凸几个码点</p></div>
+<div class="transcript-row"><time>01:41</time><p>你踩上去你脚不舒服</p></div>
+<div class="transcript-row"><time>01:43</time><p>可是这个你脚踩一踩</p></div>
+<div class="transcript-row"><time>01:45</time><p>你感觉不出来的</p></div>
+<div class="transcript-row"><time>01:46</time><p>非常的平</p></div>
+<div class="transcript-row"><time>01:47</time><p>但是它又提示了你这一块是台阶的边缘</p></div>
+<div class="transcript-row"><time>01:50</time><p>你看啊</p></div>
+<div class="transcript-row"><time>01:51</time><p>室内的地砖的缝</p></div>
+<div class="transcript-row"><time>01:52</time><p>然后一直到了室外</p></div>
+<div class="transcript-row"><time>01:54</time><p>跟室外的缝全是通着的</p></div>
+<div class="transcript-row"><time>01:55</time><p>再到栏杆的缝</p></div>
+<div class="transcript-row"><time>01:57</time><p>也是全是通着的</p></div>
+<div class="transcript-row"><time>01:59</time><p>你看这么大一个楼梯间</p></div>
+<div class="transcript-row"><time>02:00</time><p>它要完成所有的对缝</p></div>
+<div class="transcript-row"><time>02:01</time><p>其实真的还是很有难度的</p></div>
+<div class="transcript-row"><time>02:03</time><p>你在设计之初就要考虑到所有的模块</p></div>
+<div class="transcript-row"><time>02:06</time><p>我觉得可以大家来找查</p></div>
+<div class="transcript-row"><time>02:07</time><p>看看苹果店到底有没有没对缝的地方</p></div>
+<div class="transcript-row"><time>02:10</time><p>我是找了半天我没发现</p></div>
+<div class="transcript-row"><time>02:11</time><p>一般我们在做玻璃跟墙面交界的时候</p></div>
+<div class="transcript-row"><time>02:13</time><p>你能看到有一个金属框在这对不对</p></div>
+<div class="transcript-row"><time>02:16</time><p>对</p></div>
+<div class="transcript-row"><time>02:16</time><p>它没有金属框</p></div>
+<div class="transcript-row"><time>02:17</time><p>它直接把玻璃埋进了墙里面</p></div>
+<div class="transcript-row"><time>02:19</time><p>然后跟墙里面的保温</p></div>
+<div class="transcript-row"><time>02:20</time><p>跟里面的浓度都连上</p></div>
+<div class="transcript-row"><time>02:23</time><p>我来瞧一瞧</p></div>
+<div class="transcript-row"><time>02:23</time><p>你再看看地面</p></div>
+<div class="transcript-row"><time>02:26</time><p>地面通常大家都会有一个</p></div>
+<div class="transcript-row"><time>02:28</time><p>高处地面的一些金属框对不对</p></div>
+<div class="transcript-row"><time>02:30</time><p>对</p></div>
+<div class="transcript-row"><time>02:30</time><p>然后这里金属框不要了</p></div>
+<div class="transcript-row"><time>02:32</time><p>就直接埋在了地面</p></div>
+<div class="transcript-row"><time>02:35</time><p>这是一个非常非常难的做法</p></div>
+<div class="transcript-row"><time>02:36</time><p>它要求室内和室外是一样平的一个地面</p></div>
+<div class="transcript-row"><time>02:38</time><p>延伸出去</p></div>
+<div class="transcript-row"><time>02:40</time><p>然后你看它的室内用的是种老黄色的食材</p></div>
+<div class="transcript-row"><time>02:43</time><p>到了室外一样延伸出去了</p></div>
+<div class="transcript-row"><time>02:45</time><p>单东白马地面</p></div>
+<div class="transcript-row"><time>02:46</time><p>然后一直延伸到室外</p></div>
+<div class="transcript-row"><time>02:47</time><p>也一样的食材地面</p></div>
+<div class="transcript-row"><time>02:48</time><p>没有断</p></div>
+<div class="transcript-row"><time>02:49</time><p>包括顶面室内的木头</p></div>
+<div class="transcript-row"><time>02:50</time><p>室外的木头</p></div>
+<div class="transcript-row"><time>02:51</time><p>然后贯穿过去了</p></div>
+<div class="transcript-row"><time>02:52</time><p>你回头看一眼</p></div>
+<div class="transcript-row"><time>02:53</time><p>很漂亮的角度</p></div>
+<div class="transcript-row"><time>02:55</time><p>哇塞</p></div>
+<div class="transcript-row"><time>02:55</time><p>我感觉我现在不是在逛博物馆</p></div>
+<div class="transcript-row"><time>02:58</time><p>这是它室内的楼梯</p></div>
+<div class="transcript-row"><time>02:59</time><p>我再你看看它室外的楼梯</p></div>
+<div class="transcript-row"><time>03:01</time><p>好</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

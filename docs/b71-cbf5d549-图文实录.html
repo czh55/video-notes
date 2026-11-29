@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「iPad达芬奇剪辑快速入门」教程要点：我视频的剪辑工作有30%是在地铁上 → 由这个M1芯片的iPad Pro来完成的 → 选择iPad主要是因为它足够的低调 → 保证踏起地铁没有人会在意；详见正文。">
+<title>iPad达芬奇剪辑快速入门｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>iPad达芬奇剪辑快速入门</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分30秒</span>
+    <span class="meta-tag tag-topic">视频 · 创作 · 技巧</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/5TSWDnfPvFk" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">我视频的剪辑工作有30%是在地铁上</a>
+<a href="#ch2">现在你的iPad达芬奇看上去就和电脑版的差不多了</a>
+<a href="#ch3">还是用来做快编和素材的筛选</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「iPad达芬奇剪辑快速入门」教程要点：我视频的剪辑工作有30%是在地铁上 → 由这个M1芯片的iPad Pro来完成的 → 选择iPad主要是因为它足够的低调 → 保证踏起地铁没有人会在意；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:13]</span><div><strong>我视频的剪辑工作有30%是在地铁上</strong><p>我视频的剪辑工作有30%是在地铁上</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:12–02:22]</span><div><strong>现在你的iPad达芬奇看上去就和电脑版的差不多了</strong><p>现在你的iPad达芬奇看上去就和电脑版的差不多了</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:21–03:30]</span><div><strong>还是用来做快编和素材的筛选</strong><p>还是用来做快编和素材的筛选</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>我视频的剪辑工作有30%是在地铁上</li><li>由这个M1芯片的iPad Pro来完成的</li><li>选择iPad主要是因为它足够的低调</li><li>保证踏起地铁没有人会在意</li><li>但是如果你抱着一台电脑遇到了你的同事</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>我视频的剪辑工作有30%是在地铁上</p></div>
+  <div class="bound"><strong>适用边界</strong>：影像创作经验向；机身/软件参数以实机为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:13</span>我视频的剪辑工作有30%是在地铁上</h2><p>我视频的剪辑工作有30%是在地铁上；由这个M1芯片的iPad Pro来完成的；选择iPad主要是因为它足够的低调；保证踏起地铁没有人会在意；但是如果你抱着一台电脑遇到了你的同事；你和他解释出你是太热爱工作了；他信吗；所以如果你在犹豫是买一台电脑；还是买一台iPad作为你剪辑的主力；那毫无疑问应该选择电脑；但是如果你已经有一台iPad想要展开它的潜力；或者你需要一台随身携带的剪辑设备；那么接下来我会从零开始教你如何用iPad进行剪辑；我会教你如何开启满写的达芬奇；如何导入LUT；我也会分享给你我的硬件搭配；干货很多；让我们先收藏；然后一起榨干它；首先我们需要打开满写的达芬奇；它默认只有快编和调色；这是它触屏适配做的最好的两个退步页；但是它其他的这几个退步页；也是有部分功能可以用的；让我们把它们也一起放出来；首先我们拿一下连接键盘；按下option加command加k；调出键盘自定义的窗口；在搜索框输入显示页面展开列表；给这些退步页设置一套快捷键；然后我们就可以回到首页；直接按下刚才设置好的快捷键；就可以把对应的页面调融出来</p><figure><img src="assets/b71-cbf5d549/shot-01.jpg" alt="我视频的剪辑工作有30%是在地铁上" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 我视频的剪辑工作有30%是在地铁上</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a584922dedc1.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/a584922dedc1.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-cbf5d549/shot-02.jpg" alt="由这个M1芯片的iPad Pro来完成的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:03] 由这个M1芯片的iPad Pro来完成的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c0455fdd465b.mp3" type="button" aria-label="Play English audio">🔊</button><span>M1 iPad Pro</span></div>
+<audio class="cap-audio" src="audio/c0455fdd465b.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:12–02:22</span>现在你的iPad达芬奇看上去就和电脑版的差不多了</h2><p>现在你的iPad达芬奇看上去就和电脑版的差不多了；那让我们把电脑端的字体LUT插件；在iPad上也装一下；这些文件在电脑上双击起开安装；但是在iPad端需要你手动拷入到对应的文件夹；需要注意的是；达芬奇的普通标题使用的是系统字体；我们的自定义字体是无法使用的；我们导入的字体只能在Fusion标题中找到；有一些不方便；这就引申出了我们下一个话题；iPad达芬奇的局限性；首先抛开字体的问题；它的文件管理也受到iPad系统的刹核的限制；素材访问远不如电脑方便；我的方案是把所有要用到的素材；放到一个外置硬盘中进行统一管理；这样也会更加方便与电脑的协同工作；其次它装不了OFX的插件；只能装一些简单的模板包；Fusion页面的很多功能也都还不完善；在Firelight页面下；最新版本的达芬奇；总算可以显示轨道的电瓶了；不过不稳定有时候会卡住或者直接不显示；这个时候切换到剪辑页面再切回来就可以了；还有个最遗憾的事情；索尼的肉照片它无法导入；在电脑端是可以的；这就很遗憾；因为在iPad上面；Adobe全家桶是非常贵的；所以iPad达芬奇现在最适合的</p><figure><img src="assets/b71-cbf5d549/shot-03.jpg" alt="现在你的iPad达芬奇看上去就和电脑版的差不多了" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:12] 现在你的iPad达芬奇看上去就和电脑版的差不多了</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/fc32cd9e49ef.mp3" type="button" aria-label="Play English audio">🔊</button><span>iPadDaVinci Resolve</span></div>
+<audio class="cap-audio" src="audio/fc32cd9e49ef.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-cbf5d549/shot-04.jpg" alt="那让我们把电脑端的字体LUT插件" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:15] 那让我们把电脑端的字体LUT插件</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/22c1a073b544.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/22c1a073b544.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:21–03:30</span>还是用来做快编和素材的筛选</h2><p>还是用来做快编和素材的筛选；你要用它来剪辑一些比较简单的工作也是可以的；合适的复写可以让它的剪辑效率大大的提升；我最推荐的就是苹果的原装笔；它要负责你80%的操作；能够大幅提高你的点击精度；剩下的20%是用双指来缩放和拖动；然后就是这个外接的硬盘；它们两个就是新手两件套；配齐就可以愉快的剪辑了；硬盘我建议你买瓷器的；配合制作弯头短线；它就可以吸附在iPad背面来使用；我的这块还可以直接读取SD卡；拍完之后可以直接使用iPad；把拍摄的素材烤到硬盘里面；如果你想进一步提升剪辑效率；就可以买一块键盘；带触控板的这种键盘我就不推荐了；它们的价格又贵 触控板又小；点击精度不高；还不如你直接用笔在屏幕上面操作；鼠标我也试过罗技的Master 3；它的侧键没法自定义；不过最重要的侧滚轮是可以工作的；搭配上键盘真的像个小电脑了；最后如果你想性能浪漫；可以完全舍弃便利性；你可以看看达芬奇的快边小键盘；使用它配合达芬奇的快边页面；效率是真的高；缺点就是它比普通键盘要重得多；你真的要背着它出门吗</p><figure><img src="assets/b71-cbf5d549/shot-05.jpg" alt="还是用来做快编和素材的筛选" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:21] 还是用来做快编和素材的筛选</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9809529de6ac.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/9809529de6ac.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-cbf5d549/shot-06.jpg" alt="你要用它来剪辑一些比较简单的工作也是可以的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:23] 你要用它来剪辑一些比较简单的工作也是可以的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ff6aa00af440.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ff6aa00af440.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-cbf5d549/shot-07.jpg" alt="你真的要背着它出门吗" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:50] 你真的要背着它出门吗</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9d4ddcce7dad.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/9d4ddcce7dad.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-cbf5d549/shot-08.jpg" alt="你真的要背着它出门吗" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:17] 你真的要背着它出门吗</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9d4ddcce7dad.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/9d4ddcce7dad.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（99段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>我视频的剪辑工作有30%是在地铁上</p></div>
+<div class="transcript-row"><time>00:03</time><p>由这个M1芯片的iPad Pro来完成的</p></div>
+<div class="transcript-row"><time>00:06</time><p>选择iPad主要是因为它足够的低调</p></div>
+<div class="transcript-row"><time>00:08</time><p>保证踏起地铁没有人会在意</p></div>
+<div class="transcript-row"><time>00:10</time><p>但是如果你抱着一台电脑遇到了你的同事</p></div>
+<div class="transcript-row"><time>00:13</time><p>你和他解释出你是太热爱工作了</p></div>
+<div class="transcript-row"><time>00:16</time><p>他信吗</p></div>
+<div class="transcript-row"><time>00:17</time><p>所以如果你在犹豫是买一台电脑</p></div>
+<div class="transcript-row"><time>00:19</time><p>还是买一台iPad作为你剪辑的主力</p></div>
+<div class="transcript-row"><time>00:22</time><p>那毫无疑问应该选择电脑</p></div>
+<div class="transcript-row"><time>00:24</time><p>但是如果你已经有一台iPad想要展开它的潜力</p></div>
+<div class="transcript-row"><time>00:27</time><p>或者你需要一台随身携带的剪辑设备</p></div>
+<div class="transcript-row"><time>00:30</time><p>那么接下来我会从零开始教你如何用iPad进行剪辑</p></div>
+<div class="transcript-row"><time>00:34</time><p>我会教你如何开启满写的达芬奇</p></div>
+<div class="transcript-row"><time>00:36</time><p>如何导入LUT</p></div>
+<div class="transcript-row"><time>00:37</time><p>我也会分享给你我的硬件搭配</p></div>
+<div class="transcript-row"><time>00:39</time><p>干货很多</p></div>
+<div class="transcript-row"><time>00:40</time><p>让我们先收藏</p></div>
+<div class="transcript-row"><time>00:41</time><p>然后一起榨干它</p></div>
+<div class="transcript-row"><time>00:43</time><p>首先我们需要打开满写的达芬奇</p></div>
+<div class="transcript-row"><time>00:45</time><p>它默认只有快编和调色</p></div>
+<div class="transcript-row"><time>00:47</time><p>这是它触屏适配做的最好的两个退步页</p></div>
+<div class="transcript-row"><time>00:50</time><p>但是它其他的这几个退步页</p></div>
+<div class="transcript-row"><time>00:52</time><p>也是有部分功能可以用的</p></div>
+<div class="transcript-row"><time>00:54</time><p>让我们把它们也一起放出来</p></div>
+<div class="transcript-row"><time>00:56</time><p>首先我们拿一下连接键盘</p></div>
+<div class="transcript-row"><time>00:57</time><p>按下option加command加k</p></div>
+<div class="transcript-row"><time>01:00</time><p>调出键盘自定义的窗口</p></div>
+<div class="transcript-row"><time>01:02</time><p>在搜索框输入显示页面展开列表</p></div>
+<div class="transcript-row"><time>01:04</time><p>给这些退步页设置一套快捷键</p></div>
+<div class="transcript-row"><time>01:06</time><p>然后我们就可以回到首页</p></div>
+<div class="transcript-row"><time>01:08</time><p>直接按下刚才设置好的快捷键</p></div>
+<div class="transcript-row"><time>01:10</time><p>就可以把对应的页面调融出来</p></div>
+<div class="transcript-row"><time>01:12</time><p>现在你的iPad达芬奇看上去就和电脑版的差不多了</p></div>
+<div class="transcript-row"><time>01:15</time><p>那让我们把电脑端的字体LUT插件</p></div>
+<div class="transcript-row"><time>01:18</time><p>在iPad上也装一下</p></div>
+<div class="transcript-row"><time>01:20</time><p>这些文件在电脑上双击起开安装</p></div>
+<div class="transcript-row"><time>01:22</time><p>但是在iPad端需要你手动拷入到对应的文件夹</p></div>
+<div class="transcript-row"><time>01:25</time><p>需要注意的是</p></div>
+<div class="transcript-row"><time>01:26</time><p>达芬奇的普通标题使用的是系统字体</p></div>
+<div class="transcript-row"><time>01:29</time><p>我们的自定义字体是无法使用的</p></div>
+<div class="transcript-row"><time>01:31</time><p>我们导入的字体只能在Fusion标题中找到</p></div>
+<div class="transcript-row"><time>01:34</time><p>有一些不方便</p></div>
+<div class="transcript-row"><time>01:35</time><p>这就引申出了我们下一个话题</p></div>
+<div class="transcript-row"><time>01:37</time><p>iPad达芬奇的局限性</p></div>
+<div class="transcript-row"><time>01:39</time><p>首先抛开字体的问题</p></div>
+<div class="transcript-row"><time>01:40</time><p>它的文件管理也受到iPad系统的刹核的限制</p></div>
+<div class="transcript-row"><time>01:43</time><p>素材访问远不如电脑方便</p></div>
+<div class="transcript-row"><time>01:45</time><p>我的方案是把所有要用到的素材</p></div>
+<div class="transcript-row"><time>01:47</time><p>放到一个外置硬盘中进行统一管理</p></div>
+<div class="transcript-row"><time>01:50</time><p>这样也会更加方便与电脑的协同工作</p></div>
+<div class="transcript-row"><time>01:52</time><p>其次它装不了OFX的插件</p></div>
+<div class="transcript-row"><time>01:54</time><p>只能装一些简单的模板包</p></div>
+<div class="transcript-row"><time>01:56</time><p>Fusion页面的很多功能也都还不完善</p></div>
+<div class="transcript-row"><time>01:59</time><p>在Firelight页面下</p></div>
+<div class="transcript-row"><time>02:00</time><p>最新版本的达芬奇</p></div>
+<div class="transcript-row"><time>02:01</time><p>总算可以显示轨道的电瓶了</p></div>
+<div class="transcript-row"><time>02:03</time><p>不过不稳定有时候会卡住或者直接不显示</p></div>
+<div class="transcript-row"><time>02:06</time><p>这个时候切换到剪辑页面再切回来就可以了</p></div>
+<div class="transcript-row"><time>02:09</time><p>还有个最遗憾的事情</p></div>
+<div class="transcript-row"><time>02:11</time><p>索尼的肉照片它无法导入</p></div>
+<div class="transcript-row"><time>02:13</time><p>在电脑端是可以的</p></div>
+<div class="transcript-row"><time>02:14</time><p>这就很遗憾</p></div>
+<div class="transcript-row"><time>02:15</time><p>因为在iPad上面</p></div>
+<div class="transcript-row"><time>02:17</time><p>Adobe全家桶是非常贵的</p></div>
+<div class="transcript-row"><time>02:19</time><p>所以iPad达芬奇现在最适合的</p></div>
+<div class="transcript-row"><time>02:21</time><p>还是用来做快编和素材的筛选</p></div>
+<div class="transcript-row"><time>02:23</time><p>你要用它来剪辑一些比较简单的工作也是可以的</p></div>
+<div class="transcript-row"><time>02:26</time><p>合适的复写可以让它的剪辑效率大大的提升</p></div>
+<div class="transcript-row"><time>02:30</time><p>我最推荐的就是苹果的原装笔</p></div>
+<div class="transcript-row"><time>02:32</time><p>它要负责你80%的操作</p></div>
+<div class="transcript-row"><time>02:34</time><p>能够大幅提高你的点击精度</p></div>
+<div class="transcript-row"><time>02:36</time><p>剩下的20%是用双指来缩放和拖动</p></div>
+<div class="transcript-row"><time>02:40</time><p>然后就是这个外接的硬盘</p></div>
+<div class="transcript-row"><time>02:42</time><p>它们两个就是新手两件套</p></div>
+<div class="transcript-row"><time>02:43</time><p>配齐就可以愉快的剪辑了</p></div>
+<div class="transcript-row"><time>02:45</time><p>硬盘我建议你买瓷器的</p></div>
+<div class="transcript-row"><time>02:47</time><p>配合制作弯头短线</p></div>
+<div class="transcript-row"><time>02:48</time><p>它就可以吸附在iPad背面来使用</p></div>
+<div class="transcript-row"><time>02:51</time><p>我的这块还可以直接读取SD卡</p></div>
+<div class="transcript-row"><time>02:53</time><p>拍完之后可以直接使用iPad</p></div>
+<div class="transcript-row"><time>02:55</time><p>把拍摄的素材烤到硬盘里面</p></div>
+<div class="transcript-row"><time>02:57</time><p>如果你想进一步提升剪辑效率</p></div>
+<div class="transcript-row"><time>02:59</time><p>就可以买一块键盘</p></div>
+<div class="transcript-row"><time>03:00</time><p>带触控板的这种键盘我就不推荐了</p></div>
+<div class="transcript-row"><time>03:02</time><p>它们的价格又贵 触控板又小</p></div>
+<div class="transcript-row"><time>03:05</time><p>点击精度不高</p></div>
+<div class="transcript-row"><time>03:06</time><p>还不如你直接用笔在屏幕上面操作</p></div>
+<div class="transcript-row"><time>03:09</time><p>鼠标我也试过罗技的Master 3</p></div>
+<div class="transcript-row"><time>03:11</time><p>它的侧键没法自定义</p></div>
+<div class="transcript-row"><time>03:12</time><p>不过最重要的侧滚轮是可以工作的</p></div>
+<div class="transcript-row"><time>03:15</time><p>搭配上键盘真的像个小电脑了</p></div>
+<div class="transcript-row"><time>03:17</time><p>最后如果你想性能浪漫</p></div>
+<div class="transcript-row"><time>03:19</time><p>可以完全舍弃便利性</p></div>
+<div class="transcript-row"><time>03:20</time><p>你可以看看达芬奇的快边小键盘</p></div>
+<div class="transcript-row"><time>03:23</time><p>使用它配合达芬奇的快边页面</p></div>
+<div class="transcript-row"><time>03:25</time><p>效率是真的高</p></div>
+<div class="transcript-row"><time>03:26</time><p>缺点就是它比普通键盘要重得多</p></div>
+<div class="transcript-row"><time>03:28</time><p>你真的要背着它出门吗</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

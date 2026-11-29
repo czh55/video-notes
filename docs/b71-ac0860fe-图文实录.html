@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「评测能力强的AI产品，面试官会追着你offer」教程要点：评测这件事我想过很多次了 → 为什么反复讲 → 你可以看这一地 → 这是美的；详见正文。">
+<title>评测能力强的AI产品，面试官会追着你offer｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>评测能力强的AI产品，面试官会追着你offer</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分35秒</span>
+    <span class="meta-tag tag-topic">职场 · 求职 · 管理</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/1KzGsXmbFHC" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">评测这件事我想过很多次了</a>
+<a href="#ch2">用户是否还需要继续追问</a>
+<a href="#ch3">但是老板不满意</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「评测能力强的AI产品，面试官会追着你offer」教程要点：评测这件事我想过很多次了 → 为什么反复讲 → 你可以看这一地 → 这是美的；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:15]</span><div><strong>评测这件事我想过很多次了</strong><p>评测这件事我想过很多次了</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:13–02:28]</span><div><strong>用户是否还需要继续追问</strong><p>用户是否还需要继续追问</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:26–03:35]</span><div><strong>但是老板不满意</strong><p>但是老板不满意</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>评测这件事我想过很多次了</li><li>为什么反复讲</li><li>你可以看这一地</li><li>这是美的</li><li>这是小的</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>评测这件事我想过很多次了</p></div>
+  <div class="bound"><strong>适用边界</strong>：职场观点分享；不同公司文化差异大。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:15</span>评测这件事我想过很多次了</h2><p>评测这件事我想过很多次了；为什么反复讲；你可以看这一地；这是美的；这是小的；这是金的；对于AI产品经理；评测都是最最核心的能力要求；你可以理解评测就约等于；传统产品经理的数据分析；传统产品通过数据去迭代；AI产品通过评测；通过betcase去迭代；所以这就会变成面试里面的必考项；OK 那我们就具体讲一下；怎么在面试里面把这个问题打得好；我现在聊的AI产品经理也很多；那基本上对评测的理解；市场里有三个级别；就是你大概知道AI输出的好不好；但判断标准相对比较粗；主要靠感觉；通常在面试里如果面试官问到；你怎么做评测；基本上的回答就都是说；我去看用户的满意度；或者说我可以在产品里面设置一个功能；让用户基于模型的输出去点；有用或者没用；它的点在于没有说清楚；这个产品的输出什么是好；从哪些维度去衡量好；这些维度的标准跟目标的关系是怎么样的；怎么去定；所以这是比较大的问题；第二个级别就是；很多人会用拆解后的指标去做评测；举个例子；比如说做AI客服；它会把AI客服的指标做个拆解；比如说准确率；看回答是不是正确的；覆盖率；看处理多少类问题；转人工率；AI对于整个场景的覆盖是怎么样的；疑似解决率</p><figure><img src="assets/b71-ac0860fe/shot-01.jpg" alt="评测这件事我想过很多次了" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 评测这件事我想过很多次了</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f921e5018c7c.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/f921e5018c7c.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-ac0860fe/shot-02.jpg" alt="为什么反复讲" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:01] 为什么反复讲</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/021e7888f440.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/021e7888f440.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:13–02:28</span>用户是否还需要继续追问</h2><p>用户是否还需要继续追问；用户满意度；用户是否认可答案的输出；再比如说；看电商的素材生成；它知道要去看图片生成；是否符合用户的意图；跟商品的一致性是否足够高；包括图像生成的质量和美感是怎么样的；卖点的表达的准确性是怎么样的；这些在业务指标上都没有问题；并且它基于业务的目标；做了一轮基于目标的维度拆解；但问题在于什么地方呢；评测其实是一个体系化的工作；它要讲清楚评测的标准；评测的维度；同时还得讲清楚评测机怎么构建；Bitcase的回流机制是怎么样的；怎么形成持续的闭环机制；所以这就到了第三个级别；回答评测实际上是按照；以整个评测体系的构件去回答的；你可能先要定评测的维度；不同的产品评测标准差别是非常大的；就像我们刚才举的例子；智能客服和电商素材的生成；以不同的任务；不能用一套评测的维度；第二个一定是评测机的构件；评测机不是随随便便抽几个case；基本上要覆盖高品的问题；低品但重要的问题；边界的问题；高风险的问题；这四类一定是要覆盖的；第三就是评测的维度的评格标准；很多AI产品的效果；本质上都是主观的评价；生成内容好不好；推荐理由可不可信；回答有没有帮助；都是靠人去判断的；但是如果你没有标准的；有共识的评分标准就会出现；可能产品和算法觉得；输出的还可以</p><figure><img src="assets/b71-ac0860fe/shot-03.jpg" alt="用户是否还需要继续追问" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:13] 用户是否还需要继续追问</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/cfe921fad492.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/cfe921fad492.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-ac0860fe/shot-04.jpg" alt="用户满意度" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:14] 用户满意度</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/97f3da5b90da.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/97f3da5b90da.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:26–03:35</span>但是老板不满意</h2><p>但是老板不满意；用户不满意；对吧 再举个例子；还是拿刚才电商素材的case举例；比如说我们认为图片是否符合意图；那什么是符合意图呢；1分 2分 3分到5分；标准之间的差别是什么；这部分其实就是把你的感觉；把主观的这部分；变成团队可以讨论的标准化的逻辑；那同时呢；如果你需要把评测；交给其他团队去做；它的目标也会更清晰；那第四个的话；一定是要讲落地的逻辑的；是产品经理抽case；还是专门的团队去做；彼此的分工是怎么样的；为什么这么定；第五点要讲清楚；bad case的分析和回流的逻辑；有了bad case之后；我们怎么分析怎么归因；怎么解决；具体的机制是怎么样的；最后一定要把评测的时机；以及机制说清楚；评测不是一次性的动作；也不是说上线前测一次就结束了；AI产品越用越会产生新的问题；所以你要设计持续的评测机制；比如说上线前是怎么评测的；上线后是怎么评测的；定期沉淀的bad case是怎么评测的；定期沉淀的bad case；怎么回流到评测机；这一整套的机制；我们都得明确清楚；所以后续；如果你想要去做AI产品经理；或者说想要学AI相关的产品知识；你可以直接去看；我们给大家准备的这个；AI产品必须要了解的片里；里面是基于某个大厂的文档</p><figure><img src="assets/b71-ac0860fe/shot-05.jpg" alt="但是老板不满意" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:26] 但是老板不满意</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/092634add541.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/092634add541.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-ac0860fe/shot-06.jpg" alt="用户不满意" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:27] 用户不满意</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/0e2f1d382f77.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/0e2f1d382f77.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-ac0860fe/shot-07.jpg" alt="里面是基于某个大厂的文档" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:55] 里面是基于某个大厂的文档</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/7ff74c11d4a6.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/7ff74c11d4a6.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-ac0860fe/shot-08.jpg" alt="里面是基于某个大厂的文档" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:21] 里面是基于某个大厂的文档</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/7ff74c11d4a6.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/7ff74c11d4a6.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（141段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>评测这件事我想过很多次了</p></div>
+<div class="transcript-row"><time>00:01</time><p>为什么反复讲</p></div>
+<div class="transcript-row"><time>00:02</time><p>你可以看这一地</p></div>
+<div class="transcript-row"><time>00:03</time><p>这是美的</p></div>
+<div class="transcript-row"><time>00:04</time><p>这是小的</p></div>
+<div class="transcript-row"><time>00:05</time><p>这是金的</p></div>
+<div class="transcript-row"><time>00:06</time><p>对于AI产品经理</p></div>
+<div class="transcript-row"><time>00:07</time><p>评测都是最最核心的能力要求</p></div>
+<div class="transcript-row"><time>00:09</time><p>你可以理解评测就约等于</p></div>
+<div class="transcript-row"><time>00:11</time><p>传统产品经理的数据分析</p></div>
+<div class="transcript-row"><time>00:12</time><p>传统产品通过数据去迭代</p></div>
+<div class="transcript-row"><time>00:14</time><p>AI产品通过评测</p></div>
+<div class="transcript-row"><time>00:15</time><p>通过betcase去迭代</p></div>
+<div class="transcript-row"><time>00:16</time><p>所以这就会变成面试里面的必考项</p></div>
+<div class="transcript-row"><time>00:18</time><p>OK 那我们就具体讲一下</p></div>
+<div class="transcript-row"><time>00:19</time><p>怎么在面试里面把这个问题打得好</p></div>
+<div class="transcript-row"><time>00:22</time><p>我现在聊的AI产品经理也很多</p></div>
+<div class="transcript-row"><time>00:23</time><p>那基本上对评测的理解</p></div>
+<div class="transcript-row"><time>00:25</time><p>市场里有三个级别</p></div>
+<div class="transcript-row"><time>00:30</time><p>就是你大概知道AI输出的好不好</p></div>
+<div class="transcript-row"><time>00:33</time><p>但判断标准相对比较粗</p></div>
+<div class="transcript-row"><time>00:34</time><p>主要靠感觉</p></div>
+<div class="transcript-row"><time>00:35</time><p>通常在面试里如果面试官问到</p></div>
+<div class="transcript-row"><time>00:38</time><p>你怎么做评测</p></div>
+<div class="transcript-row"><time>00:38</time><p>基本上的回答就都是说</p></div>
+<div class="transcript-row"><time>00:40</time><p>我去看用户的满意度</p></div>
+<div class="transcript-row"><time>00:41</time><p>或者说我可以在产品里面设置一个功能</p></div>
+<div class="transcript-row"><time>00:43</time><p>让用户基于模型的输出去点</p></div>
+<div class="transcript-row"><time>00:45</time><p>有用或者没用</p></div>
+<div class="transcript-row"><time>00:46</time><p>它的点在于没有说清楚</p></div>
+<div class="transcript-row"><time>00:48</time><p>这个产品的输出什么是好</p></div>
+<div class="transcript-row"><time>00:50</time><p>从哪些维度去衡量好</p></div>
+<div class="transcript-row"><time>00:52</time><p>这些维度的标准跟目标的关系是怎么样的</p></div>
+<div class="transcript-row"><time>00:54</time><p>怎么去定</p></div>
+<div class="transcript-row"><time>00:55</time><p>所以这是比较大的问题</p></div>
+<div class="transcript-row"><time>00:56</time><p>第二个级别就是</p></div>
+<div class="transcript-row"><time>00:57</time><p>很多人会用拆解后的指标去做评测</p></div>
+<div class="transcript-row"><time>01:00</time><p>举个例子</p></div>
+<div class="transcript-row"><time>01:01</time><p>比如说做AI客服</p></div>
+<div class="transcript-row"><time>01:02</time><p>它会把AI客服的指标做个拆解</p></div>
+<div class="transcript-row"><time>01:04</time><p>比如说准确率</p></div>
+<div class="transcript-row"><time>01:05</time><p>看回答是不是正确的</p></div>
+<div class="transcript-row"><time>01:06</time><p>覆盖率</p></div>
+<div class="transcript-row"><time>01:07</time><p>看处理多少类问题</p></div>
+<div class="transcript-row"><time>01:09</time><p>转人工率</p></div>
+<div class="transcript-row"><time>01:09</time><p>AI对于整个场景的覆盖是怎么样的</p></div>
+<div class="transcript-row"><time>01:12</time><p>疑似解决率</p></div>
+<div class="transcript-row"><time>01:13</time><p>用户是否还需要继续追问</p></div>
+<div class="transcript-row"><time>01:14</time><p>用户满意度</p></div>
+<div class="transcript-row"><time>01:15</time><p>用户是否认可答案的输出</p></div>
+<div class="transcript-row"><time>01:17</time><p>再比如说</p></div>
+<div class="transcript-row"><time>01:18</time><p>看电商的素材生成</p></div>
+<div class="transcript-row"><time>01:19</time><p>它知道要去看图片生成</p></div>
+<div class="transcript-row"><time>01:21</time><p>是否符合用户的意图</p></div>
+<div class="transcript-row"><time>01:22</time><p>跟商品的一致性是否足够高</p></div>
+<div class="transcript-row"><time>01:24</time><p>包括图像生成的质量和美感是怎么样的</p></div>
+<div class="transcript-row"><time>01:27</time><p>卖点的表达的准确性是怎么样的</p></div>
+<div class="transcript-row"><time>01:29</time><p>这些在业务指标上都没有问题</p></div>
+<div class="transcript-row"><time>01:31</time><p>并且它基于业务的目标</p></div>
+<div class="transcript-row"><time>01:33</time><p>做了一轮基于目标的维度拆解</p></div>
+<div class="transcript-row"><time>01:35</time><p>但问题在于什么地方呢</p></div>
+<div class="transcript-row"><time>01:36</time><p>评测其实是一个体系化的工作</p></div>
+<div class="transcript-row"><time>01:38</time><p>它要讲清楚评测的标准</p></div>
+<div class="transcript-row"><time>01:40</time><p>评测的维度</p></div>
+<div class="transcript-row"><time>01:41</time><p>同时还得讲清楚评测机怎么构建</p></div>
+<div class="transcript-row"><time>01:43</time><p>Bitcase的回流机制是怎么样的</p></div>
+<div class="transcript-row"><time>01:44</time><p>怎么形成持续的闭环机制</p></div>
+<div class="transcript-row"><time>01:46</time><p>所以这就到了第三个级别</p></div>
+<div class="transcript-row"><time>01:47</time><p>回答评测实际上是按照</p></div>
+<div class="transcript-row"><time>01:48</time><p>以整个评测体系的构件去回答的</p></div>
+<div class="transcript-row"><time>01:51</time><p>你可能先要定评测的维度</p></div>
+<div class="transcript-row"><time>01:52</time><p>不同的产品评测标准差别是非常大的</p></div>
+<div class="transcript-row"><time>01:54</time><p>就像我们刚才举的例子</p></div>
+<div class="transcript-row"><time>01:55</time><p>智能客服和电商素材的生成</p></div>
+<div class="transcript-row"><time>01:57</time><p>以不同的任务</p></div>
+<div class="transcript-row"><time>01:58</time><p>不能用一套评测的维度</p></div>
+<div class="transcript-row"><time>02:00</time><p>第二个一定是评测机的构件</p></div>
+<div class="transcript-row"><time>02:02</time><p>评测机不是随随便便抽几个case</p></div>
+<div class="transcript-row"><time>02:04</time><p>基本上要覆盖高品的问题</p></div>
+<div class="transcript-row"><time>02:05</time><p>低品但重要的问题</p></div>
+<div class="transcript-row"><time>02:07</time><p>边界的问题</p></div>
+<div class="transcript-row"><time>02:08</time><p>高风险的问题</p></div>
+<div class="transcript-row"><time>02:09</time><p>这四类一定是要覆盖的</p></div>
+<div class="transcript-row"><time>02:10</time><p>第三就是评测的维度的评格标准</p></div>
+<div class="transcript-row"><time>02:12</time><p>很多AI产品的效果</p></div>
+<div class="transcript-row"><time>02:13</time><p>本质上都是主观的评价</p></div>
+<div class="transcript-row"><time>02:14</time><p>生成内容好不好</p></div>
+<div class="transcript-row"><time>02:15</time><p>推荐理由可不可信</p></div>
+<div class="transcript-row"><time>02:16</time><p>回答有没有帮助</p></div>
+<div class="transcript-row"><time>02:18</time><p>都是靠人去判断的</p></div>
+<div class="transcript-row"><time>02:19</time><p>但是如果你没有标准的</p></div>
+<div class="transcript-row"><time>02:21</time><p>有共识的评分标准就会出现</p></div>
+<div class="transcript-row"><time>02:23</time><p>可能产品和算法觉得</p></div>
+<div class="transcript-row"><time>02:25</time><p>输出的还可以</p></div>
+<div class="transcript-row"><time>02:26</time><p>但是老板不满意</p></div>
+<div class="transcript-row"><time>02:27</time><p>用户不满意</p></div>
+<div class="transcript-row"><time>02:27</time><p>对吧 再举个例子</p></div>
+<div class="transcript-row"><time>02:28</time><p>还是拿刚才电商素材的case举例</p></div>
+<div class="transcript-row"><time>02:30</time><p>比如说我们认为图片是否符合意图</p></div>
+<div class="transcript-row"><time>02:32</time><p>那什么是符合意图呢</p></div>
+<div class="transcript-row"><time>02:33</time><p>1分 2分 3分到5分</p></div>
+<div class="transcript-row"><time>02:35</time><p>标准之间的差别是什么</p></div>
+<div class="transcript-row"><time>02:37</time><p>这部分其实就是把你的感觉</p></div>
+<div class="transcript-row"><time>02:38</time><p>把主观的这部分</p></div>
+<div class="transcript-row"><time>02:39</time><p>变成团队可以讨论的标准化的逻辑</p></div>
+<div class="transcript-row"><time>02:43</time><p>那同时呢</p></div>
+<div class="transcript-row"><time>02:43</time><p>如果你需要把评测</p></div>
+<div class="transcript-row"><time>02:44</time><p>交给其他团队去做</p></div>
+<div class="transcript-row"><time>02:45</time><p>它的目标也会更清晰</p></div>
+<div class="transcript-row"><time>02:47</time><p>那第四个的话</p></div>
+<div class="transcript-row"><time>02:48</time><p>一定是要讲落地的逻辑的</p></div>
+<div class="transcript-row"><time>02:49</time><p>是产品经理抽case</p></div>
+<div class="transcript-row"><time>02:50</time><p>还是专门的团队去做</p></div>
+<div class="transcript-row"><time>02:52</time><p>彼此的分工是怎么样的</p></div>
+<div class="transcript-row"><time>02:53</time><p>为什么这么定</p></div>
+<div class="transcript-row"><time>02:54</time><p>第五点要讲清楚</p></div>
+<div class="transcript-row"><time>02:54</time><p>bad case的分析和回流的逻辑</p></div>
+<div class="transcript-row"><time>02:56</time><p>有了bad case之后</p></div>
+<div class="transcript-row"><time>02:57</time><p>我们怎么分析怎么归因</p></div>
+<div class="transcript-row"><time>02:58</time><p>怎么解决</p></div>
+<div class="transcript-row"><time>02:59</time><p>具体的机制是怎么样的</p></div>
+<div class="transcript-row"><time>03:01</time><p>最后一定要把评测的时机</p></div>
+<div class="transcript-row"><time>03:03</time><p>以及机制说清楚</p></div>
+<div class="transcript-row"><time>03:04</time><p>评测不是一次性的动作</p></div>
+<div class="transcript-row"><time>03:05</time><p>也不是说上线前测一次就结束了</p></div>
+<div class="transcript-row"><time>03:07</time><p>AI产品越用越会产生新的问题</p></div>
+<div class="transcript-row"><time>03:09</time><p>所以你要设计持续的评测机制</p></div>
+<div class="transcript-row"><time>03:12</time><p>比如说上线前是怎么评测的</p></div>
+<div class="transcript-row"><time>03:13</time><p>上线后是怎么评测的</p></div>
+<div class="transcript-row"><time>03:15</time><p>定期沉淀的bad case是怎么评测的</p></div>
+<div class="transcript-row"><time>03:17</time><p>定期沉淀的bad case</p></div>
+<div class="transcript-row"><time>03:18</time><p>怎么回流到评测机</p></div>
+<div class="transcript-row"><time>03:20</time><p>这一整套的机制</p></div>
+<div class="transcript-row"><time>03:21</time><p>我们都得明确清楚</p></div>
+<div class="transcript-row"><time>03:22</time><p>所以后续</p></div>
+<div class="transcript-row"><time>03:22</time><p>如果你想要去做AI产品经理</p></div>
+<div class="transcript-row"><time>03:25</time><p>或者说想要学AI相关的产品知识</p></div>
+<div class="transcript-row"><time>03:27</time><p>你可以直接去看</p></div>
+<div class="transcript-row"><time>03:28</time><p>我们给大家准备的这个</p></div>
+<div class="transcript-row"><time>03:29</time><p>AI产品必须要了解的片里</p></div>
+<div class="transcript-row"><time>03:31</time><p>里面是基于某个大厂的文档</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「一颗粒子，让智驾猛打方向盘」教程要点：時速120公里 路況一切正常 → 可這輛車的智能駕駛系統 → 突然做了一個決定 → 接下來半秒；详见正文。">
+<title>一颗粒子，让智驾猛打方向盘｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>一颗粒子，让智驾猛打方向盘</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">24分43秒</span>
+    <span class="meta-tag tag-topic">科技 · 原理 · 硬核</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/5yC5Fxg6OKv" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">時速120公里 路況一切正常</a>
+<a href="#ch2">再問這條新軌跡</a>
+<a href="#ch3">現在</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「一颗粒子，让智驾猛打方向盘」教程要点：時速120公里 路況一切正常 → 可這輛車的智能駕駛系統 → 突然做了一個決定 → 接下來半秒；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–08:59]</span><div><strong>時速120公里 路況一切正常</strong><p>時速120公里 路況一切正常</p></div></div>
+<div class="summary-row"><span class="time-marker">[08:59–16:31]</span><div><strong>再問這條新軌跡</strong><p>再問這條新軌跡</p></div></div>
+<div class="summary-row"><span class="time-marker">[16:29–24:43]</span><div><strong>現在</strong><p>現在</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>0.5變成了32768</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>時速120公里 路況一切正常</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–08:59</span>時速120公里 路況一切正常</h2><p>時速120公里 路況一切正常；可這輛車的智能駕駛系統；突然做了一個決定；接下來半秒；方向盤要向左猛打一把；起因說出來 你可能都不信；宇宙射線打出的一顆粒子；打中了這輛車AI芯片裏的一個比特；讓一個零變成了一；千億個比特裏 僅僅翻了一個；為什麽能產生這麽大的錯誤；因為這顆粒子；恰好打中了一個樹裏決定指數的那一位；這個樹一下大了六萬多倍；再被AI模型一層層乘 加 往下傳；AI就看見了一輛根本不存在的車；可芯片沒有死機 也沒有報錯；照常把算出來的結果發了出去；如果車裏什麽防護都沒有；車就會照著這個結果打方向；半秒 車往前衝出16.7米；不到一秒 就會撞上高速的護欄；可在一套設計完善的自駕系統上；這條錯誤的軌跡；還沒碰到方向盤 就會被攔下來；這半秒裏 你最多聽到一聲提示；方向盤震一下；攔下這條致命軌跡的；不是那顆AI芯片；而是旁邊一顆小芯片；它不負責規劃怎麽開 也看不見路；那它憑什麽知道 AI算錯了；提到自駕；大家最關心的往往是安全；可要在真實世界裏保證安全；並不輕松；工程師要功課的難題；比我們想象的多 也複雜的多；這顆小芯片；只是一整套從芯片到軟件；層層設防的系統裏；最後的一道關；這期視頻；我們站到工程師的位置上；把這半秒重來幾遍；每一遍 故障出在一個新的地方；我們就要功課一道新的難題；直到車上的人真正安全；先把問題分清楚；在智能駕駛裏；威脅乘客安全的；遠不止宇宙設限；大體可以分成兩類；第一類叫笨；零件和程序都好好的；只是AI對這個世界理解的不夠；2018年；美國一輛自動駕駛測試車；提前5.6秒就看到了；橫穿馬路的行人；卻一直認不準他是什麽；撞前1.2秒才判斷出要撞上；他只是沒看懂；管這一類問題的；叫預期功能安全；第二類叫壞；硬件出了故障；比如開頭那個被打翻的比特；或者程序有bug卡死了；管這一類的叫功能安全；ISO26262；壞最可怕的是；他可能一點跡象都沒有；就像開頭那顆芯片；格式對；頻率對；只有內容是錯的；這期視頻；我們對付的就是壞；要對付他；先要看清他可能出在哪；順著信號走；一輛開著輔助駕駛的車；身上有十幾個攝像頭和雷達；這些傳感器的線；最後都匯進副駕座椅下面的；一個金屬盒子；自駕馭控制器；盒子正中間是一顆大芯片；叫SOC系統級芯片；一顆芯片裏裝著好幾種處理器；它就是這輛車的AI芯片；站地最大的一塊是NPU；專門跑AI模型；旁邊一組CPU核心；負責各種通用計算；這顆AI芯片；每100毫秒左右算一幀；把所有攝像頭和雷達的最新數據；為給一個大模型；算出一條軌跡；所謂軌跡；就是車在接下來幾秒裏；每一刻的位置和速度；在很多設計裏；軌跡接下來交給旁邊一顆；小的多的芯片；MCU微控制器；也就是開頭那顆小芯片；它算力很小；但簡單可靠；MCU把軌跡翻譯成具體指令；方向盤打多少度；加速還是減速；再通過一根叫CANFD的總線；發給轉向和制動的控制器；整條鏈就是；傳感器看；AI芯片算軌跡；MCU發指令；轉向和煞車執行；這條鏈要是壞了有多要緊；我們要問後果多嚴重；場景多常見；駕駛員還控不控制得住；比如高速上方向盤突然自己猛打；後果可能致命；高速天天在開；時速120公里；人幾乎來不及反應；三項都達到最高；對應的安全標準；就是業內說的ASI-LD；一個功能定成了D級；實現它的芯片和軟件；就都要按D級的要求來設計和證明；第一次；我們先對付最直接的一種；粒子打進了內存；可粒子從哪來；它憑什麼能把一個比特打翻；120公里的高空；宇宙射線撞上空氣；炸出一場看不見的粒子雨；其中一個中子；鑽進了這顆AI芯片的內存；2003年比利時大選；一位候選人憑空多出4096票；正好是2的12次方；一個比特從0翻成了1；後來人們普遍認為；元凶最可能是宇宙射線；芯片裡最常用的存儲單元；叫S-RAM；核心是兩個手尾相接的反向器；輸入高；輸出就低；輸入低；輸出就高；兩個一接；就成了一個環；一邊高；另一邊就被壓成D；兩邊互相頂住；這個比特就存住了；存儲節點上的電荷；只有一小撮；中子不帶電；穿過硅石；自己不會留下電荷；但它偶爾會撞上硅原子核；發生核反應；打出帶電的碎片；碎片一路穿過去；沿途留下一串自由的電荷；這串電荷要是正好被；存儲節點旁邊的晶體管收走；那一邊的電壓就被拉下來；兩個反向器互相推著；翻過去；0變成了1；這叫單粒子翻轉；芯片本身沒壞；只是這一次存著的數被改了；被打翻的這個比特；屬於內存裏一個16位的半精度浮點數；這16位裏有5位叫指數；它決定這個數大致有多大；就像科學技術法裏；乘以2的幾次方；屏幕上這16個比特；合起來就是0.5；現在讓指數最高的那一位翻一下；0.5變成了32768；一下大了65000多倍；這個數被送進下一層網絡；乘加再往下傳；幾十層之後；AI就看見了一輛不存在的車；軌跡向左甩了出去；當然；絕大多數翻轉落在無關緊要的地方；麻煩是；你不知道哪一次會落在要命的地方；按ASILD對硬件隨機失效的要求；一輛車不停的開；11000多年才允許出一次危險；車是成批跑的；100萬輛車每天各開1小時；就算剛好達標；整個車隊一年也可能出三四次危險；而一顆大AI芯片里；比特被粒子打翻的次數；遠比允許出危險的次數多；所以光讓故障少發生還不夠；還要讓它一發生就被抓住；對存著的數；工程師早有現成的辦法；揪錯碼1CC；每64位數據多存8位叫驗位；讀出來的時候重新核對；錯一位；能算出是哪一位；直接改回來；錯兩位改不回來；但至少能發現；同一顆粒子；同一個比特；這一次；讀出來的那一刻；就被改了回來；第一道關守住了；第二次難題升級了；開頭那顆粒子；打中的其實是一個正在算的數；1CC還護得住它嗎；現在存著的數有1CC護著；可一個數被取出來；送進運算電路的那一小會；往往沒有1CC；運算電路裡臨時存放結果的；寄存器同樣是兩個；互相頂住的反向器；同樣會被粒子打翻；更糟的是；這個錯的結果寫回內存時；1CC會給它配上一套；完全正確的叫驗位；從此1CC會盡職盡責的；護著這個錯誤的數；這個錯的數；這一幀要拿去算軌跡；還會跟著存成一份記憶；留給下一幀接著用；那給NPU也配一個；一模一樣的副本；兩邊算同一道題；每一步都對一次答案；這叫鎖步；可整片NPU都這麼做；面積和功耗都要翻倍；等於一半算力只用來核對；芯片也會定期用測試圖案自檢；可它找的是已經壞死的電路；這種翻轉一閃就沒了；既然沒法保證NPU永遠算對；我們就換個思路；不檢查它的過程；只檢查它的答案；這件事交給MCU；就是開頭那顆小芯片；這一關不用看路；只問從物理上看；這條軌跡可能出現嗎；車轉彎會受到一個；指向彎心的橫向加速度；從軌跡本身就能算出來；輔助駕駛給橫向加速度；劃了一個上限；比輪胎抓地的極限小得多；平時連正常變道；都碰不到這個上限</p><figure><img src="assets/b71-7ade50af/shot-01.jpg" alt="時速120公里 路況一切正常" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 時速120公里 路況一切正常</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e6486770500e.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/e6486770500e.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-02.jpg" alt="可這輛車的智能駕駛系統" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:03] 可這輛車的智能駕駛系統</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e32b94765a86.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/e32b94765a86.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-03.jpg" alt="突然做了一個決定" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:05] 突然做了一個決定</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1ccfe5e7eb6f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1ccfe5e7eb6f.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">08:59–16:31</span>再問這條新軌跡</h2><p>再問這條新軌跡；和100毫秒前那一條接不接得上；100毫秒車來不及大改方向；兩條的起點差得離譜；就是有問題；可看起來合理的錯；比如漏看了一輛前車；查答案就查不出來；那要靠盯著路的人；同一顆粒子；再來一遍；從粒子打重算起；T加40毫秒；那條離譜的軌跡；來到了MCU門口；它要的橫向加速度；超過兩倍的重力加速度；遠遠越過了上限；和100毫秒前那一條；也完全接不上；判定；這條軌跡不可信；它在碰到轉向機之前；就被MCU擋了下來；攔下之後；方向盤聽誰的；MCU接著執行上一條可信的軌跡；那條軌跡本來就規劃了好幾秒；MCU看不見攝像頭的畫面；就靠輪速和車身轉動的角速度；推算車走到了這條軌跡的哪一點；可它還不能確定；AI是真壞了；還是偶然錯了一幀；偶然一幀不值得讓輔助駕駛下線；T加140毫秒；下一幀來了；被污染的那份記憶；又被用了一次；軌跡還是錯的；連續兩幀不可信；故障確認；MCU沿著上一條可信的軌跡；讓車留在本車道；開始平穩減速；同時用提示音和方向盤震動；請駕駛員接管；MCU讓系統把AI模型降級；AI不再負責開車；出問題的程序被整個重啟；被污染的記憶跟著清空；第二道關；我們也守住了；算錯的答案；沒能碰到方向盤；第三次；什麼都不用壞；難題卻更隱蔽；ECC和查答案都在；這一次AI算的完全正確；只是有一幀卡住了；過了300毫秒還沒算完；這300毫秒裡；發出去的一直是上一條軌跡；完全合理；照樣過關；誰都不知道；這是一個舊的結果；可前車正好在這時擊殺車；每晚100毫秒；車就多開出去3米多；一個正確的答案；如果來晚了；它就是一個錯誤的答案；因為它描述的；是一個已經過去的世界；對一輛車；要看的不是平均；是最壞的那一次；每100毫秒出一幀；平均50毫秒就能算完；可幾十萬次裡；可能有一次要300毫秒；因為高性能芯片拼的是平均快；不是每一次都準時；幾件合理的小事；碰巧撞在一起；就拖出了這條長尾吧；這種偶然；這種長尾事件；幾乎不可避免；既然做不到每次都準時；我們就退一步；如果一個結果給晚了；我們要能立刻發現它；那晚了的界線畫在哪；畫緊了；正常的抖動也算故障；輔助駕駛；動不動就退出；畫鬆了；真卡死了；要很久才發現；最鬆能鬆到哪；由物理決定；故障發生以後；如果什麼都不做；過多久就可能出危險；這段時間窗口；叫故障容錯時間間隔；FTTI；發現故障；再把車穩住；兩段都要落在這個窗口裡；如果窗口是300毫秒；穩住車要用掉100毫秒；晚了的界線；最多就只能畫在200毫秒；剛才那一針卡了300毫秒；整個窗口都被它吃光了；200毫秒這條線；得有人掐著錶盯著；辦法是；讓每個幹活的程序；自己報平安；每完成一個週期；就報一次到；向病人連著心電監護；這就是心跳；MCEO在另一邊聽著；在規定的時間裡；報道太少；是卡死了；報道太多；是程序失控在亂跑；每項任務從開始到結束；也要在一個時限裡做完；超過了；一樣算卡住；光聽心跳還不夠；程序照常報道；發的卻可能；一直是同一份舊數據；所以每份數據；帶一個序號；出一份新的就加1；序號停在43不動；就說明數據舊了；算軌跡的那一步；剛一超時；序號又停在了43；還沒到200毫秒那道線；MCEO就發現了；這回沒法像第二次那樣；再等一針；要等的正是；卡住的這一針；再等就越線了；只能按最壞的情況辦；減速；請駕駛員接管；晚到的答案；這一次沒能騙過MCEO；第三道關守住了；第四次；出錯的不是AI；是它隔壁的一個程序；MCEO既查答案；又聽心跳；盯的都是AI；可一顆AI芯片上；同時跑著幾十個程序；AI模型旁邊；還有寫日誌的；管網絡的；它們共用內存；共用CPU；還要互相傳消息；寫日誌的程序；有個BUG；它把數據；寫出了自己的地盤；寫進了AI模型的內存；換一種BUG；它陷進死循環；把CPU佔滿；AI模型被遏著；錯過了節拍；車還是安全的；心跳一停；MCEO就會讓車減速；再請人接管；可一個寫日誌的程序；就讓整套輔助駕駛下了線；更糟的是；它寫壞的；也可能正是AI模型裏；負責報到的那一小段；AI已經出了事；報到卻還照常在發；我們的辦法；是給每個程序；畫好自己的內存；四周氣上牆；由硬件把門越界的那一下；當場被攔住；出事的只有它自己；再給每組程序；分好CPU時間的份額；誰死循環；也只能吃光自己那一份；牆管得住內存；管不住路上的消息；報平安的那條消息；半路出了錯；誰來發現；那就給每條重要的消息；貼一道封條；封條上分幾格；每格查一種毛病；比如叫驗碼；內容錯一位就對不上；晚沒晚到由接收方掐著表查；第三次裏；那個停在43的序號；就是封條上的一格；這一套叫端道端保護；防的是故障；不是黑客；這些牆；都是操作系統氣的；哪塊內存歸誰；每組程序分多少時間；都由它來定；所以最難隔離的是；操作系統本身；操作系統裏；權限最高的部分叫內核；Linux這樣的紅內核；為了快；把大量驅動都放進內核；共用一片內存；一個驅動出錯；就可能拖垮整個系統；微內核反過來；內核裏只留最基本的幾樣；驅動、文件系統這些；都作為普通程序跑在外面；一個驅動崩了；內核還在；可以把它單獨重啟；內核越小；要證明它不出錯就越容易；寫日誌的程序一越界；就撞上了牆；被單獨重啟了；AI的心跳一拍都沒亂；這一次；我們在操作系統這一層；用內存的牆、時間的份額；消息的封條和很小的內核；把隔壁的錯；關在了它自己的地盤裏；第四道關；守住了；回頭看這四次；要麼算錯；要麼來晚；要麼被鄰居傳染；壞；基本就這三種樣子；第五次；前面查答案；聽心跳的；都是那顆MCU；可如果它和AI一起出錯呢；假設MCU和AI芯片；用的是同一路電；同一個時鐘；連讓芯片從頭啟動的；負位線；也是同一根</p><figure><img src="assets/b71-7ade50af/shot-04.jpg" alt="再問這條新軌跡" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:59] 再問這條新軌跡</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ae8cda922396.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ae8cda922396.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-05.jpg" alt="和100毫秒前那一條接不接得上" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[09:00] 和100毫秒前那一條接不接得上</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1769cdb2b6fd.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1769cdb2b6fd.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-06.jpg" alt="100毫秒車來不及大改方向" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[09:03] 100毫秒車來不及大改方向</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4b10c9bb3acc.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/4b10c9bb3acc.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">16:29–24:43</span>現在</h2><p>現在；這一路供電抖了一下；AI芯片算出了亂碼；同一刻；負責檢查的MCU也在出錯；亂碼就被放了過去；這叫供應失效；一個原因；同時打倒了兩道防線；前面棄的牆再好；也擋不住兩邊；用的是同一路電；反過來；如果兩邊真的獨立；ISO26262就允許；把一項D級要求；拆給兩個通道；一個算一個查；只要有一個沒壞；錯的軌跡就過不去；兩邊各按B級來做；寫作B括號D；兩邊各自都會壞；但同時壞的機會小得多；對AI那邊來說；獨自扛下整個D級太難；這樣一拆就不用了；高性能的AI通道負責聰明；另一個簡單可靠的通道；負責檢查和兜底；獨立；最起碼是檢查的一方；用自己的電源；自己的時鐘；和自己的負位；就算和AI坐在同一顆芯片裏；也要劃出單獨的電源域；再盯住電壓；時鐘和溫度；這個獨立出來的小東西；叫安全島；它就是開頭攔下軌跡的；那顆小芯片；也是一直把軌跡翻譯成指令的；那顆MCU；安全島還站在一個關鍵的位置；AI芯片要指揮方向盤和剎車；只有經過它這壹條路；電源再抖壹下；AI芯片還在出亂碼；可安全島那壹路電紋撕不動；亂碼被擋在了門外；同壹個原因；這壹次沒能同時打倒兩道防線；第五道關；守住了；如果說AI芯片是壹個反應極快；偶爾會走神的天才；那安全島就是副駕上的老教練；算的沒天才快；但永遠醒著；那半秒裏；擋在AI和方向盤中間的；就是這位老教練；可老教練也會被打中；第六次；粒子打中的是安全島自己；這顆粒子落在安全島的壹顆核心裏；如果沒有保護；它可能親手發出壹個錯誤的轉向指令；安全島算力小；結構簡單；所以第2次裏NPU配不起的鎖布；安全島配得起；兩顆核心只要對不上；馬上就能發現；內存全帶ECC還會定期自檢；找出已經壞死的地方；程序卡死怎麼辦；給安全島單獨供電的；那顆電源管理芯片裏；還會出現壹個壞事；而電源管理芯片裏；還有壹個獨立的看門狗；安全島真正幹活的程序；要按時來餵它；餵晚了是卡死；餵早了是亂跑；都會被它拉閘；鎖布只管發現；不管改正；所以壹旦發現自己出了問題；安全島就安靜的退出；轉向和煞車收不到有效指令；就撤掉輔助駕駛；回到普通的轉向助力；再報警；請駕駛員接手；同壹顆粒子；鎖布當場對不上；壹個錯誤指令都沒發出去；鎖還在車道裏；就連守門的被打中；這壹關也守住了；現在全部裝上；真實的車上；這些關壹直是同時在的；壹層壹層加；只是為了看清每壹層管什麼；T加0；還是開頭那顆粒子；還是那個正在算的數；T加40毫秒；那條離譜的軌跡；到了安全島門口；心跳準時；序號在走；說明它是準時到的；封條完好；說明它在路上沒被改過；錯在答案本身；查答案這壹關；攔下了它；T加140毫秒；被污染的記憶又錯了壹針；故障確認；AI那壹側降級重啟；隔壁的程序；壹直照常在跑；T加500毫秒；車走完了那16.7米；還在車道正中間；從故障到確認；壹共140毫秒；沒有越過FTTI定下的；那條200毫秒的線；可安全島看不見路；上壹條可信的軌跡；也只夠撐幾秒；系統壞了；就安全地把車交回給人；這叫失效安全；所以L2的前提；是人壹直盯著；新的強制性國標；GB47955已經寫明；系統開著時；必須持續監測；駕駛員的手和視線；人不管車；就逐級提醒；到了L3；駕駛員可以不看路；要好幾秒才能接手；到了L4；人可能在睡覺；那時系統壞了；還要能再開壹段；等人接手；或者自己安全停下；這叫失效可運行；關鍵的部件；都要有第二套；而今天路上能自己變道；進出高速的領航輔助；也都還是L2；安全島撐住的這幾秒；是留給人的；最後接住車的那個人；是你；這6次；我們是壞壹次；補壹道關；可真實的車上；這些關要在壞之前就想好；從哪裏想起；先問清楚要保證什麽；車上要的是壹套能發現故障；也能處理故障的系統；它要在功耗和散熱的限制裏保證；每壹次；連最壞的那壹次；送到方向盤的指令都不能錯；也不能晚；再問哪裏會壞；每壹道關；都是從這兩個問題到推出來的；現實裏；要做到ASILD；整套系統都要這樣倒推著；從底層開始設計；我們拆壹套；從底層安全就考慮的；在現實中跑的設計來看；我們看看Momenta；星星航圖和QNX；壹起做的這套方案；今年8月；它通過了TUV來因的ASILD認證；最底下這壹層；是星星航圖的；自駕芯片X7；開車的AI模型；就跑在它上面；把那半秒再快放壹遍；停兩下；壹層壹層的看；T加140毫秒；故障確認；做自駕軟件的Momenta；把AI那壹側的扇後；交給了自家的中間鍵OBF；它夾在AI模型和操作系統之間；OBF先把AI那壹側切到降級；再把出問題的那個程序蟲新啟動；出問題的那個程序蟲起時；別的程序照常在跑；靠的是操作系統這壹層；QNX的安全操作系統；用的是微內核；按QNX的說法；它從設計上；就要在內存和時間上；把程序隔離開；第四次裏那道內存的牆；就砌在這壹層；這套系統可以分成兩半來看；壹半管開車；壹半對付壞；管開車的那壹半是AI模型；和它跑在上面的那塊NPU；按星星航圖的說法；X7也是到推出來的；從2023年起；它們就和Momenta壹起；先看當時的模型；把計算的時間花在哪；再定芯片的架構；比如開車的好幾個小模型；正在併成壹個大模型；它們就提前給NPU；選了超大核的架構；讓數據少在小核之間繞路；反過來也壹樣；按Momenta的說法；它開車用的R7世界模型；有了星星航圖的另壹顆芯片；規模能做得更大；對付壞的那壹半；是從哪裏會壞到推出來的關；芯片、操作系統和中間鍵裏都有；各自拿了功能安全認證；這些關只管發現和處理故障；不看模型怎麽算；所以底下這幾層不動；上面的模型可以壹板接壹板的升級；每壹板都重新驗證；這些關不用跟著推導重來；再往上走壹幾；就是前面說的第二套；按星星航圖的說法；它們已經拿兩顆X7系列芯片；搭了壹套L3、L4的計算平臺；兩個大腦、電源、傳感器接入和通信；都做了榮譽；宇宙射線不會停；芯片會老化；代碼會有Bug；所以對付壞；真正的辦法；不是假設芯片和代碼永遠不會壞；而是承認它們壹定會壞；在確保壞掉的那壹刻；有人知道、有人接得住；做得最好的時候；這半秒裏；妳最多聽到壹聲提示；方向盤震壹下；這裏是磁月復城；喜歡這期視頻的話；點贊、投幣、收藏、關註；我們下期再見</p><figure><img src="assets/b71-7ade50af/shot-07.jpg" alt="現在" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[16:29] 現在</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/684a6b4b9327.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/684a6b4b9327.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-08.jpg" alt="這一路供電抖了一下" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[16:29] 這一路供電抖了一下</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/6fab050bd635.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/6fab050bd635.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-09.jpg" alt="AI芯片算出了亂碼" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[16:31] AI芯片算出了亂碼</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/3c1039c8697e.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/3c1039c8697e.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-7ade50af/shot-10.jpg" alt="我們下期再見" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[23:29] 我們下期再見</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/21517c29c8c0.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/21517c29c8c0.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（846段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>時速120公里 路況一切正常</p></div>
+<div class="transcript-row"><time>00:03</time><p>可這輛車的智能駕駛系統</p></div>
+<div class="transcript-row"><time>00:05</time><p>突然做了一個決定</p></div>
+<div class="transcript-row"><time>00:06</time><p>接下來半秒</p></div>
+<div class="transcript-row"><time>00:07</time><p>方向盤要向左猛打一把</p></div>
+<div class="transcript-row"><time>00:09</time><p>起因說出來 你可能都不信</p></div>
+<div class="transcript-row"><time>00:11</time><p>宇宙射線打出的一顆粒子</p></div>
+<div class="transcript-row"><time>00:14</time><p>打中了這輛車AI芯片裏的一個比特</p></div>
+<div class="transcript-row"><time>00:16</time><p>讓一個零變成了一</p></div>
+<div class="transcript-row"><time>00:18</time><p>千億個比特裏 僅僅翻了一個</p></div>
+<div class="transcript-row"><time>00:21</time><p>為什麽能產生這麽大的錯誤</p></div>
+<div class="transcript-row"><time>00:24</time><p>因為這顆粒子</p></div>
+<div class="transcript-row"><time>00:25</time><p>恰好打中了一個樹裏決定指數的那一位</p></div>
+<div class="transcript-row"><time>00:28</time><p>這個樹一下大了六萬多倍</p></div>
+<div class="transcript-row"><time>00:30</time><p>再被AI模型一層層乘 加 往下傳</p></div>
+<div class="transcript-row"><time>00:33</time><p>AI就看見了一輛根本不存在的車</p></div>
+<div class="transcript-row"><time>00:36</time><p>可芯片沒有死機 也沒有報錯</p></div>
+<div class="transcript-row"><time>00:39</time><p>照常把算出來的結果發了出去</p></div>
+<div class="transcript-row"><time>00:42</time><p>如果車裏什麽防護都沒有</p></div>
+<div class="transcript-row"><time>00:44</time><p>車就會照著這個結果打方向</p></div>
+<div class="transcript-row"><time>00:46</time><p>半秒 車往前衝出16.7米</p></div>
+<div class="transcript-row"><time>00:49</time><p>不到一秒 就會撞上高速的護欄</p></div>
+<div class="transcript-row"><time>00:54</time><p>可在一套設計完善的自駕系統上</p></div>
+<div class="transcript-row"><time>00:57</time><p>這條錯誤的軌跡</p></div>
+<div class="transcript-row"><time>00:58</time><p>還沒碰到方向盤 就會被攔下來</p></div>
+<div class="transcript-row"><time>01:00</time><p>這半秒裏 你最多聽到一聲提示</p></div>
+<div class="transcript-row"><time>01:03</time><p>方向盤震一下</p></div>
+<div class="transcript-row"><time>01:05</time><p>攔下這條致命軌跡的</p></div>
+<div class="transcript-row"><time>01:07</time><p>不是那顆AI芯片</p></div>
+<div class="transcript-row"><time>01:08</time><p>而是旁邊一顆小芯片</p></div>
+<div class="transcript-row"><time>01:10</time><p>它不負責規劃怎麽開 也看不見路</p></div>
+<div class="transcript-row"><time>01:14</time><p>那它憑什麽知道 AI算錯了</p></div>
+<div class="transcript-row"><time>01:17</time><p>提到自駕</p></div>
+<div class="transcript-row"><time>01:18</time><p>大家最關心的往往是安全</p></div>
+<div class="transcript-row"><time>01:20</time><p>可要在真實世界裏保證安全</p></div>
+<div class="transcript-row"><time>01:22</time><p>並不輕松</p></div>
+<div class="transcript-row"><time>01:23</time><p>工程師要功課的難題</p></div>
+<div class="transcript-row"><time>01:25</time><p>比我們想象的多 也複雜的多</p></div>
+<div class="transcript-row"><time>01:27</time><p>這顆小芯片</p></div>
+<div class="transcript-row"><time>01:28</time><p>只是一整套從芯片到軟件</p></div>
+<div class="transcript-row"><time>01:30</time><p>層層設防的系統裏</p></div>
+<div class="transcript-row"><time>01:32</time><p>最後的一道關</p></div>
+<div class="transcript-row"><time>01:35</time><p>這期視頻</p></div>
+<div class="transcript-row"><time>01:36</time><p>我們站到工程師的位置上</p></div>
+<div class="transcript-row"><time>01:37</time><p>把這半秒重來幾遍</p></div>
+<div class="transcript-row"><time>01:39</time><p>每一遍 故障出在一個新的地方</p></div>
+<div class="transcript-row"><time>01:41</time><p>我們就要功課一道新的難題</p></div>
+<div class="transcript-row"><time>01:43</time><p>直到車上的人真正安全</p></div>
+<div class="transcript-row"><time>01:49</time><p>先把問題分清楚</p></div>
+<div class="transcript-row"><time>01:51</time><p>在智能駕駛裏</p></div>
+<div class="transcript-row"><time>01:52</time><p>威脅乘客安全的</p></div>
+<div class="transcript-row"><time>01:53</time><p>遠不止宇宙設限</p></div>
+<div class="transcript-row"><time>01:55</time><p>大體可以分成兩類</p></div>
+<div class="transcript-row"><time>01:56</time><p>第一類叫笨</p></div>
+<div class="transcript-row"><time>01:57</time><p>零件和程序都好好的</p></div>
+<div class="transcript-row"><time>01:59</time><p>只是AI對這個世界理解的不夠</p></div>
+<div class="transcript-row"><time>02:02</time><p>2018年</p></div>
+<div class="transcript-row"><time>02:03</time><p>美國一輛自動駕駛測試車</p></div>
+<div class="transcript-row"><time>02:05</time><p>提前5.6秒就看到了</p></div>
+<div class="transcript-row"><time>02:07</time><p>橫穿馬路的行人</p></div>
+<div class="transcript-row"><time>02:08</time><p>卻一直認不準他是什麽</p></div>
+<div class="transcript-row"><time>02:10</time><p>撞前1.2秒才判斷出要撞上</p></div>
+<div class="transcript-row"><time>02:13</time><p>他只是沒看懂</p></div>
+<div class="transcript-row"><time>02:14</time><p>管這一類問題的</p></div>
+<div class="transcript-row"><time>02:15</time><p>叫預期功能安全</p></div>
+<div class="transcript-row"><time>02:18</time><p>第二類叫壞</p></div>
+<div class="transcript-row"><time>02:19</time><p>硬件出了故障</p></div>
+<div class="transcript-row"><time>02:20</time><p>比如開頭那個被打翻的比特</p></div>
+<div class="transcript-row"><time>02:22</time><p>或者程序有bug卡死了</p></div>
+<div class="transcript-row"><time>02:24</time><p>管這一類的叫功能安全</p></div>
+<div class="transcript-row"><time>02:26</time><p>ISO26262</p></div>
+<div class="transcript-row"><time>02:28</time><p>壞最可怕的是</p></div>
+<div class="transcript-row"><time>02:30</time><p>他可能一點跡象都沒有</p></div>
+<div class="transcript-row"><time>02:31</time><p>就像開頭那顆芯片</p></div>
+<div class="transcript-row"><time>02:33</time><p>格式對</p></div>
+<div class="transcript-row"><time>02:34</time><p>頻率對</p></div>
+<div class="transcript-row"><time>02:34</time><p>只有內容是錯的</p></div>
+<div class="transcript-row"><time>02:37</time><p>這期視頻</p></div>
+<div class="transcript-row"><time>02:38</time><p>我們對付的就是壞</p></div>
+<div class="transcript-row"><time>02:40</time><p>要對付他</p></div>
+<div class="transcript-row"><time>02:41</time><p>先要看清他可能出在哪</p></div>
+<div class="transcript-row"><time>02:43</time><p>順著信號走</p></div>
+<div class="transcript-row"><time>02:44</time><p>一輛開著輔助駕駛的車</p></div>
+<div class="transcript-row"><time>02:46</time><p>身上有十幾個攝像頭和雷達</p></div>
+<div class="transcript-row"><time>02:48</time><p>這些傳感器的線</p></div>
+<div class="transcript-row"><time>02:50</time><p>最後都匯進副駕座椅下面的</p></div>
+<div class="transcript-row"><time>02:52</time><p>一個金屬盒子</p></div>
+<div class="transcript-row"><time>02:53</time><p>自駕馭控制器</p></div>
+<div class="transcript-row"><time>02:55</time><p>盒子正中間是一顆大芯片</p></div>
+<div class="transcript-row"><time>02:57</time><p>叫SOC系統級芯片</p></div>
+<div class="transcript-row"><time>03:00</time><p>一顆芯片裏裝著好幾種處理器</p></div>
+<div class="transcript-row"><time>03:02</time><p>它就是這輛車的AI芯片</p></div>
+<div class="transcript-row"><time>03:04</time><p>站地最大的一塊是NPU</p></div>
+<div class="transcript-row"><time>03:07</time><p>專門跑AI模型</p></div>
+<div class="transcript-row"><time>03:08</time><p>旁邊一組CPU核心</p></div>
+<div class="transcript-row"><time>03:10</time><p>負責各種通用計算</p></div>
+<div class="transcript-row"><time>03:12</time><p>這顆AI芯片</p></div>
+<div class="transcript-row"><time>03:13</time><p>每100毫秒左右算一幀</p></div>
+<div class="transcript-row"><time>03:15</time><p>把所有攝像頭和雷達的最新數據</p></div>
+<div class="transcript-row"><time>03:17</time><p>為給一個大模型</p></div>
+<div class="transcript-row"><time>03:19</time><p>算出一條軌跡</p></div>
+<div class="transcript-row"><time>03:21</time><p>所謂軌跡</p></div>
+<div class="transcript-row"><time>03:22</time><p>就是車在接下來幾秒裏</p></div>
+<div class="transcript-row"><time>03:24</time><p>每一刻的位置和速度</p></div>
+<div class="transcript-row"><time>03:26</time><p>在很多設計裏</p></div>
+<div class="transcript-row"><time>03:28</time><p>軌跡接下來交給旁邊一顆</p></div>
+<div class="transcript-row"><time>03:29</time><p>小的多的芯片</p></div>
+<div class="transcript-row"><time>03:31</time><p>MCU微控制器</p></div>
+<div class="transcript-row"><time>03:32</time><p>也就是開頭那顆小芯片</p></div>
+<div class="transcript-row"><time>03:34</time><p>它算力很小</p></div>
+<div class="transcript-row"><time>03:35</time><p>但簡單可靠</p></div>
+<div class="transcript-row"><time>03:37</time><p>MCU把軌跡翻譯成具體指令</p></div>
+<div class="transcript-row"><time>03:39</time><p>方向盤打多少度</p></div>
+<div class="transcript-row"><time>03:41</time><p>加速還是減速</p></div>
+<div class="transcript-row"><time>03:42</time><p>再通過一根叫CANFD的總線</p></div>
+<div class="transcript-row"><time>03:45</time><p>發給轉向和制動的控制器</p></div>
+<div class="transcript-row"><time>03:48</time><p>整條鏈就是</p></div>
+<div class="transcript-row"><time>03:49</time><p>傳感器看</p></div>
+<div class="transcript-row"><time>03:50</time><p>AI芯片算軌跡</p></div>
+<div class="transcript-row"><time>03:52</time><p>MCU發指令</p></div>
+<div class="transcript-row"><time>03:53</time><p>轉向和煞車執行</p></div>
+<div class="transcript-row"><time>03:56</time><p>這條鏈要是壞了有多要緊</p></div>
+<div class="transcript-row"><time>03:58</time><p>我們要問後果多嚴重</p></div>
+<div class="transcript-row"><time>04:00</time><p>場景多常見</p></div>
+<div class="transcript-row"><time>04:01</time><p>駕駛員還控不控制得住</p></div>
+<div class="transcript-row"><time>04:03</time><p>比如高速上方向盤突然自己猛打</p></div>
+<div class="transcript-row"><time>04:06</time><p>後果可能致命</p></div>
+<div class="transcript-row"><time>04:07</time><p>高速天天在開</p></div>
+<div class="transcript-row"><time>04:09</time><p>時速120公里</p></div>
+<div class="transcript-row"><time>04:10</time><p>人幾乎來不及反應</p></div>
+<div class="transcript-row"><time>04:12</time><p>三項都達到最高</p></div>
+<div class="transcript-row"><time>04:13</time><p>對應的安全標準</p></div>
+<div class="transcript-row"><time>04:15</time><p>就是業內說的ASI-LD</p></div>
+<div class="transcript-row"><time>04:18</time><p>一個功能定成了D級</p></div>
+<div class="transcript-row"><time>04:19</time><p>實現它的芯片和軟件</p></div>
+<div class="transcript-row"><time>04:21</time><p>就都要按D級的要求來設計和證明</p></div>
+<div class="transcript-row"><time>04:26</time><p>第一次</p></div>
+<div class="transcript-row"><time>04:27</time><p>我們先對付最直接的一種</p></div>
+<div class="transcript-row"><time>04:28</time><p>粒子打進了內存</p></div>
+<div class="transcript-row"><time>04:30</time><p>可粒子從哪來</p></div>
+<div class="transcript-row"><time>04:31</time><p>它憑什麼能把一個比特打翻</p></div>
+<div class="transcript-row"><time>04:36</time><p>120公里的高空</p></div>
+<div class="transcript-row"><time>04:37</time><p>宇宙射線撞上空氣</p></div>
+<div class="transcript-row"><time>04:39</time><p>炸出一場看不見的粒子雨</p></div>
+<div class="transcript-row"><time>04:41</time><p>其中一個中子</p></div>
+<div class="transcript-row"><time>04:42</time><p>鑽進了這顆AI芯片的內存</p></div>
+<div class="transcript-row"><time>04:45</time><p>2003年比利時大選</p></div>
+<div class="transcript-row"><time>04:47</time><p>一位候選人憑空多出4096票</p></div>
+<div class="transcript-row"><time>04:50</time><p>正好是2的12次方</p></div>
+<div class="transcript-row"><time>04:52</time><p>一個比特從0翻成了1</p></div>
+<div class="transcript-row"><time>04:54</time><p>後來人們普遍認為</p></div>
+<div class="transcript-row"><time>04:56</time><p>元凶最可能是宇宙射線</p></div>
+<div class="transcript-row"><time>04:59</time><p>芯片裡最常用的存儲單元</p></div>
+<div class="transcript-row"><time>05:01</time><p>叫S-RAM</p></div>
+<div class="transcript-row"><time>05:02</time><p>核心是兩個手尾相接的反向器</p></div>
+<div class="transcript-row"><time>05:04</time><p>輸入高</p></div>
+<div class="transcript-row"><time>05:05</time><p>輸出就低</p></div>
+<div class="transcript-row"><time>05:06</time><p>輸入低</p></div>
+<div class="transcript-row"><time>05:07</time><p>輸出就高</p></div>
+<div class="transcript-row"><time>05:08</time><p>兩個一接</p></div>
+<div class="transcript-row"><time>05:09</time><p>就成了一個環</p></div>
+<div class="transcript-row"><time>05:10</time><p>一邊高</p></div>
+<div class="transcript-row"><time>05:10</time><p>另一邊就被壓成D</p></div>
+<div class="transcript-row"><time>05:12</time><p>兩邊互相頂住</p></div>
+<div class="transcript-row"><time>05:13</time><p>這個比特就存住了</p></div>
+<div class="transcript-row"><time>05:15</time><p>存儲節點上的電荷</p></div>
+<div class="transcript-row"><time>05:16</time><p>只有一小撮</p></div>
+<div class="transcript-row"><time>05:18</time><p>中子不帶電</p></div>
+<div class="transcript-row"><time>05:19</time><p>穿過硅石</p></div>
+<div class="transcript-row"><time>05:20</time><p>自己不會留下電荷</p></div>
+<div class="transcript-row"><time>05:22</time><p>但它偶爾會撞上硅原子核</p></div>
+<div class="transcript-row"><time>05:24</time><p>發生核反應</p></div>
+<div class="transcript-row"><time>05:25</time><p>打出帶電的碎片</p></div>
+<div class="transcript-row"><time>05:26</time><p>碎片一路穿過去</p></div>
+<div class="transcript-row"><time>05:28</time><p>沿途留下一串自由的電荷</p></div>
+<div class="transcript-row"><time>05:30</time><p>這串電荷要是正好被</p></div>
+<div class="transcript-row"><time>05:32</time><p>存儲節點旁邊的晶體管收走</p></div>
+<div class="transcript-row"><time>05:34</time><p>那一邊的電壓就被拉下來</p></div>
+<div class="transcript-row"><time>05:36</time><p>兩個反向器互相推著</p></div>
+<div class="transcript-row"><time>05:38</time><p>翻過去</p></div>
+<div class="transcript-row"><time>05:39</time><p>0變成了1</p></div>
+<div class="transcript-row"><time>05:41</time><p>這叫單粒子翻轉</p></div>
+<div class="transcript-row"><time>05:42</time><p>芯片本身沒壞</p></div>
+<div class="transcript-row"><time>05:44</time><p>只是這一次存著的數被改了</p></div>
+<div class="transcript-row"><time>05:47</time><p>被打翻的這個比特</p></div>
+<div class="transcript-row"><time>05:48</time><p>屬於內存裏一個16位的半精度浮點數</p></div>
+<div class="transcript-row"><time>05:52</time><p>這16位裏有5位叫指數</p></div>
+<div class="transcript-row"><time>05:54</time><p>它決定這個數大致有多大</p></div>
+<div class="transcript-row"><time>05:56</time><p>就像科學技術法裏</p></div>
+<div class="transcript-row"><time>05:58</time><p>乘以2的幾次方</p></div>
+<div class="transcript-row"><time>05:59</time><p>屏幕上這16個比特</p></div>
+<div class="transcript-row"><time>06:01</time><p>合起來就是0.5</p></div>
+<div class="transcript-row"><time>06:03</time><p>現在讓指數最高的那一位翻一下</p></div>
+<div class="transcript-row"><time>06:06</time><p>0.5變成了32768</p></div>
+<div class="transcript-row"><time>06:09</time><p>一下大了65000多倍</p></div>
+<div class="transcript-row"><time>06:13</time><p>這個數被送進下一層網絡</p></div>
+<div class="transcript-row"><time>06:15</time><p>乘加再往下傳</p></div>
+<div class="transcript-row"><time>06:17</time><p>幾十層之後</p></div>
+<div class="transcript-row"><time>06:18</time><p>AI就看見了一輛不存在的車</p></div>
+<div class="transcript-row"><time>06:20</time><p>軌跡向左甩了出去</p></div>
+<div class="transcript-row"><time>06:22</time><p>當然</p></div>
+<div class="transcript-row"><time>06:23</time><p>絕大多數翻轉落在無關緊要的地方</p></div>
+<div class="transcript-row"><time>06:26</time><p>麻煩是</p></div>
+<div class="transcript-row"><time>06:27</time><p>你不知道哪一次會落在要命的地方</p></div>
+<div class="transcript-row"><time>06:30</time><p>按ASILD對硬件隨機失效的要求</p></div>
+<div class="transcript-row"><time>06:34</time><p>一輛車不停的開</p></div>
+<div class="transcript-row"><time>06:35</time><p>11000多年才允許出一次危險</p></div>
+<div class="transcript-row"><time>06:38</time><p>車是成批跑的</p></div>
+<div class="transcript-row"><time>06:40</time><p>100萬輛車每天各開1小時</p></div>
+<div class="transcript-row"><time>06:42</time><p>就算剛好達標</p></div>
+<div class="transcript-row"><time>06:43</time><p>整個車隊一年也可能出三四次危險</p></div>
+<div class="transcript-row"><time>06:47</time><p>而一顆大AI芯片里</p></div>
+<div class="transcript-row"><time>06:48</time><p>比特被粒子打翻的次數</p></div>
+<div class="transcript-row"><time>06:50</time><p>遠比允許出危險的次數多</p></div>
+<div class="transcript-row"><time>06:52</time><p>所以光讓故障少發生還不夠</p></div>
+<div class="transcript-row"><time>06:55</time><p>還要讓它一發生就被抓住</p></div>
+<div class="transcript-row"><time>06:58</time><p>對存著的數</p></div>
+<div class="transcript-row"><time>06:59</time><p>工程師早有現成的辦法</p></div>
+<div class="transcript-row"><time>07:01</time><p>揪錯碼1CC</p></div>
+<div class="transcript-row"><time>07:03</time><p>每64位數據多存8位叫驗位</p></div>
+<div class="transcript-row"><time>07:06</time><p>讀出來的時候重新核對</p></div>
+<div class="transcript-row"><time>07:08</time><p>錯一位</p></div>
+<div class="transcript-row"><time>07:09</time><p>能算出是哪一位</p></div>
+<div class="transcript-row"><time>07:10</time><p>直接改回來</p></div>
+<div class="transcript-row"><time>07:11</time><p>錯兩位改不回來</p></div>
+<div class="transcript-row"><time>07:13</time><p>但至少能發現</p></div>
+<div class="transcript-row"><time>07:15</time><p>同一顆粒子</p></div>
+<div class="transcript-row"><time>07:16</time><p>同一個比特</p></div>
+<div class="transcript-row"><time>07:17</time><p>這一次</p></div>
+<div class="transcript-row"><time>07:18</time><p>讀出來的那一刻</p></div>
+<div class="transcript-row"><time>07:19</time><p>就被改了回來</p></div>
+<div class="transcript-row"><time>07:20</time><p>第一道關守住了</p></div>
+<div class="transcript-row"><time>07:24</time><p>第二次難題升級了</p></div>
+<div class="transcript-row"><time>07:25</time><p>開頭那顆粒子</p></div>
+<div class="transcript-row"><time>07:26</time><p>打中的其實是一個正在算的數</p></div>
+<div class="transcript-row"><time>07:29</time><p>1CC還護得住它嗎</p></div>
+<div class="transcript-row"><time>07:33</time><p>現在存著的數有1CC護著</p></div>
+<div class="transcript-row"><time>07:36</time><p>可一個數被取出來</p></div>
+<div class="transcript-row"><time>07:37</time><p>送進運算電路的那一小會</p></div>
+<div class="transcript-row"><time>07:39</time><p>往往沒有1CC</p></div>
+<div class="transcript-row"><time>07:41</time><p>運算電路裡臨時存放結果的</p></div>
+<div class="transcript-row"><time>07:43</time><p>寄存器同樣是兩個</p></div>
+<div class="transcript-row"><time>07:45</time><p>互相頂住的反向器</p></div>
+<div class="transcript-row"><time>07:46</time><p>同樣會被粒子打翻</p></div>
+<div class="transcript-row"><time>07:48</time><p>更糟的是</p></div>
+<div class="transcript-row"><time>07:49</time><p>這個錯的結果寫回內存時</p></div>
+<div class="transcript-row"><time>07:51</time><p>1CC會給它配上一套</p></div>
+<div class="transcript-row"><time>07:53</time><p>完全正確的叫驗位</p></div>
+<div class="transcript-row"><time>07:55</time><p>從此1CC會盡職盡責的</p></div>
+<div class="transcript-row"><time>07:57</time><p>護著這個錯誤的數</p></div>
+<div class="transcript-row"><time>07:59</time><p>這個錯的數</p></div>
+<div class="transcript-row"><time>08:00</time><p>這一幀要拿去算軌跡</p></div>
+<div class="transcript-row"><time>08:02</time><p>還會跟著存成一份記憶</p></div>
+<div class="transcript-row"><time>08:04</time><p>留給下一幀接著用</p></div>
+<div class="transcript-row"><time>08:07</time><p>那給NPU也配一個</p></div>
+<div class="transcript-row"><time>08:08</time><p>一模一樣的副本</p></div>
+<div class="transcript-row"><time>08:10</time><p>兩邊算同一道題</p></div>
+<div class="transcript-row"><time>08:11</time><p>每一步都對一次答案</p></div>
+<div class="transcript-row"><time>08:13</time><p>這叫鎖步</p></div>
+<div class="transcript-row"><time>08:14</time><p>可整片NPU都這麼做</p></div>
+<div class="transcript-row"><time>08:16</time><p>面積和功耗都要翻倍</p></div>
+<div class="transcript-row"><time>08:18</time><p>等於一半算力只用來核對</p></div>
+<div class="transcript-row"><time>08:21</time><p>芯片也會定期用測試圖案自檢</p></div>
+<div class="transcript-row"><time>08:23</time><p>可它找的是已經壞死的電路</p></div>
+<div class="transcript-row"><time>08:26</time><p>這種翻轉一閃就沒了</p></div>
+<div class="transcript-row"><time>08:28</time><p>既然沒法保證NPU永遠算對</p></div>
+<div class="transcript-row"><time>08:31</time><p>我們就換個思路</p></div>
+<div class="transcript-row"><time>08:32</time><p>不檢查它的過程</p></div>
+<div class="transcript-row"><time>08:34</time><p>只檢查它的答案</p></div>
+<div class="transcript-row"><time>08:36</time><p>這件事交給MCU</p></div>
+<div class="transcript-row"><time>08:37</time><p>就是開頭那顆小芯片</p></div>
+<div class="transcript-row"><time>08:39</time><p>這一關不用看路</p></div>
+<div class="transcript-row"><time>08:40</time><p>只問從物理上看</p></div>
+<div class="transcript-row"><time>08:42</time><p>這條軌跡可能出現嗎</p></div>
+<div class="transcript-row"><time>08:44</time><p>車轉彎會受到一個</p></div>
+<div class="transcript-row"><time>08:46</time><p>指向彎心的橫向加速度</p></div>
+<div class="transcript-row"><time>08:48</time><p>從軌跡本身就能算出來</p></div>
+<div class="transcript-row"><time>08:49</time><p>輔助駕駛給橫向加速度</p></div>
+<div class="transcript-row"><time>08:51</time><p>劃了一個上限</p></div>
+<div class="transcript-row"><time>08:52</time><p>比輪胎抓地的極限小得多</p></div>
+<div class="transcript-row"><time>08:55</time><p>平時連正常變道</p></div>
+<div class="transcript-row"><time>08:56</time><p>都碰不到這個上限</p></div>
+<div class="transcript-row"><time>08:59</time><p>再問這條新軌跡</p></div>
+<div class="transcript-row"><time>09:00</time><p>和100毫秒前那一條接不接得上</p></div>
+<div class="transcript-row"><time>09:03</time><p>100毫秒車來不及大改方向</p></div>
+<div class="transcript-row"><time>09:05</time><p>兩條的起點差得離譜</p></div>
+<div class="transcript-row"><time>09:07</time><p>就是有問題</p></div>
+<div class="transcript-row"><time>09:08</time><p>可看起來合理的錯</p></div>
+<div class="transcript-row"><time>09:10</time><p>比如漏看了一輛前車</p></div>
+<div class="transcript-row"><time>09:11</time><p>查答案就查不出來</p></div>
+<div class="transcript-row"><time>09:13</time><p>那要靠盯著路的人</p></div>
+<div class="transcript-row"><time>09:16</time><p>同一顆粒子</p></div>
+<div class="transcript-row"><time>09:16</time><p>再來一遍</p></div>
+<div class="transcript-row"><time>09:17</time><p>從粒子打重算起</p></div>
+<div class="transcript-row"><time>09:19</time><p>T加40毫秒</p></div>
+<div class="transcript-row"><time>09:20</time><p>那條離譜的軌跡</p></div>
+<div class="transcript-row"><time>09:22</time><p>來到了MCU門口</p></div>
+<div class="transcript-row"><time>09:23</time><p>它要的橫向加速度</p></div>
+<div class="transcript-row"><time>09:25</time><p>超過兩倍的重力加速度</p></div>
+<div class="transcript-row"><time>09:27</time><p>遠遠越過了上限</p></div>
+<div class="transcript-row"><time>09:28</time><p>和100毫秒前那一條</p></div>
+<div class="transcript-row"><time>09:30</time><p>也完全接不上</p></div>
+<div class="transcript-row"><time>09:32</time><p>判定</p></div>
+<div class="transcript-row"><time>09:32</time><p>這條軌跡不可信</p></div>
+<div class="transcript-row"><time>09:34</time><p>它在碰到轉向機之前</p></div>
+<div class="transcript-row"><time>09:35</time><p>就被MCU擋了下來</p></div>
+<div class="transcript-row"><time>09:39</time><p>攔下之後</p></div>
+<div class="transcript-row"><time>09:40</time><p>方向盤聽誰的</p></div>
+<div class="transcript-row"><time>09:41</time><p>MCU接著執行上一條可信的軌跡</p></div>
+<div class="transcript-row"><time>09:44</time><p>那條軌跡本來就規劃了好幾秒</p></div>
+<div class="transcript-row"><time>09:47</time><p>MCU看不見攝像頭的畫面</p></div>
+<div class="transcript-row"><time>09:49</time><p>就靠輪速和車身轉動的角速度</p></div>
+<div class="transcript-row"><time>09:52</time><p>推算車走到了這條軌跡的哪一點</p></div>
+<div class="transcript-row"><time>09:55</time><p>可它還不能確定</p></div>
+<div class="transcript-row"><time>09:56</time><p>AI是真壞了</p></div>
+<div class="transcript-row"><time>09:58</time><p>還是偶然錯了一幀</p></div>
+<div class="transcript-row"><time>09:59</time><p>偶然一幀不值得讓輔助駕駛下線</p></div>
+<div class="transcript-row"><time>10:03</time><p>T加140毫秒</p></div>
+<div class="transcript-row"><time>10:05</time><p>下一幀來了</p></div>
+<div class="transcript-row"><time>10:06</time><p>被污染的那份記憶</p></div>
+<div class="transcript-row"><time>10:07</time><p>又被用了一次</p></div>
+<div class="transcript-row"><time>10:08</time><p>軌跡還是錯的</p></div>
+<div class="transcript-row"><time>10:10</time><p>連續兩幀不可信</p></div>
+<div class="transcript-row"><time>10:11</time><p>故障確認</p></div>
+<div class="transcript-row"><time>10:14</time><p>MCU沿著上一條可信的軌跡</p></div>
+<div class="transcript-row"><time>10:16</time><p>讓車留在本車道</p></div>
+<div class="transcript-row"><time>10:18</time><p>開始平穩減速</p></div>
+<div class="transcript-row"><time>10:19</time><p>同時用提示音和方向盤震動</p></div>
+<div class="transcript-row"><time>10:22</time><p>請駕駛員接管</p></div>
+<div class="transcript-row"><time>10:23</time><p>MCU讓系統把AI模型降級</p></div>
+<div class="transcript-row"><time>10:26</time><p>AI不再負責開車</p></div>
+<div class="transcript-row"><time>10:28</time><p>出問題的程序被整個重啟</p></div>
+<div class="transcript-row"><time>10:30</time><p>被污染的記憶跟著清空</p></div>
+<div class="transcript-row"><time>10:32</time><p>第二道關</p></div>
+<div class="transcript-row"><time>10:33</time><p>我們也守住了</p></div>
+<div class="transcript-row"><time>10:34</time><p>算錯的答案</p></div>
+<div class="transcript-row"><time>10:35</time><p>沒能碰到方向盤</p></div>
+<div class="transcript-row"><time>10:38</time><p>第三次</p></div>
+<div class="transcript-row"><time>10:39</time><p>什麼都不用壞</p></div>
+<div class="transcript-row"><time>10:40</time><p>難題卻更隱蔽</p></div>
+<div class="transcript-row"><time>10:45</time><p>ECC和查答案都在</p></div>
+<div class="transcript-row"><time>10:47</time><p>這一次AI算的完全正確</p></div>
+<div class="transcript-row"><time>10:49</time><p>只是有一幀卡住了</p></div>
+<div class="transcript-row"><time>10:50</time><p>過了300毫秒還沒算完</p></div>
+<div class="transcript-row"><time>10:53</time><p>這300毫秒裡</p></div>
+<div class="transcript-row"><time>10:54</time><p>發出去的一直是上一條軌跡</p></div>
+<div class="transcript-row"><time>10:56</time><p>完全合理</p></div>
+<div class="transcript-row"><time>10:57</time><p>照樣過關</p></div>
+<div class="transcript-row"><time>10:58</time><p>誰都不知道</p></div>
+<div class="transcript-row"><time>10:59</time><p>這是一個舊的結果</p></div>
+<div class="transcript-row"><time>11:00</time><p>可前車正好在這時擊殺車</p></div>
+<div class="transcript-row"><time>11:03</time><p>每晚100毫秒</p></div>
+<div class="transcript-row"><time>11:04</time><p>車就多開出去3米多</p></div>
+<div class="transcript-row"><time>11:06</time><p>一個正確的答案</p></div>
+<div class="transcript-row"><time>11:07</time><p>如果來晚了</p></div>
+<div class="transcript-row"><time>11:08</time><p>它就是一個錯誤的答案</p></div>
+<div class="transcript-row"><time>11:10</time><p>因為它描述的</p></div>
+<div class="transcript-row"><time>11:11</time><p>是一個已經過去的世界</p></div>
+<div class="transcript-row"><time>11:14</time><p>對一輛車</p></div>
+<div class="transcript-row"><time>11:15</time><p>要看的不是平均</p></div>
+<div class="transcript-row"><time>11:16</time><p>是最壞的那一次</p></div>
+<div class="transcript-row"><time>11:18</time><p>每100毫秒出一幀</p></div>
+<div class="transcript-row"><time>11:19</time><p>平均50毫秒就能算完</p></div>
+<div class="transcript-row"><time>11:21</time><p>可幾十萬次裡</p></div>
+<div class="transcript-row"><time>11:23</time><p>可能有一次要300毫秒</p></div>
+<div class="transcript-row"><time>11:25</time><p>因為高性能芯片拼的是平均快</p></div>
+<div class="transcript-row"><time>11:27</time><p>不是每一次都準時</p></div>
+<div class="transcript-row"><time>11:29</time><p>幾件合理的小事</p></div>
+<div class="transcript-row"><time>11:30</time><p>碰巧撞在一起</p></div>
+<div class="transcript-row"><time>11:31</time><p>就拖出了這條長尾吧</p></div>
+<div class="transcript-row"><time>11:33</time><p>這種偶然</p></div>
+<div class="transcript-row"><time>11:34</time><p>這種長尾事件</p></div>
+<div class="transcript-row"><time>11:35</time><p>幾乎不可避免</p></div>
+<div class="transcript-row"><time>11:38</time><p>既然做不到每次都準時</p></div>
+<div class="transcript-row"><time>11:39</time><p>我們就退一步</p></div>
+<div class="transcript-row"><time>11:42</time><p>如果一個結果給晚了</p></div>
+<div class="transcript-row"><time>11:43</time><p>我們要能立刻發現它</p></div>
+<div class="transcript-row"><time>11:46</time><p>那晚了的界線畫在哪</p></div>
+<div class="transcript-row"><time>11:48</time><p>畫緊了</p></div>
+<div class="transcript-row"><time>11:49</time><p>正常的抖動也算故障</p></div>
+<div class="transcript-row"><time>11:51</time><p>輔助駕駛</p></div>
+<div class="transcript-row"><time>11:52</time><p>動不動就退出</p></div>
+<div class="transcript-row"><time>11:53</time><p>畫鬆了</p></div>
+<div class="transcript-row"><time>11:54</time><p>真卡死了</p></div>
+<div class="transcript-row"><time>11:54</time><p>要很久才發現</p></div>
+<div class="transcript-row"><time>11:56</time><p>最鬆能鬆到哪</p></div>
+<div class="transcript-row"><time>11:57</time><p>由物理決定</p></div>
+<div class="transcript-row"><time>11:59</time><p>故障發生以後</p></div>
+<div class="transcript-row"><time>12:01</time><p>如果什麼都不做</p></div>
+<div class="transcript-row"><time>12:02</time><p>過多久就可能出危險</p></div>
+<div class="transcript-row"><time>12:04</time><p>這段時間窗口</p></div>
+<div class="transcript-row"><time>12:05</time><p>叫故障容錯時間間隔</p></div>
+<div class="transcript-row"><time>12:07</time><p>FTTI</p></div>
+<div class="transcript-row"><time>12:09</time><p>發現故障</p></div>
+<div class="transcript-row"><time>12:10</time><p>再把車穩住</p></div>
+<div class="transcript-row"><time>12:11</time><p>兩段都要落在這個窗口裡</p></div>
+<div class="transcript-row"><time>12:13</time><p>如果窗口是300毫秒</p></div>
+<div class="transcript-row"><time>12:15</time><p>穩住車要用掉100毫秒</p></div>
+<div class="transcript-row"><time>12:17</time><p>晚了的界線</p></div>
+<div class="transcript-row"><time>12:18</time><p>最多就只能畫在200毫秒</p></div>
+<div class="transcript-row"><time>12:20</time><p>剛才那一針卡了300毫秒</p></div>
+<div class="transcript-row"><time>12:23</time><p>整個窗口都被它吃光了</p></div>
+<div class="transcript-row"><time>12:26</time><p>200毫秒這條線</p></div>
+<div class="transcript-row"><time>12:27</time><p>得有人掐著錶盯著</p></div>
+<div class="transcript-row"><time>12:29</time><p>辦法是</p></div>
+<div class="transcript-row"><time>12:30</time><p>讓每個幹活的程序</p></div>
+<div class="transcript-row"><time>12:31</time><p>自己報平安</p></div>
+<div class="transcript-row"><time>12:32</time><p>每完成一個週期</p></div>
+<div class="transcript-row"><time>12:34</time><p>就報一次到</p></div>
+<div class="transcript-row"><time>12:35</time><p>向病人連著心電監護</p></div>
+<div class="transcript-row"><time>12:36</time><p>這就是心跳</p></div>
+<div class="transcript-row"><time>12:38</time><p>MCEO在另一邊聽著</p></div>
+<div class="transcript-row"><time>12:40</time><p>在規定的時間裡</p></div>
+<div class="transcript-row"><time>12:41</time><p>報道太少</p></div>
+<div class="transcript-row"><time>12:42</time><p>是卡死了</p></div>
+<div class="transcript-row"><time>12:43</time><p>報道太多</p></div>
+<div class="transcript-row"><time>12:44</time><p>是程序失控在亂跑</p></div>
+<div class="transcript-row"><time>12:46</time><p>每項任務從開始到結束</p></div>
+<div class="transcript-row"><time>12:48</time><p>也要在一個時限裡做完</p></div>
+<div class="transcript-row"><time>12:50</time><p>超過了</p></div>
+<div class="transcript-row"><time>12:51</time><p>一樣算卡住</p></div>
+<div class="transcript-row"><time>12:53</time><p>光聽心跳還不夠</p></div>
+<div class="transcript-row"><time>12:54</time><p>程序照常報道</p></div>
+<div class="transcript-row"><time>12:56</time><p>發的卻可能</p></div>
+<div class="transcript-row"><time>12:56</time><p>一直是同一份舊數據</p></div>
+<div class="transcript-row"><time>12:58</time><p>所以每份數據</p></div>
+<div class="transcript-row"><time>12:59</time><p>帶一個序號</p></div>
+<div class="transcript-row"><time>13:00</time><p>出一份新的就加1</p></div>
+<div class="transcript-row"><time>13:02</time><p>序號停在43不動</p></div>
+<div class="transcript-row"><time>13:04</time><p>就說明數據舊了</p></div>
+<div class="transcript-row"><time>13:07</time><p>算軌跡的那一步</p></div>
+<div class="transcript-row"><time>13:08</time><p>剛一超時</p></div>
+<div class="transcript-row"><time>13:09</time><p>序號又停在了43</p></div>
+<div class="transcript-row"><time>13:11</time><p>還沒到200毫秒那道線</p></div>
+<div class="transcript-row"><time>13:12</time><p>MCEO就發現了</p></div>
+<div class="transcript-row"><time>13:14</time><p>這回沒法像第二次那樣</p></div>
+<div class="transcript-row"><time>13:16</time><p>再等一針</p></div>
+<div class="transcript-row"><time>13:17</time><p>要等的正是</p></div>
+<div class="transcript-row"><time>13:18</time><p>卡住的這一針</p></div>
+<div class="transcript-row"><time>13:19</time><p>再等就越線了</p></div>
+<div class="transcript-row"><time>13:20</time><p>只能按最壞的情況辦</p></div>
+<div class="transcript-row"><time>13:22</time><p>減速</p></div>
+<div class="transcript-row"><time>13:22</time><p>請駕駛員接管</p></div>
+<div class="transcript-row"><time>13:24</time><p>晚到的答案</p></div>
+<div class="transcript-row"><time>13:25</time><p>這一次沒能騙過MCEO</p></div>
+<div class="transcript-row"><time>13:27</time><p>第三道關守住了</p></div>
+<div class="transcript-row"><time>13:31</time><p>第四次</p></div>
+<div class="transcript-row"><time>13:32</time><p>出錯的不是AI</p></div>
+<div class="transcript-row"><time>13:33</time><p>是它隔壁的一個程序</p></div>
+<div class="transcript-row"><time>13:37</time><p>MCEO既查答案</p></div>
+<div class="transcript-row"><time>13:39</time><p>又聽心跳</p></div>
+<div class="transcript-row"><time>13:39</time><p>盯的都是AI</p></div>
+<div class="transcript-row"><time>13:41</time><p>可一顆AI芯片上</p></div>
+<div class="transcript-row"><time>13:42</time><p>同時跑著幾十個程序</p></div>
+<div class="transcript-row"><time>13:44</time><p>AI模型旁邊</p></div>
+<div class="transcript-row"><time>13:45</time><p>還有寫日誌的</p></div>
+<div class="transcript-row"><time>13:46</time><p>管網絡的</p></div>
+<div class="transcript-row"><time>13:48</time><p>它們共用內存</p></div>
+<div class="transcript-row"><time>13:49</time><p>共用CPU</p></div>
+<div class="transcript-row"><time>13:50</time><p>還要互相傳消息</p></div>
+<div class="transcript-row"><time>13:53</time><p>寫日誌的程序</p></div>
+<div class="transcript-row"><time>13:54</time><p>有個BUG</p></div>
+<div class="transcript-row"><time>13:55</time><p>它把數據</p></div>
+<div class="transcript-row"><time>13:55</time><p>寫出了自己的地盤</p></div>
+<div class="transcript-row"><time>13:57</time><p>寫進了AI模型的內存</p></div>
+<div class="transcript-row"><time>13:59</time><p>換一種BUG</p></div>
+<div class="transcript-row"><time>14:00</time><p>它陷進死循環</p></div>
+<div class="transcript-row"><time>14:01</time><p>把CPU佔滿</p></div>
+<div class="transcript-row"><time>14:02</time><p>AI模型被遏著</p></div>
+<div class="transcript-row"><time>14:04</time><p>錯過了節拍</p></div>
+<div class="transcript-row"><time>14:05</time><p>車還是安全的</p></div>
+<div class="transcript-row"><time>14:06</time><p>心跳一停</p></div>
+<div class="transcript-row"><time>14:07</time><p>MCEO就會讓車減速</p></div>
+<div class="transcript-row"><time>14:09</time><p>再請人接管</p></div>
+<div class="transcript-row"><time>14:10</time><p>可一個寫日誌的程序</p></div>
+<div class="transcript-row"><time>14:12</time><p>就讓整套輔助駕駛下了線</p></div>
+<div class="transcript-row"><time>14:14</time><p>更糟的是</p></div>
+<div class="transcript-row"><time>14:15</time><p>它寫壞的</p></div>
+<div class="transcript-row"><time>14:16</time><p>也可能正是AI模型裏</p></div>
+<div class="transcript-row"><time>14:18</time><p>負責報到的那一小段</p></div>
+<div class="transcript-row"><time>14:19</time><p>AI已經出了事</p></div>
+<div class="transcript-row"><time>14:21</time><p>報到卻還照常在發</p></div>
+<div class="transcript-row"><time>14:24</time><p>我們的辦法</p></div>
+<div class="transcript-row"><time>14:25</time><p>是給每個程序</p></div>
+<div class="transcript-row"><time>14:26</time><p>畫好自己的內存</p></div>
+<div class="transcript-row"><time>14:27</time><p>四周氣上牆</p></div>
+<div class="transcript-row"><time>14:28</time><p>由硬件把門越界的那一下</p></div>
+<div class="transcript-row"><time>14:31</time><p>當場被攔住</p></div>
+<div class="transcript-row"><time>14:32</time><p>出事的只有它自己</p></div>
+<div class="transcript-row"><time>14:34</time><p>再給每組程序</p></div>
+<div class="transcript-row"><time>14:35</time><p>分好CPU時間的份額</p></div>
+<div class="transcript-row"><time>14:37</time><p>誰死循環</p></div>
+<div class="transcript-row"><time>14:38</time><p>也只能吃光自己那一份</p></div>
+<div class="transcript-row"><time>14:41</time><p>牆管得住內存</p></div>
+<div class="transcript-row"><time>14:42</time><p>管不住路上的消息</p></div>
+<div class="transcript-row"><time>14:44</time><p>報平安的那條消息</p></div>
+<div class="transcript-row"><time>14:45</time><p>半路出了錯</p></div>
+<div class="transcript-row"><time>14:46</time><p>誰來發現</p></div>
+<div class="transcript-row"><time>14:47</time><p>那就給每條重要的消息</p></div>
+<div class="transcript-row"><time>14:49</time><p>貼一道封條</p></div>
+<div class="transcript-row"><time>14:50</time><p>封條上分幾格</p></div>
+<div class="transcript-row"><time>14:51</time><p>每格查一種毛病</p></div>
+<div class="transcript-row"><time>14:53</time><p>比如叫驗碼</p></div>
+<div class="transcript-row"><time>14:54</time><p>內容錯一位就對不上</p></div>
+<div class="transcript-row"><time>14:56</time><p>晚沒晚到由接收方掐著表查</p></div>
+<div class="transcript-row"><time>14:58</time><p>第三次裏</p></div>
+<div class="transcript-row"><time>14:59</time><p>那個停在43的序號</p></div>
+<div class="transcript-row"><time>15:01</time><p>就是封條上的一格</p></div>
+<div class="transcript-row"><time>15:02</time><p>這一套叫端道端保護</p></div>
+<div class="transcript-row"><time>15:04</time><p>防的是故障</p></div>
+<div class="transcript-row"><time>15:05</time><p>不是黑客</p></div>
+<div class="transcript-row"><time>15:08</time><p>這些牆</p></div>
+<div class="transcript-row"><time>15:08</time><p>都是操作系統氣的</p></div>
+<div class="transcript-row"><time>15:10</time><p>哪塊內存歸誰</p></div>
+<div class="transcript-row"><time>15:11</time><p>每組程序分多少時間</p></div>
+<div class="transcript-row"><time>15:13</time><p>都由它來定</p></div>
+<div class="transcript-row"><time>15:14</time><p>所以最難隔離的是</p></div>
+<div class="transcript-row"><time>15:16</time><p>操作系統本身</p></div>
+<div class="transcript-row"><time>15:17</time><p>操作系統裏</p></div>
+<div class="transcript-row"><time>15:18</time><p>權限最高的部分叫內核</p></div>
+<div class="transcript-row"><time>15:20</time><p>Linux這樣的紅內核</p></div>
+<div class="transcript-row"><time>15:22</time><p>為了快</p></div>
+<div class="transcript-row"><time>15:22</time><p>把大量驅動都放進內核</p></div>
+<div class="transcript-row"><time>15:24</time><p>共用一片內存</p></div>
+<div class="transcript-row"><time>15:26</time><p>一個驅動出錯</p></div>
+<div class="transcript-row"><time>15:27</time><p>就可能拖垮整個系統</p></div>
+<div class="transcript-row"><time>15:30</time><p>微內核反過來</p></div>
+<div class="transcript-row"><time>15:31</time><p>內核裏只留最基本的幾樣</p></div>
+<div class="transcript-row"><time>15:33</time><p>驅動、文件系統這些</p></div>
+<div class="transcript-row"><time>15:35</time><p>都作為普通程序跑在外面</p></div>
+<div class="transcript-row"><time>15:37</time><p>一個驅動崩了</p></div>
+<div class="transcript-row"><time>15:39</time><p>內核還在</p></div>
+<div class="transcript-row"><time>15:40</time><p>可以把它單獨重啟</p></div>
+<div class="transcript-row"><time>15:41</time><p>內核越小</p></div>
+<div class="transcript-row"><time>15:42</time><p>要證明它不出錯就越容易</p></div>
+<div class="transcript-row"><time>15:46</time><p>寫日誌的程序一越界</p></div>
+<div class="transcript-row"><time>15:47</time><p>就撞上了牆</p></div>
+<div class="transcript-row"><time>15:48</time><p>被單獨重啟了</p></div>
+<div class="transcript-row"><time>15:50</time><p>AI的心跳一拍都沒亂</p></div>
+<div class="transcript-row"><time>15:52</time><p>這一次</p></div>
+<div class="transcript-row"><time>15:52</time><p>我們在操作系統這一層</p></div>
+<div class="transcript-row"><time>15:54</time><p>用內存的牆、時間的份額</p></div>
+<div class="transcript-row"><time>15:56</time><p>消息的封條和很小的內核</p></div>
+<div class="transcript-row"><time>15:59</time><p>把隔壁的錯</p></div>
+<div class="transcript-row"><time>16:00</time><p>關在了它自己的地盤裏</p></div>
+<div class="transcript-row"><time>16:01</time><p>第四道關</p></div>
+<div class="transcript-row"><time>16:02</time><p>守住了</p></div>
+<div class="transcript-row"><time>16:04</time><p>回頭看這四次</p></div>
+<div class="transcript-row"><time>16:05</time><p>要麼算錯</p></div>
+<div class="transcript-row"><time>16:06</time><p>要麼來晚</p></div>
+<div class="transcript-row"><time>16:07</time><p>要麼被鄰居傳染</p></div>
+<div class="transcript-row"><time>16:08</time><p>壞</p></div>
+<div class="transcript-row"><time>16:08</time><p>基本就這三種樣子</p></div>
+<div class="transcript-row"><time>16:12</time><p>第五次</p></div>
+<div class="transcript-row"><time>16:13</time><p>前面查答案</p></div>
+<div class="transcript-row"><time>16:14</time><p>聽心跳的</p></div>
+<div class="transcript-row"><time>16:15</time><p>都是那顆MCU</p></div>
+<div class="transcript-row"><time>16:16</time><p>可如果它和AI一起出錯呢</p></div>
+<div class="transcript-row"><time>16:21</time><p>假設MCU和AI芯片</p></div>
+<div class="transcript-row"><time>16:23</time><p>用的是同一路電</p></div>
+<div class="transcript-row"><time>16:24</time><p>同一個時鐘</p></div>
+<div class="transcript-row"><time>16:25</time><p>連讓芯片從頭啟動的</p></div>
+<div class="transcript-row"><time>16:27</time><p>負位線</p></div>
+<div class="transcript-row"><time>16:28</time><p>也是同一根</p></div>
+<div class="transcript-row"><time>16:29</time><p>現在</p></div>
+<div class="transcript-row"><time>16:29</time><p>這一路供電抖了一下</p></div>
+<div class="transcript-row"><time>16:31</time><p>AI芯片算出了亂碼</p></div>
+<div class="transcript-row"><time>16:33</time><p>同一刻</p></div>
+<div class="transcript-row"><time>16:34</time><p>負責檢查的MCU也在出錯</p></div>
+<div class="transcript-row"><time>16:36</time><p>亂碼就被放了過去</p></div>
+<div class="transcript-row"><time>16:38</time><p>這叫供應失效</p></div>
+<div class="transcript-row"><time>16:40</time><p>一個原因</p></div>
+<div class="transcript-row"><time>16:40</time><p>同時打倒了兩道防線</p></div>
+<div class="transcript-row"><time>16:42</time><p>前面棄的牆再好</p></div>
+<div class="transcript-row"><time>16:44</time><p>也擋不住兩邊</p></div>
+<div class="transcript-row"><time>16:45</time><p>用的是同一路電</p></div>
+<div class="transcript-row"><time>16:47</time><p>反過來</p></div>
+<div class="transcript-row"><time>16:48</time><p>如果兩邊真的獨立</p></div>
+<div class="transcript-row"><time>16:49</time><p>ISO26262就允許</p></div>
+<div class="transcript-row"><time>16:51</time><p>把一項D級要求</p></div>
+<div class="transcript-row"><time>16:53</time><p>拆給兩個通道</p></div>
+<div class="transcript-row"><time>16:54</time><p>一個算一個查</p></div>
+<div class="transcript-row"><time>16:55</time><p>只要有一個沒壞</p></div>
+<div class="transcript-row"><time>16:56</time><p>錯的軌跡就過不去</p></div>
+<div class="transcript-row"><time>16:58</time><p>兩邊各按B級來做</p></div>
+<div class="transcript-row"><time>17:00</time><p>寫作B括號D</p></div>
+<div class="transcript-row"><time>17:02</time><p>兩邊各自都會壞</p></div>
+<div class="transcript-row"><time>17:04</time><p>但同時壞的機會小得多</p></div>
+<div class="transcript-row"><time>17:05</time><p>對AI那邊來說</p></div>
+<div class="transcript-row"><time>17:07</time><p>獨自扛下整個D級太難</p></div>
+<div class="transcript-row"><time>17:09</time><p>這樣一拆就不用了</p></div>
+<div class="transcript-row"><time>17:11</time><p>高性能的AI通道負責聰明</p></div>
+<div class="transcript-row"><time>17:13</time><p>另一個簡單可靠的通道</p></div>
+<div class="transcript-row"><time>17:15</time><p>負責檢查和兜底</p></div>
+<div class="transcript-row"><time>17:18</time><p>獨立</p></div>
+<div class="transcript-row"><time>17:18</time><p>最起碼是檢查的一方</p></div>
+<div class="transcript-row"><time>17:20</time><p>用自己的電源</p></div>
+<div class="transcript-row"><time>17:21</time><p>自己的時鐘</p></div>
+<div class="transcript-row"><time>17:22</time><p>和自己的負位</p></div>
+<div class="transcript-row"><time>17:23</time><p>就算和AI坐在同一顆芯片裏</p></div>
+<div class="transcript-row"><time>17:26</time><p>也要劃出單獨的電源域</p></div>
+<div class="transcript-row"><time>17:27</time><p>再盯住電壓</p></div>
+<div class="transcript-row"><time>17:28</time><p>時鐘和溫度</p></div>
+<div class="transcript-row"><time>17:30</time><p>這個獨立出來的小東西</p></div>
+<div class="transcript-row"><time>17:32</time><p>叫安全島</p></div>
+<div class="transcript-row"><time>17:33</time><p>它就是開頭攔下軌跡的</p></div>
+<div class="transcript-row"><time>17:34</time><p>那顆小芯片</p></div>
+<div class="transcript-row"><time>17:35</time><p>也是一直把軌跡翻譯成指令的</p></div>
+<div class="transcript-row"><time>17:38</time><p>那顆MCU</p></div>
+<div class="transcript-row"><time>17:40</time><p>安全島還站在一個關鍵的位置</p></div>
+<div class="transcript-row"><time>17:42</time><p>AI芯片要指揮方向盤和剎車</p></div>
+<div class="transcript-row"><time>17:45</time><p>只有經過它這壹條路</p></div>
+<div class="transcript-row"><time>17:48</time><p>電源再抖壹下</p></div>
+<div class="transcript-row"><time>17:49</time><p>AI芯片還在出亂碼</p></div>
+<div class="transcript-row"><time>17:51</time><p>可安全島那壹路電紋撕不動</p></div>
+<div class="transcript-row"><time>17:53</time><p>亂碼被擋在了門外</p></div>
+<div class="transcript-row"><time>17:55</time><p>同壹個原因</p></div>
+<div class="transcript-row"><time>17:56</time><p>這壹次沒能同時打倒兩道防線</p></div>
+<div class="transcript-row"><time>17:59</time><p>第五道關</p></div>
+<div class="transcript-row"><time>17:59</time><p>守住了</p></div>
+<div class="transcript-row"><time>18:02</time><p>如果說AI芯片是壹個反應極快</p></div>
+<div class="transcript-row"><time>18:05</time><p>偶爾會走神的天才</p></div>
+<div class="transcript-row"><time>18:06</time><p>那安全島就是副駕上的老教練</p></div>
+<div class="transcript-row"><time>18:09</time><p>算的沒天才快</p></div>
+<div class="transcript-row"><time>18:10</time><p>但永遠醒著</p></div>
+<div class="transcript-row"><time>18:11</time><p>那半秒裏</p></div>
+<div class="transcript-row"><time>18:12</time><p>擋在AI和方向盤中間的</p></div>
+<div class="transcript-row"><time>18:14</time><p>就是這位老教練</p></div>
+<div class="transcript-row"><time>18:18</time><p>可老教練也會被打中</p></div>
+<div class="transcript-row"><time>18:19</time><p>第六次</p></div>
+<div class="transcript-row"><time>18:20</time><p>粒子打中的是安全島自己</p></div>
+<div class="transcript-row"><time>18:22</time><p>這顆粒子落在安全島的壹顆核心裏</p></div>
+<div class="transcript-row"><time>18:25</time><p>如果沒有保護</p></div>
+<div class="transcript-row"><time>18:26</time><p>它可能親手發出壹個錯誤的轉向指令</p></div>
+<div class="transcript-row"><time>18:29</time><p>安全島算力小</p></div>
+<div class="transcript-row"><time>18:31</time><p>結構簡單</p></div>
+<div class="transcript-row"><time>18:32</time><p>所以第2次裏NPU配不起的鎖布</p></div>
+<div class="transcript-row"><time>18:34</time><p>安全島配得起</p></div>
+<div class="transcript-row"><time>18:36</time><p>兩顆核心只要對不上</p></div>
+<div class="transcript-row"><time>18:38</time><p>馬上就能發現</p></div>
+<div class="transcript-row"><time>18:40</time><p>內存全帶ECC還會定期自檢</p></div>
+<div class="transcript-row"><time>18:42</time><p>找出已經壞死的地方</p></div>
+<div class="transcript-row"><time>18:45</time><p>程序卡死怎麼辦</p></div>
+<div class="transcript-row"><time>18:46</time><p>給安全島單獨供電的</p></div>
+<div class="transcript-row"><time>18:48</time><p>那顆電源管理芯片裏</p></div>
+<div class="transcript-row"><time>18:49</time><p>還會出現壹個壞事</p></div>
+<div class="transcript-row"><time>18:51</time><p>而電源管理芯片裏</p></div>
+<div class="transcript-row"><time>18:52</time><p>還有壹個獨立的看門狗</p></div>
+<div class="transcript-row"><time>18:54</time><p>安全島真正幹活的程序</p></div>
+<div class="transcript-row"><time>18:56</time><p>要按時來餵它</p></div>
+<div class="transcript-row"><time>18:57</time><p>餵晚了是卡死</p></div>
+<div class="transcript-row"><time>18:58</time><p>餵早了是亂跑</p></div>
+<div class="transcript-row"><time>19:00</time><p>都會被它拉閘</p></div>
+<div class="transcript-row"><time>19:01</time><p>鎖布只管發現</p></div>
+<div class="transcript-row"><time>19:02</time><p>不管改正</p></div>
+<div class="transcript-row"><time>19:03</time><p>所以壹旦發現自己出了問題</p></div>
+<div class="transcript-row"><time>19:06</time><p>安全島就安靜的退出</p></div>
+<div class="transcript-row"><time>19:07</time><p>轉向和煞車收不到有效指令</p></div>
+<div class="transcript-row"><time>19:10</time><p>就撤掉輔助駕駛</p></div>
+<div class="transcript-row"><time>19:11</time><p>回到普通的轉向助力</p></div>
+<div class="transcript-row"><time>19:13</time><p>再報警</p></div>
+<div class="transcript-row"><time>19:13</time><p>請駕駛員接手</p></div>
+<div class="transcript-row"><time>19:16</time><p>同壹顆粒子</p></div>
+<div class="transcript-row"><time>19:17</time><p>鎖布當場對不上</p></div>
+<div class="transcript-row"><time>19:19</time><p>壹個錯誤指令都沒發出去</p></div>
+<div class="transcript-row"><time>19:21</time><p>鎖還在車道裏</p></div>
+<div class="transcript-row"><time>19:22</time><p>就連守門的被打中</p></div>
+<div class="transcript-row"><time>19:24</time><p>這壹關也守住了</p></div>
+<div class="transcript-row"><time>19:27</time><p>現在全部裝上</p></div>
+<div class="transcript-row"><time>19:29</time><p>真實的車上</p></div>
+<div class="transcript-row"><time>19:30</time><p>這些關壹直是同時在的</p></div>
+<div class="transcript-row"><time>19:32</time><p>壹層壹層加</p></div>
+<div class="transcript-row"><time>19:33</time><p>只是為了看清每壹層管什麼</p></div>
+<div class="transcript-row"><time>19:38</time><p>T加0</p></div>
+<div class="transcript-row"><time>19:39</time><p>還是開頭那顆粒子</p></div>
+<div class="transcript-row"><time>19:40</time><p>還是那個正在算的數</p></div>
+<div class="transcript-row"><time>19:42</time><p>T加40毫秒</p></div>
+<div class="transcript-row"><time>19:43</time><p>那條離譜的軌跡</p></div>
+<div class="transcript-row"><time>19:45</time><p>到了安全島門口</p></div>
+<div class="transcript-row"><time>19:46</time><p>心跳準時</p></div>
+<div class="transcript-row"><time>19:47</time><p>序號在走</p></div>
+<div class="transcript-row"><time>19:48</time><p>說明它是準時到的</p></div>
+<div class="transcript-row"><time>19:50</time><p>封條完好</p></div>
+<div class="transcript-row"><time>19:51</time><p>說明它在路上沒被改過</p></div>
+<div class="transcript-row"><time>19:53</time><p>錯在答案本身</p></div>
+<div class="transcript-row"><time>19:55</time><p>查答案這壹關</p></div>
+<div class="transcript-row"><time>19:56</time><p>攔下了它</p></div>
+<div class="transcript-row"><time>19:57</time><p>T加140毫秒</p></div>
+<div class="transcript-row"><time>19:58</time><p>被污染的記憶又錯了壹針</p></div>
+<div class="transcript-row"><time>20:00</time><p>故障確認</p></div>
+<div class="transcript-row"><time>20:01</time><p>AI那壹側降級重啟</p></div>
+<div class="transcript-row"><time>20:03</time><p>隔壁的程序</p></div>
+<div class="transcript-row"><time>20:04</time><p>壹直照常在跑</p></div>
+<div class="transcript-row"><time>20:07</time><p>T加500毫秒</p></div>
+<div class="transcript-row"><time>20:08</time><p>車走完了那16.7米</p></div>
+<div class="transcript-row"><time>20:10</time><p>還在車道正中間</p></div>
+<div class="transcript-row"><time>20:12</time><p>從故障到確認</p></div>
+<div class="transcript-row"><time>20:14</time><p>壹共140毫秒</p></div>
+<div class="transcript-row"><time>20:16</time><p>沒有越過FTTI定下的</p></div>
+<div class="transcript-row"><time>20:17</time><p>那條200毫秒的線</p></div>
+<div class="transcript-row"><time>20:20</time><p>可安全島看不見路</p></div>
+<div class="transcript-row"><time>20:21</time><p>上壹條可信的軌跡</p></div>
+<div class="transcript-row"><time>20:23</time><p>也只夠撐幾秒</p></div>
+<div class="transcript-row"><time>20:26</time><p>系統壞了</p></div>
+<div class="transcript-row"><time>20:27</time><p>就安全地把車交回給人</p></div>
+<div class="transcript-row"><time>20:29</time><p>這叫失效安全</p></div>
+<div class="transcript-row"><time>20:30</time><p>所以L2的前提</p></div>
+<div class="transcript-row"><time>20:32</time><p>是人壹直盯著</p></div>
+<div class="transcript-row"><time>20:33</time><p>新的強制性國標</p></div>
+<div class="transcript-row"><time>20:34</time><p>GB47955已經寫明</p></div>
+<div class="transcript-row"><time>20:37</time><p>系統開著時</p></div>
+<div class="transcript-row"><time>20:38</time><p>必須持續監測</p></div>
+<div class="transcript-row"><time>20:39</time><p>駕駛員的手和視線</p></div>
+<div class="transcript-row"><time>20:41</time><p>人不管車</p></div>
+<div class="transcript-row"><time>20:41</time><p>就逐級提醒</p></div>
+<div class="transcript-row"><time>20:44</time><p>到了L3</p></div>
+<div class="transcript-row"><time>20:45</time><p>駕駛員可以不看路</p></div>
+<div class="transcript-row"><time>20:46</time><p>要好幾秒才能接手</p></div>
+<div class="transcript-row"><time>20:48</time><p>到了L4</p></div>
+<div class="transcript-row"><time>20:49</time><p>人可能在睡覺</p></div>
+<div class="transcript-row"><time>20:50</time><p>那時系統壞了</p></div>
+<div class="transcript-row"><time>20:52</time><p>還要能再開壹段</p></div>
+<div class="transcript-row"><time>20:53</time><p>等人接手</p></div>
+<div class="transcript-row"><time>20:54</time><p>或者自己安全停下</p></div>
+<div class="transcript-row"><time>20:55</time><p>這叫失效可運行</p></div>
+<div class="transcript-row"><time>20:57</time><p>關鍵的部件</p></div>
+<div class="transcript-row"><time>20:58</time><p>都要有第二套</p></div>
+<div class="transcript-row"><time>21:00</time><p>而今天路上能自己變道</p></div>
+<div class="transcript-row"><time>21:02</time><p>進出高速的領航輔助</p></div>
+<div class="transcript-row"><time>21:04</time><p>也都還是L2</p></div>
+<div class="transcript-row"><time>21:05</time><p>安全島撐住的這幾秒</p></div>
+<div class="transcript-row"><time>21:07</time><p>是留給人的</p></div>
+<div class="transcript-row"><time>21:08</time><p>最後接住車的那個人</p></div>
+<div class="transcript-row"><time>21:09</time><p>是你</p></div>
+<div class="transcript-row"><time>21:11</time><p>這6次</p></div>
+<div class="transcript-row"><time>21:11</time><p>我們是壞壹次</p></div>
+<div class="transcript-row"><time>21:12</time><p>補壹道關</p></div>
+<div class="transcript-row"><time>21:13</time><p>可真實的車上</p></div>
+<div class="transcript-row"><time>21:15</time><p>這些關要在壞之前就想好</p></div>
+<div class="transcript-row"><time>21:17</time><p>從哪裏想起</p></div>
+<div class="transcript-row"><time>21:20</time><p>先問清楚要保證什麽</p></div>
+<div class="transcript-row"><time>21:22</time><p>車上要的是壹套能發現故障</p></div>
+<div class="transcript-row"><time>21:24</time><p>也能處理故障的系統</p></div>
+<div class="transcript-row"><time>21:26</time><p>它要在功耗和散熱的限制裏保證</p></div>
+<div class="transcript-row"><time>21:29</time><p>每壹次</p></div>
+<div class="transcript-row"><time>21:29</time><p>連最壞的那壹次</p></div>
+<div class="transcript-row"><time>21:31</time><p>送到方向盤的指令都不能錯</p></div>
+<div class="transcript-row"><time>21:33</time><p>也不能晚</p></div>
+<div class="transcript-row"><time>21:34</time><p>再問哪裏會壞</p></div>
+<div class="transcript-row"><time>21:36</time><p>每壹道關</p></div>
+<div class="transcript-row"><time>21:36</time><p>都是從這兩個問題到推出來的</p></div>
+<div class="transcript-row"><time>21:40</time><p>現實裏</p></div>
+<div class="transcript-row"><time>21:41</time><p>要做到ASILD</p></div>
+<div class="transcript-row"><time>21:42</time><p>整套系統都要這樣倒推著</p></div>
+<div class="transcript-row"><time>21:44</time><p>從底層開始設計</p></div>
+<div class="transcript-row"><time>21:46</time><p>我們拆壹套</p></div>
+<div class="transcript-row"><time>21:47</time><p>從底層安全就考慮的</p></div>
+<div class="transcript-row"><time>21:48</time><p>在現實中跑的設計來看</p></div>
+<div class="transcript-row"><time>21:51</time><p>我們看看Momenta</p></div>
+<div class="transcript-row"><time>21:52</time><p>星星航圖和QNX</p></div>
+<div class="transcript-row"><time>21:54</time><p>壹起做的這套方案</p></div>
+<div class="transcript-row"><time>21:56</time><p>今年8月</p></div>
+<div class="transcript-row"><time>21:56</time><p>它通過了TUV來因的ASILD認證</p></div>
+<div class="transcript-row"><time>22:01</time><p>最底下這壹層</p></div>
+<div class="transcript-row"><time>22:02</time><p>是星星航圖的</p></div>
+<div class="transcript-row"><time>22:03</time><p>自駕芯片X7</p></div>
+<div class="transcript-row"><time>22:05</time><p>開車的AI模型</p></div>
+<div class="transcript-row"><time>22:06</time><p>就跑在它上面</p></div>
+<div class="transcript-row"><time>22:07</time><p>把那半秒再快放壹遍</p></div>
+<div class="transcript-row"><time>22:09</time><p>停兩下</p></div>
+<div class="transcript-row"><time>22:10</time><p>壹層壹層的看</p></div>
+<div class="transcript-row"><time>22:14</time><p>T加140毫秒</p></div>
+<div class="transcript-row"><time>22:15</time><p>故障確認</p></div>
+<div class="transcript-row"><time>22:16</time><p>做自駕軟件的Momenta</p></div>
+<div class="transcript-row"><time>22:18</time><p>把AI那壹側的扇後</p></div>
+<div class="transcript-row"><time>22:20</time><p>交給了自家的中間鍵OBF</p></div>
+<div class="transcript-row"><time>22:22</time><p>它夾在AI模型和操作系統之間</p></div>
+<div class="transcript-row"><time>22:25</time><p>OBF先把AI那壹側切到降級</p></div>
+<div class="transcript-row"><time>22:28</time><p>再把出問題的那個程序蟲新啟動</p></div>
+<div class="transcript-row"><time>22:32</time><p>出問題的那個程序蟲起時</p></div>
+<div class="transcript-row"><time>22:34</time><p>別的程序照常在跑</p></div>
+<div class="transcript-row"><time>22:36</time><p>靠的是操作系統這壹層</p></div>
+<div class="transcript-row"><time>22:38</time><p>QNX的安全操作系統</p></div>
+<div class="transcript-row"><time>22:40</time><p>用的是微內核</p></div>
+<div class="transcript-row"><time>22:42</time><p>按QNX的說法</p></div>
+<div class="transcript-row"><time>22:43</time><p>它從設計上</p></div>
+<div class="transcript-row"><time>22:44</time><p>就要在內存和時間上</p></div>
+<div class="transcript-row"><time>22:46</time><p>把程序隔離開</p></div>
+<div class="transcript-row"><time>22:47</time><p>第四次裏那道內存的牆</p></div>
+<div class="transcript-row"><time>22:49</time><p>就砌在這壹層</p></div>
+<div class="transcript-row"><time>22:53</time><p>這套系統可以分成兩半來看</p></div>
+<div class="transcript-row"><time>22:55</time><p>壹半管開車</p></div>
+<div class="transcript-row"><time>22:56</time><p>壹半對付壞</p></div>
+<div class="transcript-row"><time>22:58</time><p>管開車的那壹半是AI模型</p></div>
+<div class="transcript-row"><time>23:00</time><p>和它跑在上面的那塊NPU</p></div>
+<div class="transcript-row"><time>23:02</time><p>按星星航圖的說法</p></div>
+<div class="transcript-row"><time>23:04</time><p>X7也是到推出來的</p></div>
+<div class="transcript-row"><time>23:06</time><p>從2023年起</p></div>
+<div class="transcript-row"><time>23:08</time><p>它們就和Momenta壹起</p></div>
+<div class="transcript-row"><time>23:09</time><p>先看當時的模型</p></div>
+<div class="transcript-row"><time>23:10</time><p>把計算的時間花在哪</p></div>
+<div class="transcript-row"><time>23:12</time><p>再定芯片的架構</p></div>
+<div class="transcript-row"><time>23:15</time><p>比如開車的好幾個小模型</p></div>
+<div class="transcript-row"><time>23:17</time><p>正在併成壹個大模型</p></div>
+<div class="transcript-row"><time>23:18</time><p>它們就提前給NPU</p></div>
+<div class="transcript-row"><time>23:20</time><p>選了超大核的架構</p></div>
+<div class="transcript-row"><time>23:21</time><p>讓數據少在小核之間繞路</p></div>
+<div class="transcript-row"><time>23:24</time><p>反過來也壹樣</p></div>
+<div class="transcript-row"><time>23:25</time><p>按Momenta的說法</p></div>
+<div class="transcript-row"><time>23:27</time><p>它開車用的R7世界模型</p></div>
+<div class="transcript-row"><time>23:29</time><p>有了星星航圖的另壹顆芯片</p></div>
+<div class="transcript-row"><time>23:31</time><p>規模能做得更大</p></div>
+<div class="transcript-row"><time>23:34</time><p>對付壞的那壹半</p></div>
+<div class="transcript-row"><time>23:35</time><p>是從哪裏會壞到推出來的關</p></div>
+<div class="transcript-row"><time>23:37</time><p>芯片、操作系統和中間鍵裏都有</p></div>
+<div class="transcript-row"><time>23:40</time><p>各自拿了功能安全認證</p></div>
+<div class="transcript-row"><time>23:42</time><p>這些關只管發現和處理故障</p></div>
+<div class="transcript-row"><time>23:45</time><p>不看模型怎麽算</p></div>
+<div class="transcript-row"><time>23:46</time><p>所以底下這幾層不動</p></div>
+<div class="transcript-row"><time>23:48</time><p>上面的模型可以壹板接壹板的升級</p></div>
+<div class="transcript-row"><time>23:50</time><p>每壹板都重新驗證</p></div>
+<div class="transcript-row"><time>23:52</time><p>這些關不用跟著推導重來</p></div>
+<div class="transcript-row"><time>23:56</time><p>再往上走壹幾</p></div>
+<div class="transcript-row"><time>23:57</time><p>就是前面說的第二套</p></div>
+<div class="transcript-row"><time>23:59</time><p>按星星航圖的說法</p></div>
+<div class="transcript-row"><time>24:00</time><p>它們已經拿兩顆X7系列芯片</p></div>
+<div class="transcript-row"><time>24:03</time><p>搭了壹套L3、L4的計算平臺</p></div>
+<div class="transcript-row"><time>24:06</time><p>兩個大腦、電源、傳感器接入和通信</p></div>
+<div class="transcript-row"><time>24:08</time><p>都做了榮譽</p></div>
+<div class="transcript-row"><time>24:12</time><p>宇宙射線不會停</p></div>
+<div class="transcript-row"><time>24:13</time><p>芯片會老化</p></div>
+<div class="transcript-row"><time>24:14</time><p>代碼會有Bug</p></div>
+<div class="transcript-row"><time>24:15</time><p>所以對付壞</p></div>
+<div class="transcript-row"><time>24:17</time><p>真正的辦法</p></div>
+<div class="transcript-row"><time>24:18</time><p>不是假設芯片和代碼永遠不會壞</p></div>
+<div class="transcript-row"><time>24:20</time><p>而是承認它們壹定會壞</p></div>
+<div class="transcript-row"><time>24:22</time><p>在確保壞掉的那壹刻</p></div>
+<div class="transcript-row"><time>24:24</time><p>有人知道、有人接得住</p></div>
+<div class="transcript-row"><time>24:26</time><p>做得最好的時候</p></div>
+<div class="transcript-row"><time>24:27</time><p>這半秒裏</p></div>
+<div class="transcript-row"><time>24:28</time><p>妳最多聽到壹聲提示</p></div>
+<div class="transcript-row"><time>24:30</time><p>方向盤震壹下</p></div>
+<div class="transcript-row"><time>24:34</time><p>這裏是磁月復城</p></div>
+<div class="transcript-row"><time>24:35</time><p>喜歡這期視頻的話</p></div>
+<div class="transcript-row"><time>24:36</time><p>點贊、投幣、收藏、關註</p></div>
+<div class="transcript-row"><time>24:38</time><p>我們下期再見</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

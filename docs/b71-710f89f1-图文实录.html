@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「建议收藏｜SwiGLU 和激活函数进化史」教程要点：都没有想过激活函数换了一波又一波 → 从早期的 sigmoid 到后来成为主流的 ReLU → 再到现在千万deep-seq都在用的 SWIGLU → 这中间发生了什么；详见正文。">
+<title>建议收藏｜SwiGLU 和激活函数进化史｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>建议收藏｜SwiGLU 和激活函数进化史</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">9分59秒</span>
+    <span class="meta-tag tag-topic">科技 · 原理 · 硬核</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/1J8ElTwErMf" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">都没有想过激活函数换了一波又一波</a>
+<a href="#ch2">可能长期停止学习</a>
+<a href="#ch3">而SwagLU会在中间分成两路</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「建议收藏｜SwiGLU 和激活函数进化史」教程要点：都没有想过激活函数换了一波又一波 → 从早期的 sigmoid 到后来成为主流的 ReLU → 再到现在千万deep-seq都在用的 SWIGLU → 这中间发生了什么；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–03:20]</span><div><strong>都没有想过激活函数换了一波又一波</strong><p>都没有想过激活函数换了一波又一波</p></div></div>
+<div class="summary-row"><span class="time-marker">[03:19–06:25]</span><div><strong>可能长期停止学习</strong><p>可能长期停止学习</p></div></div>
+<div class="summary-row"><span class="time-marker">[06:24–09:58]</span><div><strong>而SwagLU会在中间分成两路</strong><p>而SwagLU会在中间分成两路</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>都没有想过激活函数换了一波又一波</li><li>从早期的 sigmoid 到后来成为主流的 ReLU</li><li>再到现在千万deep-seq都在用的 SWIGLU</li><li>这中间发生了什么</li><li>每一次变化究竟在解决什么问题</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>都没有想过激活函数换了一波又一波</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–03:20</span>都没有想过激活函数换了一波又一波</h2><p>都没有想过激活函数换了一波又一波；从早期的 sigmoid 到后来成为主流的 ReLU；再到现在千万deep-seq都在用的 SWIGLU；这中间发生了什么；每一次变化究竟在解决什么问题；今天我们就把这条路线串起来；故事先从 sigmoid 讲起；它的形状是一条平滑的 S 型曲线；最直观的特点就是把输入压到 0 和 1 之间；输入越大,输出越靠近 1；输入越小,输出越靠近 0；这样的范围也适合放在二分类模型的输出端；用来表示预测概率；听起来挺好,为什么把它放进隐藏层；网络一深,训练反而容易变难；要让网络学起来,得知道参数怎么调整；才能让预测误差变小；这就需要通过反向传播；计算损失对参数的梯度；再据此更新参数；这个计算里；激活函数的局部导数也会参与进来；我们先只看激活这一步；输入变化一点；输出能跟着改变多少；看图就是曲线在当前位置的斜率；你看sigmoid的两端已经平得像水平线了；输入变了一些,输出却几乎纹丝不动；这种状态就叫饱和；反向传播经过激活这一步时；要呈上当前位置的导数；饱和区的导数很小；如果许多层都反复出现这种压缩；传回前面层的梯度就可能越来越弱；参数也越来越难得到有效的更新；这就是梯度消失的一种重要原因；可以把这段回传想成接力传话；如果一路上不断有人把声音压小；传到前面时就可能已经很难听清了；当然整个网络的梯度还受权重和网络结构影响；不能只看激活函数就断定每一层会缩小多少；我们这里先看清楚饱和带来的问题；那能不能换一种输出范围；让中间区域的响应更强一些；接着看tan；它也有一条s型曲线；但输出范围换成了负一到正一；相比sigmoid始终输出正数；tan的输出可以有正有负；范围以0为中心；在0点附近曲线的斜率也更大；也就是说在中间这段输入动一点；输出跟着变得更明显；这种输出形式有时更利于训练；中间更抖了；那两头变平的问题也解决了吗；没有；输入往两端走；tan照样会饱和；局部导数照样会变小；多层叠起来；这个问题仍然可能影响梯度传播；输出范围是换了；饱和这道坎还在；那能不能让正半边一直保持通畅；一个极其简单的方案登场了；brew；它的规则只有一句话；正数原样输出；小于等于0的直接归0；看它的正半边就是一条斜线；输入再大也不会越走越平；这里的导数等于1；梯度经过激活这一步时；不会被额外压小；它也不需要复杂的指数计算；算起来很简单；2012年的AlexNet使用了reload；让这种激活函数受到更多关注；正数这边顺畅了；代价却留在了负数这边；输入小于0时；输出是0；局部导数也是0；如果一个神经元对训练中的各种输入；都持续落在负区间；它就会一直输出0；经过reload回传的梯度也为0</p><figure><img src="assets/b71-710f89f1/shot-01.jpg" alt="都没有想过激活函数换了一波又一波" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 都没有想过激活函数换了一波又一波</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/752247a1a4fe.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/752247a1a4fe.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-710f89f1/shot-02.jpg" alt="从早期的 sigmoid 到后来成为主流的 ReLU" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:02] 从早期的 sigmoid 到后来成为主流的 ReLU</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/90d0f6b5acb4.mp3" type="button" aria-label="Play English audio">🔊</button><span>sigmoid ReLU</span></div>
+<audio class="cap-audio" src="audio/90d0f6b5acb4.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">03:19–06:25</span>可能长期停止学习</h2><p>可能长期停止学习；这就是常说的神经元死亡；所以关键在于持续落在负区间；一次输入为负；一次输出为0；并不等于神经元死亡；负数就一定要全部切掉吗；在保留正半区通畅的同时；能不能把负半区处理的平滑一些；接下来我们看CLU和GLU；先看CLU；它的做法是让输入；呈上一个由自己生成的调节系数；这个系数从哪来；刚好借用了前面的sigmoid；把同一个输入送进sigmoid；得到0和1之间的系数；再乘回原来的输入；刚才不是说sigmoid容易饱和吗；怎么又用回来了；因为这次它是用来生成系数；最终的输出还要乘上原来的输入；得到的是另一条曲线；输入是较大的正数时；系数接近1；乘完和原值比较接近；输入越往负侧走；系数越小；乘出的结果仍然可以是负数；只是幅度受到抑制；同一个负数；经过relew会直接归0；经过CLU则可以留下一个较小的负输出；把输入一点点移动；输出也会平滑的变化；副半区就不再是整片都为0；这样CLU避免了relew；把整个副半区的输出和局部导数；都切成0的做法；不过输入非常负时；CLU的T度仍然可能很小；这个调节系数只能用sigmoid来算吗；GDLU换了一种算法；Broot和GPTR就使用了它；它同样把输入乘上一个系数；只是把计算系数的方法；换成了标准正态分布的累积分布函数；我们直接看图；在这条中型密度曲线上；从最左边累积到输入所在的位置；曲线下积起来的面积；就是这个系数；输入位置往右移；累积面积变大；GDLU的系数越来越接近1；往左移面积变小；系数越来越接近0；在0点由于左右对称；左侧恰好占总面积的一半；GDLU再把这个系数乘回输入；得到一条平滑的激活曲线；这里要分清；参与相乘的是累积面积；不是中型曲线在这个位置的高度；到这里变化主要还发生在激活函数本身；一个数进来；按曲线的规则得到一个输出；GDLU变化还发生在；潜溃网络的连接方式上；它在中间多开了一条路；多出来的这条路负责什么；先回顾普通FFN；输入向量先经过一个线性层；进入更宽的中间空间；再通过激活函数；最后经过另一个线性层；回到主干使用的维度；前面的线性层；会把整组输入加全组合成；一组新的特征；激活函数再对每个位置；分别应用自己的规则；最后的输出投影；把处理后的特征重新组合；交回主干；如果只是把RelealU换成SealU；改变的主要还是中间那条激活曲线；这个流程依然是一条路</p><figure><img src="assets/b71-710f89f1/shot-03.jpg" alt="可能长期停止学习" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:19] 可能长期停止学习</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8e6702686e9a.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/8e6702686e9a.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-710f89f1/shot-04.jpg" alt="这就是常说的神经元死亡" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:21] 这就是常说的神经元死亡</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b9f3cd3dba86.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/b9f3cd3dba86.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">06:24–09:58</span>而SwagLU会在中间分成两路</h2><p>而SwagLU会在中间分成两路；同一份输入；分别经过两个参数不同的线性层；得到两组同样长度的特征；一路提供待调节的内容；另一路再经过SealU；产生门控调节信号；打个比方；一路提供信号；另一路向一排可学习的调节旋钮；每个旋钮只调自己对应的那个位置；接下来把两组特征对齐；每个位置只和另一路同位置的数相乘；这就是逐元素相乘；相乘后的整组结果；再经过输出投影；回到主干的维度；到这里；一个完整的SwagLU前馈网络才走完；普通JLU在门控分支使用Sigmoid；换成Switch的常用形式；也就是我们刚讲的SealU；就得到了SwagLU；名字里的Switch就来自Switch；那多开这一路和直接使用SealU有什么不同；SealU是一个数根据自己的值；生成系数来调节自己；SwagLU则是从同一份输入；先学出两组不同的特征；再让其中一组调节另一组；门控分支也会读取整组输入；所以即使内容分支某个位置的值相同；整份输入不同；另一条分支仍可能给出不同的调节值；产生不同的成绩；同一个内容值最后得到怎样的调节；就有了另一组可学习参数参与决定；这就是多出来的那条分支实际在做的事；这个门控值是不是也只能像前面的系数一样；把原值压小；这里有一个容易误解的细节；参与相乘的是门控分支；经过完整SealU变换后的输出；并不只是SealU里面那个0到1之间的Sigmoid的系数；所以Sigmoid的门控值不限于0和1之间；它可以大于1也可以是负数；门控值为正又小于1时；相乘会压低对应位置的数值幅度；大于1时可以放大幅度；为负时还可能改变这个位置的数值符号；这也就是刚才那排旋钮的三种效果；压低、放大、翻转符号；这两组参数会共同训练；随着输入不同；两条分支会产生不同的特征和调节值；内容和门控说的是计算分工；具体怎样配合出有用的结果；要靠训练去学；不过多了一条分支也就多了一组参数；实验效果更好；会不会只是因为模型变大了；为了公平比较；原论文把门控结构的中间维度收窄；让参数量和主要计算量与普通FFN相当；再来训练和比较；在论文的这套实验里；Swagloo等门控变体仍然取得了更好的结果；但Swagloo并不是每个指标都排第一；最有意思的是论文结尾；作者没有在这篇论文里解释；为什么这些结构会取得这样的实验优势；还开玩笑说；也许得归功于神的恩赐；回头看这条路线；Sigmoid和TAN让我们看到饱和的代价；ReLU用简单规则保持政策通畅；却把复测直接截断；CLU和GDLU换成了平滑调节；Swagloo则进一步让两组可学习的特征；在对应位置相乘；这些选择仍然会出现在不同模型和不同位置；现在再看到Swagloo；你就知道它多做了什么；在钱废网络里多了一条可学习的调节分支；至于它为什么有效；连论文作者都开玩笑说是神的恩赐；那么你觉得下一个被换掉的激活函数会是谁；评论区聊聊</p><figure><img src="assets/b71-710f89f1/shot-05.jpg" alt="而SwagLU会在中间分成两路" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:24] 而SwagLU会在中间分成两路</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8e7374022878.mp3" type="button" aria-label="Play English audio">🔊</button><span>SwagLU</span></div>
+<audio class="cap-audio" src="audio/8e7374022878.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-710f89f1/shot-06.jpg" alt="同一份输入" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:27] 同一份输入</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8c17cd457662.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/8c17cd457662.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-710f89f1/shot-07.jpg" alt="评论区聊聊" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:06] 评论区聊聊</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2ef2bc848595.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/2ef2bc848595.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-710f89f1/shot-08.jpg" alt="评论区聊聊" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[09:21] 评论区聊聊</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2ef2bc848595.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/2ef2bc848595.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（264段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>都没有想过激活函数换了一波又一波</p></div>
+<div class="transcript-row"><time>00:02</time><p>从早期的 sigmoid 到后来成为主流的 ReLU</p></div>
+<div class="transcript-row"><time>00:05</time><p>再到现在千万deep-seq都在用的 SWIGLU</p></div>
+<div class="transcript-row"><time>00:07</time><p>这中间发生了什么</p></div>
+<div class="transcript-row"><time>00:08</time><p>每一次变化究竟在解决什么问题</p></div>
+<div class="transcript-row"><time>00:11</time><p>今天我们就把这条路线串起来</p></div>
+<div class="transcript-row"><time>00:13</time><p>故事先从 sigmoid 讲起</p></div>
+<div class="transcript-row"><time>00:15</time><p>它的形状是一条平滑的 S 型曲线</p></div>
+<div class="transcript-row"><time>00:18</time><p>最直观的特点就是把输入压到 0 和 1 之间</p></div>
+<div class="transcript-row"><time>00:21</time><p>输入越大,输出越靠近 1</p></div>
+<div class="transcript-row"><time>00:24</time><p>输入越小,输出越靠近 0</p></div>
+<div class="transcript-row"><time>00:27</time><p>这样的范围也适合放在二分类模型的输出端</p></div>
+<div class="transcript-row"><time>00:30</time><p>用来表示预测概率</p></div>
+<div class="transcript-row"><time>00:32</time><p>听起来挺好,为什么把它放进隐藏层</p></div>
+<div class="transcript-row"><time>00:35</time><p>网络一深,训练反而容易变难</p></div>
+<div class="transcript-row"><time>00:37</time><p>要让网络学起来,得知道参数怎么调整</p></div>
+<div class="transcript-row"><time>00:40</time><p>才能让预测误差变小</p></div>
+<div class="transcript-row"><time>00:42</time><p>这就需要通过反向传播</p></div>
+<div class="transcript-row"><time>00:44</time><p>计算损失对参数的梯度</p></div>
+<div class="transcript-row"><time>00:46</time><p>再据此更新参数</p></div>
+<div class="transcript-row"><time>00:48</time><p>这个计算里</p></div>
+<div class="transcript-row"><time>00:49</time><p>激活函数的局部导数也会参与进来</p></div>
+<div class="transcript-row"><time>00:52</time><p>我们先只看激活这一步</p></div>
+<div class="transcript-row"><time>00:54</time><p>输入变化一点</p></div>
+<div class="transcript-row"><time>00:56</time><p>输出能跟着改变多少</p></div>
+<div class="transcript-row"><time>00:58</time><p>看图就是曲线在当前位置的斜率</p></div>
+<div class="transcript-row"><time>01:01</time><p>你看sigmoid的两端已经平得像水平线了</p></div>
+<div class="transcript-row"><time>01:04</time><p>输入变了一些,输出却几乎纹丝不动</p></div>
+<div class="transcript-row"><time>01:08</time><p>这种状态就叫饱和</p></div>
+<div class="transcript-row"><time>01:10</time><p>反向传播经过激活这一步时</p></div>
+<div class="transcript-row"><time>01:12</time><p>要呈上当前位置的导数</p></div>
+<div class="transcript-row"><time>01:14</time><p>饱和区的导数很小</p></div>
+<div class="transcript-row"><time>01:16</time><p>如果许多层都反复出现这种压缩</p></div>
+<div class="transcript-row"><time>01:19</time><p>传回前面层的梯度就可能越来越弱</p></div>
+<div class="transcript-row"><time>01:22</time><p>参数也越来越难得到有效的更新</p></div>
+<div class="transcript-row"><time>01:25</time><p>这就是梯度消失的一种重要原因</p></div>
+<div class="transcript-row"><time>01:27</time><p>可以把这段回传想成接力传话</p></div>
+<div class="transcript-row"><time>01:30</time><p>如果一路上不断有人把声音压小</p></div>
+<div class="transcript-row"><time>01:32</time><p>传到前面时就可能已经很难听清了</p></div>
+<div class="transcript-row"><time>01:36</time><p>当然整个网络的梯度还受权重和网络结构影响</p></div>
+<div class="transcript-row"><time>01:40</time><p>不能只看激活函数就断定每一层会缩小多少</p></div>
+<div class="transcript-row"><time>01:43</time><p>我们这里先看清楚饱和带来的问题</p></div>
+<div class="transcript-row"><time>01:46</time><p>那能不能换一种输出范围</p></div>
+<div class="transcript-row"><time>01:48</time><p>让中间区域的响应更强一些</p></div>
+<div class="transcript-row"><time>01:50</time><p>接着看tan</p></div>
+<div class="transcript-row"><time>01:52</time><p>它也有一条s型曲线</p></div>
+<div class="transcript-row"><time>01:54</time><p>但输出范围换成了负一到正一</p></div>
+<div class="transcript-row"><time>01:56</time><p>相比sigmoid始终输出正数</p></div>
+<div class="transcript-row"><time>01:59</time><p>tan的输出可以有正有负</p></div>
+<div class="transcript-row"><time>02:01</time><p>范围以0为中心</p></div>
+<div class="transcript-row"><time>02:03</time><p>在0点附近曲线的斜率也更大</p></div>
+<div class="transcript-row"><time>02:06</time><p>也就是说在中间这段输入动一点</p></div>
+<div class="transcript-row"><time>02:09</time><p>输出跟着变得更明显</p></div>
+<div class="transcript-row"><time>02:11</time><p>这种输出形式有时更利于训练</p></div>
+<div class="transcript-row"><time>02:14</time><p>中间更抖了</p></div>
+<div class="transcript-row"><time>02:15</time><p>那两头变平的问题也解决了吗</p></div>
+<div class="transcript-row"><time>02:18</time><p>没有</p></div>
+<div class="transcript-row"><time>02:19</time><p>输入往两端走</p></div>
+<div class="transcript-row"><time>02:20</time><p>tan照样会饱和</p></div>
+<div class="transcript-row"><time>02:22</time><p>局部导数照样会变小</p></div>
+<div class="transcript-row"><time>02:24</time><p>多层叠起来</p></div>
+<div class="transcript-row"><time>02:25</time><p>这个问题仍然可能影响梯度传播</p></div>
+<div class="transcript-row"><time>02:28</time><p>输出范围是换了</p></div>
+<div class="transcript-row"><time>02:30</time><p>饱和这道坎还在</p></div>
+<div class="transcript-row"><time>02:32</time><p>那能不能让正半边一直保持通畅</p></div>
+<div class="transcript-row"><time>02:35</time><p>一个极其简单的方案登场了</p></div>
+<div class="transcript-row"><time>02:37</time><p>brew</p></div>
+<div class="transcript-row"><time>02:38</time><p>它的规则只有一句话</p></div>
+<div class="transcript-row"><time>02:40</time><p>正数原样输出</p></div>
+<div class="transcript-row"><time>02:41</time><p>小于等于0的直接归0</p></div>
+<div class="transcript-row"><time>02:44</time><p>看它的正半边就是一条斜线</p></div>
+<div class="transcript-row"><time>02:47</time><p>输入再大也不会越走越平</p></div>
+<div class="transcript-row"><time>02:49</time><p>这里的导数等于1</p></div>
+<div class="transcript-row"><time>02:51</time><p>梯度经过激活这一步时</p></div>
+<div class="transcript-row"><time>02:53</time><p>不会被额外压小</p></div>
+<div class="transcript-row"><time>02:55</time><p>它也不需要复杂的指数计算</p></div>
+<div class="transcript-row"><time>02:57</time><p>算起来很简单</p></div>
+<div class="transcript-row"><time>02:58</time><p>2012年的AlexNet使用了reload</p></div>
+<div class="transcript-row"><time>03:01</time><p>让这种激活函数受到更多关注</p></div>
+<div class="transcript-row"><time>03:04</time><p>正数这边顺畅了</p></div>
+<div class="transcript-row"><time>03:05</time><p>代价却留在了负数这边</p></div>
+<div class="transcript-row"><time>03:07</time><p>输入小于0时</p></div>
+<div class="transcript-row"><time>03:08</time><p>输出是0</p></div>
+<div class="transcript-row"><time>03:09</time><p>局部导数也是0</p></div>
+<div class="transcript-row"><time>03:11</time><p>如果一个神经元对训练中的各种输入</p></div>
+<div class="transcript-row"><time>03:14</time><p>都持续落在负区间</p></div>
+<div class="transcript-row"><time>03:15</time><p>它就会一直输出0</p></div>
+<div class="transcript-row"><time>03:17</time><p>经过reload回传的梯度也为0</p></div>
+<div class="transcript-row"><time>03:19</time><p>可能长期停止学习</p></div>
+<div class="transcript-row"><time>03:21</time><p>这就是常说的神经元死亡</p></div>
+<div class="transcript-row"><time>03:24</time><p>所以关键在于持续落在负区间</p></div>
+<div class="transcript-row"><time>03:27</time><p>一次输入为负</p></div>
+<div class="transcript-row"><time>03:28</time><p>一次输出为0</p></div>
+<div class="transcript-row"><time>03:29</time><p>并不等于神经元死亡</p></div>
+<div class="transcript-row"><time>03:31</time><p>负数就一定要全部切掉吗</p></div>
+<div class="transcript-row"><time>03:34</time><p>在保留正半区通畅的同时</p></div>
+<div class="transcript-row"><time>03:36</time><p>能不能把负半区处理的平滑一些</p></div>
+<div class="transcript-row"><time>03:39</time><p>接下来我们看CLU和GLU</p></div>
+<div class="transcript-row"><time>03:42</time><p>先看CLU</p></div>
+<div class="transcript-row"><time>03:44</time><p>它的做法是让输入</p></div>
+<div class="transcript-row"><time>03:45</time><p>呈上一个由自己生成的调节系数</p></div>
+<div class="transcript-row"><time>03:48</time><p>这个系数从哪来</p></div>
+<div class="transcript-row"><time>03:50</time><p>刚好借用了前面的sigmoid</p></div>
+<div class="transcript-row"><time>03:52</time><p>把同一个输入送进sigmoid</p></div>
+<div class="transcript-row"><time>03:54</time><p>得到0和1之间的系数</p></div>
+<div class="transcript-row"><time>03:56</time><p>再乘回原来的输入</p></div>
+<div class="transcript-row"><time>03:58</time><p>刚才不是说sigmoid容易饱和吗</p></div>
+<div class="transcript-row"><time>04:00</time><p>怎么又用回来了</p></div>
+<div class="transcript-row"><time>04:02</time><p>因为这次它是用来生成系数</p></div>
+<div class="transcript-row"><time>04:04</time><p>最终的输出还要乘上原来的输入</p></div>
+<div class="transcript-row"><time>04:07</time><p>得到的是另一条曲线</p></div>
+<div class="transcript-row"><time>04:09</time><p>输入是较大的正数时</p></div>
+<div class="transcript-row"><time>04:11</time><p>系数接近1</p></div>
+<div class="transcript-row"><time>04:12</time><p>乘完和原值比较接近</p></div>
+<div class="transcript-row"><time>04:14</time><p>输入越往负侧走</p></div>
+<div class="transcript-row"><time>04:16</time><p>系数越小</p></div>
+<div class="transcript-row"><time>04:17</time><p>乘出的结果仍然可以是负数</p></div>
+<div class="transcript-row"><time>04:20</time><p>只是幅度受到抑制</p></div>
+<div class="transcript-row"><time>04:22</time><p>同一个负数</p></div>
+<div class="transcript-row"><time>04:23</time><p>经过relew会直接归0</p></div>
+<div class="transcript-row"><time>04:25</time><p>经过CLU则可以留下一个较小的负输出</p></div>
+<div class="transcript-row"><time>04:28</time><p>把输入一点点移动</p></div>
+<div class="transcript-row"><time>04:30</time><p>输出也会平滑的变化</p></div>
+<div class="transcript-row"><time>04:32</time><p>副半区就不再是整片都为0</p></div>
+<div class="transcript-row"><time>04:35</time><p>这样CLU避免了relew</p></div>
+<div class="transcript-row"><time>04:37</time><p>把整个副半区的输出和局部导数</p></div>
+<div class="transcript-row"><time>04:40</time><p>都切成0的做法</p></div>
+<div class="transcript-row"><time>04:42</time><p>不过输入非常负时</p></div>
+<div class="transcript-row"><time>04:43</time><p>CLU的T度仍然可能很小</p></div>
+<div class="transcript-row"><time>04:46</time><p>这个调节系数只能用sigmoid来算吗</p></div>
+<div class="transcript-row"><time>04:50</time><p>GDLU换了一种算法</p></div>
+<div class="transcript-row"><time>04:52</time><p>Broot和GPTR就使用了它</p></div>
+<div class="transcript-row"><time>04:55</time><p>它同样把输入乘上一个系数</p></div>
+<div class="transcript-row"><time>04:57</time><p>只是把计算系数的方法</p></div>
+<div class="transcript-row"><time>04:59</time><p>换成了标准正态分布的累积分布函数</p></div>
+<div class="transcript-row"><time>05:03</time><p>我们直接看图</p></div>
+<div class="transcript-row"><time>05:04</time><p>在这条中型密度曲线上</p></div>
+<div class="transcript-row"><time>05:06</time><p>从最左边累积到输入所在的位置</p></div>
+<div class="transcript-row"><time>05:09</time><p>曲线下积起来的面积</p></div>
+<div class="transcript-row"><time>05:11</time><p>就是这个系数</p></div>
+<div class="transcript-row"><time>05:12</time><p>输入位置往右移</p></div>
+<div class="transcript-row"><time>05:13</time><p>累积面积变大</p></div>
+<div class="transcript-row"><time>05:15</time><p>GDLU的系数越来越接近1</p></div>
+<div class="transcript-row"><time>05:17</time><p>往左移面积变小</p></div>
+<div class="transcript-row"><time>05:19</time><p>系数越来越接近0</p></div>
+<div class="transcript-row"><time>05:21</time><p>在0点由于左右对称</p></div>
+<div class="transcript-row"><time>05:23</time><p>左侧恰好占总面积的一半</p></div>
+<div class="transcript-row"><time>05:26</time><p>GDLU再把这个系数乘回输入</p></div>
+<div class="transcript-row"><time>05:29</time><p>得到一条平滑的激活曲线</p></div>
+<div class="transcript-row"><time>05:31</time><p>这里要分清</p></div>
+<div class="transcript-row"><time>05:32</time><p>参与相乘的是累积面积</p></div>
+<div class="transcript-row"><time>05:34</time><p>不是中型曲线在这个位置的高度</p></div>
+<div class="transcript-row"><time>05:37</time><p>到这里变化主要还发生在激活函数本身</p></div>
+<div class="transcript-row"><time>05:41</time><p>一个数进来</p></div>
+<div class="transcript-row"><time>05:42</time><p>按曲线的规则得到一个输出</p></div>
+<div class="transcript-row"><time>05:44</time><p>GDLU变化还发生在</p></div>
+<div class="transcript-row"><time>05:46</time><p>潜溃网络的连接方式上</p></div>
+<div class="transcript-row"><time>05:48</time><p>它在中间多开了一条路</p></div>
+<div class="transcript-row"><time>05:50</time><p>多出来的这条路负责什么</p></div>
+<div class="transcript-row"><time>05:53</time><p>先回顾普通FFN</p></div>
+<div class="transcript-row"><time>05:55</time><p>输入向量先经过一个线性层</p></div>
+<div class="transcript-row"><time>05:57</time><p>进入更宽的中间空间</p></div>
+<div class="transcript-row"><time>05:59</time><p>再通过激活函数</p></div>
+<div class="transcript-row"><time>06:00</time><p>最后经过另一个线性层</p></div>
+<div class="transcript-row"><time>06:02</time><p>回到主干使用的维度</p></div>
+<div class="transcript-row"><time>06:04</time><p>前面的线性层</p></div>
+<div class="transcript-row"><time>06:05</time><p>会把整组输入加全组合成</p></div>
+<div class="transcript-row"><time>06:07</time><p>一组新的特征</p></div>
+<div class="transcript-row"><time>06:09</time><p>激活函数再对每个位置</p></div>
+<div class="transcript-row"><time>06:11</time><p>分别应用自己的规则</p></div>
+<div class="transcript-row"><time>06:13</time><p>最后的输出投影</p></div>
+<div class="transcript-row"><time>06:14</time><p>把处理后的特征重新组合</p></div>
+<div class="transcript-row"><time>06:16</time><p>交回主干</p></div>
+<div class="transcript-row"><time>06:17</time><p>如果只是把RelealU换成SealU</p></div>
+<div class="transcript-row"><time>06:20</time><p>改变的主要还是中间那条激活曲线</p></div>
+<div class="transcript-row"><time>06:22</time><p>这个流程依然是一条路</p></div>
+<div class="transcript-row"><time>06:24</time><p>而SwagLU会在中间分成两路</p></div>
+<div class="transcript-row"><time>06:27</time><p>同一份输入</p></div>
+<div class="transcript-row"><time>06:28</time><p>分别经过两个参数不同的线性层</p></div>
+<div class="transcript-row"><time>06:31</time><p>得到两组同样长度的特征</p></div>
+<div class="transcript-row"><time>06:33</time><p>一路提供待调节的内容</p></div>
+<div class="transcript-row"><time>06:35</time><p>另一路再经过SealU</p></div>
+<div class="transcript-row"><time>06:37</time><p>产生门控调节信号</p></div>
+<div class="transcript-row"><time>06:39</time><p>打个比方</p></div>
+<div class="transcript-row"><time>06:40</time><p>一路提供信号</p></div>
+<div class="transcript-row"><time>06:41</time><p>另一路向一排可学习的调节旋钮</p></div>
+<div class="transcript-row"><time>06:44</time><p>每个旋钮只调自己对应的那个位置</p></div>
+<div class="transcript-row"><time>06:47</time><p>接下来把两组特征对齐</p></div>
+<div class="transcript-row"><time>06:50</time><p>每个位置只和另一路同位置的数相乘</p></div>
+<div class="transcript-row"><time>06:53</time><p>这就是逐元素相乘</p></div>
+<div class="transcript-row"><time>06:55</time><p>相乘后的整组结果</p></div>
+<div class="transcript-row"><time>06:57</time><p>再经过输出投影</p></div>
+<div class="transcript-row"><time>06:59</time><p>回到主干的维度</p></div>
+<div class="transcript-row"><time>07:00</time><p>到这里</p></div>
+<div class="transcript-row"><time>07:01</time><p>一个完整的SwagLU前馈网络才走完</p></div>
+<div class="transcript-row"><time>07:04</time><p>普通JLU在门控分支使用Sigmoid</p></div>
+<div class="transcript-row"><time>07:07</time><p>换成Switch的常用形式</p></div>
+<div class="transcript-row"><time>07:09</time><p>也就是我们刚讲的SealU</p></div>
+<div class="transcript-row"><time>07:11</time><p>就得到了SwagLU</p></div>
+<div class="transcript-row"><time>07:13</time><p>名字里的Switch就来自Switch</p></div>
+<div class="transcript-row"><time>07:16</time><p>那多开这一路和直接使用SealU有什么不同</p></div>
+<div class="transcript-row"><time>07:20</time><p>SealU是一个数根据自己的值</p></div>
+<div class="transcript-row"><time>07:23</time><p>生成系数来调节自己</p></div>
+<div class="transcript-row"><time>07:25</time><p>SwagLU则是从同一份输入</p></div>
+<div class="transcript-row"><time>07:27</time><p>先学出两组不同的特征</p></div>
+<div class="transcript-row"><time>07:30</time><p>再让其中一组调节另一组</p></div>
+<div class="transcript-row"><time>07:32</time><p>门控分支也会读取整组输入</p></div>
+<div class="transcript-row"><time>07:35</time><p>所以即使内容分支某个位置的值相同</p></div>
+<div class="transcript-row"><time>07:38</time><p>整份输入不同</p></div>
+<div class="transcript-row"><time>07:39</time><p>另一条分支仍可能给出不同的调节值</p></div>
+<div class="transcript-row"><time>07:42</time><p>产生不同的成绩</p></div>
+<div class="transcript-row"><time>07:44</time><p>同一个内容值最后得到怎样的调节</p></div>
+<div class="transcript-row"><time>07:47</time><p>就有了另一组可学习参数参与决定</p></div>
+<div class="transcript-row"><time>07:50</time><p>这就是多出来的那条分支实际在做的事</p></div>
+<div class="transcript-row"><time>07:53</time><p>这个门控值是不是也只能像前面的系数一样</p></div>
+<div class="transcript-row"><time>07:57</time><p>把原值压小</p></div>
+<div class="transcript-row"><time>07:59</time><p>这里有一个容易误解的细节</p></div>
+<div class="transcript-row"><time>08:01</time><p>参与相乘的是门控分支</p></div>
+<div class="transcript-row"><time>08:03</time><p>经过完整SealU变换后的输出</p></div>
+<div class="transcript-row"><time>08:06</time><p>并不只是SealU里面那个0到1之间的Sigmoid的系数</p></div>
+<div class="transcript-row"><time>08:09</time><p>所以Sigmoid的门控值不限于0和1之间</p></div>
+<div class="transcript-row"><time>08:13</time><p>它可以大于1也可以是负数</p></div>
+<div class="transcript-row"><time>08:16</time><p>门控值为正又小于1时</p></div>
+<div class="transcript-row"><time>08:19</time><p>相乘会压低对应位置的数值幅度</p></div>
+<div class="transcript-row"><time>08:22</time><p>大于1时可以放大幅度</p></div>
+<div class="transcript-row"><time>08:24</time><p>为负时还可能改变这个位置的数值符号</p></div>
+<div class="transcript-row"><time>08:28</time><p>这也就是刚才那排旋钮的三种效果</p></div>
+<div class="transcript-row"><time>08:31</time><p>压低、放大、翻转符号</p></div>
+<div class="transcript-row"><time>08:33</time><p>这两组参数会共同训练</p></div>
+<div class="transcript-row"><time>08:35</time><p>随着输入不同</p></div>
+<div class="transcript-row"><time>08:37</time><p>两条分支会产生不同的特征和调节值</p></div>
+<div class="transcript-row"><time>08:40</time><p>内容和门控说的是计算分工</p></div>
+<div class="transcript-row"><time>08:43</time><p>具体怎样配合出有用的结果</p></div>
+<div class="transcript-row"><time>08:45</time><p>要靠训练去学</p></div>
+<div class="transcript-row"><time>08:47</time><p>不过多了一条分支也就多了一组参数</p></div>
+<div class="transcript-row"><time>08:50</time><p>实验效果更好</p></div>
+<div class="transcript-row"><time>08:51</time><p>会不会只是因为模型变大了</p></div>
+<div class="transcript-row"><time>08:54</time><p>为了公平比较</p></div>
+<div class="transcript-row"><time>08:55</time><p>原论文把门控结构的中间维度收窄</p></div>
+<div class="transcript-row"><time>08:58</time><p>让参数量和主要计算量与普通FFN相当</p></div>
+<div class="transcript-row"><time>09:02</time><p>再来训练和比较</p></div>
+<div class="transcript-row"><time>09:03</time><p>在论文的这套实验里</p></div>
+<div class="transcript-row"><time>09:05</time><p>Swagloo等门控变体仍然取得了更好的结果</p></div>
+<div class="transcript-row"><time>09:08</time><p>但Swagloo并不是每个指标都排第一</p></div>
+<div class="transcript-row"><time>09:11</time><p>最有意思的是论文结尾</p></div>
+<div class="transcript-row"><time>09:13</time><p>作者没有在这篇论文里解释</p></div>
+<div class="transcript-row"><time>09:15</time><p>为什么这些结构会取得这样的实验优势</p></div>
+<div class="transcript-row"><time>09:18</time><p>还开玩笑说</p></div>
+<div class="transcript-row"><time>09:19</time><p>也许得归功于神的恩赐</p></div>
+<div class="transcript-row"><time>09:21</time><p>回头看这条路线</p></div>
+<div class="transcript-row"><time>09:22</time><p>Sigmoid和TAN让我们看到饱和的代价</p></div>
+<div class="transcript-row"><time>09:25</time><p>ReLU用简单规则保持政策通畅</p></div>
+<div class="transcript-row"><time>09:28</time><p>却把复测直接截断</p></div>
+<div class="transcript-row"><time>09:30</time><p>CLU和GDLU换成了平滑调节</p></div>
+<div class="transcript-row"><time>09:34</time><p>Swagloo则进一步让两组可学习的特征</p></div>
+<div class="transcript-row"><time>09:36</time><p>在对应位置相乘</p></div>
+<div class="transcript-row"><time>09:38</time><p>这些选择仍然会出现在不同模型和不同位置</p></div>
+<div class="transcript-row"><time>09:42</time><p>现在再看到Swagloo</p></div>
+<div class="transcript-row"><time>09:44</time><p>你就知道它多做了什么</p></div>
+<div class="transcript-row"><time>09:45</time><p>在钱废网络里多了一条可学习的调节分支</p></div>
+<div class="transcript-row"><time>09:49</time><p>至于它为什么有效</p></div>
+<div class="transcript-row"><time>09:51</time><p>连论文作者都开玩笑说是神的恩赐</p></div>
+<div class="transcript-row"><time>09:54</time><p>那么你觉得下一个被换掉的激活函数会是谁</p></div>
+<div class="transcript-row"><time>09:57</time><p>评论区聊聊</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

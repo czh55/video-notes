@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「mini 和 Studio 跑本地AI，多花800美元值吗」教程要点：你應該看過這張照片 → 一台Mac mini,一手握住的小小 → 坐在咖啡廳旁邊的桌子 → 或是兩台Mac Studio,一台放在其他桌子上；详见正文。">
+<title>mini 和 Studio 跑本地AI，多花800美元值吗｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>mini 和 Studio 跑本地AI，多花800美元值吗</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">12分21秒</span>
+    <span class="meta-tag tag-topic">科技 · 原理 · 硬核</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/2HTKBeLrjen" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">你應該看過這張照片</a>
+<a href="#ch2">甚至可以輸入</a>
+<a href="#ch3">延伸</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「mini 和 Studio 跑本地AI，多花800美元值吗」教程要点：你應該看過這張照片 → 一台Mac mini,一手握住的小小 → 坐在咖啡廳旁邊的桌子 → 或是兩台Mac Studio,一台放在其他桌子上；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–04:39]</span><div><strong>你應該看過這張照片</strong><p>你應該看過這張照片</p></div></div>
+<div class="summary-row"><span class="time-marker">[04:38–08:26]</span><div><strong>甚至可以輸入</strong><p>甚至可以輸入</p></div></div>
+<div class="summary-row"><span class="time-marker">[08:26–12:20]</span><div><strong>延伸</strong><p>延伸</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>1.2TB的記憶體</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>你應該看過這張照片</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–04:39</span>你應該看過這張照片</h2><p>你應該看過這張照片；一台Mac mini,一手握住的小小；坐在咖啡廳旁邊的桌子；或是兩台Mac Studio,一台放在其他桌子上；還有一張文章,說它正在運行AI模式；通常需要一輛車輛的伺服器；很多人對於本地AI的看法；Apple的小桌子；都變成了小型電腦；然後你打開Apple的商店；然後你按下Mac mini和Mac Studio；然後每次你加入記憶體,都會看到價格上升；這就是當你出現了困擾；一台小桌子是薄的,一台是厚的；你用64GB的記憶體設定；然後你用800多元的記憶體；同樣的記憶體；那800多元的價格到底值不值得買?；這次的影片,我們會去到硬件；去看看Mac的本地AI運行程度；然後看看Apple在這兩台機器之間；畫出了什麼樣的圖案；但首先,為什麼Mac?；為什麼PC沒有一個大型的記憶體?；這就像一個設計的選擇；一台記憶體；一般的PC,記憶體分成兩種；一台是系統記憶體,一台是電腦；一台是電腦,一台是記憶體；而這台記憶體；就是AI模特兒想活著的地方；甚至一台最高級的遊戲卡；像RTX 5090；給你32GB的記憶體；這就足夠了一台小的模特兒；有7-8億的記憶體；但一台70億的模特兒；甚至是4-bit的記憶體；只需要40GB的記憶體；來支撐自己的重量；這不合適；而當一台模特兒把記憶體浪費了；電腦的浪費；要從模特兒到系統記憶體；這條路是非常慢的；而你的速度就像一條橋一樣；Apple做得不一樣；CPU、GPU和記憶體；分成一個套裝；並且都分成同一套；在一台Mac；系統記憶體是電腦記憶體；所以一台Mac有64GB的記憶體；甚至512GB的記憶體；可以把整個大型的模特兒；放在一處；這就是超級力量；如果兩台機器有64GB；而兩台機器都能保持同一個模特兒；它們不應該都一樣嗎；甚至不夠接近；把一台模特兒放進記憶體；並且享受使用；是兩件非常不同的事情；如果記憶體決定；一台模特兒要多大；第二個號碼；就決定它要多快；這就是Apple的系統；真的分開了；這號碼是記憶體的頻率；當人們購買一台Mac；他們會看看CPU和GPU的記憶體；但當一台語言模特兒；正在寫下它的答案；它並不只限於記憶體；它也只限於記憶體的速度；這就是為什麼；每當模特兒寫下下一個字；或者更加準確地說下一個字的一塊；電腦機器必須把所有模特兒的重量；每次都要10GB；記憶體的容量；就像一台水池的大小；而頻率；就像瓶子的幅度；一台大的瓶子；就不大幫助；所以我們來測試瓶子；Mac mini的輸入程度；就像M6的標準；有一個記憶體的頻率；約150-170GB；視乎你所得的記憶體；在實際上是什麼意思；一個小的8BP模特兒；你會得到約20秒；這很適合每天的聊天；但如果要輸入32GB；就要輸入一個32BP模特兒；然後就要輸入約5秒；這就像你所得的記憶體；所以就差不多可以了；但長的回答會變成重量；而70B的模特兒；甚至不適合32GB；就像M5 Pro的記憶體；而瓶子大約雙倍；達到307GB每秒；有約64GB的記憶體；別讓名字騙你；標準的記憶體；已經是M6的更新；而M5的M5 Pro和Mac；對於AI；更廣闊的瓶子；比更新的名字更重要；那樣的32B模特兒；就要輸入約12秒</p><figure><img src="assets/b71-f963e60d/shot-01.jpg" alt="你應該看過這張照片" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 你應該看過這張照片</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8a654214d71f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/8a654214d71f.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-02.jpg" alt="一台Mac mini,一手握住的小小" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:01] 一台Mac mini,一手握住的小小</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/5bb50b9ef754.mp3" type="button" aria-label="Play English audio">🔊</button><span>Mac mini</span></div>
+<audio class="cap-audio" src="audio/5bb50b9ef754.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-03.jpg" alt="坐在咖啡廳旁邊的桌子" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:04] 坐在咖啡廳旁邊的桌子</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c184abbcd775.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/c184abbcd775.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">04:38–08:26</span>甚至可以輸入</h2><p>甚至可以輸入；一個70B的模特兒；達到4秒；但只會給你；5秒或6秒的記憶體；這就像你所得的記憶體；可用但只能輸入；這就是Mac Studio；開始出現的地方；它開始用M5 Mac的記憶體；達到614GB的記憶體；這就比M5 Pro的Mac mini；還要大約四倍；比M5 Pro的記憶體；一點；最便宜的Mac Studio；達到$2499；使用M5 Mac的剪裁；達到32GB的記憶體；達到40GB；達到460GB的記憶體；達到614GB的記憶體；達到36GB的記憶體；甚至可以輸入；一個70B的模特兒；這台電腦是$3099；達到64GB的記憶體；達到3499GB的記憶體；達到70B的模特兒；達到M5 Mac的記憶體；你只需要10分鐘；這就是從；它實際上是有效的；到它感覺很順滑；這才是；M5 Pro的剪裁；還有M5 Ultra的記憶體；只有Mac Studio得到的；M5 Ultra的記憶體；這根本就是兩台Mac的記憶體；融合在Apple Ultra Fusion的連接；記憶體的頻率達到；1.2TB的記憶體；而記憶體的頻率達到；512GB的記憶體；這個大小；你可以在家裡；開發一些最大的開放模特兒；例如671B的；Mixer of Experts的模特兒；這很成功；因為Mixer of Experts的模特兒；只會把每一句它寫的；每一句的模特兒；都寫出來；背後有那麼多的頻率；你仍然可以；寫20句；在一台單台電腦；這曾經是不可思議的；到現在；Mac的聲音是不可思議的；但當你把它放進真正的工作室；它的弱點就快速顯示出來了；假設你把一張長的文件；寫出來；或者把它放進你的文件編輯；讓它看一看整個項目；一種語言模式；在兩種步驟中運作；第一種步驟；叫做Prefill；這就是你剛剛寫的；每一句的模特兒；第二種步驟；叫做Decode；它寫出答案；一句一句；Decode是關於記憶體的頻率；而那就是Apple的力量；Prefill是不一樣的；它是真實的數碼；而那就是Apple的GPU；在專業的電腦卡之間；最遠距離的地方；甚至是一個最高級的Mac Studio；寫出15000個字的文件；它們經常會坐在沉默中；10秒；甚至是10秒；直到第一句話出現；而Mac mini；寫出一個更小的GPU；寫出數倍的時間；而這個重量的Prefill；這就是這兩台機器的；實際設計所在的地方；Mac mini只是5英寸寬；和2英寸高；要是這麼小；就很少空間；讓它冷卻；一直寫出長時間的信號；讓GPU充滿了；大約3分鐘；然後電腦開始響；接著電腦的溫度；讓它保持穩定；讓你失去更多的表現；Mac Studio是兩倍之高；而裡面的更厚的體積；是一台大型的中心電源；和一台濃厚的鋼彈電源；讓它充滿了時間；讓它保持很安靜；讓電腦保持穩定；你還記得那兩台Mac Studio；在一起嗎；那就是最後的分別</p><figure><img src="assets/b71-f963e60d/shot-04.jpg" alt="甚至可以輸入" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:38] 甚至可以輸入</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2b8e27455fc3.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/2b8e27455fc3.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-05.jpg" alt="一個70B的模特兒" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:39] 一個70B的模特兒</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/3bbfe5bcc26b.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/3bbfe5bcc26b.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-06.jpg" alt="達到4秒" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:40] 達到4秒</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1e260b8cb4fc.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1e260b8cb4fc.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">08:26–12:20</span>延伸</h2><p>延伸；M5 Pro Mac mini；和每一台Mac Studio；都配合Thunderbolt 5；達到120Gbps；這就足夠快；把兩台或甚至四台Macs；連接在一起；使用開放的工具；為這方面建立；但M6的中階Mac mini；仍然配合Thunderbolt 4；達到40Gbps；這是一半的速度；所以如果你想建立；一台Mac Cluster；就先把中階Mac mini；從最初開始；現在來談談錢；因為這就是Apple的；價格變得很聰明；很多人因為Mac mini；下降到899元；但這台機器；有16GB記憶體；很適合每天工作；和小型玩具；當你認真了解；就選擇M5 Pro的晶片；把記憶體放到64GB；價格升到2,699元；再看看；只要800元；你就能買到；同樣的64GB的Mac Studio；和一台M5 Macs的晶片；這是兩倍的記憶體；兩倍的GPU；更大的冷卻系統；和10Gbps的Ethernet；Apple的記憶體價格；升得很高；所以Mac mini；變得很聰明；所以；這值得800元嗎；如果需要64GB；當然；但這代表；每個人都應該買Mac Studio嗎；不太好；現在要怎麼選擇；如果你是在意本地AI；你主要是用雲端模式；而你只想用小型的機器；在8-14億的規模；用來編輯、編輯和翻譯；就不要在設計圖上；買一台標準Mac mini；有24GB或32GB記憶體；而保留整個記憶體；價格低於$1,300；很安靜；很有力量；很少空間；而對於輕微的本地AI；是最好的價格；可以放在桌上；還可以保留小型AI；在背景上運作；如果是32B模式；你每天都會使用；即使是最便宜的Mac Studio；有36GB；也有記憶體和記憶體；而且價格低於Mac mini；但如果你想運作70B模式；可以用來編輯長時間的記憶體；或是整個記憶體；或是每天都很忙；就不要買Mac mini；然後直接去Mac Studio；一個Macs的記憶體；有64GB至128GB的記憶體；是最好的價格和表現；如果你是一家工作室；或是對預算有很大的興奮；就買Ultra；有512GB；價格低於$22,000；這是我唯一知道的方法；把一台模式；用了你桌上的數百億的記憶體；無法重新維修家庭；或是鄰居的伺服器；像是一台飛行機；坦白說；Apple從來沒有建造這些機器；來代替GPU和資訊中心；但在計算一致的記憶體；Apple終於開啟了一扇門；給平常人使用Local AI；這是我的看法；如果你每天都會使用；或者是不願意上載的記憶體；Local AI的Mac就賺到了它的位置；如果現在只要嘗試；就只要跟著雲端；會更便宜；而且最好的雲端模式；仍然比任何在家使用的機器更聰明；所以你覺得；在Mac上花了千萬的錢；來使用AI在家是一種聰明的投資嗎；還是只是一個貴重的 hobby；請在留言中告訴我；如果你想看更多；這個類似的技術分析影片；請訂閱Leo Everyday Tech</p><figure><img src="assets/b71-f963e60d/shot-07.jpg" alt="延伸" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:26] 延伸</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b6f87b799454.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/b6f87b799454.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-08.jpg" alt="M5 Pro Mac mini" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:27] M5 Pro Mac mini</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9c23f0badb53.mp3" type="button" aria-label="Play English audio">🔊</button><span>M5 Pro Mac mini</span></div>
+<audio class="cap-audio" src="audio/9c23f0badb53.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-09.jpg" alt="和每一台Mac Studio" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:29] 和每一台Mac Studio</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/5c4fbf48c248.mp3" type="button" aria-label="Play English audio">🔊</button><span>Mac Studio</span></div>
+<audio class="cap-audio" src="audio/5c4fbf48c248.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-f963e60d/shot-10.jpg" alt="請訂閱Leo Everyday Tech" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[11:43] 請訂閱Leo Everyday Tech</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/33f460b55f8b.mp3" type="button" aria-label="Play English audio">🔊</button><span>Leo Everyday Tech</span></div>
+<audio class="cap-audio" src="audio/33f460b55f8b.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（357段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>你應該看過這張照片</p></div>
+<div class="transcript-row"><time>00:01</time><p>一台Mac mini,一手握住的小小</p></div>
+<div class="transcript-row"><time>00:04</time><p>坐在咖啡廳旁邊的桌子</p></div>
+<div class="transcript-row"><time>00:07</time><p>或是兩台Mac Studio,一台放在其他桌子上</p></div>
+<div class="transcript-row"><time>00:11</time><p>還有一張文章,說它正在運行AI模式</p></div>
+<div class="transcript-row"><time>00:13</time><p>通常需要一輛車輛的伺服器</p></div>
+<div class="transcript-row"><time>00:18</time><p>很多人對於本地AI的看法</p></div>
+<div class="transcript-row"><time>00:21</time><p>Apple的小桌子</p></div>
+<div class="transcript-row"><time>00:22</time><p>都變成了小型電腦</p></div>
+<div class="transcript-row"><time>00:26</time><p>然後你打開Apple的商店</p></div>
+<div class="transcript-row"><time>00:27</time><p>然後你按下Mac mini和Mac Studio</p></div>
+<div class="transcript-row"><time>00:31</time><p>然後每次你加入記憶體,都會看到價格上升</p></div>
+<div class="transcript-row"><time>00:35</time><p>這就是當你出現了困擾</p></div>
+<div class="transcript-row"><time>00:37</time><p>一台小桌子是薄的,一台是厚的</p></div>
+<div class="transcript-row"><time>00:40</time><p>你用64GB的記憶體設定</p></div>
+<div class="transcript-row"><time>00:43</time><p>然後你用800多元的記憶體</p></div>
+<div class="transcript-row"><time>00:47</time><p>同樣的記憶體</p></div>
+<div class="transcript-row"><time>00:48</time><p>那800多元的價格到底值不值得買?</p></div>
+<div class="transcript-row"><time>00:53</time><p>這次的影片,我們會去到硬件</p></div>
+<div class="transcript-row"><time>00:56</time><p>去看看Mac的本地AI運行程度</p></div>
+<div class="transcript-row"><time>01:00</time><p>然後看看Apple在這兩台機器之間</p></div>
+<div class="transcript-row"><time>01:02</time><p>畫出了什麼樣的圖案</p></div>
+<div class="transcript-row"><time>01:05</time><p>但首先,為什麼Mac?</p></div>
+<div class="transcript-row"><time>01:08</time><p>為什麼PC沒有一個大型的記憶體?</p></div>
+<div class="transcript-row"><time>01:11</time><p>這就像一個設計的選擇</p></div>
+<div class="transcript-row"><time>01:13</time><p>一台記憶體</p></div>
+<div class="transcript-row"><time>01:15</time><p>一般的PC,記憶體分成兩種</p></div>
+<div class="transcript-row"><time>01:18</time><p>一台是系統記憶體,一台是電腦</p></div>
+<div class="transcript-row"><time>01:21</time><p>一台是電腦,一台是記憶體</p></div>
+<div class="transcript-row"><time>01:24</time><p>而這台記憶體</p></div>
+<div class="transcript-row"><time>01:25</time><p>就是AI模特兒想活著的地方</p></div>
+<div class="transcript-row"><time>01:28</time><p>甚至一台最高級的遊戲卡</p></div>
+<div class="transcript-row"><time>01:30</time><p>像RTX 5090</p></div>
+<div class="transcript-row"><time>01:32</time><p>給你32GB的記憶體</p></div>
+<div class="transcript-row"><time>01:35</time><p>這就足夠了一台小的模特兒</p></div>
+<div class="transcript-row"><time>01:37</time><p>有7-8億的記憶體</p></div>
+<div class="transcript-row"><time>01:39</time><p>但一台70億的模特兒</p></div>
+<div class="transcript-row"><time>01:42</time><p>甚至是4-bit的記憶體</p></div>
+<div class="transcript-row"><time>01:44</time><p>只需要40GB的記憶體</p></div>
+<div class="transcript-row"><time>01:46</time><p>來支撐自己的重量</p></div>
+<div class="transcript-row"><time>01:48</time><p>這不合適</p></div>
+<div class="transcript-row"><time>01:49</time><p>而當一台模特兒把記憶體浪費了</p></div>
+<div class="transcript-row"><time>01:52</time><p>電腦的浪費</p></div>
+<div class="transcript-row"><time>01:53</time><p>要從模特兒到系統記憶體</p></div>
+<div class="transcript-row"><time>01:56</time><p>這條路是非常慢的</p></div>
+<div class="transcript-row"><time>01:58</time><p>而你的速度就像一條橋一樣</p></div>
+<div class="transcript-row"><time>02:01</time><p>Apple做得不一樣</p></div>
+<div class="transcript-row"><time>02:02</time><p>CPU、GPU和記憶體</p></div>
+<div class="transcript-row"><time>02:05</time><p>分成一個套裝</p></div>
+<div class="transcript-row"><time>02:07</time><p>並且都分成同一套</p></div>
+<div class="transcript-row"><time>02:09</time><p>在一台Mac</p></div>
+<div class="transcript-row"><time>02:10</time><p>系統記憶體是電腦記憶體</p></div>
+<div class="transcript-row"><time>02:12</time><p>所以一台Mac有64GB的記憶體</p></div>
+<div class="transcript-row"><time>02:15</time><p>甚至512GB的記憶體</p></div>
+<div class="transcript-row"><time>02:16</time><p>可以把整個大型的模特兒</p></div>
+<div class="transcript-row"><time>02:19</time><p>放在一處</p></div>
+<div class="transcript-row"><time>02:21</time><p>這就是超級力量</p></div>
+<div class="transcript-row"><time>02:23</time><p>如果兩台機器有64GB</p></div>
+<div class="transcript-row"><time>02:26</time><p>而兩台機器都能保持同一個模特兒</p></div>
+<div class="transcript-row"><time>02:28</time><p>它們不應該都一樣嗎</p></div>
+<div class="transcript-row"><time>02:30</time><p>甚至不夠接近</p></div>
+<div class="transcript-row"><time>02:31</time><p>把一台模特兒放進記憶體</p></div>
+<div class="transcript-row"><time>02:33</time><p>並且享受使用</p></div>
+<div class="transcript-row"><time>02:35</time><p>是兩件非常不同的事情</p></div>
+<div class="transcript-row"><time>02:37</time><p>如果記憶體決定</p></div>
+<div class="transcript-row"><time>02:39</time><p>一台模特兒要多大</p></div>
+<div class="transcript-row"><time>02:41</time><p>第二個號碼</p></div>
+<div class="transcript-row"><time>02:42</time><p>就決定它要多快</p></div>
+<div class="transcript-row"><time>02:45</time><p>這就是Apple的系統</p></div>
+<div class="transcript-row"><time>02:46</time><p>真的分開了</p></div>
+<div class="transcript-row"><time>02:48</time><p>這號碼是記憶體的頻率</p></div>
+<div class="transcript-row"><time>02:51</time><p>當人們購買一台Mac</p></div>
+<div class="transcript-row"><time>02:52</time><p>他們會看看CPU和GPU的記憶體</p></div>
+<div class="transcript-row"><time>02:56</time><p>但當一台語言模特兒</p></div>
+<div class="transcript-row"><time>02:57</time><p>正在寫下它的答案</p></div>
+<div class="transcript-row"><time>02:59</time><p>它並不只限於記憶體</p></div>
+<div class="transcript-row"><time>03:01</time><p>它也只限於記憶體的速度</p></div>
+<div class="transcript-row"><time>03:05</time><p>這就是為什麼</p></div>
+<div class="transcript-row"><time>03:06</time><p>每當模特兒寫下下一個字</p></div>
+<div class="transcript-row"><time>03:09</time><p>或者更加準確地說下一個字的一塊</p></div>
+<div class="transcript-row"><time>03:12</time><p>電腦機器必須把所有模特兒的重量</p></div>
+<div class="transcript-row"><time>03:15</time><p>每次都要10GB</p></div>
+<div class="transcript-row"><time>03:19</time><p>記憶體的容量</p></div>
+<div class="transcript-row"><time>03:20</time><p>就像一台水池的大小</p></div>
+<div class="transcript-row"><time>03:22</time><p>而頻率</p></div>
+<div class="transcript-row"><time>03:23</time><p>就像瓶子的幅度</p></div>
+<div class="transcript-row"><time>03:26</time><p>一台大的瓶子</p></div>
+<div class="transcript-row"><time>03:27</time><p>就不大幫助</p></div>
+<div class="transcript-row"><time>03:29</time><p>所以我們來測試瓶子</p></div>
+<div class="transcript-row"><time>03:31</time><p>Mac mini的輸入程度</p></div>
+<div class="transcript-row"><time>03:32</time><p>就像M6的標準</p></div>
+<div class="transcript-row"><time>03:34</time><p>有一個記憶體的頻率</p></div>
+<div class="transcript-row"><time>03:36</time><p>約150-170GB</p></div>
+<div class="transcript-row"><time>03:40</time><p>視乎你所得的記憶體</p></div>
+<div class="transcript-row"><time>03:42</time><p>在實際上是什麼意思</p></div>
+<div class="transcript-row"><time>03:44</time><p>一個小的8BP模特兒</p></div>
+<div class="transcript-row"><time>03:47</time><p>你會得到約20秒</p></div>
+<div class="transcript-row"><time>03:49</time><p>這很適合每天的聊天</p></div>
+<div class="transcript-row"><time>03:51</time><p>但如果要輸入32GB</p></div>
+<div class="transcript-row"><time>03:53</time><p>就要輸入一個32BP模特兒</p></div>
+<div class="transcript-row"><time>03:56</time><p>然後就要輸入約5秒</p></div>
+<div class="transcript-row"><time>03:59</time><p>這就像你所得的記憶體</p></div>
+<div class="transcript-row"><time>04:01</time><p>所以就差不多可以了</p></div>
+<div class="transcript-row"><time>04:03</time><p>但長的回答會變成重量</p></div>
+<div class="transcript-row"><time>04:06</time><p>而70B的模特兒</p></div>
+<div class="transcript-row"><time>04:08</time><p>甚至不適合32GB</p></div>
+<div class="transcript-row"><time>04:10</time><p>就像M5 Pro的記憶體</p></div>
+<div class="transcript-row"><time>04:13</time><p>而瓶子大約雙倍</p></div>
+<div class="transcript-row"><time>04:15</time><p>達到307GB每秒</p></div>
+<div class="transcript-row"><time>04:17</time><p>有約64GB的記憶體</p></div>
+<div class="transcript-row"><time>04:20</time><p>別讓名字騙你</p></div>
+<div class="transcript-row"><time>04:22</time><p>標準的記憶體</p></div>
+<div class="transcript-row"><time>04:23</time><p>已經是M6的更新</p></div>
+<div class="transcript-row"><time>04:26</time><p>而M5的M5 Pro和Mac</p></div>
+<div class="transcript-row"><time>04:29</time><p>對於AI</p></div>
+<div class="transcript-row"><time>04:30</time><p>更廣闊的瓶子</p></div>
+<div class="transcript-row"><time>04:31</time><p>比更新的名字更重要</p></div>
+<div class="transcript-row"><time>04:34</time><p>那樣的32B模特兒</p></div>
+<div class="transcript-row"><time>04:36</time><p>就要輸入約12秒</p></div>
+<div class="transcript-row"><time>04:38</time><p>甚至可以輸入</p></div>
+<div class="transcript-row"><time>04:39</time><p>一個70B的模特兒</p></div>
+<div class="transcript-row"><time>04:40</time><p>達到4秒</p></div>
+<div class="transcript-row"><time>04:42</time><p>但只會給你</p></div>
+<div class="transcript-row"><time>04:43</time><p>5秒或6秒的記憶體</p></div>
+<div class="transcript-row"><time>04:45</time><p>這就像你所得的記憶體</p></div>
+<div class="transcript-row"><time>04:48</time><p>可用但只能輸入</p></div>
+<div class="transcript-row"><time>04:50</time><p>這就是Mac Studio</p></div>
+<div class="transcript-row"><time>04:51</time><p>開始出現的地方</p></div>
+<div class="transcript-row"><time>04:53</time><p>它開始用M5 Mac的記憶體</p></div>
+<div class="transcript-row"><time>04:55</time><p>達到614GB的記憶體</p></div>
+<div class="transcript-row"><time>05:00</time><p>這就比M5 Pro的Mac mini</p></div>
+<div class="transcript-row"><time>05:02</time><p>還要大約四倍</p></div>
+<div class="transcript-row"><time>05:03</time><p>比M5 Pro的記憶體</p></div>
+<div class="transcript-row"><time>05:05</time><p>一點</p></div>
+<div class="transcript-row"><time>05:06</time><p>最便宜的Mac Studio</p></div>
+<div class="transcript-row"><time>05:08</time><p>達到$2499</p></div>
+<div class="transcript-row"><time>05:11</time><p>使用M5 Mac的剪裁</p></div>
+<div class="transcript-row"><time>05:14</time><p>達到32GB的記憶體</p></div>
+<div class="transcript-row"><time>05:16</time><p>達到40GB</p></div>
+<div class="transcript-row"><time>05:17</time><p>達到460GB的記憶體</p></div>
+<div class="transcript-row"><time>05:19</time><p>達到614GB的記憶體</p></div>
+<div class="transcript-row"><time>05:21</time><p>達到36GB的記憶體</p></div>
+<div class="transcript-row"><time>05:24</time><p>甚至可以輸入</p></div>
+<div class="transcript-row"><time>05:25</time><p>一個70B的模特兒</p></div>
+<div class="transcript-row"><time>05:26</time><p>這台電腦是$3099</p></div>
+<div class="transcript-row"><time>05:30</time><p>達到64GB的記憶體</p></div>
+<div class="transcript-row"><time>05:32</time><p>達到3499GB的記憶體</p></div>
+<div class="transcript-row"><time>05:35</time><p>達到70B的模特兒</p></div>
+<div class="transcript-row"><time>05:37</time><p>達到M5 Mac的記憶體</p></div>
+<div class="transcript-row"><time>05:39</time><p>你只需要10分鐘</p></div>
+<div class="transcript-row"><time>05:42</time><p>這就是從</p></div>
+<div class="transcript-row"><time>05:43</time><p>它實際上是有效的</p></div>
+<div class="transcript-row"><time>05:45</time><p>到它感覺很順滑</p></div>
+<div class="transcript-row"><time>05:46</time><p>這才是</p></div>
+<div class="transcript-row"><time>05:48</time><p>M5 Pro的剪裁</p></div>
+<div class="transcript-row"><time>05:50</time><p>還有M5 Ultra的記憶體</p></div>
+<div class="transcript-row"><time>05:52</time><p>只有Mac Studio得到的</p></div>
+<div class="transcript-row"><time>05:53</time><p>M5 Ultra的記憶體</p></div>
+<div class="transcript-row"><time>05:55</time><p>這根本就是兩台Mac的記憶體</p></div>
+<div class="transcript-row"><time>05:57</time><p>融合在Apple Ultra Fusion的連接</p></div>
+<div class="transcript-row"><time>06:00</time><p>記憶體的頻率達到</p></div>
+<div class="transcript-row"><time>06:02</time><p>1.2TB的記憶體</p></div>
+<div class="transcript-row"><time>06:04</time><p>而記憶體的頻率達到</p></div>
+<div class="transcript-row"><time>06:05</time><p>512GB的記憶體</p></div>
+<div class="transcript-row"><time>06:07</time><p>這個大小</p></div>
+<div class="transcript-row"><time>06:08</time><p>你可以在家裡</p></div>
+<div class="transcript-row"><time>06:10</time><p>開發一些最大的開放模特兒</p></div>
+<div class="transcript-row"><time>06:12</time><p>例如671B的</p></div>
+<div class="transcript-row"><time>06:14</time><p>Mixer of Experts的模特兒</p></div>
+<div class="transcript-row"><time>06:16</time><p>這很成功</p></div>
+<div class="transcript-row"><time>06:17</time><p>因為Mixer of Experts的模特兒</p></div>
+<div class="transcript-row"><time>06:19</time><p>只會把每一句它寫的</p></div>
+<div class="transcript-row"><time>06:21</time><p>每一句的模特兒</p></div>
+<div class="transcript-row"><time>06:22</time><p>都寫出來</p></div>
+<div class="transcript-row"><time>06:23</time><p>背後有那麼多的頻率</p></div>
+<div class="transcript-row"><time>06:25</time><p>你仍然可以</p></div>
+<div class="transcript-row"><time>06:26</time><p>寫20句</p></div>
+<div class="transcript-row"><time>06:28</time><p>在一台單台電腦</p></div>
+<div class="transcript-row"><time>06:30</time><p>這曾經是不可思議的</p></div>
+<div class="transcript-row"><time>06:32</time><p>到現在</p></div>
+<div class="transcript-row"><time>06:33</time><p>Mac的聲音是不可思議的</p></div>
+<div class="transcript-row"><time>06:35</time><p>但當你把它放進真正的工作室</p></div>
+<div class="transcript-row"><time>06:37</time><p>它的弱點就快速顯示出來了</p></div>
+<div class="transcript-row"><time>06:39</time><p>假設你把一張長的文件</p></div>
+<div class="transcript-row"><time>06:41</time><p>寫出來</p></div>
+<div class="transcript-row"><time>06:42</time><p>或者把它放進你的文件編輯</p></div>
+<div class="transcript-row"><time>06:44</time><p>讓它看一看整個項目</p></div>
+<div class="transcript-row"><time>06:47</time><p>一種語言模式</p></div>
+<div class="transcript-row"><time>06:48</time><p>在兩種步驟中運作</p></div>
+<div class="transcript-row"><time>06:50</time><p>第一種步驟</p></div>
+<div class="transcript-row"><time>06:51</time><p>叫做Prefill</p></div>
+<div class="transcript-row"><time>06:52</time><p>這就是你剛剛寫的</p></div>
+<div class="transcript-row"><time>06:54</time><p>每一句的模特兒</p></div>
+<div class="transcript-row"><time>06:56</time><p>第二種步驟</p></div>
+<div class="transcript-row"><time>06:57</time><p>叫做Decode</p></div>
+<div class="transcript-row"><time>06:58</time><p>它寫出答案</p></div>
+<div class="transcript-row"><time>06:59</time><p>一句一句</p></div>
+<div class="transcript-row"><time>07:02</time><p>Decode是關於記憶體的頻率</p></div>
+<div class="transcript-row"><time>07:04</time><p>而那就是Apple的力量</p></div>
+<div class="transcript-row"><time>07:06</time><p>Prefill是不一樣的</p></div>
+<div class="transcript-row"><time>07:07</time><p>它是真實的數碼</p></div>
+<div class="transcript-row"><time>07:09</time><p>而那就是Apple的GPU</p></div>
+<div class="transcript-row"><time>07:12</time><p>在專業的電腦卡之間</p></div>
+<div class="transcript-row"><time>07:13</time><p>最遠距離的地方</p></div>
+<div class="transcript-row"><time>07:15</time><p>甚至是一個最高級的Mac Studio</p></div>
+<div class="transcript-row"><time>07:17</time><p>寫出15000個字的文件</p></div>
+<div class="transcript-row"><time>07:20</time><p>它們經常會坐在沉默中</p></div>
+<div class="transcript-row"><time>07:22</time><p>10秒</p></div>
+<div class="transcript-row"><time>07:23</time><p>甚至是10秒</p></div>
+<div class="transcript-row"><time>07:25</time><p>直到第一句話出現</p></div>
+<div class="transcript-row"><time>07:26</time><p>而Mac mini</p></div>
+<div class="transcript-row"><time>07:28</time><p>寫出一個更小的GPU</p></div>
+<div class="transcript-row"><time>07:30</time><p>寫出數倍的時間</p></div>
+<div class="transcript-row"><time>07:32</time><p>而這個重量的Prefill</p></div>
+<div class="transcript-row"><time>07:34</time><p>這就是這兩台機器的</p></div>
+<div class="transcript-row"><time>07:36</time><p>實際設計所在的地方</p></div>
+<div class="transcript-row"><time>07:38</time><p>Mac mini只是5英寸寬</p></div>
+<div class="transcript-row"><time>07:41</time><p>和2英寸高</p></div>
+<div class="transcript-row"><time>07:43</time><p>要是這麼小</p></div>
+<div class="transcript-row"><time>07:44</time><p>就很少空間</p></div>
+<div class="transcript-row"><time>07:45</time><p>讓它冷卻</p></div>
+<div class="transcript-row"><time>07:47</time><p>一直寫出長時間的信號</p></div>
+<div class="transcript-row"><time>07:49</time><p>讓GPU充滿了</p></div>
+<div class="transcript-row"><time>07:50</time><p>大約3分鐘</p></div>
+<div class="transcript-row"><time>07:52</time><p>然後電腦開始響</p></div>
+<div class="transcript-row"><time>07:54</time><p>接著電腦的溫度</p></div>
+<div class="transcript-row"><time>07:56</time><p>讓它保持穩定</p></div>
+<div class="transcript-row"><time>07:58</time><p>讓你失去更多的表現</p></div>
+<div class="transcript-row"><time>08:01</time><p>Mac Studio是兩倍之高</p></div>
+<div class="transcript-row"><time>08:04</time><p>而裡面的更厚的體積</p></div>
+<div class="transcript-row"><time>08:05</time><p>是一台大型的中心電源</p></div>
+<div class="transcript-row"><time>08:08</time><p>和一台濃厚的鋼彈電源</p></div>
+<div class="transcript-row"><time>08:11</time><p>讓它充滿了時間</p></div>
+<div class="transcript-row"><time>08:13</time><p>讓它保持很安靜</p></div>
+<div class="transcript-row"><time>08:16</time><p>讓電腦保持穩定</p></div>
+<div class="transcript-row"><time>08:19</time><p>你還記得那兩台Mac Studio</p></div>
+<div class="transcript-row"><time>08:21</time><p>在一起嗎</p></div>
+<div class="transcript-row"><time>08:23</time><p>那就是最後的分別</p></div>
+<div class="transcript-row"><time>08:26</time><p>延伸</p></div>
+<div class="transcript-row"><time>08:27</time><p>M5 Pro Mac mini</p></div>
+<div class="transcript-row"><time>08:29</time><p>和每一台Mac Studio</p></div>
+<div class="transcript-row"><time>08:30</time><p>都配合Thunderbolt 5</p></div>
+<div class="transcript-row"><time>08:32</time><p>達到120Gbps</p></div>
+<div class="transcript-row"><time>08:35</time><p>這就足夠快</p></div>
+<div class="transcript-row"><time>08:36</time><p>把兩台或甚至四台Macs</p></div>
+<div class="transcript-row"><time>08:39</time><p>連接在一起</p></div>
+<div class="transcript-row"><time>08:41</time><p>使用開放的工具</p></div>
+<div class="transcript-row"><time>08:43</time><p>為這方面建立</p></div>
+<div class="transcript-row"><time>08:44</time><p>但M6的中階Mac mini</p></div>
+<div class="transcript-row"><time>08:48</time><p>仍然配合Thunderbolt 4</p></div>
+<div class="transcript-row"><time>08:50</time><p>達到40Gbps</p></div>
+<div class="transcript-row"><time>08:52</time><p>這是一半的速度</p></div>
+<div class="transcript-row"><time>08:53</time><p>所以如果你想建立</p></div>
+<div class="transcript-row"><time>08:55</time><p>一台Mac Cluster</p></div>
+<div class="transcript-row"><time>08:56</time><p>就先把中階Mac mini</p></div>
+<div class="transcript-row"><time>08:58</time><p>從最初開始</p></div>
+<div class="transcript-row"><time>09:00</time><p>現在來談談錢</p></div>
+<div class="transcript-row"><time>09:01</time><p>因為這就是Apple的</p></div>
+<div class="transcript-row"><time>09:03</time><p>價格變得很聰明</p></div>
+<div class="transcript-row"><time>09:05</time><p>很多人因為Mac mini</p></div>
+<div class="transcript-row"><time>09:07</time><p>下降到899元</p></div>
+<div class="transcript-row"><time>09:10</time><p>但這台機器</p></div>
+<div class="transcript-row"><time>09:11</time><p>有16GB記憶體</p></div>
+<div class="transcript-row"><time>09:13</time><p>很適合每天工作</p></div>
+<div class="transcript-row"><time>09:15</time><p>和小型玩具</p></div>
+<div class="transcript-row"><time>09:17</time><p>當你認真了解</p></div>
+<div class="transcript-row"><time>09:18</time><p>就選擇M5 Pro的晶片</p></div>
+<div class="transcript-row"><time>09:20</time><p>把記憶體放到64GB</p></div>
+<div class="transcript-row"><time>09:23</time><p>價格升到2,699元</p></div>
+<div class="transcript-row"><time>09:27</time><p>再看看</p></div>
+<div class="transcript-row"><time>09:28</time><p>只要800元</p></div>
+<div class="transcript-row"><time>09:30</time><p>你就能買到</p></div>
+<div class="transcript-row"><time>09:32</time><p>同樣的64GB的Mac Studio</p></div>
+<div class="transcript-row"><time>09:34</time><p>和一台M5 Macs的晶片</p></div>
+<div class="transcript-row"><time>09:36</time><p>這是兩倍的記憶體</p></div>
+<div class="transcript-row"><time>09:38</time><p>兩倍的GPU</p></div>
+<div class="transcript-row"><time>09:40</time><p>更大的冷卻系統</p></div>
+<div class="transcript-row"><time>09:42</time><p>和10Gbps的Ethernet</p></div>
+<div class="transcript-row"><time>09:45</time><p>Apple的記憶體價格</p></div>
+<div class="transcript-row"><time>09:47</time><p>升得很高</p></div>
+<div class="transcript-row"><time>09:48</time><p>所以Mac mini</p></div>
+<div class="transcript-row"><time>09:49</time><p>變得很聰明</p></div>
+<div class="transcript-row"><time>09:51</time><p>所以</p></div>
+<div class="transcript-row"><time>09:51</time><p>這值得800元嗎</p></div>
+<div class="transcript-row"><time>09:54</time><p>如果需要64GB</p></div>
+<div class="transcript-row"><time>09:56</time><p>當然</p></div>
+<div class="transcript-row"><time>09:57</time><p>但這代表</p></div>
+<div class="transcript-row"><time>09:58</time><p>每個人都應該買Mac Studio嗎</p></div>
+<div class="transcript-row"><time>10:00</time><p>不太好</p></div>
+<div class="transcript-row"><time>10:02</time><p>現在要怎麼選擇</p></div>
+<div class="transcript-row"><time>10:04</time><p>如果你是在意本地AI</p></div>
+<div class="transcript-row"><time>10:06</time><p>你主要是用雲端模式</p></div>
+<div class="transcript-row"><time>10:08</time><p>而你只想用小型的機器</p></div>
+<div class="transcript-row"><time>10:11</time><p>在8-14億的規模</p></div>
+<div class="transcript-row"><time>10:14</time><p>用來編輯、編輯和翻譯</p></div>
+<div class="transcript-row"><time>10:17</time><p>就不要在設計圖上</p></div>
+<div class="transcript-row"><time>10:20</time><p>買一台標準Mac mini</p></div>
+<div class="transcript-row"><time>10:22</time><p>有24GB或32GB記憶體</p></div>
+<div class="transcript-row"><time>10:25</time><p>而保留整個記憶體</p></div>
+<div class="transcript-row"><time>10:26</time><p>價格低於$1,300</p></div>
+<div class="transcript-row"><time>10:27</time><p>很安靜</p></div>
+<div class="transcript-row"><time>10:29</time><p>很有力量</p></div>
+<div class="transcript-row"><time>10:30</time><p>很少空間</p></div>
+<div class="transcript-row"><time>10:32</time><p>而對於輕微的本地AI</p></div>
+<div class="transcript-row"><time>10:33</time><p>是最好的價格</p></div>
+<div class="transcript-row"><time>10:35</time><p>可以放在桌上</p></div>
+<div class="transcript-row"><time>10:36</time><p>還可以保留小型AI</p></div>
+<div class="transcript-row"><time>10:38</time><p>在背景上運作</p></div>
+<div class="transcript-row"><time>10:40</time><p>如果是32B模式</p></div>
+<div class="transcript-row"><time>10:42</time><p>你每天都會使用</p></div>
+<div class="transcript-row"><time>10:44</time><p>即使是最便宜的Mac Studio</p></div>
+<div class="transcript-row"><time>10:46</time><p>有36GB</p></div>
+<div class="transcript-row"><time>10:47</time><p>也有記憶體和記憶體</p></div>
+<div class="transcript-row"><time>10:50</time><p>而且價格低於Mac mini</p></div>
+<div class="transcript-row"><time>10:53</time><p>但如果你想運作70B模式</p></div>
+<div class="transcript-row"><time>10:55</time><p>可以用來編輯長時間的記憶體</p></div>
+<div class="transcript-row"><time>10:57</time><p>或是整個記憶體</p></div>
+<div class="transcript-row"><time>10:59</time><p>或是每天都很忙</p></div>
+<div class="transcript-row"><time>11:01</time><p>就不要買Mac mini</p></div>
+<div class="transcript-row"><time>11:03</time><p>然後直接去Mac Studio</p></div>
+<div class="transcript-row"><time>11:05</time><p>一個Macs的記憶體</p></div>
+<div class="transcript-row"><time>11:06</time><p>有64GB至128GB的記憶體</p></div>
+<div class="transcript-row"><time>11:09</time><p>是最好的價格和表現</p></div>
+<div class="transcript-row"><time>11:12</time><p>如果你是一家工作室</p></div>
+<div class="transcript-row"><time>11:13</time><p>或是對預算有很大的興奮</p></div>
+<div class="transcript-row"><time>11:16</time><p>就買Ultra</p></div>
+<div class="transcript-row"><time>11:17</time><p>有512GB</p></div>
+<div class="transcript-row"><time>11:19</time><p>價格低於$22,000</p></div>
+<div class="transcript-row"><time>11:21</time><p>這是我唯一知道的方法</p></div>
+<div class="transcript-row"><time>11:22</time><p>把一台模式</p></div>
+<div class="transcript-row"><time>11:23</time><p>用了你桌上的數百億的記憶體</p></div>
+<div class="transcript-row"><time>11:26</time><p>無法重新維修家庭</p></div>
+<div class="transcript-row"><time>11:28</time><p>或是鄰居的伺服器</p></div>
+<div class="transcript-row"><time>11:29</time><p>像是一台飛行機</p></div>
+<div class="transcript-row"><time>11:31</time><p>坦白說</p></div>
+<div class="transcript-row"><time>11:32</time><p>Apple從來沒有建造這些機器</p></div>
+<div class="transcript-row"><time>11:34</time><p>來代替GPU和資訊中心</p></div>
+<div class="transcript-row"><time>11:36</time><p>但在計算一致的記憶體</p></div>
+<div class="transcript-row"><time>11:38</time><p>Apple終於開啟了一扇門</p></div>
+<div class="transcript-row"><time>11:40</time><p>給平常人使用Local AI</p></div>
+<div class="transcript-row"><time>11:43</time><p>這是我的看法</p></div>
+<div class="transcript-row"><time>11:44</time><p>如果你每天都會使用</p></div>
+<div class="transcript-row"><time>11:46</time><p>或者是不願意上載的記憶體</p></div>
+<div class="transcript-row"><time>11:48</time><p>Local AI的Mac就賺到了它的位置</p></div>
+<div class="transcript-row"><time>11:51</time><p>如果現在只要嘗試</p></div>
+<div class="transcript-row"><time>11:54</time><p>就只要跟著雲端</p></div>
+<div class="transcript-row"><time>11:55</time><p>會更便宜</p></div>
+<div class="transcript-row"><time>11:57</time><p>而且最好的雲端模式</p></div>
+<div class="transcript-row"><time>11:58</time><p>仍然比任何在家使用的機器更聰明</p></div>
+<div class="transcript-row"><time>12:02</time><p>所以你覺得</p></div>
+<div class="transcript-row"><time>12:03</time><p>在Mac上花了千萬的錢</p></div>
+<div class="transcript-row"><time>12:05</time><p>來使用AI在家是一種聰明的投資嗎</p></div>
+<div class="transcript-row"><time>12:08</time><p>還是只是一個貴重的 hobby</p></div>
+<div class="transcript-row"><time>12:10</time><p>請在留言中告訴我</p></div>
+<div class="transcript-row"><time>12:11</time><p>如果你想看更多</p></div>
+<div class="transcript-row"><time>12:12</time><p>這個類似的技術分析影片</p></div>
+<div class="transcript-row"><time>12:14</time><p>請訂閱Leo Everyday Tech</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

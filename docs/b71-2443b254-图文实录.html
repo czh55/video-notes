@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「DS 转 MLE：如何准备 MLE 项目」教程要点：工作里如果没有end to end MLE的项目 → 但是想转MLE该怎么办 → 那今天这个视频呢 → 我就按照优先级；详见正文。">
+<title>DS 转 MLE：如何准备 MLE 项目｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>DS 转 MLE：如何准备 MLE 项目</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分14秒</span>
+    <span class="meta-tag tag-topic">职场 · 求职 · 管理</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/27VwZK68EZH" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">工作里如果没有end to end MLE的项目</a>
+<a href="#ch2">成为这个项目的owner</a>
+<a href="#ch3">一个MLE的vibe coding的book c</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「DS 转 MLE：如何准备 MLE 项目」教程要点：工作里如果没有end to end MLE的项目 → 但是想转MLE该怎么办 → 那今天这个视频呢 → 我就按照优先级；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:03]</span><div><strong>工作里如果没有end to end MLE的项目</strong><p>工作里如果没有end to end MLE的项目</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:02–02:08]</span><div><strong>成为这个项目的owner</strong><p>成为这个项目的owner</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:07–03:13]</span><div><strong>一个MLE的vibe coding的book c</strong><p>一个MLE的vibe coding的book cam</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>工作里如果没有end to end MLE的项目</li><li>但是想转MLE该怎么办</li><li>那今天这个视频呢</li><li>我就按照优先级</li><li>给大家分享三种</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>工作里如果没有end to end MLE的项目</p></div>
+  <div class="bound"><strong>适用边界</strong>：职场观点分享；不同公司文化差异大。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:03</span>工作里如果没有end to end MLE的项目</h2><p>工作里如果没有end to end MLE的项目；但是想转MLE该怎么办；那今天这个视频呢；我就按照优先级；给大家分享三种；准备转MLE的方法；第一优先呢；就是在本职工作里面去找机会；那这个分两种情况；一种是你可能在比较大的公司；职责比较固定；那你自己去硬做一个MLE的项目；是比较难的；这个时候你最应该做的是；盯着内部有哪些组；然后提前去建立人脉；争取一个自己可以转组的机会；那如果你是在比较小的公司；比如说start up；职责本身就比较flexible；你本身就在做modeling的这个方向；那你其实是在一个正确的方向上的；你不需要做太多；你可能唯一需要做的就是看；申请能不能把你的岗位的title改掉；如果你只是做analytics；就是给这些产品；或者是建模打辅助的这个角色；那你要盯着这个MLE的项目；它缺人手的地方；如果你看到有一个缺人手的这样一个位置；你要主动的把这个项目接手过来</p><figure><img src="assets/b71-2443b254/shot-01.jpg" alt="工作里如果没有end to end MLE的项目" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 工作里如果没有end to end MLE的项目</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/bf5e66075086.mp3" type="button" aria-label="Play English audio">🔊</button><span>end to end MLE</span></div>
+<audio class="cap-audio" src="audio/bf5e66075086.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-2443b254/shot-02.jpg" alt="但是想转MLE该怎么办" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:03] 但是想转MLE该怎么办</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/fccd205ee597.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/fccd205ee597.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:02–02:08</span>成为这个项目的owner</h2><p>成为这个项目的owner；做完了第一优先级的这些动作之后呢；我们第二优先级该做什么；就是主动的去参加一些开源项目；hackathon；或者是根据一些市面上的真实需求；你自己做vibe coding来完成一个项目；反正一言以蔽之；就是我们要做一些项目的实战；那这些项目实战做的好了；甚至我们可以去找渠道；去把paper发出来；而且关键是我们要走完MLE的整个；链路数据特征；训练评估上线监控；我也把最适合练手的开源项目；比赛还有端到端的这些项目；整理成了一个实战的列表；那如果大家想走大模型方向；就去vlm；hugging face的这些开源项目去找；如果你想补全这种MLE的这个；development的全链路；那我们就可以从ML ops；zoo cam或者是made with ml；这类端到端的项目做起；那在这里呢；每一个项目都标了方向和难度；注意一下就是说；每一个项目是有截止日期的；对于vibe coding来说的话；我最近也准备 launch</p><figure><img src="assets/b71-2443b254/shot-03.jpg" alt="成为这个项目的owner" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:02] 成为这个项目的owner</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2ce792546f14.mp3" type="button" aria-label="Play English audio">🔊</button><span>owner</span></div>
+<audio class="cap-audio" src="audio/2ce792546f14.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-2443b254/shot-04.jpg" alt="做完了第一优先级的这些动作之后呢" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:03] 做完了第一优先级的这些动作之后呢</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/535e08cbd70a.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/535e08cbd70a.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:07–03:13</span>一个MLE的vibe coding的book c</h2><p>一个MLE的vibe coding的book cam；然后大家可以敬请期待一下；那第一优先级第二优先级的动作；我们做完了之后；第三优先就是跳槽；其实回看我自己的职业生涯；基本上我每年都会有一次跳槽；或者是转转组的动作；来去调整方向；怎么样通过跳槽转组；一直往市面上薪资最高；最热的方向转；我以后可以录一期视频；专门来跟大家讲；那这一次我转MLE也是；先通过一个跳板；才能在四个月之内拿到面试和offer；但是呢跳槽的成本是最大的；所以我把它放在了第三优先级；你要保证你先把第一优先；和第二优先的动作做完了之后；最后我们再考虑跳槽这一步；我们现在呢项目有了；下一期呢我主要跟大家讲一下；简历该怎么改；就是怎么把DS的经历；或者是我们的项目经历；写成MLE招聘最爱看的样子；我自己呢在从项目简历到面试；在整理一套完整的DS转MLE的方法；那你是卡在了项目的哪一步；评论区告诉我</p><figure><img src="assets/b71-2443b254/shot-05.jpg" alt="一个MLE的vibe coding的book cam" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:07] 一个MLE的vibe coding的book cam</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/de0bcb6afffc.mp3" type="button" aria-label="Play English audio">🔊</button><span>MLE vibe coding book cam</span></div>
+<audio class="cap-audio" src="audio/de0bcb6afffc.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-2443b254/shot-06.jpg" alt="然后大家可以敬请期待一下" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:10] 然后大家可以敬请期待一下</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/41aace9bec81.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/41aace9bec81.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-2443b254/shot-07.jpg" alt="评论区告诉我" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:37] 评论区告诉我</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1852669736cf.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1852669736cf.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-2443b254/shot-08.jpg" alt="评论区告诉我" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:01] 评论区告诉我</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1852669736cf.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1852669736cf.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（96段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>工作里如果没有end to end MLE的项目</p></div>
+<div class="transcript-row"><time>00:03</time><p>但是想转MLE该怎么办</p></div>
+<div class="transcript-row"><time>00:05</time><p>那今天这个视频呢</p></div>
+<div class="transcript-row"><time>00:06</time><p>我就按照优先级</p></div>
+<div class="transcript-row"><time>00:08</time><p>给大家分享三种</p></div>
+<div class="transcript-row"><time>00:09</time><p>准备转MLE的方法</p></div>
+<div class="transcript-row"><time>00:11</time><p>第一优先呢</p></div>
+<div class="transcript-row"><time>00:12</time><p>就是在本职工作里面去找机会</p></div>
+<div class="transcript-row"><time>00:14</time><p>那这个分两种情况</p></div>
+<div class="transcript-row"><time>00:16</time><p>一种是你可能在比较大的公司</p></div>
+<div class="transcript-row"><time>00:18</time><p>职责比较固定</p></div>
+<div class="transcript-row"><time>00:20</time><p>那你自己去硬做一个MLE的项目</p></div>
+<div class="transcript-row"><time>00:22</time><p>是比较难的</p></div>
+<div class="transcript-row"><time>00:23</time><p>这个时候你最应该做的是</p></div>
+<div class="transcript-row"><time>00:25</time><p>盯着内部有哪些组</p></div>
+<div class="transcript-row"><time>00:27</time><p>然后提前去建立人脉</p></div>
+<div class="transcript-row"><time>00:30</time><p>争取一个自己可以转组的机会</p></div>
+<div class="transcript-row"><time>00:32</time><p>那如果你是在比较小的公司</p></div>
+<div class="transcript-row"><time>00:34</time><p>比如说start up</p></div>
+<div class="transcript-row"><time>00:35</time><p>职责本身就比较flexible</p></div>
+<div class="transcript-row"><time>00:36</time><p>你本身就在做modeling的这个方向</p></div>
+<div class="transcript-row"><time>00:39</time><p>那你其实是在一个正确的方向上的</p></div>
+<div class="transcript-row"><time>00:41</time><p>你不需要做太多</p></div>
+<div class="transcript-row"><time>00:42</time><p>你可能唯一需要做的就是看</p></div>
+<div class="transcript-row"><time>00:44</time><p>申请能不能把你的岗位的title改掉</p></div>
+<div class="transcript-row"><time>00:47</time><p>如果你只是做analytics</p></div>
+<div class="transcript-row"><time>00:49</time><p>就是给这些产品</p></div>
+<div class="transcript-row"><time>00:51</time><p>或者是建模打辅助的这个角色</p></div>
+<div class="transcript-row"><time>00:53</time><p>那你要盯着这个MLE的项目</p></div>
+<div class="transcript-row"><time>00:56</time><p>它缺人手的地方</p></div>
+<div class="transcript-row"><time>00:57</time><p>如果你看到有一个缺人手的这样一个位置</p></div>
+<div class="transcript-row"><time>01:00</time><p>你要主动的把这个项目接手过来</p></div>
+<div class="transcript-row"><time>01:02</time><p>成为这个项目的owner</p></div>
+<div class="transcript-row"><time>01:03</time><p>做完了第一优先级的这些动作之后呢</p></div>
+<div class="transcript-row"><time>01:06</time><p>我们第二优先级该做什么</p></div>
+<div class="transcript-row"><time>01:07</time><p>就是主动的去参加一些开源项目</p></div>
+<div class="transcript-row"><time>01:10</time><p>hackathon</p></div>
+<div class="transcript-row"><time>01:11</time><p>或者是根据一些市面上的真实需求</p></div>
+<div class="transcript-row"><time>01:14</time><p>你自己做vibe coding来完成一个项目</p></div>
+<div class="transcript-row"><time>01:17</time><p>反正一言以蔽之</p></div>
+<div class="transcript-row"><time>01:19</time><p>就是我们要做一些项目的实战</p></div>
+<div class="transcript-row"><time>01:21</time><p>那这些项目实战做的好了</p></div>
+<div class="transcript-row"><time>01:23</time><p>甚至我们可以去找渠道</p></div>
+<div class="transcript-row"><time>01:24</time><p>去把paper发出来</p></div>
+<div class="transcript-row"><time>01:26</time><p>而且关键是我们要走完MLE的整个</p></div>
+<div class="transcript-row"><time>01:29</time><p>链路数据特征</p></div>
+<div class="transcript-row"><time>01:31</time><p>训练评估上线监控</p></div>
+<div class="transcript-row"><time>01:33</time><p>我也把最适合练手的开源项目</p></div>
+<div class="transcript-row"><time>01:37</time><p>比赛还有端到端的这些项目</p></div>
+<div class="transcript-row"><time>01:39</time><p>整理成了一个实战的列表</p></div>
+<div class="transcript-row"><time>01:41</time><p>那如果大家想走大模型方向</p></div>
+<div class="transcript-row"><time>01:43</time><p>就去vlm</p></div>
+<div class="transcript-row"><time>01:45</time><p>hugging face的这些开源项目去找</p></div>
+<div class="transcript-row"><time>01:47</time><p>如果你想补全这种MLE的这个</p></div>
+<div class="transcript-row"><time>01:50</time><p>development的全链路</p></div>
+<div class="transcript-row"><time>01:52</time><p>那我们就可以从ML ops</p></div>
+<div class="transcript-row"><time>01:54</time><p>zoo cam或者是made with ml</p></div>
+<div class="transcript-row"><time>01:56</time><p>这类端到端的项目做起</p></div>
+<div class="transcript-row"><time>01:58</time><p>那在这里呢</p></div>
+<div class="transcript-row"><time>01:58</time><p>每一个项目都标了方向和难度</p></div>
+<div class="transcript-row"><time>02:00</time><p>注意一下就是说</p></div>
+<div class="transcript-row"><time>02:01</time><p>每一个项目是有截止日期的</p></div>
+<div class="transcript-row"><time>02:04</time><p>对于vibe coding来说的话</p></div>
+<div class="transcript-row"><time>02:05</time><p>我最近也准备 launch</p></div>
+<div class="transcript-row"><time>02:07</time><p>一个MLE的vibe coding的book cam</p></div>
+<div class="transcript-row"><time>02:10</time><p>然后大家可以敬请期待一下</p></div>
+<div class="transcript-row"><time>02:12</time><p>那第一优先级第二优先级的动作</p></div>
+<div class="transcript-row"><time>02:14</time><p>我们做完了之后</p></div>
+<div class="transcript-row"><time>02:15</time><p>第三优先就是跳槽</p></div>
+<div class="transcript-row"><time>02:17</time><p>其实回看我自己的职业生涯</p></div>
+<div class="transcript-row"><time>02:19</time><p>基本上我每年都会有一次跳槽</p></div>
+<div class="transcript-row"><time>02:21</time><p>或者是转转组的动作</p></div>
+<div class="transcript-row"><time>02:23</time><p>来去调整方向</p></div>
+<div class="transcript-row"><time>02:25</time><p>怎么样通过跳槽转组</p></div>
+<div class="transcript-row"><time>02:27</time><p>一直往市面上薪资最高</p></div>
+<div class="transcript-row"><time>02:29</time><p>最热的方向转</p></div>
+<div class="transcript-row"><time>02:31</time><p>我以后可以录一期视频</p></div>
+<div class="transcript-row"><time>02:32</time><p>专门来跟大家讲</p></div>
+<div class="transcript-row"><time>02:34</time><p>那这一次我转MLE也是</p></div>
+<div class="transcript-row"><time>02:36</time><p>先通过一个跳板</p></div>
+<div class="transcript-row"><time>02:37</time><p>才能在四个月之内拿到面试和offer</p></div>
+<div class="transcript-row"><time>02:39</time><p>但是呢跳槽的成本是最大的</p></div>
+<div class="transcript-row"><time>02:42</time><p>所以我把它放在了第三优先级</p></div>
+<div class="transcript-row"><time>02:44</time><p>你要保证你先把第一优先</p></div>
+<div class="transcript-row"><time>02:46</time><p>和第二优先的动作做完了之后</p></div>
+<div class="transcript-row"><time>02:48</time><p>最后我们再考虑跳槽这一步</p></div>
+<div class="transcript-row"><time>02:50</time><p>我们现在呢项目有了</p></div>
+<div class="transcript-row"><time>02:51</time><p>下一期呢我主要跟大家讲一下</p></div>
+<div class="transcript-row"><time>02:53</time><p>简历该怎么改</p></div>
+<div class="transcript-row"><time>02:55</time><p>就是怎么把DS的经历</p></div>
+<div class="transcript-row"><time>02:57</time><p>或者是我们的项目经历</p></div>
+<div class="transcript-row"><time>02:59</time><p>写成MLE招聘最爱看的样子</p></div>
+<div class="transcript-row"><time>03:02</time><p>我自己呢在从项目简历到面试</p></div>
+<div class="transcript-row"><time>03:04</time><p>在整理一套完整的DS转MLE的方法</p></div>
+<div class="transcript-row"><time>03:07</time><p>那你是卡在了项目的哪一步</p></div>
+<div class="transcript-row"><time>03:10</time><p>评论区告诉我</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

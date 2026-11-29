@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="「LUT不是魔法！达芬奇先转色彩空间再套」教程要点：如果你是在製作YouTube影片 → 而你想讓你的顏色看起來美麗 → 那麼你可能會考慮使用LUT包 → 在這段影片中；详见正文。">
+<title>LUT不是魔法！达芬奇先转色彩空间再套｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>LUT不是魔法！达芬奇先转色彩空间再套</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">10分09秒</span>
+    <span class="meta-tag tag-topic">视频 · 创作 · 技巧</span>
+  </div>
+  <a class="source-link" href="https://xhslink.cn/o/6PjEjgzdX1H" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">如果你是在製作YouTube影片</a>
+<a href="#ch2">這會問我們</a>
+<a href="#ch3">顏色</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>「LUT不是魔法！达芬奇先转色彩空间再套」教程要点：如果你是在製作YouTube影片 → 而你想讓你的顏色看起來美麗 → 那麼你可能會考慮使用LUT包 → 在這段影片中；详见正文。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–03:32]</span><div><strong>如果你是在製作YouTube影片</strong><p>如果你是在製作YouTube影片</p></div></div>
+<div class="summary-row"><span class="time-marker">[03:31–06:46]</span><div><strong>這會問我們</strong><p>這會問我們</p></div></div>
+<div class="summary-row"><span class="time-marker">[06:44–10:08]</span><div><strong>顏色</strong><p>顏色</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>如果你是在製作YouTube影片</li><li>而你想讓你的顏色看起來美麗</li><li>那麼你可能會考慮使用LUT包</li><li>在這段影片中</li><li>我們會介紹一些最重要的東西</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>如果你是在製作YouTube影片</p></div>
+  <div class="bound"><strong>适用边界</strong>：影像创作经验向；机身/软件参数以实机为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–03:32</span>如果你是在製作YouTube影片</h2><p>如果你是在製作YouTube影片；而你想讓你的顏色看起來美麗；那麼你可能會考慮使用LUT包；在這段影片中；我們會介紹一些最重要的東西；當你使用LUT在你的影片中；這裡在 DaVinci Resolve；我有很多美麗的鏡頭；從我最近參加的婚禮後面；讓我們說一下我想加點辣；我只想把這個時間點關掉；讓我們有一點空間；然後我們去到LUT的搜尋網站；在上方的左邊；在DaVinci Resolve 21的顏色專頁；這裡我們有很多LUT；現在我們有很多LUT在Resolve的搜尋網站；還有很多網站在售賣LUT；為了不同的原因；簡單來說；我會使用一包LUT；這是從一個很受歡迎的網站下載；來塑造你的影片；我把我的搜尋網站關掉；讓它變大；這裡我們有很多LUT可以選擇；如果你在這裡下載一些LUT；而你想讓它們顯示出來；你點擊這個LUT的搜尋網站；它會說 開啟搜尋網站；這會把LUT的搜尋網站帶來；你只要把LUT的搜尋網站；帶到這個搜尋網站；你甚至可以做一個搜尋網站；來整理它們；然後你點擊這裡；它會說LUT；然後說刷新；這會刷新LUT的搜尋網站；這些都會在LUT的搜尋網站裡；以及你點擊；LUT的搜尋網站；等等；這裡我們有很多LUT；如果要選擇LUT；可以按一個LUT的搜尋網站；現在；看起來不太好；再試試看；按一個LUT；看起來還是不太好；這個可能看起來比較好；但它們看起來不太好；在我剛買的LUT的Promo中；這很常見；為什麼LUT看起來不太好；只要用在影片上；就是因為每個LUT；無論你從哪裡拿到；都會有某種形狀；進入LUT；如果我點擊這裡；如果我點擊這裡；是一個不錯的鏡頭；但現在這個鏡頭是在Log；你可以看到；這裡有些黑色的塑膠；其實是在D-Log；DJI的Log在Pocket 4的版本；這就像S-Log在Sony；C-Log在Canon；或V-Log在Panasonic；或其他類似Log；如果有這個黑色的塑膠；然後你把它放進一個普通的LUT；來塑造你的照片；可能會看起來不太好；看起來不太好；因為任何LUT；無論Promotional的材料；都不是魔法；它不知道你所用的鏡頭；或是你所使用的鏡頭；或是你所使用的鏡頭；都會變化；當你拍攝自己的影片；所以像這個LUT；是為了增加照片的風格；是為了要求一個普通的Log；一個REC-709的照片；如果要用這個LUT；我把它重新設定；我們必須把這個LUT；放在一個普通的照片；如果我們不使用；這個LUT；我們會使用顏色管理；這會把照片；變成一般的樣子；但問題是；當你使用這個DVNCHI Resolve；顏色管理後；你並沒有辦法；加上LUT；所以我們必須；使用顏色空間轉換；這就像是；做顏色管理的方法；有很多方法；做這個；轉換到不同的顏色空間；等等；最簡單的方法；去到我們想要的地方；就是去到Effects；找顏色空間轉換；然後把這個轉換到Node</p><figure><img src="assets/b71-4bfbdf55/shot-01.jpg" alt="如果你是在製作YouTube影片" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:00] 如果你是在製作YouTube影片</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/000c327d7f23.mp3" type="button" aria-label="Play English audio">🔊</button><span>YouTube</span></div>
+<audio class="cap-audio" src="audio/000c327d7f23.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-02.jpg" alt="而你想讓你的顏色看起來美麗" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:01] 而你想讓你的顏色看起來美麗</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/47459bda4639.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/47459bda4639.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-03.jpg" alt="那麼你可能會考慮使用LUT包" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:03] 那麼你可能會考慮使用LUT包</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/20fac7a3dfe6.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/20fac7a3dfe6.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">03:31–06:46</span>這會問我們</h2><p>這會問我們；我們的影片的詳細；我們會選擇顏色空間；這個會是；DJI D-Gamut；Input Gamma；DJI D-Log；顏色空間轉換；是REC-709；我們會把這個叫做；現在；我們有一個相當普通的照片；這裡是之前的Log；這裡是之後的Log；所以我們在做顏色管理；在做一個相當普通的照片；甚至在LUT之前；現在我會做第二個Node；這是我們的LUT；我們叫它L-U-T；這是C-S-T-709；現在當我們加上LUT；我可以按這裡；照片仍然會有點亮；但照片看起來比之前更好；這就是我們之前的LUT；現在我們有顏色管理；我們把LUT給一個正確的照片；看起來比較像這個；我們試試這個LUT；按這裡；看起來比較好；這裡是之前的；這裡是之後的；我們試試這個；這裡是之前的；這裡是之後的；這裡是金色的；這裡是之前的；這裡是之後的；這在我們的照片上；加了一些很重的風格；現在；即使我們沒有用Log的照片；我們還在做顏色管理；我們還在做顏色管理；我們還在加上這個風格；這可能還不太像我們想要的樣子；這因為每個照片都不一樣；每個照片都有不同的光線；有不同的燈光；有不同的顏色；有不同的主題；有不同的情況；無論你用哪種LUT；你都會得到不同的效果；用不同的照片；好嗎；如果我們把整個照片；我其實只會用；同樣的功能來做Timeline的LUT；我按這裡；轉換到Timeline；做幾個新的LUT；再按這裡；你也可以做這個；在群組剪輯；如果你有全部群組；但這只是一個很快的方法；讓我給你們看；這些照片的分別；我把它重新設定；所有這些照片；如果我按右鍵；然後說更新所有的燈光；每一個照片；都會透過這些Timeline的燈光；然後它會用Color Space Transform；轉換到REC709；然後再用LUT；你會發現；當我們透過這些照片；有很多不同的效果；有些很亮；有些太黑；有些有很強烈的黃色；有些有點更暗暗的；有些看起來很漂亮；直接從箱子裡出來；有些有點太黑暗和戲劇化；有些我不會改變任何東西；但你會得到很多不同的效果；從不同的照片上；這就是買LUT包的；有一點煩惱的地方；你會看到這些LUT的例子；讓每個照片都很漂亮；但實際上；你必須把照片推動；讓它看起來最漂亮；就算你使用LUT；這張照片看起來很漂亮；並不是因為LUT；LUT的效果；比照片中的效果更強烈；這張照片看起來很酷；是因為燈光；這裡有陰影；這裡有劇烈的天空；這裡有深深的陰影；當我們使用LUT；效果就更強烈了；這張照片看起來很漂亮；但沒有LUT；照片還是很漂亮；這張照片很有趣；因為燈光</p><figure><img src="assets/b71-4bfbdf55/shot-04.jpg" alt="這會問我們" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:31] 這會問我們</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/efa29400956b.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/efa29400956b.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-05.jpg" alt="我們的影片的詳細" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:32] 我們的影片的詳細</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/208a6c883bf1.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/208a6c883bf1.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-06.jpg" alt="我們會選擇顏色空間" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:34] 我們會選擇顏色空間</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4c8f68646114.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/4c8f68646114.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">06:44–10:08</span>顏色</h2><p>顏色；主題；食物；然後你把LUT放上去；然後它就更強烈了；這張LUT；我認為這張照片；效果更強烈了；這就是使用LUT的大秘訣；這不代表；你懂得怎麼色彩；這其實是一種；可以幫助你色彩；但通常；這不是一個世界；你可以把LUT；放在一系列的照片；讓它們看起來很漂亮；因為；看這張照片；我把我的鏡頭放在這裡；給我們一點空間；這張照片；我用了很強烈的黃色；可能只是；有點濃烈；我們怎麼修理；你可能要用；色彩工具；在我主要的色彩圈；我可以調整它；把我的鏡頭放上去；讓它們看起來很漂亮；然後把我的鏡頭放上去；讓它們看起來不太亮；把我的鏡頭放上去；讓它們看起來很漂亮；把我的色彩放上去；讓它們看起來不太黃；把綠色的鏡頭放上去；可能我把這個溫度；放上去；讓白色的鏡頭；看起來比較平衡；然後把這個鏡頭放上去；讓它們看起來不太亮；現在我們把這些影子放上去；讓它們看起來不太亮；不太嚴格；看起來比較濃稠；現在我們有一個；看起來比較好看的照片；跟我們剛才用的；剛才用的鏡頭；所以我們要調整照片；讓它們看起來不太亮；讓它們看起來不太亮；然後我們可以得到；很好的結果；這裡有一個不同的例子；鏡頭是用色彩圈放上去的；但它不太像我們想要的樣子；它不像我們想要的；那種黃色的劇烈的樣子；因為它是不同的光線；它是不同的濃度；它是不同的主體；它是不同的衣服；不同的人；所以我們可以改善這個；把這個照片調整好；讓它們看起來不太亮；讓它們看起來不太亮；讓它們看起來不太亮；讓它們看起來不太亮；讓它們看起來不太亮；使用鏡頭；並不是一件事；你可以完全接受的事；如果你不懂；某種色彩圈放上去；所以當你使用鏡頭；你必須要注意；某種色彩圈是用來做什麼的；它是用來做錄影的嗎；如果是用來拍攝的；如果是用來拍攝的Rex 709；像是一般的照片；那你怎樣才能做到；你有沒有工作；去調整顏色；去配合拍攝；去保持整齊；這些都是；經常讓內容創作者失敗的；如果你在做YouTube影片；你會覺得；我真的要解決我的色彩圈；最容易的事；是讓我們看看你的影片；所有你需要做的事；是在下面下方寄出你的影片；然後我們會通知你；和你分享；我們會幫你解決；你的色彩圈的問題；並幫你提供遊戲計劃；來製作漂亮的YouTube影片；很專業；很有活力；讓大家想看；好嗎；下面有連結；希望這段影片；能幫助你解決你的色彩圈；下次見</p><figure><img src="assets/b71-4bfbdf55/shot-07.jpg" alt="顏色" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:44] 顏色</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e47c7d0de212.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/e47c7d0de212.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-08.jpg" alt="主題" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:46] 主題</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/3200853f66f6.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/3200853f66f6.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-09.jpg" alt="食物" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:47] 食物</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/d595463bd199.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/d595463bd199.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-4bfbdf55/shot-10.jpg" alt="下次見" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[09:38] 下次見</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a30a30d2fb78.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/a30a30d2fb78.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（350段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>如果你是在製作YouTube影片</p></div>
+<div class="transcript-row"><time>00:01</time><p>而你想讓你的顏色看起來美麗</p></div>
+<div class="transcript-row"><time>00:03</time><p>那麼你可能會考慮使用LUT包</p></div>
+<div class="transcript-row"><time>00:06</time><p>在這段影片中</p></div>
+<div class="transcript-row"><time>00:07</time><p>我們會介紹一些最重要的東西</p></div>
+<div class="transcript-row"><time>00:09</time><p>當你使用LUT在你的影片中</p></div>
+<div class="transcript-row"><time>00:11</time><p>這裡在 DaVinci Resolve</p></div>
+<div class="transcript-row"><time>00:12</time><p>我有很多美麗的鏡頭</p></div>
+<div class="transcript-row"><time>00:14</time><p>從我最近參加的婚禮後面</p></div>
+<div class="transcript-row"><time>00:17</time><p>讓我們說一下我想加點辣</p></div>
+<div class="transcript-row"><time>00:18</time><p>我只想把這個時間點關掉</p></div>
+<div class="transcript-row"><time>00:20</time><p>讓我們有一點空間</p></div>
+<div class="transcript-row"><time>00:21</time><p>然後我們去到LUT的搜尋網站</p></div>
+<div class="transcript-row"><time>00:23</time><p>在上方的左邊</p></div>
+<div class="transcript-row"><time>00:24</time><p>在DaVinci Resolve 21的顏色專頁</p></div>
+<div class="transcript-row"><time>00:26</time><p>這裡我們有很多LUT</p></div>
+<div class="transcript-row"><time>00:28</time><p>現在我們有很多LUT在Resolve的搜尋網站</p></div>
+<div class="transcript-row"><time>00:31</time><p>還有很多網站在售賣LUT</p></div>
+<div class="transcript-row"><time>00:33</time><p>為了不同的原因</p></div>
+<div class="transcript-row"><time>00:34</time><p>簡單來說</p></div>
+<div class="transcript-row"><time>00:36</time><p>我會使用一包LUT</p></div>
+<div class="transcript-row"><time>00:38</time><p>這是從一個很受歡迎的網站下載</p></div>
+<div class="transcript-row"><time>00:40</time><p>來塑造你的影片</p></div>
+<div class="transcript-row"><time>00:42</time><p>我把我的搜尋網站關掉</p></div>
+<div class="transcript-row"><time>00:43</time><p>讓它變大</p></div>
+<div class="transcript-row"><time>00:44</time><p>這裡我們有很多LUT可以選擇</p></div>
+<div class="transcript-row"><time>00:46</time><p>如果你在這裡下載一些LUT</p></div>
+<div class="transcript-row"><time>00:48</time><p>而你想讓它們顯示出來</p></div>
+<div class="transcript-row"><time>00:50</time><p>你點擊這個LUT的搜尋網站</p></div>
+<div class="transcript-row"><time>00:52</time><p>它會說 開啟搜尋網站</p></div>
+<div class="transcript-row"><time>00:53</time><p>這會把LUT的搜尋網站帶來</p></div>
+<div class="transcript-row"><time>00:55</time><p>你只要把LUT的搜尋網站</p></div>
+<div class="transcript-row"><time>00:56</time><p>帶到這個搜尋網站</p></div>
+<div class="transcript-row"><time>00:57</time><p>你甚至可以做一個搜尋網站</p></div>
+<div class="transcript-row"><time>00:59</time><p>來整理它們</p></div>
+<div class="transcript-row"><time>01:00</time><p>然後你點擊這裡</p></div>
+<div class="transcript-row"><time>01:01</time><p>它會說LUT</p></div>
+<div class="transcript-row"><time>01:02</time><p>然後說刷新</p></div>
+<div class="transcript-row"><time>01:03</time><p>這會刷新LUT的搜尋網站</p></div>
+<div class="transcript-row"><time>01:05</time><p>這些都會在LUT的搜尋網站裡</p></div>
+<div class="transcript-row"><time>01:07</time><p>以及你點擊</p></div>
+<div class="transcript-row"><time>01:09</time><p>LUT的搜尋網站</p></div>
+<div class="transcript-row"><time>01:10</time><p>等等</p></div>
+<div class="transcript-row"><time>01:11</time><p>這裡我們有很多LUT</p></div>
+<div class="transcript-row"><time>01:12</time><p>如果要選擇LUT</p></div>
+<div class="transcript-row"><time>01:14</time><p>可以按一個LUT的搜尋網站</p></div>
+<div class="transcript-row"><time>01:16</time><p>現在</p></div>
+<div class="transcript-row"><time>01:17</time><p>看起來不太好</p></div>
+<div class="transcript-row"><time>01:18</time><p>再試試看</p></div>
+<div class="transcript-row"><time>01:19</time><p>按一個LUT</p></div>
+<div class="transcript-row"><time>01:20</time><p>看起來還是不太好</p></div>
+<div class="transcript-row"><time>01:22</time><p>這個可能看起來比較好</p></div>
+<div class="transcript-row"><time>01:23</time><p>但它們看起來不太好</p></div>
+<div class="transcript-row"><time>01:25</time><p>在我剛買的LUT的Promo中</p></div>
+<div class="transcript-row"><time>01:28</time><p>這很常見</p></div>
+<div class="transcript-row"><time>01:30</time><p>為什麼LUT看起來不太好</p></div>
+<div class="transcript-row"><time>01:33</time><p>只要用在影片上</p></div>
+<div class="transcript-row"><time>01:35</time><p>就是因為每個LUT</p></div>
+<div class="transcript-row"><time>01:36</time><p>無論你從哪裡拿到</p></div>
+<div class="transcript-row"><time>01:37</time><p>都會有某種形狀</p></div>
+<div class="transcript-row"><time>01:41</time><p>進入LUT</p></div>
+<div class="transcript-row"><time>01:43</time><p>如果我點擊這裡</p></div>
+<div class="transcript-row"><time>01:44</time><p>如果我點擊這裡</p></div>
+<div class="transcript-row"><time>01:46</time><p>是一個不錯的鏡頭</p></div>
+<div class="transcript-row"><time>01:47</time><p>但現在這個鏡頭是在Log</p></div>
+<div class="transcript-row"><time>01:50</time><p>你可以看到</p></div>
+<div class="transcript-row"><time>01:51</time><p>這裡有些黑色的塑膠</p></div>
+<div class="transcript-row"><time>01:53</time><p>其實是在D-Log</p></div>
+<div class="transcript-row"><time>01:55</time><p>DJI的Log在Pocket 4的版本</p></div>
+<div class="transcript-row"><time>01:58</time><p>這就像S-Log在Sony</p></div>
+<div class="transcript-row"><time>02:02</time><p>C-Log在Canon</p></div>
+<div class="transcript-row"><time>02:03</time><p>或V-Log在Panasonic</p></div>
+<div class="transcript-row"><time>02:05</time><p>或其他類似Log</p></div>
+<div class="transcript-row"><time>02:06</time><p>如果有這個黑色的塑膠</p></div>
+<div class="transcript-row"><time>02:09</time><p>然後你把它放進一個普通的LUT</p></div>
+<div class="transcript-row"><time>02:12</time><p>來塑造你的照片</p></div>
+<div class="transcript-row"><time>02:14</time><p>可能會看起來不太好</p></div>
+<div class="transcript-row"><time>02:17</time><p>看起來不太好</p></div>
+<div class="transcript-row"><time>02:19</time><p>因為任何LUT</p></div>
+<div class="transcript-row"><time>02:20</time><p>無論Promotional的材料</p></div>
+<div class="transcript-row"><time>02:23</time><p>都不是魔法</p></div>
+<div class="transcript-row"><time>02:24</time><p>它不知道你所用的鏡頭</p></div>
+<div class="transcript-row"><time>02:28</time><p>或是你所使用的鏡頭</p></div>
+<div class="transcript-row"><time>02:30</time><p>或是你所使用的鏡頭</p></div>
+<div class="transcript-row"><time>02:32</time><p>都會變化</p></div>
+<div class="transcript-row"><time>02:32</time><p>當你拍攝自己的影片</p></div>
+<div class="transcript-row"><time>02:35</time><p>所以像這個LUT</p></div>
+<div class="transcript-row"><time>02:36</time><p>是為了增加照片的風格</p></div>
+<div class="transcript-row"><time>02:39</time><p>是為了要求一個普通的Log</p></div>
+<div class="transcript-row"><time>02:44</time><p>一個REC-709的照片</p></div>
+<div class="transcript-row"><time>02:46</time><p>如果要用這個LUT</p></div>
+<div class="transcript-row"><time>02:48</time><p>我把它重新設定</p></div>
+<div class="transcript-row"><time>02:50</time><p>我們必須把這個LUT</p></div>
+<div class="transcript-row"><time>02:51</time><p>放在一個普通的照片</p></div>
+<div class="transcript-row"><time>02:54</time><p>如果我們不使用</p></div>
+<div class="transcript-row"><time>02:56</time><p>這個LUT</p></div>
+<div class="transcript-row"><time>02:58</time><p>我們會使用顏色管理</p></div>
+<div class="transcript-row"><time>02:59</time><p>這會把照片</p></div>
+<div class="transcript-row"><time>03:00</time><p>變成一般的樣子</p></div>
+<div class="transcript-row"><time>03:02</time><p>但問題是</p></div>
+<div class="transcript-row"><time>03:03</time><p>當你使用這個DVNCHI Resolve</p></div>
+<div class="transcript-row"><time>03:06</time><p>顏色管理後</p></div>
+<div class="transcript-row"><time>03:07</time><p>你並沒有辦法</p></div>
+<div class="transcript-row"><time>03:08</time><p>加上LUT</p></div>
+<div class="transcript-row"><time>03:11</time><p>所以我們必須</p></div>
+<div class="transcript-row"><time>03:13</time><p>使用顏色空間轉換</p></div>
+<div class="transcript-row"><time>03:15</time><p>這就像是</p></div>
+<div class="transcript-row"><time>03:16</time><p>做顏色管理的方法</p></div>
+<div class="transcript-row"><time>03:18</time><p>有很多方法</p></div>
+<div class="transcript-row"><time>03:19</time><p>做這個</p></div>
+<div class="transcript-row"><time>03:21</time><p>轉換到不同的顏色空間</p></div>
+<div class="transcript-row"><time>03:22</time><p>等等</p></div>
+<div class="transcript-row"><time>03:23</time><p>最簡單的方法</p></div>
+<div class="transcript-row"><time>03:24</time><p>去到我們想要的地方</p></div>
+<div class="transcript-row"><time>03:26</time><p>就是去到Effects</p></div>
+<div class="transcript-row"><time>03:27</time><p>找顏色空間轉換</p></div>
+<div class="transcript-row"><time>03:29</time><p>然後把這個轉換到Node</p></div>
+<div class="transcript-row"><time>03:31</time><p>這會問我們</p></div>
+<div class="transcript-row"><time>03:32</time><p>我們的影片的詳細</p></div>
+<div class="transcript-row"><time>03:34</time><p>我們會選擇顏色空間</p></div>
+<div class="transcript-row"><time>03:36</time><p>這個會是</p></div>
+<div class="transcript-row"><time>03:38</time><p>DJI D-Gamut</p></div>
+<div class="transcript-row"><time>03:39</time><p>Input Gamma</p></div>
+<div class="transcript-row"><time>03:40</time><p>DJI D-Log</p></div>
+<div class="transcript-row"><time>03:41</time><p>顏色空間轉換</p></div>
+<div class="transcript-row"><time>03:43</time><p>是REC-709</p></div>
+<div class="transcript-row"><time>03:44</time><p>我們會把這個叫做</p></div>
+<div class="transcript-row"><time>03:46</time><p>現在</p></div>
+<div class="transcript-row"><time>03:46</time><p>我們有一個相當普通的照片</p></div>
+<div class="transcript-row"><time>03:50</time><p>這裡是之前的Log</p></div>
+<div class="transcript-row"><time>03:52</time><p>這裡是之後的Log</p></div>
+<div class="transcript-row"><time>03:53</time><p>所以我們在做顏色管理</p></div>
+<div class="transcript-row"><time>03:55</time><p>在做一個相當普通的照片</p></div>
+<div class="transcript-row"><time>03:58</time><p>甚至在LUT之前</p></div>
+<div class="transcript-row"><time>04:00</time><p>現在我會做第二個Node</p></div>
+<div class="transcript-row"><time>04:01</time><p>這是我們的LUT</p></div>
+<div class="transcript-row"><time>04:03</time><p>我們叫它L-U-T</p></div>
+<div class="transcript-row"><time>04:04</time><p>這是C-S-T-709</p></div>
+<div class="transcript-row"><time>04:07</time><p>現在當我們加上LUT</p></div>
+<div class="transcript-row"><time>04:09</time><p>我可以按這裡</p></div>
+<div class="transcript-row"><time>04:10</time><p>照片仍然會有點亮</p></div>
+<div class="transcript-row"><time>04:12</time><p>但照片看起來比之前更好</p></div>
+<div class="transcript-row"><time>04:13</time><p>這就是我們之前的LUT</p></div>
+<div class="transcript-row"><time>04:16</time><p>現在我們有顏色管理</p></div>
+<div class="transcript-row"><time>04:18</time><p>我們把LUT給一個正確的照片</p></div>
+<div class="transcript-row"><time>04:21</time><p>看起來比較像這個</p></div>
+<div class="transcript-row"><time>04:22</time><p>我們試試這個LUT</p></div>
+<div class="transcript-row"><time>04:24</time><p>按這裡</p></div>
+<div class="transcript-row"><time>04:25</time><p>看起來比較好</p></div>
+<div class="transcript-row"><time>04:26</time><p>這裡是之前的</p></div>
+<div class="transcript-row"><time>04:27</time><p>這裡是之後的</p></div>
+<div class="transcript-row"><time>04:28</time><p>我們試試這個</p></div>
+<div class="transcript-row"><time>04:30</time><p>這裡是之前的</p></div>
+<div class="transcript-row"><time>04:31</time><p>這裡是之後的</p></div>
+<div class="transcript-row"><time>04:32</time><p>這裡是金色的</p></div>
+<div class="transcript-row"><time>04:33</time><p>這裡是之前的</p></div>
+<div class="transcript-row"><time>04:34</time><p>這裡是之後的</p></div>
+<div class="transcript-row"><time>04:35</time><p>這在我們的照片上</p></div>
+<div class="transcript-row"><time>04:37</time><p>加了一些很重的風格</p></div>
+<div class="transcript-row"><time>04:38</time><p>現在</p></div>
+<div class="transcript-row"><time>04:39</time><p>即使我們沒有用Log的照片</p></div>
+<div class="transcript-row"><time>04:42</time><p>我們還在做顏色管理</p></div>
+<div class="transcript-row"><time>04:43</time><p>我們還在做顏色管理</p></div>
+<div class="transcript-row"><time>04:45</time><p>我們還在加上這個風格</p></div>
+<div class="transcript-row"><time>04:47</time><p>這可能還不太像我們想要的樣子</p></div>
+<div class="transcript-row"><time>04:50</time><p>這因為每個照片都不一樣</p></div>
+<div class="transcript-row"><time>04:53</time><p>每個照片都有不同的光線</p></div>
+<div class="transcript-row"><time>04:55</time><p>有不同的燈光</p></div>
+<div class="transcript-row"><time>04:56</time><p>有不同的顏色</p></div>
+<div class="transcript-row"><time>04:58</time><p>有不同的主題</p></div>
+<div class="transcript-row"><time>04:58</time><p>有不同的情況</p></div>
+<div class="transcript-row"><time>05:00</time><p>無論你用哪種LUT</p></div>
+<div class="transcript-row"><time>05:02</time><p>你都會得到不同的效果</p></div>
+<div class="transcript-row"><time>05:05</time><p>用不同的照片</p></div>
+<div class="transcript-row"><time>05:06</time><p>好嗎</p></div>
+<div class="transcript-row"><time>05:07</time><p>如果我們把整個照片</p></div>
+<div class="transcript-row"><time>05:08</time><p>我其實只會用</p></div>
+<div class="transcript-row"><time>05:10</time><p>同樣的功能來做Timeline的LUT</p></div>
+<div class="transcript-row"><time>05:12</time><p>我按這裡</p></div>
+<div class="transcript-row"><time>05:14</time><p>轉換到Timeline</p></div>
+<div class="transcript-row"><time>05:15</time><p>做幾個新的LUT</p></div>
+<div class="transcript-row"><time>05:17</time><p>再按這裡</p></div>
+<div class="transcript-row"><time>05:19</time><p>你也可以做這個</p></div>
+<div class="transcript-row"><time>05:20</time><p>在群組剪輯</p></div>
+<div class="transcript-row"><time>05:21</time><p>如果你有全部群組</p></div>
+<div class="transcript-row"><time>05:23</time><p>但這只是一個很快的方法</p></div>
+<div class="transcript-row"><time>05:24</time><p>讓我給你們看</p></div>
+<div class="transcript-row"><time>05:25</time><p>這些照片的分別</p></div>
+<div class="transcript-row"><time>05:27</time><p>我把它重新設定</p></div>
+<div class="transcript-row"><time>05:28</time><p>所有這些照片</p></div>
+<div class="transcript-row"><time>05:30</time><p>如果我按右鍵</p></div>
+<div class="transcript-row"><time>05:31</time><p>然後說更新所有的燈光</p></div>
+<div class="transcript-row"><time>05:32</time><p>每一個照片</p></div>
+<div class="transcript-row"><time>05:33</time><p>都會透過這些Timeline的燈光</p></div>
+<div class="transcript-row"><time>05:35</time><p>然後它會用Color Space Transform</p></div>
+<div class="transcript-row"><time>05:37</time><p>轉換到REC709</p></div>
+<div class="transcript-row"><time>05:39</time><p>然後再用LUT</p></div>
+<div class="transcript-row"><time>05:40</time><p>你會發現</p></div>
+<div class="transcript-row"><time>05:41</time><p>當我們透過這些照片</p></div>
+<div class="transcript-row"><time>05:43</time><p>有很多不同的效果</p></div>
+<div class="transcript-row"><time>05:46</time><p>有些很亮</p></div>
+<div class="transcript-row"><time>05:48</time><p>有些太黑</p></div>
+<div class="transcript-row"><time>05:49</time><p>有些有很強烈的黃色</p></div>
+<div class="transcript-row"><time>05:51</time><p>有些有點更暗暗的</p></div>
+<div class="transcript-row"><time>05:53</time><p>有些看起來很漂亮</p></div>
+<div class="transcript-row"><time>05:55</time><p>直接從箱子裡出來</p></div>
+<div class="transcript-row"><time>05:56</time><p>有些有點太黑暗和戲劇化</p></div>
+<div class="transcript-row"><time>05:58</time><p>有些我不會改變任何東西</p></div>
+<div class="transcript-row"><time>06:01</time><p>但你會得到很多不同的效果</p></div>
+<div class="transcript-row"><time>06:02</time><p>從不同的照片上</p></div>
+<div class="transcript-row"><time>06:04</time><p>這就是買LUT包的</p></div>
+<div class="transcript-row"><time>06:05</time><p>有一點煩惱的地方</p></div>
+<div class="transcript-row"><time>06:07</time><p>你會看到這些LUT的例子</p></div>
+<div class="transcript-row"><time>06:09</time><p>讓每個照片都很漂亮</p></div>
+<div class="transcript-row"><time>06:11</time><p>但實際上</p></div>
+<div class="transcript-row"><time>06:13</time><p>你必須把照片推動</p></div>
+<div class="transcript-row"><time>06:15</time><p>讓它看起來最漂亮</p></div>
+<div class="transcript-row"><time>06:18</time><p>就算你使用LUT</p></div>
+<div class="transcript-row"><time>06:19</time><p>這張照片看起來很漂亮</p></div>
+<div class="transcript-row"><time>06:21</time><p>並不是因為LUT</p></div>
+<div class="transcript-row"><time>06:23</time><p>LUT的效果</p></div>
+<div class="transcript-row"><time>06:25</time><p>比照片中的效果更強烈</p></div>
+<div class="transcript-row"><time>06:26</time><p>這張照片看起來很酷</p></div>
+<div class="transcript-row"><time>06:28</time><p>是因為燈光</p></div>
+<div class="transcript-row"><time>06:29</time><p>這裡有陰影</p></div>
+<div class="transcript-row"><time>06:31</time><p>這裡有劇烈的天空</p></div>
+<div class="transcript-row"><time>06:33</time><p>這裡有深深的陰影</p></div>
+<div class="transcript-row"><time>06:35</time><p>當我們使用LUT</p></div>
+<div class="transcript-row"><time>06:36</time><p>效果就更強烈了</p></div>
+<div class="transcript-row"><time>06:37</time><p>這張照片看起來很漂亮</p></div>
+<div class="transcript-row"><time>06:39</time><p>但沒有LUT</p></div>
+<div class="transcript-row"><time>06:40</time><p>照片還是很漂亮</p></div>
+<div class="transcript-row"><time>06:41</time><p>這張照片很有趣</p></div>
+<div class="transcript-row"><time>06:43</time><p>因為燈光</p></div>
+<div class="transcript-row"><time>06:44</time><p>顏色</p></div>
+<div class="transcript-row"><time>06:46</time><p>主題</p></div>
+<div class="transcript-row"><time>06:47</time><p>食物</p></div>
+<div class="transcript-row"><time>06:48</time><p>然後你把LUT放上去</p></div>
+<div class="transcript-row"><time>06:50</time><p>然後它就更強烈了</p></div>
+<div class="transcript-row"><time>06:52</time><p>這張LUT</p></div>
+<div class="transcript-row"><time>06:53</time><p>我認為這張照片</p></div>
+<div class="transcript-row"><time>06:55</time><p>效果更強烈了</p></div>
+<div class="transcript-row"><time>06:56</time><p>這就是使用LUT的大秘訣</p></div>
+<div class="transcript-row"><time>06:59</time><p>這不代表</p></div>
+<div class="transcript-row"><time>07:01</time><p>你懂得怎麼色彩</p></div>
+<div class="transcript-row"><time>07:03</time><p>這其實是一種</p></div>
+<div class="transcript-row"><time>07:04</time><p>可以幫助你色彩</p></div>
+<div class="transcript-row"><time>07:05</time><p>但通常</p></div>
+<div class="transcript-row"><time>07:06</time><p>這不是一個世界</p></div>
+<div class="transcript-row"><time>07:07</time><p>你可以把LUT</p></div>
+<div class="transcript-row"><time>07:09</time><p>放在一系列的照片</p></div>
+<div class="transcript-row"><time>07:11</time><p>讓它們看起來很漂亮</p></div>
+<div class="transcript-row"><time>07:12</time><p>因為</p></div>
+<div class="transcript-row"><time>07:12</time><p>看這張照片</p></div>
+<div class="transcript-row"><time>07:13</time><p>我把我的鏡頭放在這裡</p></div>
+<div class="transcript-row"><time>07:15</time><p>給我們一點空間</p></div>
+<div class="transcript-row"><time>07:16</time><p>這張照片</p></div>
+<div class="transcript-row"><time>07:17</time><p>我用了很強烈的黃色</p></div>
+<div class="transcript-row"><time>07:19</time><p>可能只是</p></div>
+<div class="transcript-row"><time>07:20</time><p>有點濃烈</p></div>
+<div class="transcript-row"><time>07:21</time><p>我們怎麼修理</p></div>
+<div class="transcript-row"><time>07:22</time><p>你可能要用</p></div>
+<div class="transcript-row"><time>07:24</time><p>色彩工具</p></div>
+<div class="transcript-row"><time>07:25</time><p>在我主要的色彩圈</p></div>
+<div class="transcript-row"><time>07:27</time><p>我可以調整它</p></div>
+<div class="transcript-row"><time>07:29</time><p>把我的鏡頭放上去</p></div>
+<div class="transcript-row"><time>07:30</time><p>讓它們看起來很漂亮</p></div>
+<div class="transcript-row"><time>07:31</time><p>然後把我的鏡頭放上去</p></div>
+<div class="transcript-row"><time>07:32</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>07:34</time><p>把我的鏡頭放上去</p></div>
+<div class="transcript-row"><time>07:35</time><p>讓它們看起來很漂亮</p></div>
+<div class="transcript-row"><time>07:37</time><p>把我的色彩放上去</p></div>
+<div class="transcript-row"><time>07:38</time><p>讓它們看起來不太黃</p></div>
+<div class="transcript-row"><time>07:40</time><p>把綠色的鏡頭放上去</p></div>
+<div class="transcript-row"><time>07:41</time><p>可能我把這個溫度</p></div>
+<div class="transcript-row"><time>07:43</time><p>放上去</p></div>
+<div class="transcript-row"><time>07:44</time><p>讓白色的鏡頭</p></div>
+<div class="transcript-row"><time>07:45</time><p>看起來比較平衡</p></div>
+<div class="transcript-row"><time>08:17</time><p>然後把這個鏡頭放上去</p></div>
+<div class="transcript-row"><time>08:19</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>08:20</time><p>現在我們把這些影子放上去</p></div>
+<div class="transcript-row"><time>08:22</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>08:23</time><p>不太嚴格</p></div>
+<div class="transcript-row"><time>08:24</time><p>看起來比較濃稠</p></div>
+<div class="transcript-row"><time>08:25</time><p>現在我們有一個</p></div>
+<div class="transcript-row"><time>08:26</time><p>看起來比較好看的照片</p></div>
+<div class="transcript-row"><time>08:28</time><p>跟我們剛才用的</p></div>
+<div class="transcript-row"><time>08:29</time><p>剛才用的鏡頭</p></div>
+<div class="transcript-row"><time>08:31</time><p>所以我們要調整照片</p></div>
+<div class="transcript-row"><time>08:33</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>08:35</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>08:37</time><p>然後我們可以得到</p></div>
+<div class="transcript-row"><time>08:38</time><p>很好的結果</p></div>
+<div class="transcript-row"><time>08:39</time><p>這裡有一個不同的例子</p></div>
+<div class="transcript-row"><time>08:41</time><p>鏡頭是用色彩圈放上去的</p></div>
+<div class="transcript-row"><time>08:43</time><p>但它不太像我們想要的樣子</p></div>
+<div class="transcript-row"><time>08:46</time><p>它不像我們想要的</p></div>
+<div class="transcript-row"><time>08:47</time><p>那種黃色的劇烈的樣子</p></div>
+<div class="transcript-row"><time>08:49</time><p>因為它是不同的光線</p></div>
+<div class="transcript-row"><time>08:51</time><p>它是不同的濃度</p></div>
+<div class="transcript-row"><time>08:52</time><p>它是不同的主體</p></div>
+<div class="transcript-row"><time>08:53</time><p>它是不同的衣服</p></div>
+<div class="transcript-row"><time>08:54</time><p>不同的人</p></div>
+<div class="transcript-row"><time>08:55</time><p>所以我們可以改善這個</p></div>
+<div class="transcript-row"><time>08:57</time><p>把這個照片調整好</p></div>
+<div class="transcript-row"><time>08:58</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>09:00</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>09:02</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>09:04</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>09:05</time><p>讓它們看起來不太亮</p></div>
+<div class="transcript-row"><time>09:06</time><p>使用鏡頭</p></div>
+<div class="transcript-row"><time>09:07</time><p>並不是一件事</p></div>
+<div class="transcript-row"><time>09:08</time><p>你可以完全接受的事</p></div>
+<div class="transcript-row"><time>09:11</time><p>如果你不懂</p></div>
+<div class="transcript-row"><time>09:11</time><p>某種色彩圈放上去</p></div>
+<div class="transcript-row"><time>09:13</time><p>所以當你使用鏡頭</p></div>
+<div class="transcript-row"><time>09:15</time><p>你必須要注意</p></div>
+<div class="transcript-row"><time>09:16</time><p>某種色彩圈是用來做什麼的</p></div>
+<div class="transcript-row"><time>09:19</time><p>它是用來做錄影的嗎</p></div>
+<div class="transcript-row"><time>09:21</time><p>如果是用來拍攝的</p></div>
+<div class="transcript-row"><time>09:23</time><p>如果是用來拍攝的Rex 709</p></div>
+<div class="transcript-row"><time>09:25</time><p>像是一般的照片</p></div>
+<div class="transcript-row"><time>09:27</time><p>那你怎樣才能做到</p></div>
+<div class="transcript-row"><time>09:29</time><p>你有沒有工作</p></div>
+<div class="transcript-row"><time>09:29</time><p>去調整顏色</p></div>
+<div class="transcript-row"><time>09:30</time><p>去配合拍攝</p></div>
+<div class="transcript-row"><time>09:32</time><p>去保持整齊</p></div>
+<div class="transcript-row"><time>09:34</time><p>這些都是</p></div>
+<div class="transcript-row"><time>09:35</time><p>經常讓內容創作者失敗的</p></div>
+<div class="transcript-row"><time>09:37</time><p>如果你在做YouTube影片</p></div>
+<div class="transcript-row"><time>09:39</time><p>你會覺得</p></div>
+<div class="transcript-row"><time>09:40</time><p>我真的要解決我的色彩圈</p></div>
+<div class="transcript-row"><time>09:42</time><p>最容易的事</p></div>
+<div class="transcript-row"><time>09:44</time><p>是讓我們看看你的影片</p></div>
+<div class="transcript-row"><time>09:46</time><p>所有你需要做的事</p></div>
+<div class="transcript-row"><time>09:46</time><p>是在下面下方寄出你的影片</p></div>
+<div class="transcript-row"><time>09:48</time><p>然後我們會通知你</p></div>
+<div class="transcript-row"><time>09:51</time><p>和你分享</p></div>
+<div class="transcript-row"><time>09:53</time><p>我們會幫你解決</p></div>
+<div class="transcript-row"><time>09:55</time><p>你的色彩圈的問題</p></div>
+<div class="transcript-row"><time>09:56</time><p>並幫你提供遊戲計劃</p></div>
+<div class="transcript-row"><time>09:57</time><p>來製作漂亮的YouTube影片</p></div>
+<div class="transcript-row"><time>09:59</time><p>很專業</p></div>
+<div class="transcript-row"><time>10:00</time><p>很有活力</p></div>
+<div class="transcript-row"><time>10:01</time><p>讓大家想看</p></div>
+<div class="transcript-row"><time>10:03</time><p>好嗎</p></div>
+<div class="transcript-row"><time>10:03</time><p>下面有連結</p></div>
+<div class="transcript-row"><time>10:05</time><p>希望這段影片</p></div>
+<div class="transcript-row"><time>10:06</time><p>能幫助你解決你的色彩圈</p></div>
+<div class="transcript-row"><time>10:07</time><p>下次見</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>
