@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="「达芬奇深度贴图｜一键分离物体超省事 达芬奇」教程要点：今天教大家用达芬奇深度贴图做物体分离 → 深度贴图是靠AI神经引擎计算摄像机距离来分层的 → 方便我们用距离对物体进行分别选择 → 操作很简单…">
+<meta name="description" content="「达芬奇深度贴图｜一键分离物体超省事达芬奇」：先Alti加S添加个穿行节点,改名深度贴图；电脑配置一般的话,先把质量改成更快；再调整下加码,把没用的干扰去掉。">
 <title>达芬奇深度贴图｜一键分离物体超省事 达芬奇｜图文实录</title>
 <style>*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
@@ -69,17 +69,15 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <article>
 <div class="content-points">
   <h2>内容要点</h2>
-  <p>「达芬奇深度贴图｜一键分离物体超省事 达芬奇」教程要点：今天教大家用达芬奇深度贴图做物体分离 → 深度贴图是靠AI神经引擎计算摄像机距离来分层的 → 方便我们用距离对物体进行分别选择 → 操作很简单…</p>
+  <p>「达芬奇深度贴图｜一键分离物体超省事达芬奇」：先Alti加S添加个穿行节点,改名深度贴图；电脑配置一般的话,先把质量改成更快；再调整下加码,把没用的干扰去掉。</p>
   <h3>知识结构</h3>
-  <div class="summary-row"><span class="time-marker">[00:00–00:25]</span><div><strong>今天教大家用达芬奇深度贴图做物体分离</strong><p>今天教大家用达芬奇深度贴图做物体分离</p></div></div>
-<div class="summary-row"><span class="time-marker">[00:27–00:51]</span><div><strong>切换到设置这里,进行参数调整</strong><p>切换到设置这里,进行参数调整</p></div></div>
-<div class="summary-row"><span class="time-marker">[00:52–01:16]</span><div><strong>隔离出特定的深度,作用是从深度图里</strong><p>隔离出特定的深度,作用是从深度图里</p></div></div>
+  <div class="summary-row"><span class="time-marker">[00:00–00:25]</span><div><strong>先Alti加S添加个穿行节点</strong><p>先Alti加S添加个穿行节点,改名深度贴图。深度贴图是靠AI神经引擎计算摄像机距离来分层的。</p></div></div><div class="summary-row"><span class="time-marker">[00:27–00:51]</span><div><strong>电脑配置一般的话</strong><p>电脑配置一般的话,先把质量改成更快。再调整下加码,把没用的干扰去掉。</p></div></div><div class="summary-row"><span class="time-marker">[00:52–01:16]</span><div><strong>勾出一个特定距离的物体</strong><p>勾出一个特定距离的物体,比如单独选中离镜头3米的人腿。深度贴图优化,用来优化深度图的边缘,消除噪点,让选区更干净。</p></div></div>
 
-  <div class="steps"><strong>总步骤</strong><ol><li>今天教大家用达芬奇深度贴图做物体分离</li><li>深度贴图是靠AI神经引擎计算摄像机距离来分层的</li><li>方便我们用距离对物体进行分别选择</li><li>操作很简单</li><li>先Alti加S添加个穿行节点,改名深度贴图</li></ol></div>
-  <div class="takeaway-box"><strong>总结</strong><p>今天教大家用达芬奇深度贴图做物体分离</p></div>
-  <div class="bound"><strong>适用边界</strong>：短视频速览；具体菜单名以你安装的 Resolve 语言包为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字，已按画面步骤校对；参数以检查器实值为准。</div>
+  <div class="steps"><strong>总步骤</strong><ol><li>先Alti加S添加个穿行节点</li><li>深度贴图是靠AI神经引擎计算摄像机距离来分层的</li><li>画面会变成黑白深度图</li><li>今天教大家用达芬奇深度贴图做物体分离</li><li>电脑配置一般的话</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>先Alti加S添加个穿行节点,改名深度贴图。</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频速览；具体菜单名以你安装的 Resolve 语言包为准</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字，已按画面步骤校对；参数以检查器实值为准</div>
 </div>
-<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:25</span>今天教大家用达芬奇深度贴图做物体分离</h2><p>今天教大家用达芬奇深度贴图做物体分离；深度贴图是靠AI神经引擎计算摄像机距离来分层的；方便我们用距离对物体进行分别选择；操作很简单；先Alti加S添加个穿行节点,改名深度贴图；打开特效库,找到深度贴图,拖进来；画面会变成黑白深度图,白色代表近端,黑色代表远端</p><figure><img src="assets/davinci-depth-map-separate/shot-01.jpg" alt="今天教大家用达芬奇深度贴图做物体分离" loading="lazy"><figcaption class="cap-bilingual">
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:25</span>先Alti加S添加个穿行节点</h2><p>今天教大家用达芬奇深度贴图做物体分离，深度贴图是靠AI神经引擎计算摄像机距离来分层的，方便我们用距离对物体进行分别选择，操作很简单，先Alti加S添加个穿行节点,改名深度贴图，打开特效库,找到深度贴图,拖进来，画面会变成黑白深度图,白色代表近端,黑色代表远端</p><figure><img src="assets/davinci-depth-map-separate/shot-01.jpg" alt="今天教大家用达芬奇深度贴图做物体分离" loading="lazy"><figcaption class="cap-bilingual">
 <div class="cap-zh">[00:00] 今天教大家用达芬奇深度贴图做物体分离</div>
 <div class="cap-en"><button class="cap-speak" data-audio="audio/f02f8f9b3be2.mp3" type="button" aria-label="Play English audio">🔊</button><span>DaVinci Resolve</span></div>
 <audio class="cap-audio" src="audio/f02f8f9b3be2.mp3" preload="none"></audio>
@@ -87,7 +85,7 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <div class="cap-zh">[00:04] 深度贴图是靠AI神经引擎计算摄像机距离来分层的</div>
 <div class="cap-en"><button class="cap-speak" data-audio="audio/d6988600e9b4.mp3" type="button" aria-label="Play English audio">🔊</button><span>On-screen tutorial step in DaVinci Resolve</span></div>
 <audio class="cap-audio" src="audio/d6988600e9b4.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:27–00:51</span>切换到设置这里,进行参数调整</h2><p>切换到设置这里,进行参数调整；电脑配置一般的话,先把质量改成更快；深度贴图预览,反转,这两个都很好理解,就是字面意思；接下来深度贴图结果调整；勾选调整深度图级别；调整远端极限和近端极限,让画面尽量纯白纯黑；再调整下加码,把没用的干扰去掉</p><figure><img src="assets/davinci-depth-map-separate/shot-03.jpg" alt="切换到设置这里,进行参数调整" loading="lazy"><figcaption class="cap-bilingual">
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:27–00:51</span>电脑配置一般的话</h2><p>切换到设置这里,进行参数调整，电脑配置一般的话,先把质量改成更快，深度贴图预览,反转,这两个都很好理解,就是字面意思，接下来深度贴图结果调整，勾选调整深度图级别，调整远端极限和近端极限,让画面尽量纯白纯黑，再调整下加码,把没用的干扰去掉</p><figure><img src="assets/davinci-depth-map-separate/shot-03.jpg" alt="切换到设置这里,进行参数调整" loading="lazy"><figcaption class="cap-bilingual">
 <div class="cap-zh">[00:27] 切换到设置这里,进行参数调整</div>
 <div class="cap-en"><button class="cap-speak" data-audio="audio/51c29485690c.mp3" type="button" aria-label="Play English audio">🔊</button><span>adjust</span></div>
 <audio class="cap-audio" src="audio/51c29485690c.mp3" preload="none"></audio>
@@ -95,7 +93,7 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <div class="cap-zh">[00:30] 电脑配置一般的话,先把质量改成更快</div>
 <div class="cap-en"><button class="cap-speak" data-audio="audio/f04e83b77617.mp3" type="button" aria-label="Play English audio">🔊</button><span>On-screen tutorial step in DaVinci Resolve</span></div>
 <audio class="cap-audio" src="audio/f04e83b77617.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">00:52–01:16</span>隔离出特定的深度,作用是从深度图里</h2><p>隔离出特定的深度,作用是从深度图里；勾出一个特定距离的物体,比如单独选中离镜头3米的人腿；深度贴图优化,用来优化深度图的边缘,消除噪点,让选区更干净；高级,默认自动就好；最后关闭预览,就可以对选区进行调色了</p><figure><img src="assets/davinci-depth-map-separate/shot-05.jpg" alt="隔离出特定的深度,作用是从深度图里" loading="lazy"><figcaption class="cap-bilingual">
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">00:52–01:16</span>勾出一个特定距离的物体</h2><p>隔离出特定的深度,作用是从深度图里，勾出一个特定距离的物体,比如单独选中离镜头3米的人腿，深度贴图优化,用来优化深度图的边缘,消除噪点,让选区更干净，高级,默认自动就好，最后关闭预览,就可以对选区进行调色了</p><figure><img src="assets/davinci-depth-map-separate/shot-05.jpg" alt="隔离出特定的深度,作用是从深度图里" loading="lazy"><figcaption class="cap-bilingual">
 <div class="cap-zh">[00:52] 隔离出特定的深度,作用是从深度图里</div>
 <div class="cap-en"><button class="cap-speak" data-audio="audio/f38346dab178.mp3" type="button" aria-label="Play English audio">🔊</button><span>On-screen tutorial step in DaVinci Resolve</span></div>
 <audio class="cap-audio" src="audio/f38346dab178.mp3" preload="none"></audio>

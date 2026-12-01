@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>口播气口停顿处理四楼达芬奇平滑剪切教程</h1>
   <div><span class="tag">达芬奇</span><span class="tag">教程</span><span class="tag">小红书</span></div>
-  <p class="summary-line">剪辑口播视频,很容易出现气口或者停顿</p>
-  <div class="card"><h3>剪辑口播视频,很容易出现气口或者停顿</h3><p>剪辑口播视频,很容易出现气口或者停顿</p></div><div class="card"><h3>这段视频我把中间的一段剪辑掉了</h3><p>这段视频我把中间的一段剪辑掉了</p></div><div class="card"><h3>拖动到剪辑点的位置</h3><p>拖动到剪辑点的位置</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">剪辑口播视频,很容易出现气口或者停顿<br/>剪辑掉这些无效片段后,又会出现卡顿和明显的剪辑感<br/>使用达芬奇的平滑剪接,可以一键处理掉这个问题<br/>这段视频我把中间的一段剪辑掉了<br/>现在明显可以看出来中间是有剪辑的痕迹</div>
+  <p class="summary-line">「🎧：波纹音频✂️：达芬奇」：pre-head再是别为静音的音频段开始前保留的帧数；post-tau再是别为静音的音频段节为保留的帧数；预指判断是否为静音音量的零介质。</p>
+  <div class="card"><h3>预指判断是否为静音音量的零介质</h3><p>达芬奇一键处理口播视频气口停顿问题。选择片段 audio operations,repo delete silence。</p></div><div class="card"><h3>这段视频我把中间现在明显可以看出来中间是有剪辑的痕迹这段视频我把中间的一段剪辑掉了</p></div><div class="card"><h3>拖动到剪辑如果还是感觉到卡顿<p>拖动到剪辑点的位置</p></div>
+  <div class="card"pre-head再是别为静音的音频段开始前保留的帧数剪辑的痕迹</h3><div class="action">剪辑口播视频,很容易出现气口或者停顿<br/>剪辑掉这些无效片段后,又会出现卡顿和明显的剪辑感<br/>使用达芬奇的平滑剪接,可以一键处理掉这个问题<br/>这段视频我把中间的一段剪辑掉了<br/>现在明显可以看出来中间是有剪辑的痕迹</div>
   <div class='pitfall'>口播可能有同音错字，已按画面步骤校对；参数以检查器实值为准。</div>
   <div class='bound'>短视频速览；具体菜单名以你安装的 Resolve 语言包为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>剪辑口播视频,很容易出现气口或者停顿</p></div>
+  <div class="conclusion"><h2>结论</h2><p>「🎧：波纹音频✂️：达芬奇」：pre-head再是别为静音的音频段开始前保留的帧数；post-tau再是别为静音的音频段节为保留的帧数；预指判断是否为静音音量的零介质。</p></div>
   <p class="footer">来源：小红书 · 薯条（达芬奇教程） · 2026-11-07</p>
 </div>
     </div>

@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>相机视频录制Log模式是什么？Slog3曲线原理</h1>
   <div><span class="tag">摄影</span><span class="tag">相机</span><span class="tag">原理</span></div>
-  <p class="summary-line">同一个画面里,逆光的太阳比树荫底下亮了一万多倍。</p>
-  <div class="card"><h3>同一个画面里,逆光的太阳比树荫底下亮了一万多倍。</h3><p>同一个画面里,逆光的太阳比树荫底下亮了一万多倍。</p></div><div class="card"><h3>右边是RED的LOCK3G10,中晖只在三分之一</h3><p>右边是RED的LOCK3G10,中晖只在三分之一,往上流足了10档。</p></div><div class="card"><h3>第二,LOCK按中灰和波形来曝光,画面看着偏灰,</h3><p>第二,LOCK按中灰和波形来曝光,画面看着偏灰,还是正常的。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">同一个画面里,逆光的太阳比树荫底下亮了一万多倍。<br/>可一段十倍的视频,每种颜色只有1024个台阶,<br/>一万多倍的明暗要怎么装进这一千多格里?<br/>答案就是Loud曲线。<br/>先看传感器,每个像素就像一只接光的小桶,</div>
+  <p class="summary-line">「相机视频录制Log模式是什么」：如果按光量的比例直接存,最亮的那一档一口气就占一半,512格；只有上线超过7.7档,S-LOCK3才会先被切掉；如果上线在中晖以上6档,S-LOCK3能用上791格,LOCK3G10只用到653格。</p>
+  <div class="card"><h3>如果按光量的比例直接存</h3><p>如果按光量的比例直接存,最亮的那一档一口气就占一半,512格。所以PILOT一定要用10-bit。</p></div><div class="card"><h3>右边是RED的LOCK3G只有上线超过7.7档D的LOCK3G10,中晖只在三分之一,往上流足了10档。</p></div><div class="card"><h3>第二,LOCK按中灰和波形来曝光,画面看着偏灰,</h它的暗部格子更少看着偏灰,还是正常的。</p></div>
+  <div class="card"><h3>只有上线超过7.7档</h3><div class="action">同一个画面里,逆光的太阳比树荫底下亮了一万多倍。<br/>可一段十倍的视频,每种颜色只有1024个台阶,<br/>一万多倍的明暗要怎么装进这一千多格里?<br/>答案就是Loud曲线。<br/>先看传感器,每个像素就像一只接光的小桶,</div>
   <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
   <div class='bound'>影像原理向；机身与镜头组合不同结论会有差异。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>同一个画面里,逆光的太阳比树荫底下亮了一万多倍。</p></div>
+  <div class="conclusion"><h2>结论</h2><p>「相机视频录制Log模式是什么」：如果按光量的比例直接存,最亮的那一档一口气就占一半,512格；只有上线超过7.7档,S-LOCK3才会先被切掉；如果上线在中晖以上6档,S-LOCK3能用上791格,LOCK3G10只用到653格。</p></div>
   <p class="footer">来源：小红书 · 克劳德知识科普 · 2026-11-10</p>
 </div>
     </div>

@@ -72,7 +72,7 @@ tr:nth-child(even) td{background:#fafbfc}
 
   <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node">前提<br/>能冷的物体/暗面</div><span class="arrow">→</span><div class="node-green">还原<br/>校白平衡 → 再加暖</div><span class="arrow">→</span><div class="node-orange">影调<br/>大遮罩分区</div><span class="arrow">→</span><div class="node-blue">染色<br/>全局加冷 → 并行保暖</div></div></div>
 
-  <div class="correction"><h3>常见误解与认知纠偏</h3><p>ASR「竞争」校正为「静帧」；「中晖」校正为「中灰」；「H大色轮」校正为「HDR 色轮」；「L的加P/2D加P」校正为「Shift+P」；「直映下」校正为「只影响」；「高光劃快」校正为「高光滑块」；「不好度/好度」校正为「饱和度」；「绿色」合成模式校正为「屏幕」；「1级交死轮」校正为「一级校色轮」；「掩饰」语境为「演示」。</p><p>误区：把受光暖色硬染成画面最冷。</p><p>误区：保持错误白平衡的「好看暖」当风格。</p><p>误区：只用一级校色轮按曝光分区做冷暖。</p></div>
+  <div class="correction"><h3>常见误解与认知纠偏</h3><p>ASR「竞争」校正为「静帧」；「中晖」校正为「中灰」；「H大色轮」校正为「HDR 色轮」；「L的加P/2D加P」校正为「Shift+P」；「直映下」校正为「只影响」；「高光划快」校正为「高光滑块」；「不好度/好度」校正为「饱和度」；「绿色」合成模式校正为「屏幕」；「1级交死轮」校正为「一级校色轮」；「掩饰」语境为「演示」。</p><p>误区：把受光暖色硬染成画面最冷。</p><p>误区：保持错误白平衡的「好看暖」当风格。</p><p>误区：只用一级校色轮按曝光分区做冷暖。</p></div>
 
   <div class="section"><h2 class="sec-title">观点拆解：在讲什么 → 关键理解 → 怎么用 → 原文依据</h2>
     <div class="card ">
