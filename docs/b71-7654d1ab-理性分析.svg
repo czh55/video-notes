@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2259" viewBox="0 0 1320 2259">
+  <foreignObject x="0" y="0" width="1320" height="2259">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>每日芯知 75 -- 交换机深度拆解</h1>
   <div><span class="tag">科技</span><span class="tag">原理</span><span class="tag">硬核</span></div>
-  <p class="summary-line">之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</p>
-  <div class="card"><h3>之前我们拆过一柜GB300,72颗GPU,靠柜子</h3><p>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</p></div><div class="card"><h3>难就难在几,两个口同时要往同一个口送,总有一个要</h3><p>难就难在几,两个口同时要往同一个口送,总有一个要等。</p></div><div class="card"><h3>往里,是处理包头的流水线,先拆包头,再查表。</h3><p>往里,是处理包头的流水线,先拆包头,再查表。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。<br/>也拆过光模块,把电变成光,送进光纤。<br/>可一个AI机房,有几万颗GPU,分在几百上千个柜子里。<br/>柜子和柜子之间,数据怎么找到对方?<br/>靠的是这种不起眼的铁盒子,交换机。</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">不算光模块,整机平时的功耗,大约310瓦，再放大这颗交换芯片,四周一圈,是128条高速收发通道,每条每秒25G,四条拼成一个100G的口</p>
+  <div class="card"><h3>先看面单,再查一张表,这个地址该从几</h3><p>每个包前面有一段包头,写着要去哪,就像快递的面单，包一进门,交换机先看面单,再查一张表,这个地址该从几号口出去。就像寄快递,不是每两户人家之间修一条路,而是所有包裹,先送到分解中心，那交换机怎么转?数据在网络里,是切成一个个小包发的。</p></div><div class="card"><h3>正中间那块散热片下面</h3><p>先开盖子,正中间那块散热片下面,是整台机器的核心,交换芯片，博通的Tomahawk,一颗芯片,每秒能交换3.2TB的数据。整机平时的功耗。</p></div><div class="card"><h3>是处理包头的流水线</h3><p>往里,是处理包头的流水线,先拆包头,再查表，正中间是缓存,一共16兆,要出门的包在这里排队,轮到谁,就从哪个口送出去。所以,交换芯片拼命变大,2014年,这颗是3.2T,2022年,到了51.2T,去年出货的最新一代是102.4T。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">整机平时的功耗<br/>是处理包头的流水线<br/>正中间那块散热片下面<br/>交换芯片拼命变大<br/>32个口的信号,从口里直接走陷进这颗芯片,中间不经过别的芯片,延迟和功耗都更低</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>技术科普；细节以原笔记与公开资料为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>之前我们拆过一柜GB300,72颗GPU,靠柜子中间这九个交换托盘,连成一台。</p></div>
+  <div class="conclusion"><h2>结论</h2><p>不算光模块,整机平时的功耗,大约310瓦，再放大这颗交换芯片,四周一圈,是128条高速收发通道,每条每秒25G,四条拼成一个100G的口</p></div>
   <p class="footer">来源：小红书 · 芯知研究所 · 2026-11-29</p>
 </div>
     </div>

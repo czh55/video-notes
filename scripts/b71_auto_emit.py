@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from b71_dualtrack_lib import extract_frames, fmt_duration  # noqa: E402
 from b71_emit_dualtrack import emit  # noqa: E402
+from b71_editorial import summarize_video, summarize_image_note, clean_line, to_simplified  # noqa: E402
 
 WORK = ROOT / "_work" / "b71"
 LOG = WORK / "auto-emit.log"
@@ -243,6 +244,7 @@ def classify(title: str, slug: str) -> tuple[str, list[str], str, str]:
 
 
 def build_spec(key: str, slug: str, title_hint: str, url: str) -> dict | None:
+    """已废弃口播直出；新逻辑见 b71_rebuild_quality / b71_editorial。"""
     meta_p = WORK / key / f"{slug}.meta.json"
     if not meta_p.exists():
         return None

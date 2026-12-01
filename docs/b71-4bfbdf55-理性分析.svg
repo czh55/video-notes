@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2193" viewBox="0 0 1320 2193">
+  <foreignObject x="0" y="0" width="1320" height="2193">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>LUT不是魔法！达芬奇先转色彩空间再套</h1>
   <div><span class="tag">视频</span><span class="tag">创作</span><span class="tag">技巧</span></div>
-  <p class="summary-line">如果你是在製作YouTube影片</p>
-  <div class="card"><h3>如果你是在製作YouTube影片</h3><p>如果你是在製作YouTube影片</p></div><div class="card"><h3>這會問我們</h3><p>這會問我們</p></div><div class="card"><h3>顏色</h3><p>顏色</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">如果你是在製作YouTube影片<br/>而你想讓你的顏色看起來美麗<br/>那麼你可能會考慮使用LUT包<br/>在這段影片中<br/>我們會介紹一些最重要的東西</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">围绕「买了LUT包，套上去却不好看」给出可验证标准与反例</p>
+  <div class="card"><h3>围绕「买了LUT包</h3><p>围绕「买了LUT包，套上去却不好看」给出可验证标准与反例。真相来了：LUT 不是魔法。</p></div><div class="card"><h3>📌 Log 素材要先用色彩空间转换（CST）转成 Rec.</h3><p>📌 Log 素材要先用色彩空间转换（CST）转成 Rec. 709。📌 LUT 放在第二个节点。</p></div><div class="card"><h3>📌 每个镜头曝光和光线不同</h3><p>📌 每个镜头曝光和光线不同，进 LUT 前要先微调 Lift、Gamma、Gain。📌 LUT 只是强化画面本来就有的东西。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">围绕「买了LUT包，套上去却不好看」给出可验证标准与反例<br/>真相来了：LUT 不是魔法<br/>📌 Log 素材要先用色彩空间转换（CST）转成 Rec. 709<br/>📌 LUT 放在第二个节点<br/>📌 每个镜头曝光和光线不同，进 LUT 前要先微调 Lift、Gamma、Gain</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>影像创作经验向；机身/软件参数以实机为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>如果你是在製作YouTube影片</p></div>
+  <div class="conclusion"><h2>结论</h2><p>围绕「买了LUT包，套上去却不好看」给出可验证标准与反例</p></div>
   <p class="footer">来源：小红书 · GNU角马评测精选 · 2026-11-29</p>
 </div>
     </div>

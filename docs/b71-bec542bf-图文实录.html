@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="「CPU全解析，原理是什么？怎么造出来的？」教程要点：这一期我们把CPU讲透 → CPU叫中央处理器 → 是电脑手机里负责指挥一切的那颗芯片 → 一句话说；详见正文。">
+<meta name="description" content="「CPU全解析，原理是什么？怎么造出来的？」：这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟；2019年，AMD又换了一种造法，不再把所有东西，做在一整块大芯片上，而是拆成几块小芯片；再封装在一起。">
 <title>CPU全解析，原理是什么？怎么造出来的？｜图文实录</title>
 <style>*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
@@ -61,553 +61,156 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
   <a class="source-link" href="https://xhslink.cn/o/4I05a4y3Meg" target="_blank" rel="noopener">→ 原视频链接</a>
 </header>
 <nav class="toc"><h3>内容导航</h3>
-<a href="#ch1">这一期我们把CPU讲透</a>
-<a href="#ch2">2020年</a>
-<a href="#ch3">有32MB</a>
+<a href="#ch1">再把几十个门接起来</a>
+<a href="#ch2">再封装在一起</a>
+<a href="#ch3">在指令的写法</a>
 <a href="#transcript">口述/画面要点</a>
 </nav>
 <article>
 <div class="content-points">
   <h2>内容要点</h2>
-  <p>「CPU全解析，原理是什么？怎么造出来的？」教程要点：这一期我们把CPU讲透 → CPU叫中央处理器 → 是电脑手机里负责指挥一切的那颗芯片 → 一句话说；详见正文。</p>
+  <p>「CPU全解析，原理是什么？怎么造出来的？」：这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟；2019年，AMD又换了一种造法，不再把所有东西，做在一整块大芯片上，而是拆成几块小芯片；再封装在一起。</p>
   <h3>知识结构</h3>
-  <div class="summary-row"><span class="time-marker">[00:00–03:56]</span><div><strong>这一期我们把CPU讲透</strong><p>这一期我们把CPU讲透</p></div></div>
-<div class="summary-row"><span class="time-marker">[03:55–08:07]</span><div><strong>2020年</strong><p>2020年</p></div></div>
-<div class="summary-row"><span class="time-marker">[08:06–11:28]</span><div><strong>有32MB</strong><p>有32MB</p></div></div>
+  <div class="summary-row"><span class="time-marker">[00:00–03:32]</span><div><strong>再把几十个门接起来</strong><p>再把几十个门接起来，就能做加法，在二进制里，向前进一位，这样的小单元排成64个一排。它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来。</p></div></div>
+<div class="summary-row"><span class="time-marker">[03:41–07:28]</span><div><strong>再封装在一起</strong><p>再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X。这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟。</p></div></div>
+<div class="summary-row"><span class="time-marker">[07:38–11:28]</span><div><strong>在指令的写法</strong><p>在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长。从2021年开始，也用这种设计，常有人问，X86和ARM哪个更好，两者最大的区别。</p></div></div>
 
-  <div class="steps"><strong>总步骤</strong><ol><li>5.7</li></ol></div>
-  <div class="takeaway-box"><strong>总结</strong><p>这一期我们把CPU讲透</p></div>
-  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <div class="steps"><strong>总步骤</strong><ol><li>这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟</li><li>2019年，AMD又换了一种造法，不再把所有东西，做在一整块大芯片上，而是拆成几块小芯片</li><li>再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X</li><li>负责连接内存，显卡和各种接口，下面还有一个很小的显卡，走进一块计算芯粒，8个核心分成两排</li><li>在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
 </div>
-<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–03:56</span>这一期我们把CPU讲透</h2><p>这一期我们把CPU讲透；CPU叫中央处理器；是电脑手机里负责指挥一切的那颗芯片；一句话说；它像几位按公单干活的老师傅；每一步都很简单；但一秒钟能做几十一步；2004年；英特尔最快的奔腾4；频率是3.8GHz；20年后；AMD的锐龙99950X是5.7GHz；只高了一半；可按单核跑分；破成快了将近7倍；也就是说；同样一拍；今天的CPU能多干4倍多的活；多出来的速度从哪里来；就是这一期最后要回答的问题；我们从最简单的讲起；CPU到底在干什么；你在电脑上做的每一件事；比如打开一张照片；背后都是一张很长的公单；叫程序；公单上的每一步；叫一条指令；指令其实只有三大类；做一次算数；把数据从一个地方搬到另一个地方；或者看看条件；决定下一步挑到哪里；打开一张照片；CPU要执行的指令；通常有几亿条；在CPU眼里；每条指令都是一串零合一；一颗CPU能听懂的全部指令角；它的指令集；就像一门语言的词典；电脑上的英特尔和AMD；用的是X86；手机和苹果电脑；用的是ARM；还有一套任何人都能免费用的；叫RISC-V；同一个程序；换一种指令集；就要重新翻译；CPU干活是材质节拍的；芯片里有一个时钟；每跳一下；所有部件一起往前走一步；5.7；GHz的意思；就是每秒跳57以下；一拍只有0.18纳秒；光在这段时间里；只能走5厘米多；CPU是用晶体管搭出来的；晶体管；就是一个用电控制的开关；控制端加上电；它就导通；不加电；它就断开；通和断；正好对应一合零；把几个开关接在一起；就能做简单的判断；两个开关串起来；两个都开灯采量；这叫鱼；并起来；开一个就亮；这叫货；这种几个晶体管；组成的小电路；叫逻辑门；它是所有计算的金目；再把几十个门接起来；就能做加法；在二进制里；1加1等于10；本位写0；向前进一位；这样的小单元排成64个一排；就能一拍算完；两个很大的数项加；惩罚；比较；班数据；全都是用门这样；一层次拼出来的；一颗锐龙；99950X里；大约有200亿个晶体管；CPU能做的所有事；说到底；都是这200亿个开关；在每一排里；重新开合一次；CPU的历史；可以分成五段；第一颗；做在一块芯片上的CPU；个人电脑时代频率；大战多核时代；最后是手机和心力的时代；1971年；英特尔为一家；日本计算器公司；做出了4004；这是第一颗；把整个CPU；做在一块芯片上的产品；叫微处理器；它只有2300个晶体管；每秒跳74万排；1978年的8086；定下了X86这套指令机；它的一个兄弟型号；装进了1981年的；IBM个人电脑；从此；个人电脑就一直说；X86这门语言；1985年的386；把它升到32位；一次能处理更大的数；直到今天；你电脑里的CPU；依然能执行；40多年前的X86程序；1990年代到2000年代初；英特尔和AMD拼的；主要是频率；几年就翻一倍；2000年发布的奔腾4；就是为高频率专门设计的；2004年奔腾4；冲到3.8GHz；原计划的4GHz版本；却取消了；下一代芯片；也一起取消；原因是太热太费电；频率大战；就停在了这里；频率上不去；厂家就换了一个方向；在一颗芯片里；放好几个CPU；每一个叫一个核心；2005年；第一批双核电脑CPU上市；今天的高端电脑CPU；已经有十几个核心；第17；一套更神电的指令集；ARM同质的手机</p><figure><img src="assets/b71-bec542bf/shot-01.jpg" alt="这一期我们把CPU讲透" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:00] 这一期我们把CPU讲透</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/db24d554e00e.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/db24d554e00e.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-02.jpg" alt="CPU叫中央处理器" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:02] CPU叫中央处理器</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/7472e8867ca4.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/7472e8867ca4.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-03.jpg" alt="是电脑手机里负责指挥一切的那颗芯片" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:04] 是电脑手机里负责指挥一切的那颗芯片</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/224fbde4dcb2.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/224fbde4dcb2.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">03:55–08:07</span>2020年</h2><p>2020年；苹果把自己设计的；ARM芯片M1；装进电脑；性能不输；当时的电脑CPU耗电却低得多；2019年；AMD又换了一种造法；不再把所有东西；做在一整块大芯片上；而是拆成几块小芯片；再封装在一起；每一块小芯片；叫一个芯粒；小芯片量频率更高；也更便宜；我们接下来要拆的9950X；就是这样造的；先看外面；桌顶上那块金属式顶盖；负责把热量传给散热器；翻过来；底部有1718个金色触碟；电和数据都从这里进出；揭开顶盖；下面是三块小芯片；两块一样的是计算芯粒；每块里有8个核心；用台积电4纳米工艺制造；面积只有大约70平方毫米；比指甲盖还小；另一块是输入输出芯粒；负责连接内存；显卡和各种接口；下面还有一个很小的显卡；走进一块计算芯粒；8个核心分成两排；中间这一大片是他们共用的缓存；有32MB；缓存是一块离核心很近的小存储；用来放马上要用的数据；再走进一个核心；它的前半部分负责把指令读进来；看懂；后半部分是一排算数单元；真正动手计算；旁边还贴着两块更小更快的缓存；专门给这一个核心用；一条指令在核心里大致要走四步；第一步；把它从缓存里取出来；叫取值；第二步；看懂它要干什么；要用哪些数；叫一码；第三步；交给算数单元取算；叫执行；第四步；把结果存回去；叫写回；算的时候；数字就放在核心里一排很小的格子里；叫寄存器；它就是老师傅手里拿着的东西；用起来不用等；如果每条指令都老老实实一步一步走完；再开始下一条；四拍才能做完一条；早期的CPU差不多就是这样干的；现在回到开头的问题；频率只涨了一半；剩下的四倍多；来自每一拍里干的活更多了；办法主要有五个；流水线；一次做好几条；拆入口；不按顺序做；还有缓存；第一招是流水线；想象一间洗衣房；有洗 烘 叠 三台机器；如果一件衣服三步全做完；再洗下一件；机器大部分时间都闲着；更好的办法是；第一件进烘干机的时候；第二件就开始洗；每件衣服花的时间没变；但每一个时间都能出来一件；CPU也是这样；把一条指令拆成十几个小宫位；每一拍所有宫位上；都有一条指令在往前走；第二招；一次做好几条；核心里不止一条流水线；而是好几条并排；9950X的核心；每一拍最多能把八条指令；同时送进执行区；第三招；猜路口；程序里到处是；如果这样；就跳到那里的岔路；可流水线很长；等条件算出来再走；前面十几个宫位都要空着；所以CPU会先猜一条路；直接往下走；这叫分支与侧；猜对了一点时间都不浪费；猜错了；就把走错路的工作全部倒掉；损失十几拍；现代CPU；根据过去走过的路来猜；有测试显示；猜对的比例大约有96%；第四招；不按顺序做；将乱序执行；如果一条指令卡住了；比如；再点一个数据；后面不依赖它的指令；就先插队做掉；不过；结果最后会按原来的顺序交出去；所以程序看起来；还是一步一步执行的；9950X的一个核心；能同时排着448条指令；从里面挑能做的先做；第五招；是缓存；先说为什么需要它；内存太远了；9950X；从内存条里取一个数；要等大约70纳秒；70纳秒；听起来很短；但按5.7GHz算；等于白白等了400排；在这段时间里；核心本来能做上千条指令；所以；CPU在核心和内存之间；放了好几层缓存；就像老师傅干活；手里拿着的是寄存器；书桌上的一级缓存；只有48KB；4拍就能拿到；身后书架上的二级缓存；有1MB；要14拍；走廊镜头的三级缓存</p><figure><img src="assets/b71-bec542bf/shot-04.jpg" alt="2020年" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[03:55] 2020年</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/c7f2d4339c0b.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/c7f2d4339c0b.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-05.jpg" alt="苹果把自己设计的" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[03:56] 苹果把自己设计的</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/8b910807023f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/8b910807023f.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-06.jpg" alt="ARM芯片M1" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[03:57] ARM芯片M1</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/34c23004e8aa.mp3" type="button" aria-label="Play English audio">🔊</button><span>ARM M1</span></div>
-<audio class="cap-audio" src="audio/34c23004e8aa.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">08:06–11:28</span>有32MB</h2><p>有32MB；大约50拍；实在没有；实在没有；才去隔壁机的仓库；也就是内存；要等400排；程序用到的数据；绝大部分都能在；书桌和书架上找到；CPU还会提前把；可能要用的数据搬过来；这样；核心就很少需要去仓库的；缓存对游戏特别重要；AMD带X3D后置的型号；在计算心力下面；又叠了一层；64MB的缓存芯片；玩很多游戏；都明显更快；把这五招合在一起；就是开头那个问题的答案；20年里；频率只高了一半；单靠更长；更多的流水线；更准的猜测；更大的等候区；和更大的缓存；同样一拍；干的活多了四倍多；既然频率这么好用；为什么不一直往上拧；因为太热了；频率越高；晶体管需要的电压就越高；而发热大致跟电压的平方；沉上频率成正比；所以频率往上提一点；发热就涨很多；按粗略的估算；频率翻一倍；发热可能要多好几倍；指甲盖大小的芯片；散不掉这么多热；换一个思路；与其让一个核心；跑得特别快；不如放好几个；稍慢一点的核心；总得火干得更多；也更省电；9950X有16个核心；但多核；只对能拆开的火有用；比如；同时导出100张照片；像上一期讲过的；连环题那样；每一步；都要等上一步的火；核心再多；也帮不上忙；所以单核速度；直到今天；仍然很重要；就算一个核心；全力在跑；它的算数单元；也经常有空着的时候；所以；很多CPU；让一个核心；同时接两张公单；用对方的空单来干活；这叫超线程；每一张公单；叫一个线程；所以；9950X是；16核心；32线程；还有一种办法；叫大小核；把又快又费电的；大核心；和省电的小核心；放在一起；轻火交给小核心；重火才叫行大核心；手机很早就这么做了；Intel的电脑CPU；从2021年开始；也用这种设计；常有人问；X86和ARM哪个更好；两者最大的区别；在指令的写法；X86的指令；有长有短；读起来；要先找出；每一条从哪里开始；ARM的每条指令一样长；读起来更省事；但到了今天；两边的核心内部；用的都是同样那几招；流水线；拆路口；乱序执行；和大环存；芯片设计和制造工艺；对快慢；省电的影响；比指令机本身大得多；苹果M系列省电；主要靠的是这些；而不只是因为用了ARM；最后说说制程；你常听到的；4nm；3nm；叫制程；指的是；制造晶体管的；那一代工艺；今天这些数字；只是代号；芯片上；并没有哪个部件；真的只有4nm款；但代号越小；晶体管；就做得越小；越密；同样大小的芯片；能放更多晶体管；也更省电；4004只有2300个晶体管；今天的9950X；大约有200一个；50多年翻了；将近1000万倍；说到底；CPU一直在做同一件事；按公单；一步一步往下做；50多年来；工程师把这件事；拆成流水线；学会拆路口；学会插队；在手边白满缓存；再把一位老师傅；变成十几位；满一拍能做的事；越来越多；这才有了今天的速度</p><figure><img src="assets/b71-bec542bf/shot-07.jpg" alt="有32MB" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[08:06] 有32MB</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/3696f8fdfdfc.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/3696f8fdfdfc.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-08.jpg" alt="大约50拍" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[08:07] 大约50拍</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/154eab0d5dd3.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/154eab0d5dd3.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-09.jpg" alt="实在没有" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[08:08] 实在没有</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/6e7fc2cc856b.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/6e7fc2cc856b.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-10.jpg" alt="这才有了今天的速度" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[10:53] 这才有了今天的速度</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/5e8ae9369173.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/5e8ae9369173.mp3" preload="none"></audio>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–03:32</span>再把几十个门接起来</h2><p>再把几十个门接起来，就能做加法，在二进制里，向前进一位，这样的小单元排成64个一排。它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来。个人电脑就一直说，X86这门语言，1985年的386，把它升到32位，一次能处理更大的数。</p><figure><img src="assets/b71-bec542bf/shot-01.jpg" alt="它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:34] 它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/27ae584f5bc8.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/27ae584f5bc8.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-02.jpg" alt="它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:43] 它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/27ae584f5bc8.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/27ae584f5bc8.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-03.jpg" alt="个人电脑就一直说，X86这门语言，1985年的386，把它升到32位，一次能处理更大的数" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:52] 个人电脑就一直说，X86这门语言，1985年的386，把它升到32位，一次能处理更大的数</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/0fcd5c7a5ee3.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/0fcd5c7a5ee3.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">03:41–07:28</span>再封装在一起</h2><p>再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X。这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟。负责连接内存，显卡和各种接口，下面还有一个很小的显卡，走进一块计算芯粒，8个核心分成两排。</p><figure><img src="assets/b71-bec542bf/shot-04.jpg" alt="再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:00] 再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ee8dcee1f2b5.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/ee8dcee1f2b5.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-05.jpg" alt="这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[05:09] 这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/135ed7878966.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/135ed7878966.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-06.jpg" alt="负责连接内存，显卡和各种接口，下面还有一个很小的显卡，走进一块计算芯粒，8个核心分成两排" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:18] 负责连接内存，显卡和各种接口，下面还有一个很小的显卡，走进一块计算芯粒，8个核心分成两排</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/74ce2573e63b.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/74ce2573e63b.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-07.jpg" alt="在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[07:27] 在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/60baae411f39.mp3" type="button" aria-label="Play English audio">🔊</button><span>，X86 ， ， ， ，ARM</span></div>
+<audio class="cap-audio" src="audio/60baae411f39.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">07:38–11:28</span>在指令的写法</h2><p>在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长。从2021年开始，也用这种设计，常有人问，X86和ARM哪个更好，两者最大的区别。而不只是因为用了ARM，最后说说制程，你常听到的，4nm，3nm，制造晶体管的。</p><figure><img src="assets/b71-bec542bf/shot-08.jpg" alt="从2021年开始，也用这种设计，常有人问，X86和ARM哪个更好，两者最大的区别" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:36] 从2021年开始，也用这种设计，常有人问，X86和ARM哪个更好，两者最大的区别</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/dd8c7af774c5.mp3" type="button" aria-label="Play English audio">🔊</button><span>2021 ， ， ，X86 ARM ，</span></div>
+<audio class="cap-audio" src="audio/dd8c7af774c5.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-09.jpg" alt="而不只是因为用了ARM，最后说说制程，你常听到的，4nm，3nm，制造晶体管的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[09:44] 而不只是因为用了ARM，最后说说制程，你常听到的，4nm，3nm，制造晶体管的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e4d4cb12c511.mp3" type="button" aria-label="Play English audio">🔊</button><span>ARM， ， ，4nm，3nm，</span></div>
+<audio class="cap-audio" src="audio/e4d4cb12c511.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-bec542bf/shot-10.jpg" alt="而不只是因为用了ARM，最后说说制程，你常听到的，4nm，3nm，制造晶体管的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[10:53] 而不只是因为用了ARM，最后说说制程，你常听到的，4nm，3nm，制造晶体管的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e4d4cb12c511.mp3" type="button" aria-label="Play English audio">🔊</button><span>ARM， ， ，4nm，3nm，</span></div>
+<audio class="cap-audio" src="audio/e4d4cb12c511.mp3" preload="none"></audio>
 </figcaption></figure></section>
 <section class="transcript-section" id="transcript">
-<details class="transcript-collapsible"><summary>口述/画面要点（484段）</summary>
+<details class="transcript-collapsible"><summary>口述/画面要点（87段）</summary>
 <div class="transcript-body">
 <p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
-<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>这一期我们把CPU讲透</p></div>
-<div class="transcript-row"><time>00:02</time><p>CPU叫中央处理器</p></div>
-<div class="transcript-row"><time>00:04</time><p>是电脑手机里负责指挥一切的那颗芯片</p></div>
-<div class="transcript-row"><time>00:07</time><p>一句话说</p></div>
-<div class="transcript-row"><time>00:08</time><p>它像几位按公单干活的老师傅</p></div>
-<div class="transcript-row"><time>00:10</time><p>每一步都很简单</p></div>
-<div class="transcript-row"><time>00:12</time><p>但一秒钟能做几十一步</p></div>
-<div class="transcript-row"><time>00:14</time><p>2004年</p></div>
-<div class="transcript-row"><time>00:16</time><p>英特尔最快的奔腾4</p></div>
-<div class="transcript-row"><time>00:17</time><p>频率是3.8GHz</p></div>
-<div class="transcript-row"><time>00:19</time><p>20年后</p></div>
-<div class="transcript-row"><time>00:20</time><p>AMD的锐龙99950X是5.7GHz</p></div>
-<div class="transcript-row"><time>00:24</time><p>只高了一半</p></div>
-<div class="transcript-row"><time>00:25</time><p>可按单核跑分</p></div>
-<div class="transcript-row"><time>00:26</time><p>破成快了将近7倍</p></div>
-<div class="transcript-row"><time>00:28</time><p>也就是说</p></div>
-<div class="transcript-row"><time>00:29</time><p>同样一拍</p></div>
-<div class="transcript-row"><time>00:30</time><p>今天的CPU能多干4倍多的活</p></div>
-<div class="transcript-row"><time>00:33</time><p>多出来的速度从哪里来</p></div>
-<div class="transcript-row"><time>00:34</time><p>就是这一期最后要回答的问题</p></div>
-<div class="transcript-row"><time>00:36</time><p>我们从最简单的讲起</p></div>
-<div class="transcript-row"><time>00:38</time><p>CPU到底在干什么</p></div>
-<div class="transcript-row"><time>00:40</time><p>你在电脑上做的每一件事</p></div>
-<div class="transcript-row"><time>00:42</time><p>比如打开一张照片</p></div>
-<div class="transcript-row"><time>00:44</time><p>背后都是一张很长的公单</p></div>
-<div class="transcript-row"><time>00:46</time><p>叫程序</p></div>
-<div class="transcript-row"><time>00:47</time><p>公单上的每一步</p></div>
-<div class="transcript-row"><time>00:48</time><p>叫一条指令</p></div>
-<div class="transcript-row"><time>00:49</time><p>指令其实只有三大类</p></div>
-<div class="transcript-row"><time>00:50</time><p>做一次算数</p></div>
-<div class="transcript-row"><time>00:51</time><p>把数据从一个地方搬到另一个地方</p></div>
-<div class="transcript-row"><time>00:53</time><p>或者看看条件</p></div>
-<div class="transcript-row"><time>00:54</time><p>决定下一步挑到哪里</p></div>
-<div class="transcript-row"><time>00:56</time><p>打开一张照片</p></div>
-<div class="transcript-row"><time>00:57</time><p>CPU要执行的指令</p></div>
-<div class="transcript-row"><time>00:58</time><p>通常有几亿条</p></div>
-<div class="transcript-row"><time>01:00</time><p>在CPU眼里</p></div>
-<div class="transcript-row"><time>01:01</time><p>每条指令都是一串零合一</p></div>
-<div class="transcript-row"><time>01:03</time><p>一颗CPU能听懂的全部指令角</p></div>
-<div class="transcript-row"><time>01:06</time><p>它的指令集</p></div>
-<div class="transcript-row"><time>01:07</time><p>就像一门语言的词典</p></div>
-<div class="transcript-row"><time>01:08</time><p>电脑上的英特尔和AMD</p></div>
-<div class="transcript-row"><time>01:10</time><p>用的是X86</p></div>
-<div class="transcript-row"><time>01:11</time><p>手机和苹果电脑</p></div>
-<div class="transcript-row"><time>01:12</time><p>用的是ARM</p></div>
-<div class="transcript-row"><time>01:14</time><p>还有一套任何人都能免费用的</p></div>
-<div class="transcript-row"><time>01:16</time><p>叫RISC-V</p></div>
-<div class="transcript-row"><time>01:17</time><p>同一个程序</p></div>
-<div class="transcript-row"><time>01:18</time><p>换一种指令集</p></div>
-<div class="transcript-row"><time>01:19</time><p>就要重新翻译</p></div>
-<div class="transcript-row"><time>01:21</time><p>CPU干活是材质节拍的</p></div>
-<div class="transcript-row"><time>01:23</time><p>芯片里有一个时钟</p></div>
-<div class="transcript-row"><time>01:25</time><p>每跳一下</p></div>
-<div class="transcript-row"><time>01:26</time><p>所有部件一起往前走一步</p></div>
-<div class="transcript-row"><time>01:28</time><p>5.7</p></div>
-<div class="transcript-row"><time>01:29</time><p>GHz的意思</p></div>
-<div class="transcript-row"><time>01:30</time><p>就是每秒跳57以下</p></div>
-<div class="transcript-row"><time>01:32</time><p>一拍只有0.18纳秒</p></div>
-<div class="transcript-row"><time>01:34</time><p>光在这段时间里</p></div>
-<div class="transcript-row"><time>01:35</time><p>只能走5厘米多</p></div>
-<div class="transcript-row"><time>01:38</time><p>CPU是用晶体管搭出来的</p></div>
-<div class="transcript-row"><time>01:40</time><p>晶体管</p></div>
-<div class="transcript-row"><time>01:41</time><p>就是一个用电控制的开关</p></div>
-<div class="transcript-row"><time>01:43</time><p>控制端加上电</p></div>
-<div class="transcript-row"><time>01:44</time><p>它就导通</p></div>
-<div class="transcript-row"><time>01:45</time><p>不加电</p></div>
-<div class="transcript-row"><time>01:46</time><p>它就断开</p></div>
-<div class="transcript-row"><time>01:47</time><p>通和断</p></div>
-<div class="transcript-row"><time>01:48</time><p>正好对应一合零</p></div>
-<div class="transcript-row"><time>01:50</time><p>把几个开关接在一起</p></div>
-<div class="transcript-row"><time>01:51</time><p>就能做简单的判断</p></div>
-<div class="transcript-row"><time>01:53</time><p>两个开关串起来</p></div>
-<div class="transcript-row"><time>01:54</time><p>两个都开灯采量</p></div>
-<div class="transcript-row"><time>01:55</time><p>这叫鱼</p></div>
-<div class="transcript-row"><time>01:56</time><p>并起来</p></div>
-<div class="transcript-row"><time>01:57</time><p>开一个就亮</p></div>
-<div class="transcript-row"><time>01:58</time><p>这叫货</p></div>
-<div class="transcript-row"><time>01:59</time><p>这种几个晶体管</p></div>
-<div class="transcript-row"><time>02:00</time><p>组成的小电路</p></div>
-<div class="transcript-row"><time>02:01</time><p>叫逻辑门</p></div>
-<div class="transcript-row"><time>02:02</time><p>它是所有计算的金目</p></div>
-<div class="transcript-row"><time>02:04</time><p>再把几十个门接起来</p></div>
-<div class="transcript-row"><time>02:05</time><p>就能做加法</p></div>
-<div class="transcript-row"><time>02:07</time><p>在二进制里</p></div>
-<div class="transcript-row"><time>02:08</time><p>1加1等于10</p></div>
-<div class="transcript-row"><time>02:09</time><p>本位写0</p></div>
-<div class="transcript-row"><time>02:10</time><p>向前进一位</p></div>
-<div class="transcript-row"><time>02:11</time><p>这样的小单元排成64个一排</p></div>
-<div class="transcript-row"><time>02:14</time><p>就能一拍算完</p></div>
-<div class="transcript-row"><time>02:15</time><p>两个很大的数项加</p></div>
-<div class="transcript-row"><time>02:16</time><p>惩罚</p></div>
-<div class="transcript-row"><time>02:17</time><p>比较</p></div>
-<div class="transcript-row"><time>02:18</time><p>班数据</p></div>
-<div class="transcript-row"><time>02:19</time><p>全都是用门这样</p></div>
-<div class="transcript-row"><time>02:20</time><p>一层次拼出来的</p></div>
-<div class="transcript-row"><time>02:22</time><p>一颗锐龙</p></div>
-<div class="transcript-row"><time>02:23</time><p>99950X里</p></div>
-<div class="transcript-row"><time>02:24</time><p>大约有200亿个晶体管</p></div>
-<div class="transcript-row"><time>02:26</time><p>CPU能做的所有事</p></div>
-<div class="transcript-row"><time>02:28</time><p>说到底</p></div>
-<div class="transcript-row"><time>02:29</time><p>都是这200亿个开关</p></div>
-<div class="transcript-row"><time>02:30</time><p>在每一排里</p></div>
-<div class="transcript-row"><time>02:31</time><p>重新开合一次</p></div>
-<div class="transcript-row"><time>02:33</time><p>CPU的历史</p></div>
-<div class="transcript-row"><time>02:34</time><p>可以分成五段</p></div>
-<div class="transcript-row"><time>02:35</time><p>第一颗</p></div>
-<div class="transcript-row"><time>02:36</time><p>做在一块芯片上的CPU</p></div>
-<div class="transcript-row"><time>02:38</time><p>个人电脑时代频率</p></div>
-<div class="transcript-row"><time>02:39</time><p>大战多核时代</p></div>
-<div class="transcript-row"><time>02:41</time><p>最后是手机和心力的时代</p></div>
-<div class="transcript-row"><time>02:43</time><p>1971年</p></div>
-<div class="transcript-row"><time>02:44</time><p>英特尔为一家</p></div>
-<div class="transcript-row"><time>02:45</time><p>日本计算器公司</p></div>
-<div class="transcript-row"><time>02:46</time><p>做出了4004</p></div>
-<div class="transcript-row"><time>02:47</time><p>这是第一颗</p></div>
-<div class="transcript-row"><time>02:48</time><p>把整个CPU</p></div>
-<div class="transcript-row"><time>02:49</time><p>做在一块芯片上的产品</p></div>
-<div class="transcript-row"><time>02:50</time><p>叫微处理器</p></div>
-<div class="transcript-row"><time>02:51</time><p>它只有2300个晶体管</p></div>
-<div class="transcript-row"><time>02:53</time><p>每秒跳74万排</p></div>
-<div class="transcript-row"><time>02:56</time><p>1978年的8086</p></div>
-<div class="transcript-row"><time>02:57</time><p>定下了X86这套指令机</p></div>
-<div class="transcript-row"><time>02:59</time><p>它的一个兄弟型号</p></div>
-<div class="transcript-row"><time>03:00</time><p>装进了1981年的</p></div>
-<div class="transcript-row"><time>03:01</time><p>IBM个人电脑</p></div>
-<div class="transcript-row"><time>03:03</time><p>从此</p></div>
-<div class="transcript-row"><time>03:04</time><p>个人电脑就一直说</p></div>
-<div class="transcript-row"><time>03:05</time><p>X86这门语言</p></div>
-<div class="transcript-row"><time>03:06</time><p>1985年的386</p></div>
-<div class="transcript-row"><time>03:07</time><p>把它升到32位</p></div>
-<div class="transcript-row"><time>03:09</time><p>一次能处理更大的数</p></div>
-<div class="transcript-row"><time>03:11</time><p>直到今天</p></div>
-<div class="transcript-row"><time>03:12</time><p>你电脑里的CPU</p></div>
-<div class="transcript-row"><time>03:13</time><p>依然能执行</p></div>
-<div class="transcript-row"><time>03:14</time><p>40多年前的X86程序</p></div>
-<div class="transcript-row"><time>03:16</time><p>1990年代到2000年代初</p></div>
-<div class="transcript-row"><time>03:18</time><p>英特尔和AMD拼的</p></div>
-<div class="transcript-row"><time>03:19</time><p>主要是频率</p></div>
-<div class="transcript-row"><time>03:21</time><p>几年就翻一倍</p></div>
-<div class="transcript-row"><time>03:23</time><p>2000年发布的奔腾4</p></div>
-<div class="transcript-row"><time>03:24</time><p>就是为高频率专门设计的</p></div>
-<div class="transcript-row"><time>03:26</time><p>2004年奔腾4</p></div>
-<div class="transcript-row"><time>03:27</time><p>冲到3.8GHz</p></div>
-<div class="transcript-row"><time>03:29</time><p>原计划的4GHz版本</p></div>
-<div class="transcript-row"><time>03:30</time><p>却取消了</p></div>
-<div class="transcript-row"><time>03:31</time><p>下一代芯片</p></div>
-<div class="transcript-row"><time>03:32</time><p>也一起取消</p></div>
-<div class="transcript-row"><time>03:33</time><p>原因是太热太费电</p></div>
-<div class="transcript-row"><time>03:35</time><p>频率大战</p></div>
-<div class="transcript-row"><time>03:36</time><p>就停在了这里</p></div>
-<div class="transcript-row"><time>03:38</time><p>频率上不去</p></div>
-<div class="transcript-row"><time>03:39</time><p>厂家就换了一个方向</p></div>
-<div class="transcript-row"><time>03:41</time><p>在一颗芯片里</p></div>
-<div class="transcript-row"><time>03:42</time><p>放好几个CPU</p></div>
-<div class="transcript-row"><time>03:43</time><p>每一个叫一个核心</p></div>
-<div class="transcript-row"><time>03:45</time><p>2005年</p></div>
-<div class="transcript-row"><time>03:46</time><p>第一批双核电脑CPU上市</p></div>
-<div class="transcript-row"><time>03:48</time><p>今天的高端电脑CPU</p></div>
-<div class="transcript-row"><time>03:49</time><p>已经有十几个核心</p></div>
-<div class="transcript-row"><time>03:51</time><p>第17</p></div>
-<div class="transcript-row"><time>03:52</time><p>一套更神电的指令集</p></div>
-<div class="transcript-row"><time>03:53</time><p>ARM同质的手机</p></div>
-<div class="transcript-row"><time>03:55</time><p>2020年</p></div>
-<div class="transcript-row"><time>03:56</time><p>苹果把自己设计的</p></div>
-<div class="transcript-row"><time>03:57</time><p>ARM芯片M1</p></div>
-<div class="transcript-row"><time>03:58</time><p>装进电脑</p></div>
-<div class="transcript-row"><time>03:59</time><p>性能不输</p></div>
-<div class="transcript-row"><time>04:00</time><p>当时的电脑CPU耗电却低得多</p></div>
-<div class="transcript-row"><time>04:03</time><p>2019年</p></div>
-<div class="transcript-row"><time>04:04</time><p>AMD又换了一种造法</p></div>
-<div class="transcript-row"><time>04:06</time><p>不再把所有东西</p></div>
-<div class="transcript-row"><time>04:07</time><p>做在一整块大芯片上</p></div>
-<div class="transcript-row"><time>04:08</time><p>而是拆成几块小芯片</p></div>
-<div class="transcript-row"><time>04:10</time><p>再封装在一起</p></div>
-<div class="transcript-row"><time>04:11</time><p>每一块小芯片</p></div>
-<div class="transcript-row"><time>04:12</time><p>叫一个芯粒</p></div>
-<div class="transcript-row"><time>04:13</time><p>小芯片量频率更高</p></div>
-<div class="transcript-row"><time>04:14</time><p>也更便宜</p></div>
-<div class="transcript-row"><time>04:15</time><p>我们接下来要拆的9950X</p></div>
-<div class="transcript-row"><time>04:17</time><p>就是这样造的</p></div>
-<div class="transcript-row"><time>04:19</time><p>先看外面</p></div>
-<div class="transcript-row"><time>04:21</time><p>桌顶上那块金属式顶盖</p></div>
-<div class="transcript-row"><time>04:23</time><p>负责把热量传给散热器</p></div>
-<div class="transcript-row"><time>04:25</time><p>翻过来</p></div>
-<div class="transcript-row"><time>04:26</time><p>底部有1718个金色触碟</p></div>
-<div class="transcript-row"><time>04:28</time><p>电和数据都从这里进出</p></div>
-<div class="transcript-row"><time>04:31</time><p>揭开顶盖</p></div>
-<div class="transcript-row"><time>04:32</time><p>下面是三块小芯片</p></div>
-<div class="transcript-row"><time>04:34</time><p>两块一样的是计算芯粒</p></div>
-<div class="transcript-row"><time>04:36</time><p>每块里有8个核心</p></div>
-<div class="transcript-row"><time>04:38</time><p>用台积电4纳米工艺制造</p></div>
-<div class="transcript-row"><time>04:40</time><p>面积只有大约70平方毫米</p></div>
-<div class="transcript-row"><time>04:43</time><p>比指甲盖还小</p></div>
-<div class="transcript-row"><time>04:44</time><p>另一块是输入输出芯粒</p></div>
-<div class="transcript-row"><time>04:47</time><p>负责连接内存</p></div>
-<div class="transcript-row"><time>04:48</time><p>显卡和各种接口</p></div>
-<div class="transcript-row"><time>04:50</time><p>下面还有一个很小的显卡</p></div>
-<div class="transcript-row"><time>04:52</time><p>走进一块计算芯粒</p></div>
-<div class="transcript-row"><time>04:54</time><p>8个核心分成两排</p></div>
-<div class="transcript-row"><time>04:55</time><p>中间这一大片是他们共用的缓存</p></div>
-<div class="transcript-row"><time>04:58</time><p>有32MB</p></div>
-<div class="transcript-row"><time>04:59</time><p>缓存是一块离核心很近的小存储</p></div>
-<div class="transcript-row"><time>05:01</time><p>用来放马上要用的数据</p></div>
-<div class="transcript-row"><time>05:04</time><p>再走进一个核心</p></div>
-<div class="transcript-row"><time>05:06</time><p>它的前半部分负责把指令读进来</p></div>
-<div class="transcript-row"><time>05:08</time><p>看懂</p></div>
-<div class="transcript-row"><time>05:09</time><p>后半部分是一排算数单元</p></div>
-<div class="transcript-row"><time>05:11</time><p>真正动手计算</p></div>
-<div class="transcript-row"><time>05:13</time><p>旁边还贴着两块更小更快的缓存</p></div>
-<div class="transcript-row"><time>05:16</time><p>专门给这一个核心用</p></div>
-<div class="transcript-row"><time>05:18</time><p>一条指令在核心里大致要走四步</p></div>
-<div class="transcript-row"><time>05:21</time><p>第一步</p></div>
-<div class="transcript-row"><time>05:22</time><p>把它从缓存里取出来</p></div>
-<div class="transcript-row"><time>05:24</time><p>叫取值</p></div>
-<div class="transcript-row"><time>05:25</time><p>第二步</p></div>
-<div class="transcript-row"><time>05:26</time><p>看懂它要干什么</p></div>
-<div class="transcript-row"><time>05:27</time><p>要用哪些数</p></div>
-<div class="transcript-row"><time>05:28</time><p>叫一码</p></div>
-<div class="transcript-row"><time>05:29</time><p>第三步</p></div>
-<div class="transcript-row"><time>05:30</time><p>交给算数单元取算</p></div>
-<div class="transcript-row"><time>05:31</time><p>叫执行</p></div>
-<div class="transcript-row"><time>05:32</time><p>第四步</p></div>
-<div class="transcript-row"><time>05:33</time><p>把结果存回去</p></div>
-<div class="transcript-row"><time>05:34</time><p>叫写回</p></div>
-<div class="transcript-row"><time>05:36</time><p>算的时候</p></div>
-<div class="transcript-row"><time>05:37</time><p>数字就放在核心里一排很小的格子里</p></div>
-<div class="transcript-row"><time>05:40</time><p>叫寄存器</p></div>
-<div class="transcript-row"><time>05:41</time><p>它就是老师傅手里拿着的东西</p></div>
-<div class="transcript-row"><time>05:43</time><p>用起来不用等</p></div>
-<div class="transcript-row"><time>05:44</time><p>如果每条指令都老老实实一步一步走完</p></div>
-<div class="transcript-row"><time>05:47</time><p>再开始下一条</p></div>
-<div class="transcript-row"><time>05:48</time><p>四拍才能做完一条</p></div>
-<div class="transcript-row"><time>05:50</time><p>早期的CPU差不多就是这样干的</p></div>
-<div class="transcript-row"><time>05:53</time><p>现在回到开头的问题</p></div>
-<div class="transcript-row"><time>05:54</time><p>频率只涨了一半</p></div>
-<div class="transcript-row"><time>05:56</time><p>剩下的四倍多</p></div>
-<div class="transcript-row"><time>05:57</time><p>来自每一拍里干的活更多了</p></div>
-<div class="transcript-row"><time>05:59</time><p>办法主要有五个</p></div>
-<div class="transcript-row"><time>06:01</time><p>流水线</p></div>
-<div class="transcript-row"><time>06:02</time><p>一次做好几条</p></div>
-<div class="transcript-row"><time>06:03</time><p>拆入口</p></div>
-<div class="transcript-row"><time>06:04</time><p>不按顺序做</p></div>
-<div class="transcript-row"><time>06:05</time><p>还有缓存</p></div>
-<div class="transcript-row"><time>06:06</time><p>第一招是流水线</p></div>
-<div class="transcript-row"><time>06:08</time><p>想象一间洗衣房</p></div>
-<div class="transcript-row"><time>06:09</time><p>有洗 烘 叠 三台机器</p></div>
-<div class="transcript-row"><time>06:12</time><p>如果一件衣服三步全做完</p></div>
-<div class="transcript-row"><time>06:14</time><p>再洗下一件</p></div>
-<div class="transcript-row"><time>06:15</time><p>机器大部分时间都闲着</p></div>
-<div class="transcript-row"><time>06:17</time><p>更好的办法是</p></div>
-<div class="transcript-row"><time>06:18</time><p>第一件进烘干机的时候</p></div>
-<div class="transcript-row"><time>06:19</time><p>第二件就开始洗</p></div>
-<div class="transcript-row"><time>06:21</time><p>每件衣服花的时间没变</p></div>
-<div class="transcript-row"><time>06:22</time><p>但每一个时间都能出来一件</p></div>
-<div class="transcript-row"><time>06:24</time><p>CPU也是这样</p></div>
-<div class="transcript-row"><time>06:26</time><p>把一条指令拆成十几个小宫位</p></div>
-<div class="transcript-row"><time>06:28</time><p>每一拍所有宫位上</p></div>
-<div class="transcript-row"><time>06:29</time><p>都有一条指令在往前走</p></div>
-<div class="transcript-row"><time>06:32</time><p>第二招</p></div>
-<div class="transcript-row"><time>06:33</time><p>一次做好几条</p></div>
-<div class="transcript-row"><time>06:34</time><p>核心里不止一条流水线</p></div>
-<div class="transcript-row"><time>06:36</time><p>而是好几条并排</p></div>
-<div class="transcript-row"><time>06:37</time><p>9950X的核心</p></div>
-<div class="transcript-row"><time>06:39</time><p>每一拍最多能把八条指令</p></div>
-<div class="transcript-row"><time>06:41</time><p>同时送进执行区</p></div>
-<div class="transcript-row"><time>06:43</time><p>第三招</p></div>
-<div class="transcript-row"><time>06:44</time><p>猜路口</p></div>
-<div class="transcript-row"><time>06:45</time><p>程序里到处是</p></div>
-<div class="transcript-row"><time>06:46</time><p>如果这样</p></div>
-<div class="transcript-row"><time>06:47</time><p>就跳到那里的岔路</p></div>
-<div class="transcript-row"><time>06:48</time><p>可流水线很长</p></div>
-<div class="transcript-row"><time>06:49</time><p>等条件算出来再走</p></div>
-<div class="transcript-row"><time>06:51</time><p>前面十几个宫位都要空着</p></div>
-<div class="transcript-row"><time>06:53</time><p>所以CPU会先猜一条路</p></div>
-<div class="transcript-row"><time>06:55</time><p>直接往下走</p></div>
-<div class="transcript-row"><time>06:56</time><p>这叫分支与侧</p></div>
-<div class="transcript-row"><time>06:57</time><p>猜对了一点时间都不浪费</p></div>
-<div class="transcript-row"><time>06:59</time><p>猜错了</p></div>
-<div class="transcript-row"><time>07:00</time><p>就把走错路的工作全部倒掉</p></div>
-<div class="transcript-row"><time>07:02</time><p>损失十几拍</p></div>
-<div class="transcript-row"><time>07:03</time><p>现代CPU</p></div>
-<div class="transcript-row"><time>07:04</time><p>根据过去走过的路来猜</p></div>
-<div class="transcript-row"><time>07:06</time><p>有测试显示</p></div>
-<div class="transcript-row"><time>07:07</time><p>猜对的比例大约有96%</p></div>
-<div class="transcript-row"><time>07:10</time><p>第四招</p></div>
-<div class="transcript-row"><time>07:11</time><p>不按顺序做</p></div>
-<div class="transcript-row"><time>07:12</time><p>将乱序执行</p></div>
-<div class="transcript-row"><time>07:13</time><p>如果一条指令卡住了</p></div>
-<div class="transcript-row"><time>07:14</time><p>比如</p></div>
-<div class="transcript-row"><time>07:15</time><p>再点一个数据</p></div>
-<div class="transcript-row"><time>07:16</time><p>后面不依赖它的指令</p></div>
-<div class="transcript-row"><time>07:17</time><p>就先插队做掉</p></div>
-<div class="transcript-row"><time>07:18</time><p>不过</p></div>
-<div class="transcript-row"><time>07:19</time><p>结果最后会按原来的顺序交出去</p></div>
-<div class="transcript-row"><time>07:21</time><p>所以程序看起来</p></div>
-<div class="transcript-row"><time>07:22</time><p>还是一步一步执行的</p></div>
-<div class="transcript-row"><time>07:24</time><p>9950X的一个核心</p></div>
-<div class="transcript-row"><time>07:25</time><p>能同时排着448条指令</p></div>
-<div class="transcript-row"><time>07:28</time><p>从里面挑能做的先做</p></div>
-<div class="transcript-row"><time>07:30</time><p>第五招</p></div>
-<div class="transcript-row"><time>07:31</time><p>是缓存</p></div>
-<div class="transcript-row"><time>07:32</time><p>先说为什么需要它</p></div>
-<div class="transcript-row"><time>07:34</time><p>内存太远了</p></div>
-<div class="transcript-row"><time>07:35</time><p>9950X</p></div>
-<div class="transcript-row"><time>07:36</time><p>从内存条里取一个数</p></div>
-<div class="transcript-row"><time>07:38</time><p>要等大约70纳秒</p></div>
-<div class="transcript-row"><time>07:39</time><p>70纳秒</p></div>
-<div class="transcript-row"><time>07:40</time><p>听起来很短</p></div>
-<div class="transcript-row"><time>07:41</time><p>但按5.7GHz算</p></div>
-<div class="transcript-row"><time>07:43</time><p>等于白白等了400排</p></div>
-<div class="transcript-row"><time>07:45</time><p>在这段时间里</p></div>
-<div class="transcript-row"><time>07:46</time><p>核心本来能做上千条指令</p></div>
-<div class="transcript-row"><time>07:49</time><p>所以</p></div>
-<div class="transcript-row"><time>07:50</time><p>CPU在核心和内存之间</p></div>
-<div class="transcript-row"><time>07:51</time><p>放了好几层缓存</p></div>
-<div class="transcript-row"><time>07:53</time><p>就像老师傅干活</p></div>
-<div class="transcript-row"><time>07:54</time><p>手里拿着的是寄存器</p></div>
-<div class="transcript-row"><time>07:56</time><p>书桌上的一级缓存</p></div>
-<div class="transcript-row"><time>07:58</time><p>只有48KB</p></div>
-<div class="transcript-row"><time>07:59</time><p>4拍就能拿到</p></div>
-<div class="transcript-row"><time>08:01</time><p>身后书架上的二级缓存</p></div>
-<div class="transcript-row"><time>08:02</time><p>有1MB</p></div>
-<div class="transcript-row"><time>08:03</time><p>要14拍</p></div>
-<div class="transcript-row"><time>08:04</time><p>走廊镜头的三级缓存</p></div>
-<div class="transcript-row"><time>08:06</time><p>有32MB</p></div>
-<div class="transcript-row"><time>08:07</time><p>大约50拍</p></div>
-<div class="transcript-row"><time>08:08</time><p>实在没有</p></div>
-<div class="transcript-row"><time>08:09</time><p>实在没有</p></div>
-<div class="transcript-row"><time>08:10</time><p>才去隔壁机的仓库</p></div>
-<div class="transcript-row"><time>08:11</time><p>也就是内存</p></div>
-<div class="transcript-row"><time>08:12</time><p>要等400排</p></div>
-<div class="transcript-row"><time>08:13</time><p>程序用到的数据</p></div>
-<div class="transcript-row"><time>08:14</time><p>绝大部分都能在</p></div>
-<div class="transcript-row"><time>08:15</time><p>书桌和书架上找到</p></div>
-<div class="transcript-row"><time>08:16</time><p>CPU还会提前把</p></div>
-<div class="transcript-row"><time>08:17</time><p>可能要用的数据搬过来</p></div>
-<div class="transcript-row"><time>08:19</time><p>这样</p></div>
-<div class="transcript-row"><time>08:20</time><p>核心就很少需要去仓库的</p></div>
-<div class="transcript-row"><time>08:22</time><p>缓存对游戏特别重要</p></div>
-<div class="transcript-row"><time>08:24</time><p>AMD带X3D后置的型号</p></div>
-<div class="transcript-row"><time>08:26</time><p>在计算心力下面</p></div>
-<div class="transcript-row"><time>08:27</time><p>又叠了一层</p></div>
-<div class="transcript-row"><time>08:28</time><p>64MB的缓存芯片</p></div>
-<div class="transcript-row"><time>08:30</time><p>玩很多游戏</p></div>
-<div class="transcript-row"><time>08:31</time><p>都明显更快</p></div>
-<div class="transcript-row"><time>08:33</time><p>把这五招合在一起</p></div>
-<div class="transcript-row"><time>08:34</time><p>就是开头那个问题的答案</p></div>
-<div class="transcript-row"><time>08:36</time><p>20年里</p></div>
-<div class="transcript-row"><time>08:37</time><p>频率只高了一半</p></div>
-<div class="transcript-row"><time>08:38</time><p>单靠更长</p></div>
-<div class="transcript-row"><time>08:39</time><p>更多的流水线</p></div>
-<div class="transcript-row"><time>08:40</time><p>更准的猜测</p></div>
-<div class="transcript-row"><time>08:41</time><p>更大的等候区</p></div>
-<div class="transcript-row"><time>08:42</time><p>和更大的缓存</p></div>
-<div class="transcript-row"><time>08:43</time><p>同样一拍</p></div>
-<div class="transcript-row"><time>08:44</time><p>干的活多了四倍多</p></div>
-<div class="transcript-row"><time>08:47</time><p>既然频率这么好用</p></div>
-<div class="transcript-row"><time>08:48</time><p>为什么不一直往上拧</p></div>
-<div class="transcript-row"><time>08:50</time><p>因为太热了</p></div>
-<div class="transcript-row"><time>08:51</time><p>频率越高</p></div>
-<div class="transcript-row"><time>08:52</time><p>晶体管需要的电压就越高</p></div>
-<div class="transcript-row"><time>08:54</time><p>而发热大致跟电压的平方</p></div>
-<div class="transcript-row"><time>08:55</time><p>沉上频率成正比</p></div>
-<div class="transcript-row"><time>08:57</time><p>所以频率往上提一点</p></div>
-<div class="transcript-row"><time>08:59</time><p>发热就涨很多</p></div>
-<div class="transcript-row"><time>09:00</time><p>按粗略的估算</p></div>
-<div class="transcript-row"><time>09:02</time><p>频率翻一倍</p></div>
-<div class="transcript-row"><time>09:03</time><p>发热可能要多好几倍</p></div>
-<div class="transcript-row"><time>09:05</time><p>指甲盖大小的芯片</p></div>
-<div class="transcript-row"><time>09:06</time><p>散不掉这么多热</p></div>
-<div class="transcript-row"><time>09:08</time><p>换一个思路</p></div>
-<div class="transcript-row"><time>09:09</time><p>与其让一个核心</p></div>
-<div class="transcript-row"><time>09:10</time><p>跑得特别快</p></div>
-<div class="transcript-row"><time>09:11</time><p>不如放好几个</p></div>
-<div class="transcript-row"><time>09:12</time><p>稍慢一点的核心</p></div>
-<div class="transcript-row"><time>09:13</time><p>总得火干得更多</p></div>
-<div class="transcript-row"><time>09:14</time><p>也更省电</p></div>
-<div class="transcript-row"><time>09:16</time><p>9950X有16个核心</p></div>
-<div class="transcript-row"><time>09:18</time><p>但多核</p></div>
-<div class="transcript-row"><time>09:19</time><p>只对能拆开的火有用</p></div>
-<div class="transcript-row"><time>09:20</time><p>比如</p></div>
-<div class="transcript-row"><time>09:21</time><p>同时导出100张照片</p></div>
-<div class="transcript-row"><time>09:22</time><p>像上一期讲过的</p></div>
-<div class="transcript-row"><time>09:23</time><p>连环题那样</p></div>
-<div class="transcript-row"><time>09:24</time><p>每一步</p></div>
-<div class="transcript-row"><time>09:25</time><p>都要等上一步的火</p></div>
-<div class="transcript-row"><time>09:26</time><p>核心再多</p></div>
-<div class="transcript-row"><time>09:27</time><p>也帮不上忙</p></div>
-<div class="transcript-row"><time>09:28</time><p>所以单核速度</p></div>
-<div class="transcript-row"><time>09:29</time><p>直到今天</p></div>
-<div class="transcript-row"><time>09:30</time><p>仍然很重要</p></div>
-<div class="transcript-row"><time>09:32</time><p>就算一个核心</p></div>
-<div class="transcript-row"><time>09:33</time><p>全力在跑</p></div>
-<div class="transcript-row"><time>09:34</time><p>它的算数单元</p></div>
-<div class="transcript-row"><time>09:35</time><p>也经常有空着的时候</p></div>
-<div class="transcript-row"><time>09:36</time><p>所以</p></div>
-<div class="transcript-row"><time>09:37</time><p>很多CPU</p></div>
-<div class="transcript-row"><time>09:38</time><p>让一个核心</p></div>
-<div class="transcript-row"><time>09:39</time><p>同时接两张公单</p></div>
-<div class="transcript-row"><time>09:40</time><p>用对方的空单来干活</p></div>
-<div class="transcript-row"><time>09:41</time><p>这叫超线程</p></div>
-<div class="transcript-row"><time>09:43</time><p>每一张公单</p></div>
-<div class="transcript-row"><time>09:44</time><p>叫一个线程</p></div>
-<div class="transcript-row"><time>09:45</time><p>所以</p></div>
-<div class="transcript-row"><time>09:46</time><p>9950X是</p></div>
-<div class="transcript-row"><time>09:47</time><p>16核心</p></div>
-<div class="transcript-row"><time>09:48</time><p>32线程</p></div>
-<div class="transcript-row"><time>09:49</time><p>还有一种办法</p></div>
-<div class="transcript-row"><time>09:50</time><p>叫大小核</p></div>
-<div class="transcript-row"><time>09:52</time><p>把又快又费电的</p></div>
-<div class="transcript-row"><time>09:53</time><p>大核心</p></div>
-<div class="transcript-row"><time>09:54</time><p>和省电的小核心</p></div>
-<div class="transcript-row"><time>09:55</time><p>放在一起</p></div>
-<div class="transcript-row"><time>09:56</time><p>轻火交给小核心</p></div>
-<div class="transcript-row"><time>09:57</time><p>重火才叫行大核心</p></div>
-<div class="transcript-row"><time>09:59</time><p>手机很早就这么做了</p></div>
-<div class="transcript-row"><time>10:00</time><p>Intel的电脑CPU</p></div>
-<div class="transcript-row"><time>10:01</time><p>从2021年开始</p></div>
-<div class="transcript-row"><time>10:02</time><p>也用这种设计</p></div>
-<div class="transcript-row"><time>10:03</time><p>常有人问</p></div>
-<div class="transcript-row"><time>10:04</time><p>X86和ARM哪个更好</p></div>
-<div class="transcript-row"><time>10:06</time><p>两者最大的区别</p></div>
-<div class="transcript-row"><time>10:07</time><p>在指令的写法</p></div>
-<div class="transcript-row"><time>10:08</time><p>X86的指令</p></div>
-<div class="transcript-row"><time>10:09</time><p>有长有短</p></div>
-<div class="transcript-row"><time>10:10</time><p>读起来</p></div>
-<div class="transcript-row"><time>10:11</time><p>要先找出</p></div>
-<div class="transcript-row"><time>10:12</time><p>每一条从哪里开始</p></div>
-<div class="transcript-row"><time>10:13</time><p>ARM的每条指令一样长</p></div>
-<div class="transcript-row"><time>10:15</time><p>读起来更省事</p></div>
-<div class="transcript-row"><time>10:16</time><p>但到了今天</p></div>
-<div class="transcript-row"><time>10:17</time><p>两边的核心内部</p></div>
-<div class="transcript-row"><time>10:18</time><p>用的都是同样那几招</p></div>
-<div class="transcript-row"><time>10:20</time><p>流水线</p></div>
-<div class="transcript-row"><time>10:21</time><p>拆路口</p></div>
-<div class="transcript-row"><time>10:22</time><p>乱序执行</p></div>
-<div class="transcript-row"><time>10:23</time><p>和大环存</p></div>
-<div class="transcript-row"><time>10:24</time><p>芯片设计和制造工艺</p></div>
-<div class="transcript-row"><time>10:26</time><p>对快慢</p></div>
-<div class="transcript-row"><time>10:27</time><p>省电的影响</p></div>
-<div class="transcript-row"><time>10:28</time><p>比指令机本身大得多</p></div>
-<div class="transcript-row"><time>10:29</time><p>苹果M系列省电</p></div>
-<div class="transcript-row"><time>10:30</time><p>主要靠的是这些</p></div>
-<div class="transcript-row"><time>10:32</time><p>而不只是因为用了ARM</p></div>
-<div class="transcript-row"><time>10:34</time><p>最后说说制程</p></div>
-<div class="transcript-row"><time>10:35</time><p>你常听到的</p></div>
-<div class="transcript-row"><time>10:36</time><p>4nm</p></div>
-<div class="transcript-row"><time>10:37</time><p>3nm</p></div>
-<div class="transcript-row"><time>10:38</time><p>叫制程</p></div>
-<div class="transcript-row"><time>10:39</time><p>指的是</p></div>
-<div class="transcript-row"><time>10:40</time><p>制造晶体管的</p></div>
-<div class="transcript-row"><time>10:41</time><p>那一代工艺</p></div>
-<div class="transcript-row"><time>10:42</time><p>今天这些数字</p></div>
-<div class="transcript-row"><time>10:43</time><p>只是代号</p></div>
-<div class="transcript-row"><time>10:44</time><p>芯片上</p></div>
-<div class="transcript-row"><time>10:45</time><p>并没有哪个部件</p></div>
-<div class="transcript-row"><time>10:46</time><p>真的只有4nm款</p></div>
-<div class="transcript-row"><time>10:47</time><p>但代号越小</p></div>
-<div class="transcript-row"><time>10:48</time><p>晶体管</p></div>
-<div class="transcript-row"><time>10:49</time><p>就做得越小</p></div>
-<div class="transcript-row"><time>10:50</time><p>越密</p></div>
-<div class="transcript-row"><time>10:51</time><p>同样大小的芯片</p></div>
-<div class="transcript-row"><time>10:52</time><p>能放更多晶体管</p></div>
-<div class="transcript-row"><time>10:53</time><p>也更省电</p></div>
-<div class="transcript-row"><time>10:54</time><p>4004只有2300个晶体管</p></div>
-<div class="transcript-row"><time>10:56</time><p>今天的9950X</p></div>
-<div class="transcript-row"><time>10:57</time><p>大约有200一个</p></div>
-<div class="transcript-row"><time>10:59</time><p>50多年翻了</p></div>
-<div class="transcript-row"><time>11:00</time><p>将近1000万倍</p></div>
-<div class="transcript-row"><time>11:01</time><p>说到底</p></div>
-<div class="transcript-row"><time>11:02</time><p>CPU一直在做同一件事</p></div>
-<div class="transcript-row"><time>11:04</time><p>按公单</p></div>
-<div class="transcript-row"><time>11:05</time><p>一步一步往下做</p></div>
-<div class="transcript-row"><time>11:06</time><p>50多年来</p></div>
-<div class="transcript-row"><time>11:07</time><p>工程师把这件事</p></div>
-<div class="transcript-row"><time>11:08</time><p>拆成流水线</p></div>
-<div class="transcript-row"><time>11:09</time><p>学会拆路口</p></div>
-<div class="transcript-row"><time>11:10</time><p>学会插队</p></div>
-<div class="transcript-row"><time>11:11</time><p>在手边白满缓存</p></div>
-<div class="transcript-row"><time>11:13</time><p>再把一位老师傅</p></div>
-<div class="transcript-row"><time>11:14</time><p>变成十几位</p></div>
-<div class="transcript-row"><time>11:15</time><p>满一拍能做的事</p></div>
-<div class="transcript-row"><time>11:16</time><p>越来越多</p></div>
-<div class="transcript-row"><time>11:17</time><p>这才有了今天的速度</p></div>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>这一期我们把CPU讲透，CPU叫中央处理器，是电脑手机里负责指挥一切的那颗芯片</p></div>
+<div class="transcript-row"><time>00:07</time><p>一句话说，它像几位按公单干活的老师傅，每一步都很简单，但一秒钟能做几十一步</p></div>
+<div class="transcript-row"><time>00:14</time><p>2004年，英特尔最快的奔腾4，频率是3.8GHz，AMD的锐龙99950X是5.7GHz</p></div>
+<div class="transcript-row"><time>00:24</time><p>只高了一半，可按单核跑分，破成快了将近7倍，也就是说，同样一拍，今天的CPU能多干4倍多的活</p></div>
+<div class="transcript-row"><time>00:33</time><p>多出来的速度从哪里来，就是这一期最后要回答的问题，我们从最简单的讲起，CPU到底在干什么</p></div>
+<div class="transcript-row"><time>00:40</time><p>你在电脑上做的每一件事，比如打开一张照片，背后都是一张很长的公单，公单上的每一步</p></div>
+<div class="transcript-row"><time>00:48</time><p>叫一条指令，指令其实只有三大类，做一次算数，把数据从一个地方搬到另一个地方</p></div>
+<div class="transcript-row"><time>00:53</time><p>或者看看条件，决定下一步挑到哪里，打开一张照片，CPU要执行的指令，通常有几亿条</p></div>
+<div class="transcript-row"><time>01:00</time><p>在CPU眼里，每条指令都是一串零合一，一颗CPU能听懂的全部指令角，它的指令集</p></div>
+<div class="transcript-row"><time>01:07</time><p>就像一门语言的词典，电脑上的英特尔和AMD，用的是X86，手机和苹果电脑</p></div>
+<div class="transcript-row"><time>01:12</time><p>用的是ARM，还有一套任何人都能免费用的，叫RISC-V，同一个程序，换一种指令集</p></div>
+<div class="transcript-row"><time>01:19</time><p>就要重新翻译，CPU干活是材质节拍的，芯片里有一个时钟，每跳一下，所有部件一起往前走一步</p></div>
+<div class="transcript-row"><time>01:29</time><p>GHz的意思，就是每秒跳57以下，一拍只有0.18纳秒，光在这段时间里，只能走5厘米多</p></div>
+<div class="transcript-row"><time>01:38</time><p>CPU是用晶体管搭出来的，就是一个用电控制的开关，控制端加上电，它就导通</p></div>
+<div class="transcript-row"><time>01:46</time><p>它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来</p></div>
+<div class="transcript-row"><time>01:54</time><p>两个都开灯采量，开一个就亮，这种几个晶体管，组成的小电路，叫逻辑门，它是所有计算的金目</p></div>
+<div class="transcript-row"><time>02:04</time><p>再把几十个门接起来，就能做加法，在二进制里，向前进一位，这样的小单元排成64个一排</p></div>
+<div class="transcript-row"><time>02:14</time><p>就能一拍算完，两个很大的数项加，全都是用门这样，一层次拼出来的，一颗锐龙</p></div>
+<div class="transcript-row"><time>02:23</time><p>99950X里，大约有200亿个晶体管，CPU能做的所有事，都是这200亿个开关</p></div>
+<div class="transcript-row"><time>02:30</time><p>在每一排里，重新开合一次，CPU的历史，可以分成五段，做在一块芯片上的CPU</p></div>
+<div class="transcript-row"><time>02:38</time><p>个人电脑时代频率，大战多核时代，最后是手机和心力的时代，1971年，英特尔为一家</p></div>
+<div class="transcript-row"><time>02:45</time><p>日本计算器公司，做出了4004，这是第一颗，把整个CPU，做在一块芯片上的产品</p></div>
+<div class="transcript-row"><time>02:50</time><p>叫微处理器，它只有2300个晶体管，每秒跳74万排，1978年的8086</p></div>
+<div class="transcript-row"><time>02:57</time><p>定下了X86这套指令机，它的一个兄弟型号，装进了1981年的，IBM个人电脑</p></div>
+<div class="transcript-row"><time>03:04</time><p>个人电脑就一直说，X86这门语言，1985年的386，把它升到32位，一次能处理更大的数</p></div>
+<div class="transcript-row"><time>03:11</time><p>直到今天，你电脑里的CPU，依然能执行，40多年前的X86程序，1990年代到2000年代初</p></div>
+<div class="transcript-row"><time>03:18</time><p>英特尔和AMD拼的，主要是频率，几年就翻一倍，2000年发布的奔腾4，就是为高频率专门设计的</p></div>
+<div class="transcript-row"><time>03:26</time><p>2004年奔腾4，冲到3.8GHz，原计划的4GHz版本，却取消了，下一代芯片</p></div>
+<div class="transcript-row"><time>03:32</time><p>也一起取消，原因是太热太费电，频率大战，就停在了这里，频率上不去，厂家就换了一个方向</p></div>
+<div class="transcript-row"><time>03:41</time><p>在一颗芯片里，放好几个CPU，每一个叫一个核心，2005年，第一批双核电脑CPU上市</p></div>
+<div class="transcript-row"><time>03:48</time><p>今天的高端电脑CPU，已经有十几个核心，一套更神电的指令集，ARM同质的手机</p></div>
+<div class="transcript-row"><time>03:55</time><p>2020年，苹果把自己设计的，ARM芯片M1，装进电脑，性能不输，当时的电脑CPU耗电却低得多</p></div>
+<div class="transcript-row"><time>04:03</time><p>2019年，AMD又换了一种造法，不再把所有东西，做在一整块大芯片上，而是拆成几块小芯片</p></div>
+<div class="transcript-row"><time>04:10</time><p>再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X</p></div>
+<div class="transcript-row"><time>04:17</time><p>这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟</p></div>
+<div class="transcript-row"><time>04:28</time><p>电和数据都从这里进出，揭开顶盖，下面是三块小芯片，两块一样的是计算芯粒，每块里有8个核心</p></div>
+<div class="transcript-row"><time>04:38</time><p>用台积电4纳米工艺制造，面积只有大约70平方毫米，比指甲盖还小，另一块是输入输出芯粒</p></div>
+<div class="transcript-row"><time>04:47</time><p>负责连接内存，显卡和各种接口，下面还有一个很小的显卡，走进一块计算芯粒，8个核心分成两排</p></div>
+<div class="transcript-row"><time>04:55</time><p>中间这一大片是他们共用的缓存，有32MB，缓存是一块离核心很近的小存储，用来放马上要用的数据</p></div>
+<div class="transcript-row"><time>05:04</time><p>再走进一个核心，它的前半部分负责把指令读进来，后半部分是一排算数单元，真正动手计算</p></div>
+<div class="transcript-row"><time>05:13</time><p>旁边还贴着两块更小更快的缓存，专门给这一个核心用，一条指令在核心里大致要走四步</p></div>
+<div class="transcript-row"><time>05:22</time><p>把它从缓存里取出来，看懂它要干什么，要用哪些数，交给算数单元取算，把结果存回去</p></div>
+<div class="transcript-row"><time>05:36</time><p>算的时候，数字就放在核心里一排很小的格子里，叫寄存器，它就是老师傅手里拿着的东西</p></div>
+<div class="transcript-row"><time>05:43</time><p>用起来不用等，如果每条指令都老老实实一步一步走完，再开始下一条，四拍才能做完一条</p></div>
+<div class="transcript-row"><time>05:50</time><p>早期的CPU差不多就是这样干的，现在回到开头的问题，频率只涨了一半，剩下的四倍多</p></div>
+<div class="transcript-row"><time>05:57</time><p>来自每一拍里干的活更多了，办法主要有五个，一次做好几条，不按顺序做，还有缓存</p></div>
+<div class="transcript-row"><time>06:06</time><p>第一招是流水线，想象一间洗衣房，有洗 烘 叠 三台机器，如果一件衣服三步全做完</p></div>
+<div class="transcript-row"><time>06:14</time><p>再洗下一件，机器大部分时间都闲着，更好的办法是，第一件进烘干机的时候，第二件就开始洗</p></div>
+<div class="transcript-row"><time>06:21</time><p>每件衣服花的时间没变，但每一个时间都能出来一件，CPU也是这样，把一条指令拆成十几个小宫位</p></div>
+<div class="transcript-row"><time>06:28</time><p>每一拍所有宫位上，都有一条指令在往前走，一次做好几条，核心里不止一条流水线</p></div>
+<div class="transcript-row"><time>06:36</time><p>而是好几条并排，9950X的核心，每一拍最多能把八条指令，同时送进执行区</p></div>
+<div class="transcript-row"><time>06:45</time><p>程序里到处是，如果这样，就跳到那里的岔路，可流水线很长，等条件算出来再走</p></div>
+<div class="transcript-row"><time>06:51</time><p>前面十几个宫位都要空着，所以CPU会先猜一条路，直接往下走，这叫分支与侧</p></div>
+<div class="transcript-row"><time>06:57</time><p>猜对了一点时间都不浪费，就把走错路的工作全部倒掉，损失十几拍，现代CPU</p></div>
+<div class="transcript-row"><time>07:04</time><p>根据过去走过的路来猜，有测试显示，猜对的比例大约有96%，不按顺序做，将乱序执行</p></div>
+<div class="transcript-row"><time>07:13</time><p>如果一条指令卡住了，再点一个数据，后面不依赖它的指令，就先插队做掉，结果最后会按原来的顺序交出去</p></div>
+<div class="transcript-row"><time>07:21</time><p>所以程序看起来，还是一步一步执行的，9950X的一个核心，能同时排着448条指令</p></div>
+<div class="transcript-row"><time>07:28</time><p>从里面挑能做的先做，先说为什么需要它，内存太远了，9950X，从内存条里取一个数</p></div>
+<div class="transcript-row"><time>07:38</time><p>要等大约70纳秒，听起来很短，但按5.7GHz算，等于白白等了400排，在这段时间里</p></div>
+<div class="transcript-row"><time>07:46</time><p>核心本来能做上千条指令，CPU在核心和内存之间，放了好几层缓存，就像老师傅干活</p></div>
+<div class="transcript-row"><time>07:54</time><p>手里拿着的是寄存器，书桌上的一级缓存，只有48KB，4拍就能拿到，身后书架上的二级缓存</p></div>
+<div class="transcript-row"><time>08:02</time><p>有1MB，走廊镜头的三级缓存，有32MB，实在没有，实在没有，才去隔壁机的仓库</p></div>
+<div class="transcript-row"><time>08:11</time><p>也就是内存，要等400排，程序用到的数据，绝大部分都能在，书桌和书架上找到</p></div>
+<div class="transcript-row"><time>08:16</time><p>CPU还会提前把，可能要用的数据搬过来，核心就很少需要去仓库的，缓存对游戏特别重要</p></div>
+<div class="transcript-row"><time>08:24</time><p>AMD带X3D后置的型号，在计算心力下面，又叠了一层，64MB的缓存芯片</p></div>
+<div class="transcript-row"><time>08:30</time><p>玩很多游戏，都明显更快，把这五招合在一起，就是开头那个问题的答案，频率只高了一半</p></div>
+<div class="transcript-row"><time>08:38</time><p>单靠更长，更多的流水线，更准的猜测，更大的等候区，和更大的缓存，同样一拍</p></div>
+<div class="transcript-row"><time>08:44</time><p>干的活多了四倍多，既然频率这么好用，为什么不一直往上拧，因为太热了，频率越高</p></div>
+<div class="transcript-row"><time>08:52</time><p>晶体管需要的电压就越高，而发热大致跟电压的平方，沉上频率成正比，所以频率往上提一点</p></div>
+<div class="transcript-row"><time>08:59</time><p>发热就涨很多，按粗略的估算，频率翻一倍，发热可能要多好几倍，指甲盖大小的芯片</p></div>
+<div class="transcript-row"><time>09:06</time><p>散不掉这么多热，换一个思路，与其让一个核心，跑得特别快，不如放好几个，稍慢一点的核心</p></div>
+<div class="transcript-row"><time>09:13</time><p>总得火干得更多，也更省电，9950X有16个核心，只对能拆开的火有用，同时导出100张照片</p></div>
+<div class="transcript-row"><time>09:22</time><p>像上一期讲过的，连环题那样，都要等上一步的火，核心再多，也帮不上忙，所以单核速度</p></div>
+<div class="transcript-row"><time>09:29</time><p>直到今天，仍然很重要，就算一个核心，全力在跑，它的算数单元，也经常有空着的时候</p></div>
+<div class="transcript-row"><time>09:37</time><p>很多CPU，让一个核心，同时接两张公单，用对方的空单来干活，这叫超线程，每一张公单</p></div>
+<div class="transcript-row"><time>09:44</time><p>叫一个线程，9950X是，还有一种办法，叫大小核，把又快又费电的，和省电的小核心</p></div>
+<div class="transcript-row"><time>09:55</time><p>放在一起，轻火交给小核心，重火才叫行大核心，手机很早就这么做了，Intel的电脑CPU</p></div>
+<div class="transcript-row"><time>10:01</time><p>从2021年开始，也用这种设计，常有人问，X86和ARM哪个更好，两者最大的区别</p></div>
+<div class="transcript-row"><time>10:07</time><p>在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长</p></div>
+<div class="transcript-row"><time>10:15</time><p>读起来更省事，但到了今天，两边的核心内部，用的都是同样那几招，乱序执行，和大环存</p></div>
+<div class="transcript-row"><time>10:24</time><p>芯片设计和制造工艺，省电的影响，比指令机本身大得多，苹果M系列省电，主要靠的是这些</p></div>
+<div class="transcript-row"><time>10:32</time><p>而不只是因为用了ARM，最后说说制程，你常听到的，4nm，3nm，制造晶体管的</p></div>
+<div class="transcript-row"><time>10:41</time><p>那一代工艺，今天这些数字，只是代号，并没有哪个部件，真的只有4nm款，但代号越小</p></div>
+<div class="transcript-row"><time>10:49</time><p>就做得越小，同样大小的芯片，能放更多晶体管，也更省电，4004只有2300个晶体管</p></div>
+<div class="transcript-row"><time>10:56</time><p>今天的9950X，大约有200一个，50多年翻了，将近1000万倍，CPU一直在做同一件事</p></div>
+<div class="transcript-row"><time>11:05</time><p>一步一步往下做，工程师把这件事，拆成流水线，学会拆路口，学会插队，在手边白满缓存</p></div>
+<div class="transcript-row"><time>11:13</time><p>再把一位老师傅，变成十几位，满一拍能做的事，越来越多，这才有了今天的速度</p></div>
 </div>
 </div></details></section>
 </article></main>

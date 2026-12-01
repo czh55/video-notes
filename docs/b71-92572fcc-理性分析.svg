@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2153" viewBox="0 0 1320 2153">
+  <foreignObject x="0" y="0" width="1320" height="2153">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>内存溢出和内存泄漏到底有什么区别？</h1>
   <div><span class="tag">科技</span><span class="tag">原理</span><span class="tag">硬核</span></div>
-  <p class="summary-line">内存溢出和内存泄漏到底有什么区别</p>
-  <div class="card"><h3>内存溢出和内存泄漏到底有什么区别</h3><p>内存溢出和内存泄漏到底有什么区别</p></div><div class="card"><h3>只要这条引用链不断</h3><p>只要这条引用链不断</p></div><div class="card"><h3>随着请求增加</h3><p>随着请求增加</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">内存溢出和内存泄漏到底有什么区别<br/>很多人把这两个词混着用<br/>甚至以为只是翻译不同<br/>其实一个说的是当下内存不够用<br/>另一个说的是内存被占着不还</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">很多人把内存溢出和内存泄漏混为一谈，其实一个是“当下内存不够用”，另一个是“内存被占着不还”</p>
+  <div class="card"><h3>很多人把内存溢出和内存泄漏混为一谈</h3><p>很多人把内存溢出和内存泄漏混为一谈，其实一个是“当下内存不够用”，另一个是“内存被占着不还”。本期视频讲清它们的定义、发生条件、因果关系，以及为什么内存泄漏经常是内存溢出的前奏。</p></div><div class="card"><h3>通过生活化比喻和真实案例</h3><p>通过生活化比喻和真实案例，帮你快速区分并掌握排查思路。</p></div><div class="card"><h3>通过生活化比喻和真实案例</h3><p>通过生活化比喻和真实案例，帮你快速区分并掌握排查思路。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">很多人把内存溢出和内存泄漏混为一谈，其实一个是“当下内存不够用”，另一个是“内存被占着不还”<br/>本期视频讲清它们的定义、发生条件、因果关系，以及为什么内存泄漏经常是内存溢出的前奏<br/>通过生活化比喻和真实案例，帮你快速区分并掌握排查思路</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>技术科普；细节以原笔记与公开资料为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>内存溢出和内存泄漏到底有什么区别</p></div>
+  <div class="conclusion"><h2>结论</h2><p>很多人把内存溢出和内存泄漏混为一谈，其实一个是“当下内存不够用”，另一个是“内存被占着不还”</p></div>
   <p class="footer">来源：小红书 · 程序员楠枝 · 2026-11-29</p>
 </div>
     </div>

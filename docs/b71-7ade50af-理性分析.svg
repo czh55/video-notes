@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2046" viewBox="0 0 1320 2046">
-  <foreignObject x="0" y="0" width="1320" height="2046">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2187" viewBox="0 0 1320 2187">
+  <foreignObject x="0" y="0" width="1320" height="2187">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>一颗粒子，让智驾猛打方向盘</h1>
   <div><span class="tag">科技</span><span class="tag">原理</span><span class="tag">硬核</span></div>
-  <p class="summary-line">時速120公里 路況一切正常</p>
-  <div class="card"><h3>時速120公里 路況一切正常</h3><p>時速120公里 路況一切正常</p></div><div class="card"><h3>再問這條新軌跡</h3><p>再問這條新軌跡</p></div><div class="card"><h3>現在</h3><p>現在</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">0.5變成了32768</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">时速一百二十公里，宇宙射线打出的一颗粒子，翻转了智驾 AI 芯片里的一个比特：0.5 变成了 32768，AI “看见”了一辆不存在的车，轨迹猛地甩向护栏</p>
+  <div class="card"><h3>时速一百二十公里</h3><p>翻转了智驾 AI 芯片里的一个比特：0.5 变成了 32768，AI。这期我们站到工程师的位置上。</p></div><div class="card"><h3>每一遍补上一道关：ECC、查答案、心跳和序号、内存</h3><p>每一遍补上一道关：ECC、查答案、心跳和序号、内存隔离、安全岛、锁步和看门狗。最后拆一套真实的 ASIL。</p></div><div class="card"><h3>每一遍补上一道关：ECC、查答案、心跳和序号、内存</h3><p>每一遍补上一道关：ECC、查答案、心跳和序号、内存隔离、安全岛、锁步和看门狗。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">时速一百二十公里<br/>这期我们站到工程师的位置上<br/>每一遍补上一道关：ECC、查答案、心跳和序号、内存隔离、安全岛、锁步和看门狗<br/>最后拆一套真实的 ASIL</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>技术科普；细节以原笔记与公开资料为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>時速120公里 路況一切正常</p></div>
+  <div class="conclusion"><h2>结论</h2><p>时速一百二十公里，宇宙射线打出的一颗粒子，翻转了智驾 AI 芯片里的一个比特：0.5 变成了 32768，AI “看见”了一辆不存在的车，轨迹猛地甩向护栏</p></div>
   <p class="footer">来源：小红书 · 辞月赴尘 · 2026-11-29</p>
 </div>
     </div>

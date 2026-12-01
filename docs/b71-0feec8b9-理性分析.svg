@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2121" viewBox="0 0 1320 2121">
+  <foreignObject x="0" y="0" width="1320" height="2121">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>王自如聊用AI做项目的方向</h1>
   <div><span class="tag">科技</span><span class="tag">原理</span><span class="tag">硬核</span></div>
-  <p class="summary-line">王总能做啥AI项目不好弄</p>
-  <div class="card"><h3>王总能做啥AI项目不好弄</h3><p>王总能做啥AI项目不好弄</p></div><div class="card"><h3>真正能够上线的生产级的产品</h3><p>真正能够上线的生产级的产品</p></div><div class="card"><h3>再加上AI的方化能力</h3><p>再加上AI的方化能力</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">王总能做啥AI项目不好弄<br/>其实确实是不太好<br/>我建议你做的AI的方向<br/>一定跟持续的数据沉淀<br/>和结构化治理有关系的</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">AI大幅简化了很多事情的流程，看似只要结合AI就能轻松成事，但真正落到实处，想要用AI创造出一番商业价值依旧并非易事</p>
+  <div class="card"><h3>AI大幅简化了很多事情的流程</h3><p>AI大幅简化了很多事情的流程，看似只要结合AI就能轻松成事，但真正落到实处，想要用AI创造出一番商业价值依旧并非易事。老王建议如果想要利用AI做项目。</p></div><div class="card"><h3>老王建议如果想要利用AI做项目</h3><p>老王建议如果想要利用AI做项目。</p></div><div class="card"><h3>AI大幅简化了很多事情的流程</h3><p>AI大幅简化了很多事情的流程，看似只要结合AI就能轻松成事，但真正落到实处，想要用AI创造出一番商业价值依旧并非易事。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">AI大幅简化了很多事情的流程<br/>老王建议如果想要利用AI做项目</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>技术科普；细节以原笔记与公开资料为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>王总能做啥AI项目不好弄</p></div>
+  <div class="conclusion"><h2>结论</h2><p>AI大幅简化了很多事情的流程，看似只要结合AI就能轻松成事，但真正落到实处，想要用AI创造出一番商业价值依旧并非易事</p></div>
   <p class="footer">来源：小红书 · JACH · 2026-11-29</p>
 </div>
     </div>

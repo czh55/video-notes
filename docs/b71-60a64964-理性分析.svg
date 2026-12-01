@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2216" viewBox="0 0 1320 2216">
+  <foreignObject x="0" y="0" width="1320" height="2216">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>英语语法现场教学！</h1>
   <div><span class="tag">学习</span><span class="tag">方法</span><span class="tag">表达</span></div>
-  <p class="summary-line">我喜欢狗怎么说?</p>
-  <div class="card"><h3>我喜欢狗怎么说?</h3><p>我喜欢狗怎么说?</p></div><div class="card"><h3>Go to the hospital</h3><p>Go to the hospital</p></div><div class="card"><h3>Joke前面有个er</h3><p>Joke前面有个er</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">我喜欢狗怎么说?<br/>I like dog<br/>不对,如果你说I like dog<br/>这个意思是你喜欢吃狗肉<br/>如果你真的喜欢吃狗肉</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">如果你真的喜欢吃狗肉，你可以说I like dog，如果你喜欢吃羊肉，你可以说I like mutton</p>
+  <div class="card"><h3>如果你真的喜欢吃狗肉</h3><p>如果你真的喜欢吃狗肉，你可以说I like dog，如果你喜欢吃羊肉，你可以说I like mutton。如果你喜欢吃土肉，你可以说I like rabbit，在英语里你喜欢的是动物本身。</p></div><div class="card"><h3>I have some water</h3><p>I have some water，I have no water，因为water是名词。围绕「我没去学校，我一般去学校，但是现在没」给出可验证标准与反例。</p></div><div class="card"><h3>Open the TV</h3><p>Open the TV，Open the light，Open指的是逼客的东西。需要动作去打开，比如open the book，如果是电器，需要通电才能工作。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">如果你真的喜欢吃狗肉<br/>I have some water，I have no water，因为water是名词<br/>如果你喜欢吃土肉，你可以说I like rabbit，在英语里你喜欢的是动物本身<br/>需要动作去打开，比如open the book，如果是电器，需要通电才能工作<br/>I like dog，不对,如果你说I like dog，这个意思是你喜欢吃狗肉</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>学习方法分享；因人而异。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>我喜欢狗怎么说?</p></div>
+  <div class="conclusion"><h2>结论</h2><p>如果你真的喜欢吃狗肉，你可以说I like dog，如果你喜欢吃羊肉，你可以说I like mutton</p></div>
   <p class="footer">来源：小红书 · 英语课代表 · 2026-11-29</p>
 </div>
     </div>

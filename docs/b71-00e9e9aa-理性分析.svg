@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1845" viewBox="0 0 1320 1845">
-  <foreignObject x="0" y="0" width="1320" height="1845">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1583" viewBox="0 0 1320 1583">
+  <foreignObject x="0" y="0" width="1320" height="1583">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>透明粉碗的可视化意式萃取过程</h1>
   <div><span class="tag">咖啡</span><span class="tag">冲煮</span><span class="tag">技巧</span></div>
-  <p class="summary-line">5%减速</p>
-  <div class="card"><h3>5%减速</h3><p>5%减速</p></div><div class="card"><h3>好 我摔了</h3><p>好 我摔了</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">5%减速<br/>好 我摔了</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">透明粉碗的可视化意式萃取过程</p>
+  <div class="card"><h3>透明粉碗的可视化意式萃取过程</h3><p>这一段把「透明粉碗的可视化意式萃取过程」落成可判断、可执行的标准，并说明适用边界。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">透明粉碗的可视化意式萃取过程</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>咖啡冲煮经验向；水温/粉量因豆与设备而异。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>5%减速</p></div>
+  <div class="conclusion"><h2>结论</h2><p>透明粉碗的可视化意式萃取过程</p></div>
   <p class="footer">来源：小红书 · 空空如也 · 2026-11-29</p>
 </div>
     </div>

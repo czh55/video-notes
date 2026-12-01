@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2046" viewBox="0 0 1320 2046">
-  <foreignObject x="0" y="0" width="1320" height="2046">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2303" viewBox="0 0 1320 2303">
+  <foreignObject x="0" y="0" width="1320" height="2303">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>CPU全解析，原理是什么？怎么造出来的？</h1>
   <div><span class="tag">科技</span><span class="tag">原理</span><span class="tag">硬核</span></div>
-  <p class="summary-line">这一期我们把CPU讲透</p>
-  <div class="card"><h3>这一期我们把CPU讲透</h3><p>这一期我们把CPU讲透</p></div><div class="card"><h3>2020年</h3><p>2020年</p></div><div class="card"><h3>有32MB</h3><p>有32MB</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">5.7</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟</p>
+  <div class="card"><h3>再把几十个门接起来</h3><p>再把几十个门接起来，就能做加法，在二进制里，向前进一位，这样的小单元排成64个一排。它就断开，正好对应一合零，把几个开关接在一起，就能做简单的判断，两个开关串起来。</p></div><div class="card"><h3>再封装在一起</h3><p>再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X。这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟。</p></div><div class="card"><h3>在指令的写法</h3><p>在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长。从2021年开始，也用这种设计，常有人问，X86和ARM哪个更好，两者最大的区别。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟<br/>2019年，AMD又换了一种造法，不再把所有东西，做在一整块大芯片上，而是拆成几块小芯片<br/>再封装在一起，每一块小芯片，叫一个芯粒，小芯片量频率更高，也更便宜，我们接下来要拆的9950X<br/>负责连接内存，显卡和各种接口，下面还有一个很小的显卡，走进一块计算芯粒，8个核心分成两排<br/>在指令的写法，X86的指令，有长有短，要先找出，每一条从哪里开始，ARM的每条指令一样长</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>技术科普；细节以原笔记与公开资料为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>这一期我们把CPU讲透</p></div>
+  <div class="conclusion"><h2>结论</h2><p>这样造的，先看外面，桌顶上那块金属式顶盖，负责把热量传给散热器，底部有1718个金色触碟</p></div>
   <p class="footer">来源：小红书 · 克劳德知识科普 · 2026-11-29</p>
 </div>
     </div>

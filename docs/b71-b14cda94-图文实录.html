@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="「英伟达GPU工作原理？为什么AI计算都靠它？」教程要点：這一期我們把GPU講透 → GPU就是顯卡上那顆芯片 → 叫圖形處理器 → 一句話說；详见正文。">
+<meta name="description" content="「英伟达GPU工作原理？为什么AI计算都靠它？」：所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位；170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小；再。">
 <title>英伟达GPU工作原理？为什么AI计算都靠它？｜图文实录</title>
 <style>*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
@@ -61,468 +61,166 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
   <a class="source-link" href="https://xhslink.cn/o/2irfddZmu7Z" target="_blank" rel="noopener">→ 原视频链接</a>
 </header>
 <nav class="toc"><h3>内容导航</h3>
-<a href="#ch1">這一期我們把GPU講透</a>
-<a href="#ch2">天氣</a>
-<a href="#ch3">一組32個人裡</a>
+<a href="#ch1">9万个像素，游戏每秒要画120张，算下来每秒就是10亿个</a>
+<a href="#ch2">170×128就是前面说的21760，仓库在芯片外</a>
+<a href="#ch3">这时候速度不卡在工人算的多快</a>
 <a href="#transcript">口述/画面要点</a>
 </nav>
 <article>
 <div class="content-points">
   <h2>内容要点</h2>
-  <p>「英伟达GPU工作原理？为什么AI计算都靠它？」教程要点：這一期我們把GPU講透 → GPU就是顯卡上那顆芯片 → 叫圖形處理器 → 一句話說；详见正文。</p>
+  <p>「英伟达GPU工作原理？为什么AI计算都靠它？」：所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位；170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小；再。</p>
   <h3>知识结构</h3>
-  <div class="summary-row"><span class="time-marker">[00:00–04:00]</span><div><strong>這一期我們把GPU講透</strong><p>這一期我們把GPU講透</p></div></div>
-<div class="summary-row"><span class="time-marker">[03:58–08:18]</span><div><strong>天氣</strong><p>天氣</p></div></div>
-<div class="summary-row"><span class="time-marker">[08:16–12:35]</span><div><strong>一組32個人裡</strong><p>一組32個人裡</p></div></div>
+  <div class="summary-row"><span class="time-marker">[00:00–03:57]</span><div><strong>9万个像素，游戏每秒要画120张，算下来每秒就是10亿个</strong><p>而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素。靠它因为达成了全世界，市值最高的公司之一，接近4万亿美元，这一期先讲它和CPU有什么不同。</p></div></div>
+<div class="summary-row"><span class="time-marker">[04:06–08:22]</span><div><strong>170×128就是前面说的21760，仓库在芯片外</strong><p>170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小。从GeForce256算起，翻了大约两万倍，它们也不再单独干活，而是72颗连成一整个机柜。</p></div></div>
+<div class="summary-row"><span class="time-marker">[08:29–12:35]</span><div><strong>这时候速度不卡在工人算的多快</strong><p>这时候速度不卡在工人算的多快，而是卡在仓库的路有多宽，所以AI用的GPU换了一种显存。所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位。</p></div></div>
 
-  <div class="steps"><strong>总步骤</strong><ol><li>這一期我們把GPU講透</li><li>GPU就是顯卡上那顆芯片</li><li>叫圖形處理器</li><li>一句話說</li><li>它像一座有上萬名工人的工廠</li></ol></div>
-  <div class="takeaway-box"><strong>总结</strong><p>這一期我們把GPU講透</p></div>
-  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <div class="steps"><strong>总步骤</strong><ol><li>所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位</li><li>170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小</li><li>再在两张真画面之间，插进几张猜出来的画面，按英伟达的说法，在最新的DLSS四下16个相数里</li><li>用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字</li><li>而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位</p></div>
+  <div class="bound"><strong>适用边界</strong>：技术科普；细节以原笔记与公开资料为准。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
 </div>
-<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–04:00</span>這一期我們把GPU講透</h2><p>這一期我們把GPU講透；GPU就是顯卡上那顆芯片；叫圖形處理器；一句話說；它像一座有上萬名工人的工廠；每個工人只會做簡單的算術；但所有人同時開工；它厲害不是因為哪個工人特別快；而是因為人多路寬；一塊4K屏幕有829萬個像素；遊戲每秒要畫120張；算下來每秒就是10億個像素；而每個像素的顏色；都要經過幾百上千次計算；今天的AI聊天、AI畫圖；也跑在同一種芯片上；靠它因為達成了全世界；市值最高的公司之一；接近4萬億美元；這一期先講它和CPU有什麼不同；怎麼畫出一幀畫面；再講它怎麼一路走到今天；然後拆開顯卡和芯片講；它怎麼同時指揮上萬個工人；最後講光線追蹤和AI；電腦裡本來就有一顆主芯片；叫CPU中央處理器；它像十幾位全能的老師傅；每人都很聰明；擅長那種一步接一步；還要隨時判斷走哪條路的活；比如打開網頁、運行軟體；GPU正好相反；以RTX5090為例；它有21760個計算核心；每個核心都很簡單；就像一個只會算術的工人；但所有人能同時幹活；什麼活適合交給工廠；比如一萬份同樣的算術卷子；彼此互不影響；就可以一人一份同時做；這種同時做很多份的方式；叫運行；如果是一道連環題；每一步都要等上一步的結果；人再多也幫不上忙；這時老師傅更快；畫畫面恰好屬於第一種；每個像素算自己的顏色；彼此幾乎不用商量；所以電腦把畫面交給GPU；其餘的是交給CPU；遊戲裡的車、樓、人；都是用很多小三角形拼出來的；一輛車可能就有幾十萬個；三角形的腳叫頂點；每個頂點都記著自己在三位空間裡的位置；GPU畫一幀大致分四步；第一步；算出每個頂點落在屏幕上的哪個位置；這叫變換；第二步；看每個三角形蓋住了哪些像素；這叫光山畫；也就是把形狀變成一個個格子；第三步；給每個格子算顏色；先貼上表面的花紋；再算燈光照上去有多亮；這叫著色；負責著色的那一小段程序；叫著色器；第四步；把算好的顏色寫進一塊叫；針緩沖的存儲區；再送給屏幕；每秒120幀；每一幀只有8.3毫秒；四步裡最費力的是第三步；因為像素最多；GPU的發展史；基本上就是把這四步；一步步從CPU手裡接過來；在越做越快的歷史；GPU的歷史可以分成五段；只會送畫面的顯示卡幫忙；畫3D的加速卡；GPU誕生；GPU可以編成；最後是AI時代；最早的顯示卡只負責一件事；把CPU畫好的畫面送到顯示器上；畫畫全靠CPU自己；1996年；3DFX公司的Voodoo加速卡流行起來；它接過了最累的那部分活兒；把三角形變成格子；再貼上花紋；3D遊戲第一次變得又流暢又好看；但第一步算位置；還是CPU在做；1999年；英偉達發布GeForce 256；把第一步算位置；連通算燈光；也搬到了顯卡上；四步第一次在一顆芯片裡全部完成；英偉達給它起了個名字；叫GPU；它有1700萬個晶體管；晶體管是芯片裡最小的開關；它的數量大致代表一顆芯片有多複雜；早期GPU的每一步做法都是固定的；開發者只能選不能改；2001年的GeForce 3；開始允許自己寫著色器顏色；怎麼算；自己說了算；2006年的GeForce 8800 GTX；又進了一步；以前算頂點和算像素是兩波工人；經常一波忙死一波閒著；它讓128個核心什麼活都能幹；誰有空誰接；這叫統一著色器；今天的GPU用的都是這個思路；既然工人什麼都能算；為什麼只拿來畫畫；2007年；英偉達推出庫達；一套讓普通程序員也能直接指揮GPU；去算任何東西的工具</p><figure><img src="assets/b71-b14cda94/shot-01.jpg" alt="這一期我們把GPU講透" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:00] 這一期我們把GPU講透</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/72bdc3eddbf5.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/72bdc3eddbf5.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-02.jpg" alt="GPU就是顯卡上那顆芯片" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:03] GPU就是顯卡上那顆芯片</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/581f47452ff5.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/581f47452ff5.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-03.jpg" alt="叫圖形處理器" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:05] 叫圖形處理器</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/a3e929a9860c.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/a3e929a9860c.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">03:58–08:18</span>天氣</h2><p>天氣；分子；這些科學計算；開始搬到GPU上；2012年；多倫多大學的三位研究者；用兩塊GTX580遊戲顯卡；花五六天訓練出一個認圖片的AI；叫AlexNet；在當年最重要的圖像識別比賽上；它的錯誤率只有15%；第二名；第二名；是26%；大家這才發現；訓練AI的計算正好是GPU最擅長的那種；量大；簡單；可以同時做；AI時代就從這裡開始；之後幾年；GPU裡多了幾樣專用的新部件；2017年的V100加入了張量核心；專門做AI最常用的一種大批量乘法；2018年的RTX20系列加入了光追核心；專門模擬光線怎麼走；還推出了DLSS；用AI把低分辨率的畫面補成高清；這三樣後面都會細講；到了今天；做AI用的GPU已經大得驚人；2022年的H100有800一個晶體管；2024年的B200把兩顆芯片拼成一顆；有2080一個；2026年開始出國的魯賓鬧了3360億；從GeForce256算起；翻了大約兩萬倍；它們也不再單獨幹活；而是72顆連成一整個機櫃；像一台巨大的計算機；做GPU的也不只因為它一家；AMD在2006年收購了ATI；是電腦顯卡的另一大家；英特爾也有自己的顯卡；每部手機裡都有GPU；來自蘋果、高通、ARM等公司；國內也有摩爾縣城的公司在做；我們平時說的顯卡；其實是一整塊電路板；GPU只是正中間那顆芯片；拿RTX5090拆開；從裡往外開；芯片周圍這一圈是顯存；相當於GPU自己的倉庫；存著花紋貼圖、三角形模型；和算到一半的數據；5090有32GB；倉庫和工程之間的路有多寬；叫顯存帶寬；也就是每秒能搬多少數據；5090是每秒1.79TB；相當於一秒搬完400多部；4GB的高清電影；工人再多；原料送不進來也只能幹等；所以帶寬和核心數一樣重要；這一側是供電電路；把電源送來的12V電；降到芯片需要的1V左右；5090滿負荷要用575瓦；差不多是一台小電暖器；這些電最後幾乎全變成了熱；所以一塊顯卡大半的體積；都是熱管、散熱片和風扇；底邊的金手指插在主板上；叫PCIE介面；CPU就是通過它；給GPU派活送數據；尾部的介面負責把畫好的畫面；送到顯示器；GPU不一定要單獨做成一塊卡；很多CPU裡就自帶一個小GPU；叫集成顯卡手機；GPU也做在主芯片裡；它們沒有自己的顯存；和CPU共用內存；功耗只有幾瓦到幾十瓦；但原理和大顯卡是一樣的；再把芯片放大；它像一座工廠分成十來個大車間；每個車間裡有十幾個班組；叫SM；意思是流逝多處理器；它是GPU幹活的基本單位；5090一共有170個SM在工作；每個SM裡有128個計算核心；也就是128個工人；另外還有四個張亮核心；和一個光追核心；170×128就是前面說的21760；倉庫在芯片外面跑一趟要等很久；所以芯片裡還有幾層更小；更快的存儲；叫緩存；中間一大塊是全廠共用的大火匣；5090有96MB；每個班組還有自己的小火匣；每個工人手邊還有一組記存器；正在算的數字就放在這裡；越靠近工人越快；但也越小；回到那一幀畫面；GPU把算每個像素的顏色；都當成一份獨立的小活；叫一個線程；一幀4K畫面就是829萬個線程；上萬個工人不可能每人配一個指揮；GPU的辦法是；把32個線程編成一組；叫線程數一組；只配一個指揮；一個口令下去；32個人同時做同一個動作；只是各算各的像素；反正每個像素跑的；都是同一段著色期程序；這樣做幾乎不浪費；剩下來的指揮；全都換成了工人；代價是什麼；假如程序裡有一句；在路燈下就算高光；否則算陰影</p><figure><img src="assets/b71-b14cda94/shot-04.jpg" alt="天氣" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[03:58] 天氣</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/ac276fe9cc21.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/ac276fe9cc21.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-05.jpg" alt="分子" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[03:59] 分子</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/2b1586b748b9.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/2b1586b748b9.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-06.jpg" alt="這些科學計算" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[04:00] 這些科學計算</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/e3727d5b2ad9.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/e3727d5b2ad9.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">08:16–12:35</span>一組32個人裡</h2><p>一組32個人裡；一半在燈下；一半在暗處；口令只有一個；只能先讓燈下的人做；另一半站著等；然後反過來；這組人花的時間就翻了一倍；這就是GPU怕分岔的原因；也是它做不好CPU；那種複雜判斷的原因；另一個難題是等貨；工人要從顯存裡取一張花紋；來回要等幾百個時鐘週期；週期就是芯片走的一拍；5090一秒鐘；總24一拍；等的這段時間；本來夠它算幾百次；GPU的辦法是；每個班組同時掛著幾十組顯存數；一組在等貨指揮；馬上叫下一組幹切換；幾乎不花時間；因為每組的數字；都還留在各自的記存器裡；只要排隊的火夠多；工人就永遠不閒著；所以GPU喜歡一次接下；還量的火；火太少；它反而發揮不出來；前面第三部算顏色時；陰影 倒影這些效果；其實都是用各種近似的技巧畫出來的；比如地上積水的倒影；往往只能映出屏幕裡看得見的東西；東西一出畫面；倒影就穿幫了；光線追蹤換了一個思路；從眼睛出發；給每個像素射出一根光線；看它先撞到什麼；再從那裡反彈出去；看又撞到什麼；一路把顏色帶回來；這樣倒影 陰影 玻璃；自然就都對了；難的是；場景裡有幾百萬個三角形；每根光線都要找出自己最先撞到哪一個；一個個去世；根本來不及；辦法像找人；先問在哪棟樓；再問哪一層；再問哪個房間；整個場景先用一層層大盒子裝起來；光線只需要鑽進自己撞到的那幾個盒子；光追核心就是專門做鑽盒子判斷撞沒撞的硬件；光追太費力；於是有了DLSS GPU；只認真畫一張低分辨率的畫面；讓AI補成高清；再在兩張真畫面之間；插進幾張猜出來的畫面；按英偉達的說法；在最新的DLSS四下16個相數裡；最多有15個是AI生成的；AI模型說到底就是一大堆數字；叫參數；它回答你一句話；就是先把你的畫變成一串數字；再和一層又一層巨大的數字表格相乘相加；這種一整張表乘一整張表的計算；叫矩陣乘法；裡面每一個乘法都會不會影響；正是工廠最擅長的貨；普通核心一次算一個乘法；再加一次；張量核心一次能把一小塊表格整塊乘完；相當於一口氣做幾十上百個乘價；AI的計算絕大部分都是矩陣乘法；所以今天AI芯片的算力主要來自張量核心；另一個辦法是把數字寫短一點；普通計算裡每個數用32位；AI發現用8位；甚至4位也夠用；數字短了；一次能算的就多；倉庫也能裝得更多；最新的AI GPU宣傳的最高算力；就是按4位來算的；但AI還有一個更大的難題；搬貨；一個700億參數的模型；每個參數存成8位；就有70GB；它每說出一個字；幾乎都要把這70GB從頭讀一遍；用H100來算；它的顯存一秒能搬3.35TB；所以給一個人回答時；一秒最多也就說40多個字；這時候速度不卡在工人算的多快；而是卡在倉庫的路有多寬；所以AI用的GPU換了一種顯存；叫HBM高帶寬內存；把8-12層存儲芯片疊成一絡；緊貼著GPU放在同一塊地板上；每一絡和芯片之間都有上千根數據線；B200周圍有8絡；一共192GB；每秒能搬8TB；是5090的4倍多；今天AI芯片最貴；最緊缺的部件之一就是它；模型再大一些；一張卡就裝不下了；只能切開分給很多張卡一起算；卡和卡之間要不停地交換結果；所以；英偉達又做了專門的高速連線；叫OnlyLink；把72顆GPU連成一整台機器；今天比的已經不只是一顆芯片；而是一整個機櫃；從幫CPU填像素；到今天撐起整個AI行業；GPU的思路其實從沒變過；把一件大事；拆成上萬件一模一樣的小事；再讓所有人同時去做</p><figure><img src="assets/b71-b14cda94/shot-07.jpg" alt="一組32個人裡" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[08:16] 一組32個人裡</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/358d6a4c4419.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/358d6a4c4419.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-08.jpg" alt="一半在燈下" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[08:18] 一半在燈下</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/c0ad2c941cba.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/c0ad2c941cba.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-09.jpg" alt="一半在暗處" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[08:19] 一半在暗處</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/f40b6cfef767.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/f40b6cfef767.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-10.jpg" alt="再讓所有人同時去做" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[11:57] 再讓所有人同時去做</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/2052330853da.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
-<audio class="cap-audio" src="audio/2052330853da.mp3" preload="none"></audio>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–03:57</span>9万个像素，游戏每秒要画120张，算下来每秒就是10亿个</h2><p>而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素。靠它因为达成了全世界，市值最高的公司之一，接近4万亿美元，这一期先讲它和CPU有什么不同。为什么只拿来画画，2007年，英伟达推出库达，一套让普通程序员也能直接指挥GPU。</p><figure><img src="assets/b71-b14cda94/shot-01.jpg" alt="而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:37] 而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f37a8441863e.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/f37a8441863e.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-02.jpg" alt="靠它因为达成了全世界，市值最高的公司之一，接近4万亿美元，这一期先讲它和CPU有什么不同" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:53] 靠它因为达成了全世界，市值最高的公司之一，接近4万亿美元，这一期先讲它和CPU有什么不同</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c68c5d421d93.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/c68c5d421d93.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-03.jpg" alt="为什么只拿来画画，2007年，英伟达推出库达，一套让普通程序员也能直接指挥GPU" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:08] 为什么只拿来画画，2007年，英伟达推出库达，一套让普通程序员也能直接指挥GPU</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/165cfc2a8093.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/165cfc2a8093.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">04:06–08:22</span>170×128就是前面说的21760，仓库在芯片外</h2><p>170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小。从GeForce256算起，翻了大约两万倍，它们也不再单独干活，而是72颗连成一整个机柜。叫显存带宽，也就是每秒能搬多少数据，5090是每秒1.79TB，相当于一秒搬完400多部。</p><figure><img src="assets/b71-b14cda94/shot-04.jpg" alt="170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:24] 170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b920e34257da.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/b920e34257da.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-05.jpg" alt="从GeForce256算起，翻了大约两万倍，它们也不再单独干活，而是72颗连成一整个机柜" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[05:39] 从GeForce256算起，翻了大约两万倍，它们也不再单独干活，而是72颗连成一整个机柜</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/630f1a1ce124.mp3" type="button" aria-label="Play English audio">🔊</button><span>GeForce256 ， ， ， 72</span></div>
+<audio class="cap-audio" src="audio/630f1a1ce124.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-06.jpg" alt="叫显存带宽，也就是每秒能搬多少数据，5090是每秒1.79TB，相当于一秒搬完400多部" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:55] 叫显存带宽，也就是每秒能搬多少数据，5090是每秒1.79TB，相当于一秒搬完400多部</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/53bf6a2d6d23.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/53bf6a2d6d23.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-07.jpg" alt="这时候速度不卡在工人算的多快，而是卡在仓库的路有多宽，所以AI用的GPU换了一种显存" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[08:10] 这时候速度不卡在工人算的多快，而是卡在仓库的路有多宽，所以AI用的GPU换了一种显存</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/afe48333534b.mp3" type="button" aria-label="Play English audio">🔊</button><span>， ， AI GPU</span></div>
+<audio class="cap-audio" src="audio/afe48333534b.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">08:29–12:35</span>这时候速度不卡在工人算的多快</h2><p>这时候速度不卡在工人算的多快，而是卡在仓库的路有多宽，所以AI用的GPU换了一种显存。所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位。用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字。</p><figure><img src="assets/b71-b14cda94/shot-08.jpg" alt="所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[09:26] 所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/cf40bd81b655.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/cf40bd81b655.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-09.jpg" alt="用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[10:41] 用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1b9c43b76328.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1b9c43b76328.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b71-b14cda94/shot-10.jpg" alt="用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[11:57] 用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1b9c43b76328.mp3" type="button" aria-label="Play English audio">🔊</button><span>Tutorial tip</span></div>
+<audio class="cap-audio" src="audio/1b9c43b76328.mp3" preload="none"></audio>
 </figcaption></figure></section>
 <section class="transcript-section" id="transcript">
-<details class="transcript-collapsible"><summary>口述/画面要点（399段）</summary>
+<details class="transcript-collapsible"><summary>口述/画面要点（97段）</summary>
 <div class="transcript-body">
 <p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
-<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>這一期我們把GPU講透</p></div>
-<div class="transcript-row"><time>00:03</time><p>GPU就是顯卡上那顆芯片</p></div>
-<div class="transcript-row"><time>00:05</time><p>叫圖形處理器</p></div>
-<div class="transcript-row"><time>00:07</time><p>一句話說</p></div>
-<div class="transcript-row"><time>00:08</time><p>它像一座有上萬名工人的工廠</p></div>
-<div class="transcript-row"><time>00:10</time><p>每個工人只會做簡單的算術</p></div>
-<div class="transcript-row"><time>00:12</time><p>但所有人同時開工</p></div>
-<div class="transcript-row"><time>00:14</time><p>它厲害不是因為哪個工人特別快</p></div>
-<div class="transcript-row"><time>00:16</time><p>而是因為人多路寬</p></div>
-<div class="transcript-row"><time>00:18</time><p>一塊4K屏幕有829萬個像素</p></div>
-<div class="transcript-row"><time>00:21</time><p>遊戲每秒要畫120張</p></div>
-<div class="transcript-row"><time>00:23</time><p>算下來每秒就是10億個像素</p></div>
-<div class="transcript-row"><time>00:25</time><p>而每個像素的顏色</p></div>
-<div class="transcript-row"><time>00:26</time><p>都要經過幾百上千次計算</p></div>
-<div class="transcript-row"><time>00:28</time><p>今天的AI聊天、AI畫圖</p></div>
-<div class="transcript-row"><time>00:30</time><p>也跑在同一種芯片上</p></div>
-<div class="transcript-row"><time>00:32</time><p>靠它因為達成了全世界</p></div>
-<div class="transcript-row"><time>00:34</time><p>市值最高的公司之一</p></div>
-<div class="transcript-row"><time>00:35</time><p>接近4萬億美元</p></div>
-<div class="transcript-row"><time>00:36</time><p>這一期先講它和CPU有什麼不同</p></div>
-<div class="transcript-row"><time>00:39</time><p>怎麼畫出一幀畫面</p></div>
-<div class="transcript-row"><time>00:40</time><p>再講它怎麼一路走到今天</p></div>
-<div class="transcript-row"><time>00:42</time><p>然後拆開顯卡和芯片講</p></div>
-<div class="transcript-row"><time>00:44</time><p>它怎麼同時指揮上萬個工人</p></div>
-<div class="transcript-row"><time>00:46</time><p>最後講光線追蹤和AI</p></div>
-<div class="transcript-row"><time>00:49</time><p>電腦裡本來就有一顆主芯片</p></div>
-<div class="transcript-row"><time>00:51</time><p>叫CPU中央處理器</p></div>
-<div class="transcript-row"><time>00:52</time><p>它像十幾位全能的老師傅</p></div>
-<div class="transcript-row"><time>00:54</time><p>每人都很聰明</p></div>
-<div class="transcript-row"><time>00:55</time><p>擅長那種一步接一步</p></div>
-<div class="transcript-row"><time>00:57</time><p>還要隨時判斷走哪條路的活</p></div>
-<div class="transcript-row"><time>00:59</time><p>比如打開網頁、運行軟體</p></div>
-<div class="transcript-row"><time>01:01</time><p>GPU正好相反</p></div>
-<div class="transcript-row"><time>01:03</time><p>以RTX5090為例</p></div>
-<div class="transcript-row"><time>01:05</time><p>它有21760個計算核心</p></div>
-<div class="transcript-row"><time>01:07</time><p>每個核心都很簡單</p></div>
-<div class="transcript-row"><time>01:08</time><p>就像一個只會算術的工人</p></div>
-<div class="transcript-row"><time>01:10</time><p>但所有人能同時幹活</p></div>
-<div class="transcript-row"><time>01:12</time><p>什麼活適合交給工廠</p></div>
-<div class="transcript-row"><time>01:14</time><p>比如一萬份同樣的算術卷子</p></div>
-<div class="transcript-row"><time>01:16</time><p>彼此互不影響</p></div>
-<div class="transcript-row"><time>01:17</time><p>就可以一人一份同時做</p></div>
-<div class="transcript-row"><time>01:19</time><p>這種同時做很多份的方式</p></div>
-<div class="transcript-row"><time>01:21</time><p>叫運行</p></div>
-<div class="transcript-row"><time>01:22</time><p>如果是一道連環題</p></div>
-<div class="transcript-row"><time>01:23</time><p>每一步都要等上一步的結果</p></div>
-<div class="transcript-row"><time>01:25</time><p>人再多也幫不上忙</p></div>
-<div class="transcript-row"><time>01:27</time><p>這時老師傅更快</p></div>
-<div class="transcript-row"><time>01:29</time><p>畫畫面恰好屬於第一種</p></div>
-<div class="transcript-row"><time>01:31</time><p>每個像素算自己的顏色</p></div>
-<div class="transcript-row"><time>01:33</time><p>彼此幾乎不用商量</p></div>
-<div class="transcript-row"><time>01:34</time><p>所以電腦把畫面交給GPU</p></div>
-<div class="transcript-row"><time>01:36</time><p>其餘的是交給CPU</p></div>
-<div class="transcript-row"><time>01:39</time><p>遊戲裡的車、樓、人</p></div>
-<div class="transcript-row"><time>01:41</time><p>都是用很多小三角形拼出來的</p></div>
-<div class="transcript-row"><time>01:43</time><p>一輛車可能就有幾十萬個</p></div>
-<div class="transcript-row"><time>01:45</time><p>三角形的腳叫頂點</p></div>
-<div class="transcript-row"><time>01:47</time><p>每個頂點都記著自己在三位空間裡的位置</p></div>
-<div class="transcript-row"><time>01:51</time><p>GPU畫一幀大致分四步</p></div>
-<div class="transcript-row"><time>01:53</time><p>第一步</p></div>
-<div class="transcript-row"><time>01:54</time><p>算出每個頂點落在屏幕上的哪個位置</p></div>
-<div class="transcript-row"><time>01:56</time><p>這叫變換</p></div>
-<div class="transcript-row"><time>01:57</time><p>第二步</p></div>
-<div class="transcript-row"><time>01:58</time><p>看每個三角形蓋住了哪些像素</p></div>
-<div class="transcript-row"><time>02:00</time><p>這叫光山畫</p></div>
-<div class="transcript-row"><time>02:01</time><p>也就是把形狀變成一個個格子</p></div>
-<div class="transcript-row"><time>02:03</time><p>第三步</p></div>
-<div class="transcript-row"><time>02:04</time><p>給每個格子算顏色</p></div>
-<div class="transcript-row"><time>02:05</time><p>先貼上表面的花紋</p></div>
-<div class="transcript-row"><time>02:07</time><p>再算燈光照上去有多亮</p></div>
-<div class="transcript-row"><time>02:09</time><p>這叫著色</p></div>
-<div class="transcript-row"><time>02:10</time><p>負責著色的那一小段程序</p></div>
-<div class="transcript-row"><time>02:12</time><p>叫著色器</p></div>
-<div class="transcript-row"><time>02:13</time><p>第四步</p></div>
-<div class="transcript-row"><time>02:14</time><p>把算好的顏色寫進一塊叫</p></div>
-<div class="transcript-row"><time>02:15</time><p>針緩沖的存儲區</p></div>
-<div class="transcript-row"><time>02:17</time><p>再送給屏幕</p></div>
-<div class="transcript-row"><time>02:19</time><p>每秒120幀</p></div>
-<div class="transcript-row"><time>02:20</time><p>每一幀只有8.3毫秒</p></div>
-<div class="transcript-row"><time>02:23</time><p>四步裡最費力的是第三步</p></div>
-<div class="transcript-row"><time>02:25</time><p>因為像素最多</p></div>
-<div class="transcript-row"><time>02:26</time><p>GPU的發展史</p></div>
-<div class="transcript-row"><time>02:27</time><p>基本上就是把這四步</p></div>
-<div class="transcript-row"><time>02:29</time><p>一步步從CPU手裡接過來</p></div>
-<div class="transcript-row"><time>02:31</time><p>在越做越快的歷史</p></div>
-<div class="transcript-row"><time>02:33</time><p>GPU的歷史可以分成五段</p></div>
-<div class="transcript-row"><time>02:35</time><p>只會送畫面的顯示卡幫忙</p></div>
-<div class="transcript-row"><time>02:37</time><p>畫3D的加速卡</p></div>
-<div class="transcript-row"><time>02:38</time><p>GPU誕生</p></div>
-<div class="transcript-row"><time>02:39</time><p>GPU可以編成</p></div>
-<div class="transcript-row"><time>02:40</time><p>最後是AI時代</p></div>
-<div class="transcript-row"><time>02:43</time><p>最早的顯示卡只負責一件事</p></div>
-<div class="transcript-row"><time>02:45</time><p>把CPU畫好的畫面送到顯示器上</p></div>
-<div class="transcript-row"><time>02:47</time><p>畫畫全靠CPU自己</p></div>
-<div class="transcript-row"><time>02:48</time><p>1996年</p></div>
-<div class="transcript-row"><time>02:49</time><p>3DFX公司的Voodoo加速卡流行起來</p></div>
-<div class="transcript-row"><time>02:52</time><p>它接過了最累的那部分活兒</p></div>
-<div class="transcript-row"><time>02:54</time><p>把三角形變成格子</p></div>
-<div class="transcript-row"><time>02:55</time><p>再貼上花紋</p></div>
-<div class="transcript-row"><time>02:57</time><p>3D遊戲第一次變得又流暢又好看</p></div>
-<div class="transcript-row"><time>03:00</time><p>但第一步算位置</p></div>
-<div class="transcript-row"><time>03:01</time><p>還是CPU在做</p></div>
-<div class="transcript-row"><time>03:03</time><p>1999年</p></div>
-<div class="transcript-row"><time>03:04</time><p>英偉達發布GeForce 256</p></div>
-<div class="transcript-row"><time>03:06</time><p>把第一步算位置</p></div>
-<div class="transcript-row"><time>03:08</time><p>連通算燈光</p></div>
-<div class="transcript-row"><time>03:09</time><p>也搬到了顯卡上</p></div>
-<div class="transcript-row"><time>03:10</time><p>四步第一次在一顆芯片裡全部完成</p></div>
-<div class="transcript-row"><time>03:13</time><p>英偉達給它起了個名字</p></div>
-<div class="transcript-row"><time>03:15</time><p>叫GPU</p></div>
-<div class="transcript-row"><time>03:16</time><p>它有1700萬個晶體管</p></div>
-<div class="transcript-row"><time>03:18</time><p>晶體管是芯片裡最小的開關</p></div>
-<div class="transcript-row"><time>03:20</time><p>它的數量大致代表一顆芯片有多複雜</p></div>
-<div class="transcript-row"><time>03:24</time><p>早期GPU的每一步做法都是固定的</p></div>
-<div class="transcript-row"><time>03:26</time><p>開發者只能選不能改</p></div>
-<div class="transcript-row"><time>03:28</time><p>2001年的GeForce 3</p></div>
-<div class="transcript-row"><time>03:29</time><p>開始允許自己寫著色器顏色</p></div>
-<div class="transcript-row"><time>03:31</time><p>怎麼算</p></div>
-<div class="transcript-row"><time>03:32</time><p>自己說了算</p></div>
-<div class="transcript-row"><time>03:33</time><p>2006年的GeForce 8800 GTX</p></div>
-<div class="transcript-row"><time>03:36</time><p>又進了一步</p></div>
-<div class="transcript-row"><time>03:37</time><p>以前算頂點和算像素是兩波工人</p></div>
-<div class="transcript-row"><time>03:40</time><p>經常一波忙死一波閒著</p></div>
-<div class="transcript-row"><time>03:42</time><p>它讓128個核心什麼活都能幹</p></div>
-<div class="transcript-row"><time>03:44</time><p>誰有空誰接</p></div>
-<div class="transcript-row"><time>03:45</time><p>這叫統一著色器</p></div>
-<div class="transcript-row"><time>03:47</time><p>今天的GPU用的都是這個思路</p></div>
-<div class="transcript-row"><time>03:49</time><p>既然工人什麼都能算</p></div>
-<div class="transcript-row"><time>03:50</time><p>為什麼只拿來畫畫</p></div>
-<div class="transcript-row"><time>03:52</time><p>2007年</p></div>
-<div class="transcript-row"><time>03:53</time><p>英偉達推出庫達</p></div>
-<div class="transcript-row"><time>03:54</time><p>一套讓普通程序員也能直接指揮GPU</p></div>
-<div class="transcript-row"><time>03:57</time><p>去算任何東西的工具</p></div>
-<div class="transcript-row"><time>03:58</time><p>天氣</p></div>
-<div class="transcript-row"><time>03:59</time><p>分子</p></div>
-<div class="transcript-row"><time>04:00</time><p>這些科學計算</p></div>
-<div class="transcript-row"><time>04:01</time><p>開始搬到GPU上</p></div>
-<div class="transcript-row"><time>04:03</time><p>2012年</p></div>
-<div class="transcript-row"><time>04:04</time><p>多倫多大學的三位研究者</p></div>
-<div class="transcript-row"><time>04:06</time><p>用兩塊GTX580遊戲顯卡</p></div>
-<div class="transcript-row"><time>04:08</time><p>花五六天訓練出一個認圖片的AI</p></div>
-<div class="transcript-row"><time>04:11</time><p>叫AlexNet</p></div>
-<div class="transcript-row"><time>04:12</time><p>在當年最重要的圖像識別比賽上</p></div>
-<div class="transcript-row"><time>04:14</time><p>它的錯誤率只有15%</p></div>
-<div class="transcript-row"><time>04:16</time><p>第二名</p></div>
-<div class="transcript-row"><time>04:17</time><p>第二名</p></div>
-<div class="transcript-row"><time>04:18</time><p>是26%</p></div>
-<div class="transcript-row"><time>04:19</time><p>大家這才發現</p></div>
-<div class="transcript-row"><time>04:20</time><p>訓練AI的計算正好是GPU最擅長的那種</p></div>
-<div class="transcript-row"><time>04:23</time><p>量大</p></div>
-<div class="transcript-row"><time>04:24</time><p>簡單</p></div>
-<div class="transcript-row"><time>04:25</time><p>可以同時做</p></div>
-<div class="transcript-row"><time>04:26</time><p>AI時代就從這裡開始</p></div>
-<div class="transcript-row"><time>04:29</time><p>之後幾年</p></div>
-<div class="transcript-row"><time>04:30</time><p>GPU裡多了幾樣專用的新部件</p></div>
-<div class="transcript-row"><time>04:32</time><p>2017年的V100加入了張量核心</p></div>
-<div class="transcript-row"><time>04:35</time><p>專門做AI最常用的一種大批量乘法</p></div>
-<div class="transcript-row"><time>04:38</time><p>2018年的RTX20系列加入了光追核心</p></div>
-<div class="transcript-row"><time>04:41</time><p>專門模擬光線怎麼走</p></div>
-<div class="transcript-row"><time>04:43</time><p>還推出了DLSS</p></div>
-<div class="transcript-row"><time>04:45</time><p>用AI把低分辨率的畫面補成高清</p></div>
-<div class="transcript-row"><time>04:48</time><p>這三樣後面都會細講</p></div>
-<div class="transcript-row"><time>04:51</time><p>到了今天</p></div>
-<div class="transcript-row"><time>04:52</time><p>做AI用的GPU已經大得驚人</p></div>
-<div class="transcript-row"><time>04:54</time><p>2022年的H100有800一個晶體管</p></div>
-<div class="transcript-row"><time>04:57</time><p>2024年的B200把兩顆芯片拼成一顆</p></div>
-<div class="transcript-row"><time>05:00</time><p>有2080一個</p></div>
-<div class="transcript-row"><time>05:02</time><p>2026年開始出國的魯賓鬧了3360億</p></div>
-<div class="transcript-row"><time>05:05</time><p>從GeForce256算起</p></div>
-<div class="transcript-row"><time>05:07</time><p>翻了大約兩萬倍</p></div>
-<div class="transcript-row"><time>05:08</time><p>它們也不再單獨幹活</p></div>
-<div class="transcript-row"><time>05:10</time><p>而是72顆連成一整個機櫃</p></div>
-<div class="transcript-row"><time>05:12</time><p>像一台巨大的計算機</p></div>
-<div class="transcript-row"><time>05:15</time><p>做GPU的也不只因為它一家</p></div>
-<div class="transcript-row"><time>05:17</time><p>AMD在2006年收購了ATI</p></div>
-<div class="transcript-row"><time>05:19</time><p>是電腦顯卡的另一大家</p></div>
-<div class="transcript-row"><time>05:21</time><p>英特爾也有自己的顯卡</p></div>
-<div class="transcript-row"><time>05:23</time><p>每部手機裡都有GPU</p></div>
-<div class="transcript-row"><time>05:24</time><p>來自蘋果、高通、ARM等公司</p></div>
-<div class="transcript-row"><time>05:27</time><p>國內也有摩爾縣城的公司在做</p></div>
-<div class="transcript-row"><time>05:30</time><p>我們平時說的顯卡</p></div>
-<div class="transcript-row"><time>05:31</time><p>其實是一整塊電路板</p></div>
-<div class="transcript-row"><time>05:33</time><p>GPU只是正中間那顆芯片</p></div>
-<div class="transcript-row"><time>05:36</time><p>拿RTX5090拆開</p></div>
-<div class="transcript-row"><time>05:38</time><p>從裡往外開</p></div>
-<div class="transcript-row"><time>05:41</time><p>芯片周圍這一圈是顯存</p></div>
-<div class="transcript-row"><time>05:42</time><p>相當於GPU自己的倉庫</p></div>
-<div class="transcript-row"><time>05:44</time><p>存著花紋貼圖、三角形模型</p></div>
-<div class="transcript-row"><time>05:46</time><p>和算到一半的數據</p></div>
-<div class="transcript-row"><time>05:48</time><p>5090有32GB</p></div>
-<div class="transcript-row"><time>05:50</time><p>倉庫和工程之間的路有多寬</p></div>
-<div class="transcript-row"><time>05:52</time><p>叫顯存帶寬</p></div>
-<div class="transcript-row"><time>05:53</time><p>也就是每秒能搬多少數據</p></div>
-<div class="transcript-row"><time>05:55</time><p>5090是每秒1.79TB</p></div>
-<div class="transcript-row"><time>05:58</time><p>相當於一秒搬完400多部</p></div>
-<div class="transcript-row"><time>06:00</time><p>4GB的高清電影</p></div>
-<div class="transcript-row"><time>06:01</time><p>工人再多</p></div>
-<div class="transcript-row"><time>06:02</time><p>原料送不進來也只能幹等</p></div>
-<div class="transcript-row"><time>06:04</time><p>所以帶寬和核心數一樣重要</p></div>
-<div class="transcript-row"><time>06:07</time><p>這一側是供電電路</p></div>
-<div class="transcript-row"><time>06:09</time><p>把電源送來的12V電</p></div>
-<div class="transcript-row"><time>06:10</time><p>降到芯片需要的1V左右</p></div>
-<div class="transcript-row"><time>06:12</time><p>5090滿負荷要用575瓦</p></div>
-<div class="transcript-row"><time>06:15</time><p>差不多是一台小電暖器</p></div>
-<div class="transcript-row"><time>06:17</time><p>這些電最後幾乎全變成了熱</p></div>
-<div class="transcript-row"><time>06:19</time><p>所以一塊顯卡大半的體積</p></div>
-<div class="transcript-row"><time>06:21</time><p>都是熱管、散熱片和風扇</p></div>
-<div class="transcript-row"><time>06:24</time><p>底邊的金手指插在主板上</p></div>
-<div class="transcript-row"><time>06:26</time><p>叫PCIE介面</p></div>
-<div class="transcript-row"><time>06:27</time><p>CPU就是通過它</p></div>
-<div class="transcript-row"><time>06:29</time><p>給GPU派活送數據</p></div>
-<div class="transcript-row"><time>06:31</time><p>尾部的介面負責把畫好的畫面</p></div>
-<div class="transcript-row"><time>06:33</time><p>送到顯示器</p></div>
-<div class="transcript-row"><time>06:34</time><p>GPU不一定要單獨做成一塊卡</p></div>
-<div class="transcript-row"><time>06:37</time><p>很多CPU裡就自帶一個小GPU</p></div>
-<div class="transcript-row"><time>06:39</time><p>叫集成顯卡手機</p></div>
-<div class="transcript-row"><time>06:41</time><p>GPU也做在主芯片裡</p></div>
-<div class="transcript-row"><time>06:43</time><p>它們沒有自己的顯存</p></div>
-<div class="transcript-row"><time>06:44</time><p>和CPU共用內存</p></div>
-<div class="transcript-row"><time>06:46</time><p>功耗只有幾瓦到幾十瓦</p></div>
-<div class="transcript-row"><time>06:48</time><p>但原理和大顯卡是一樣的</p></div>
-<div class="transcript-row"><time>06:51</time><p>再把芯片放大</p></div>
-<div class="transcript-row"><time>06:52</time><p>它像一座工廠分成十來個大車間</p></div>
-<div class="transcript-row"><time>06:55</time><p>每個車間裡有十幾個班組</p></div>
-<div class="transcript-row"><time>06:58</time><p>叫SM</p></div>
-<div class="transcript-row"><time>06:59</time><p>意思是流逝多處理器</p></div>
-<div class="transcript-row"><time>07:01</time><p>它是GPU幹活的基本單位</p></div>
-<div class="transcript-row"><time>07:03</time><p>5090一共有170個SM在工作</p></div>
-<div class="transcript-row"><time>07:06</time><p>每個SM裡有128個計算核心</p></div>
-<div class="transcript-row"><time>07:08</time><p>也就是128個工人</p></div>
-<div class="transcript-row"><time>07:10</time><p>另外還有四個張亮核心</p></div>
-<div class="transcript-row"><time>07:12</time><p>和一個光追核心</p></div>
-<div class="transcript-row"><time>07:13</time><p>170×128就是前面說的21760</p></div>
-<div class="transcript-row"><time>07:18</time><p>倉庫在芯片外面跑一趟要等很久</p></div>
-<div class="transcript-row"><time>07:21</time><p>所以芯片裡還有幾層更小</p></div>
-<div class="transcript-row"><time>07:23</time><p>更快的存儲</p></div>
-<div class="transcript-row"><time>07:24</time><p>叫緩存</p></div>
-<div class="transcript-row"><time>07:25</time><p>中間一大塊是全廠共用的大火匣</p></div>
-<div class="transcript-row"><time>07:28</time><p>5090有96MB</p></div>
-<div class="transcript-row"><time>07:30</time><p>每個班組還有自己的小火匣</p></div>
-<div class="transcript-row"><time>07:32</time><p>每個工人手邊還有一組記存器</p></div>
-<div class="transcript-row"><time>07:34</time><p>正在算的數字就放在這裡</p></div>
-<div class="transcript-row"><time>07:36</time><p>越靠近工人越快</p></div>
-<div class="transcript-row"><time>07:37</time><p>但也越小</p></div>
-<div class="transcript-row"><time>07:40</time><p>回到那一幀畫面</p></div>
-<div class="transcript-row"><time>07:41</time><p>GPU把算每個像素的顏色</p></div>
-<div class="transcript-row"><time>07:43</time><p>都當成一份獨立的小活</p></div>
-<div class="transcript-row"><time>07:45</time><p>叫一個線程</p></div>
-<div class="transcript-row"><time>07:46</time><p>一幀4K畫面就是829萬個線程</p></div>
-<div class="transcript-row"><time>07:50</time><p>上萬個工人不可能每人配一個指揮</p></div>
-<div class="transcript-row"><time>07:53</time><p>GPU的辦法是</p></div>
-<div class="transcript-row"><time>07:54</time><p>把32個線程編成一組</p></div>
-<div class="transcript-row"><time>07:56</time><p>叫線程數一組</p></div>
-<div class="transcript-row"><time>07:58</time><p>只配一個指揮</p></div>
-<div class="transcript-row"><time>07:59</time><p>一個口令下去</p></div>
-<div class="transcript-row"><time>08:00</time><p>32個人同時做同一個動作</p></div>
-<div class="transcript-row"><time>08:02</time><p>只是各算各的像素</p></div>
-<div class="transcript-row"><time>08:03</time><p>反正每個像素跑的</p></div>
-<div class="transcript-row"><time>08:04</time><p>都是同一段著色期程序</p></div>
-<div class="transcript-row"><time>08:06</time><p>這樣做幾乎不浪費</p></div>
-<div class="transcript-row"><time>08:08</time><p>剩下來的指揮</p></div>
-<div class="transcript-row"><time>08:09</time><p>全都換成了工人</p></div>
-<div class="transcript-row"><time>08:11</time><p>代價是什麼</p></div>
-<div class="transcript-row"><time>08:12</time><p>假如程序裡有一句</p></div>
-<div class="transcript-row"><time>08:13</time><p>在路燈下就算高光</p></div>
-<div class="transcript-row"><time>08:15</time><p>否則算陰影</p></div>
-<div class="transcript-row"><time>08:16</time><p>一組32個人裡</p></div>
-<div class="transcript-row"><time>08:18</time><p>一半在燈下</p></div>
-<div class="transcript-row"><time>08:19</time><p>一半在暗處</p></div>
-<div class="transcript-row"><time>08:20</time><p>口令只有一個</p></div>
-<div class="transcript-row"><time>08:21</time><p>只能先讓燈下的人做</p></div>
-<div class="transcript-row"><time>08:22</time><p>另一半站著等</p></div>
-<div class="transcript-row"><time>08:24</time><p>然後反過來</p></div>
-<div class="transcript-row"><time>08:25</time><p>這組人花的時間就翻了一倍</p></div>
-<div class="transcript-row"><time>08:27</time><p>這就是GPU怕分岔的原因</p></div>
-<div class="transcript-row"><time>08:29</time><p>也是它做不好CPU</p></div>
-<div class="transcript-row"><time>08:30</time><p>那種複雜判斷的原因</p></div>
-<div class="transcript-row"><time>08:32</time><p>另一個難題是等貨</p></div>
-<div class="transcript-row"><time>08:34</time><p>工人要從顯存裡取一張花紋</p></div>
-<div class="transcript-row"><time>08:36</time><p>來回要等幾百個時鐘週期</p></div>
-<div class="transcript-row"><time>08:38</time><p>週期就是芯片走的一拍</p></div>
-<div class="transcript-row"><time>08:40</time><p>5090一秒鐘</p></div>
-<div class="transcript-row"><time>08:42</time><p>總24一拍</p></div>
-<div class="transcript-row"><time>08:43</time><p>等的這段時間</p></div>
-<div class="transcript-row"><time>08:44</time><p>本來夠它算幾百次</p></div>
-<div class="transcript-row"><time>08:46</time><p>GPU的辦法是</p></div>
-<div class="transcript-row"><time>08:47</time><p>每個班組同時掛著幾十組顯存數</p></div>
-<div class="transcript-row"><time>08:49</time><p>一組在等貨指揮</p></div>
-<div class="transcript-row"><time>08:50</time><p>馬上叫下一組幹切換</p></div>
-<div class="transcript-row"><time>08:52</time><p>幾乎不花時間</p></div>
-<div class="transcript-row"><time>08:53</time><p>因為每組的數字</p></div>
-<div class="transcript-row"><time>08:54</time><p>都還留在各自的記存器裡</p></div>
-<div class="transcript-row"><time>08:56</time><p>只要排隊的火夠多</p></div>
-<div class="transcript-row"><time>08:57</time><p>工人就永遠不閒著</p></div>
-<div class="transcript-row"><time>08:59</time><p>所以GPU喜歡一次接下</p></div>
-<div class="transcript-row"><time>09:01</time><p>還量的火</p></div>
-<div class="transcript-row"><time>09:02</time><p>火太少</p></div>
-<div class="transcript-row"><time>09:03</time><p>它反而發揮不出來</p></div>
-<div class="transcript-row"><time>09:05</time><p>前面第三部算顏色時</p></div>
-<div class="transcript-row"><time>09:07</time><p>陰影 倒影這些效果</p></div>
-<div class="transcript-row"><time>09:09</time><p>其實都是用各種近似的技巧畫出來的</p></div>
-<div class="transcript-row"><time>09:11</time><p>比如地上積水的倒影</p></div>
-<div class="transcript-row"><time>09:13</time><p>往往只能映出屏幕裡看得見的東西</p></div>
-<div class="transcript-row"><time>09:15</time><p>東西一出畫面</p></div>
-<div class="transcript-row"><time>09:16</time><p>倒影就穿幫了</p></div>
-<div class="transcript-row"><time>09:18</time><p>光線追蹤換了一個思路</p></div>
-<div class="transcript-row"><time>09:20</time><p>從眼睛出發</p></div>
-<div class="transcript-row"><time>09:21</time><p>給每個像素射出一根光線</p></div>
-<div class="transcript-row"><time>09:23</time><p>看它先撞到什麼</p></div>
-<div class="transcript-row"><time>09:25</time><p>再從那裡反彈出去</p></div>
-<div class="transcript-row"><time>09:26</time><p>看又撞到什麼</p></div>
-<div class="transcript-row"><time>09:27</time><p>一路把顏色帶回來</p></div>
-<div class="transcript-row"><time>09:29</time><p>這樣倒影 陰影 玻璃</p></div>
-<div class="transcript-row"><time>09:31</time><p>自然就都對了</p></div>
-<div class="transcript-row"><time>09:33</time><p>難的是</p></div>
-<div class="transcript-row"><time>09:34</time><p>場景裡有幾百萬個三角形</p></div>
-<div class="transcript-row"><time>09:36</time><p>每根光線都要找出自己最先撞到哪一個</p></div>
-<div class="transcript-row"><time>09:39</time><p>一個個去世</p></div>
-<div class="transcript-row"><time>09:40</time><p>根本來不及</p></div>
-<div class="transcript-row"><time>09:41</time><p>辦法像找人</p></div>
-<div class="transcript-row"><time>09:42</time><p>先問在哪棟樓</p></div>
-<div class="transcript-row"><time>09:44</time><p>再問哪一層</p></div>
-<div class="transcript-row"><time>09:45</time><p>再問哪個房間</p></div>
-<div class="transcript-row"><time>09:46</time><p>整個場景先用一層層大盒子裝起來</p></div>
-<div class="transcript-row"><time>09:49</time><p>光線只需要鑽進自己撞到的那幾個盒子</p></div>
-<div class="transcript-row"><time>09:51</time><p>光追核心就是專門做鑽盒子判斷撞沒撞的硬件</p></div>
-<div class="transcript-row"><time>09:56</time><p>光追太費力</p></div>
-<div class="transcript-row"><time>09:57</time><p>於是有了DLSS GPU</p></div>
-<div class="transcript-row"><time>10:00</time><p>只認真畫一張低分辨率的畫面</p></div>
-<div class="transcript-row"><time>10:02</time><p>讓AI補成高清</p></div>
-<div class="transcript-row"><time>10:03</time><p>再在兩張真畫面之間</p></div>
-<div class="transcript-row"><time>10:05</time><p>插進幾張猜出來的畫面</p></div>
-<div class="transcript-row"><time>10:07</time><p>按英偉達的說法</p></div>
-<div class="transcript-row"><time>10:08</time><p>在最新的DLSS四下16個相數裡</p></div>
-<div class="transcript-row"><time>10:11</time><p>最多有15個是AI生成的</p></div>
-<div class="transcript-row"><time>10:15</time><p>AI模型說到底就是一大堆數字</p></div>
-<div class="transcript-row"><time>10:17</time><p>叫參數</p></div>
-<div class="transcript-row"><time>10:18</time><p>它回答你一句話</p></div>
-<div class="transcript-row"><time>10:20</time><p>就是先把你的畫變成一串數字</p></div>
-<div class="transcript-row"><time>10:22</time><p>再和一層又一層巨大的數字表格相乘相加</p></div>
-<div class="transcript-row"><time>10:26</time><p>這種一整張表乘一整張表的計算</p></div>
-<div class="transcript-row"><time>10:28</time><p>叫矩陣乘法</p></div>
-<div class="transcript-row"><time>10:29</time><p>裡面每一個乘法都會不會影響</p></div>
-<div class="transcript-row"><time>10:31</time><p>正是工廠最擅長的貨</p></div>
-<div class="transcript-row"><time>10:34</time><p>普通核心一次算一個乘法</p></div>
-<div class="transcript-row"><time>10:36</time><p>再加一次</p></div>
-<div class="transcript-row"><time>10:37</time><p>張量核心一次能把一小塊表格整塊乘完</p></div>
-<div class="transcript-row"><time>10:40</time><p>相當於一口氣做幾十上百個乘價</p></div>
-<div class="transcript-row"><time>10:43</time><p>AI的計算絕大部分都是矩陣乘法</p></div>
-<div class="transcript-row"><time>10:46</time><p>所以今天AI芯片的算力主要來自張量核心</p></div>
-<div class="transcript-row"><time>10:50</time><p>另一個辦法是把數字寫短一點</p></div>
-<div class="transcript-row"><time>10:53</time><p>普通計算裡每個數用32位</p></div>
-<div class="transcript-row"><time>10:55</time><p>AI發現用8位</p></div>
-<div class="transcript-row"><time>10:57</time><p>甚至4位也夠用</p></div>
-<div class="transcript-row"><time>10:59</time><p>數字短了</p></div>
-<div class="transcript-row"><time>11:00</time><p>一次能算的就多</p></div>
-<div class="transcript-row"><time>11:01</time><p>倉庫也能裝得更多</p></div>
-<div class="transcript-row"><time>11:03</time><p>最新的AI GPU宣傳的最高算力</p></div>
-<div class="transcript-row"><time>11:05</time><p>就是按4位來算的</p></div>
-<div class="transcript-row"><time>11:08</time><p>但AI還有一個更大的難題</p></div>
-<div class="transcript-row"><time>11:10</time><p>搬貨</p></div>
-<div class="transcript-row"><time>11:11</time><p>一個700億參數的模型</p></div>
-<div class="transcript-row"><time>11:13</time><p>每個參數存成8位</p></div>
-<div class="transcript-row"><time>11:14</time><p>就有70GB</p></div>
-<div class="transcript-row"><time>11:15</time><p>它每說出一個字</p></div>
-<div class="transcript-row"><time>11:17</time><p>幾乎都要把這70GB從頭讀一遍</p></div>
-<div class="transcript-row"><time>11:19</time><p>用H100來算</p></div>
-<div class="transcript-row"><time>11:20</time><p>它的顯存一秒能搬3.35TB</p></div>
-<div class="transcript-row"><time>11:23</time><p>所以給一個人回答時</p></div>
-<div class="transcript-row"><time>11:24</time><p>一秒最多也就說40多個字</p></div>
-<div class="transcript-row"><time>11:27</time><p>這時候速度不卡在工人算的多快</p></div>
-<div class="transcript-row"><time>11:29</time><p>而是卡在倉庫的路有多寬</p></div>
-<div class="transcript-row"><time>11:32</time><p>所以AI用的GPU換了一種顯存</p></div>
-<div class="transcript-row"><time>11:34</time><p>叫HBM高帶寬內存</p></div>
-<div class="transcript-row"><time>11:37</time><p>把8-12層存儲芯片疊成一絡</p></div>
-<div class="transcript-row"><time>11:40</time><p>緊貼著GPU放在同一塊地板上</p></div>
-<div class="transcript-row"><time>11:42</time><p>每一絡和芯片之間都有上千根數據線</p></div>
-<div class="transcript-row"><time>11:45</time><p>B200周圍有8絡</p></div>
-<div class="transcript-row"><time>11:47</time><p>一共192GB</p></div>
-<div class="transcript-row"><time>11:48</time><p>每秒能搬8TB</p></div>
-<div class="transcript-row"><time>11:50</time><p>是5090的4倍多</p></div>
-<div class="transcript-row"><time>11:52</time><p>今天AI芯片最貴</p></div>
-<div class="transcript-row"><time>11:54</time><p>最緊缺的部件之一就是它</p></div>
-<div class="transcript-row"><time>11:57</time><p>模型再大一些</p></div>
-<div class="transcript-row"><time>11:58</time><p>一張卡就裝不下了</p></div>
-<div class="transcript-row"><time>12:00</time><p>只能切開分給很多張卡一起算</p></div>
-<div class="transcript-row"><time>12:02</time><p>卡和卡之間要不停地交換結果</p></div>
-<div class="transcript-row"><time>12:05</time><p>所以</p></div>
-<div class="transcript-row"><time>12:06</time><p>英偉達又做了專門的高速連線</p></div>
-<div class="transcript-row"><time>12:08</time><p>叫OnlyLink</p></div>
-<div class="transcript-row"><time>12:09</time><p>把72顆GPU連成一整台機器</p></div>
-<div class="transcript-row"><time>12:11</time><p>今天比的已經不只是一顆芯片</p></div>
-<div class="transcript-row"><time>12:14</time><p>而是一整個機櫃</p></div>
-<div class="transcript-row"><time>12:16</time><p>從幫CPU填像素</p></div>
-<div class="transcript-row"><time>12:18</time><p>到今天撐起整個AI行業</p></div>
-<div class="transcript-row"><time>12:20</time><p>GPU的思路其實從沒變過</p></div>
-<div class="transcript-row"><time>12:22</time><p>把一件大事</p></div>
-<div class="transcript-row"><time>12:23</time><p>拆成上萬件一模一樣的小事</p></div>
-<div class="transcript-row"><time>12:26</time><p>再讓所有人同時去做</p></div>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>这一期我们把GPU讲透，GPU就是显卡上那颗芯片，叫图形处理器，一句话说</p></div>
+<div class="transcript-row"><time>00:08</time><p>它像一座有上万名工人的工厂，每个工人只会做简单的算术，但所有人同时开工，它厉害不是因为哪个工人特别快</p></div>
+<div class="transcript-row"><time>00:16</time><p>而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素</p></div>
+<div class="transcript-row"><time>00:25</time><p>而每个像素的颜色，都要经过几百上千次计算，今天的AI聊天、AI画图，也跑在同一种芯片上</p></div>
+<div class="transcript-row"><time>00:32</time><p>靠它因为达成了全世界，市值最高的公司之一，接近4万亿美元，这一期先讲它和CPU有什么不同</p></div>
+<div class="transcript-row"><time>00:39</time><p>怎么画出一帧画面，再讲它怎么一路走到今天，然后拆开显卡和芯片讲，它怎么同时指挥上万个工人</p></div>
+<div class="transcript-row"><time>00:46</time><p>最后讲光线追踪和AI，电脑里本来就有一颗主芯片，叫CPU中央处理器，它像十几位全能的老师傅</p></div>
+<div class="transcript-row"><time>00:54</time><p>每人都很聪明，擅长那种一步接一步，还要随时判断走哪条路的活，比如打开网页、运行软件</p></div>
+<div class="transcript-row"><time>01:01</time><p>GPU正好相反，以RTX5090为例，它有21760个计算核心，每个核心都很简单</p></div>
+<div class="transcript-row"><time>01:08</time><p>就像一个只会算术的工人，但所有人能同时干活，什么活适合交给工厂，比如一万份同样的算术卷子</p></div>
+<div class="transcript-row"><time>01:16</time><p>彼此互不影响，就可以一人一份同时做，这种同时做很多份的方式，如果是一道连环题</p></div>
+<div class="transcript-row"><time>01:23</time><p>每一步都要等上一步的结果，人再多也帮不上忙，这时老师傅更快，画画面恰好属于第一种</p></div>
+<div class="transcript-row"><time>01:31</time><p>每个像素算自己的颜色，彼此几乎不用商量，所以电脑把画面交给GPU，其余的是交给CPU</p></div>
+<div class="transcript-row"><time>01:39</time><p>游戏里的车、楼、人，都是用很多小三角形拼出来的，一辆车可能就有几十万个，三角形的脚叫顶点</p></div>
+<div class="transcript-row"><time>01:47</time><p>每个顶点都记著自己在三位空间里的位置，GPU画一帧大致分四步，算出每个顶点落在屏幕上的哪个位置</p></div>
+<div class="transcript-row"><time>01:56</time><p>这叫变换，看每个三角形盖住了哪些像素，这叫光山画，也就是把形状变成一个个格子</p></div>
+<div class="transcript-row"><time>02:04</time><p>给每个格子算颜色，先贴上表面的花纹，再算灯光照上去有多亮，这叫著色，负责著色的那一小段程序</p></div>
+<div class="transcript-row"><time>02:12</time><p>叫著色器，把算好的颜色写进一块叫，针缓冲的存储区，再送给屏幕，每秒120帧</p></div>
+<div class="transcript-row"><time>02:20</time><p>每一帧只有8.3毫秒，四步里最费力的是第三步，因为像素最多，GPU的发展史</p></div>
+<div class="transcript-row"><time>02:27</time><p>基本上就是把这四步，一步步从CPU手里接过来，在越做越快的历史，GPU的历史可以分成五段</p></div>
+<div class="transcript-row"><time>02:35</time><p>只会送画面的显示卡帮忙，画3D的加速卡，GPU诞生，GPU可以编成，最后是AI时代</p></div>
+<div class="transcript-row"><time>02:43</time><p>最早的显示卡只负责一件事，把CPU画好的画面送到显示器上，画画全靠CPU自己</p></div>
+<div class="transcript-row"><time>02:48</time><p>1996年，3DFX公司的Voodoo加速卡流行起来，它接过了最累的那部分活儿</p></div>
+<div class="transcript-row"><time>02:54</time><p>把三角形变成格子，再贴上花纹，3D游戏第一次变得又流畅又好看，但第一步算位置</p></div>
+<div class="transcript-row"><time>03:01</time><p>还是CPU在做，1999年，英伟达发布GeForce 256，把第一步算位置</p></div>
+<div class="transcript-row"><time>03:08</time><p>连通算灯光，也搬到了显卡上，四步第一次在一颗芯片里全部完成，英伟达给它起了个名字</p></div>
+<div class="transcript-row"><time>03:15</time><p>叫GPU，它有1700万个晶体管，晶体管是芯片里最小的开关，它的数量大致代表一颗芯片有多复杂</p></div>
+<div class="transcript-row"><time>03:24</time><p>早期GPU的每一步做法都是固定的，开发者只能选不能改，2001年的GeForce 3</p></div>
+<div class="transcript-row"><time>03:29</time><p>开始允许自己写著色器颜色，自己说了算，2006年的GeForce 8800 GTX</p></div>
+<div class="transcript-row"><time>03:36</time><p>又进了一步，以前算顶点和算像素是两波工人，经常一波忙死一波闲著，它让128个核心什么活都能干</p></div>
+<div class="transcript-row"><time>03:44</time><p>谁有空谁接，这叫统一著色器，今天的GPU用的都是这个思路，既然工人什么都能算</p></div>
+<div class="transcript-row"><time>03:50</time><p>为什么只拿来画画，2007年，英伟达推出库达，一套让普通程序员也能直接指挥GPU</p></div>
+<div class="transcript-row"><time>03:57</time><p>去算任何东西的工具，这些科学计算，开始搬到GPU上，2012年，多伦多大学的三位研究者</p></div>
+<div class="transcript-row"><time>04:06</time><p>用两块GTX580游戏显卡，花五六天训练出一个认图片的AI，叫AlexNet</p></div>
+<div class="transcript-row"><time>04:12</time><p>在当年最重要的图像识别比赛上，它的错误率只有15%，大家这才发现，训练AI的计算正好是GPU最擅长的那种</p></div>
+<div class="transcript-row"><time>04:25</time><p>可以同时做，AI时代就从这里开始，之后几年，GPU里多了几样专用的新部件</p></div>
+<div class="transcript-row"><time>04:32</time><p>2017年的V100加入了张量核心，专门做AI最常用的一种大批量乘法，2018年的RTX20系列加入了光追核心</p></div>
+<div class="transcript-row"><time>04:41</time><p>专门模拟光线怎么走，还推出了DLSS，用AI把低分辨率的画面补成高清，这三样后面都会细讲</p></div>
+<div class="transcript-row"><time>04:51</time><p>到了今天，做AI用的GPU已经大得惊人，2022年的H100有800一个晶体管</p></div>
+<div class="transcript-row"><time>04:57</time><p>2024年的B200把两颗芯片拼成一颗，有2080一个，2026年开始出国的鲁宾闹了3360亿</p></div>
+<div class="transcript-row"><time>05:05</time><p>从GeForce256算起，翻了大约两万倍，它们也不再单独干活，而是72颗连成一整个机柜</p></div>
+<div class="transcript-row"><time>05:12</time><p>像一台巨大的计算机，做GPU的也不只因为它一家，AMD在2006年收购了ATI</p></div>
+<div class="transcript-row"><time>05:19</time><p>是电脑显卡的另一大家，英特尔也有自己的显卡，每部手机里都有GPU，来自苹果、高通、ARM等公司</p></div>
+<div class="transcript-row"><time>05:27</time><p>国内也有摩尔县城的公司在做，我们平时说的显卡，其实是一整块电路板，GPU只是正中间那颗芯片</p></div>
+<div class="transcript-row"><time>05:36</time><p>拿RTX5090拆开，从里往外开，芯片周围这一圈是显存，相当于GPU自己的仓库</p></div>
+<div class="transcript-row"><time>05:44</time><p>存著花纹贴图、三角形模型，和算到一半的数据，5090有32GB，仓库和工程之间的路有多宽</p></div>
+<div class="transcript-row"><time>05:52</time><p>叫显存带宽，也就是每秒能搬多少数据，5090是每秒1.79TB，相当于一秒搬完400多部</p></div>
+<div class="transcript-row"><time>06:00</time><p>4GB的高清电影，工人再多，原料送不进来也只能干等，所以带宽和核心数一样重要</p></div>
+<div class="transcript-row"><time>06:07</time><p>这一侧是供电电路，把电源送来的12V电，降到芯片需要的1V左右，5090满负荷要用575瓦</p></div>
+<div class="transcript-row"><time>06:15</time><p>差不多是一台小电暖器，这些电最后几乎全变成了热，所以一块显卡大半的体积，都是热管、散热片和风扇</p></div>
+<div class="transcript-row"><time>06:24</time><p>底边的金手指插在主板上，叫PCIE介面，CPU就是通过它，给GPU派活送数据</p></div>
+<div class="transcript-row"><time>06:31</time><p>尾部的介面负责把画好的画面，送到显示器，GPU不一定要单独做成一块卡，很多CPU里就自带一个小GPU</p></div>
+<div class="transcript-row"><time>06:39</time><p>叫集成显卡手机，GPU也做在主芯片里，它们没有自己的显存，和CPU共用内存</p></div>
+<div class="transcript-row"><time>06:46</time><p>功耗只有几瓦到几十瓦，但原理和大显卡是一样的，再把芯片放大，它像一座工厂分成十来个大车间</p></div>
+<div class="transcript-row"><time>06:55</time><p>每个车间里有十几个班组，意思是流逝多处理器，它是GPU干活的基本单位，5090一共有170个SM在工作</p></div>
+<div class="transcript-row"><time>07:06</time><p>每个SM里有128个计算核心，也就是128个工人，另外还有四个张亮核心，和一个光追核心</p></div>
+<div class="transcript-row"><time>07:13</time><p>170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小</p></div>
+<div class="transcript-row"><time>07:23</time><p>更快的存储，中间一大块是全厂共用的大火匣，5090有96MB，每个班组还有自己的小火匣</p></div>
+<div class="transcript-row"><time>07:32</time><p>每个工人手边还有一组记存器，正在算的数字就放在这里，越靠近工人越快，但也越小</p></div>
+<div class="transcript-row"><time>07:40</time><p>回到那一帧画面，GPU把算每个像素的颜色，都当成一份独立的小活，叫一个线程</p></div>
+<div class="transcript-row"><time>07:46</time><p>一帧4K画面就是829万个线程，上万个工人不可能每人配一个指挥，GPU的办法是</p></div>
+<div class="transcript-row"><time>07:54</time><p>把32个线程编成一组，叫线程数一组，只配一个指挥，一个口令下去，32个人同时做同一个动作</p></div>
+<div class="transcript-row"><time>08:02</time><p>只是各算各的像素，反正每个像素跑的，都是同一段著色期程序，这样做几乎不浪费</p></div>
+<div class="transcript-row"><time>08:08</time><p>剩下来的指挥，全都换成了工人，代价是什么，假如程序里有一句，在路灯下就算高光</p></div>
+<div class="transcript-row"><time>08:15</time><p>否则算阴影，一组32个人里，一半在灯下，一半在暗处，口令只有一个，只能先让灯下的人做</p></div>
+<div class="transcript-row"><time>08:22</time><p>另一半站著等，然后反过来，这组人花的时间就翻了一倍，这就是GPU怕分岔的原因</p></div>
+<div class="transcript-row"><time>08:29</time><p>也是它做不好CPU，那种复杂判断的原因，另一个难题是等货，工人要从显存里取一张花纹</p></div>
+<div class="transcript-row"><time>08:36</time><p>来回要等几百个时钟周期，周期就是芯片走的一拍，5090一秒钟，等的这段时间</p></div>
+<div class="transcript-row"><time>08:44</time><p>本来够它算几百次，GPU的办法是，每个班组同时挂著几十组显存数，一组在等货指挥</p></div>
+<div class="transcript-row"><time>08:50</time><p>马上叫下一组干切换，几乎不花时间，因为每组的数字，都还留在各自的记存器里</p></div>
+<div class="transcript-row"><time>08:56</time><p>只要排队的火够多，工人就永远不闲著，所以GPU喜欢一次接下，还量的火，它反而发挥不出来</p></div>
+<div class="transcript-row"><time>09:05</time><p>前面第三部算颜色时，阴影 倒影这些效果，其实都是用各种近似的技巧画出来的</p></div>
+<div class="transcript-row"><time>09:11</time><p>比如地上积水的倒影，往往只能映出屏幕里看得见的东西，东西一出画面，倒影就穿帮了</p></div>
+<div class="transcript-row"><time>09:18</time><p>光线追踪换了一个思路，从眼睛出发，给每个像素射出一根光线，看它先撞到什么</p></div>
+<div class="transcript-row"><time>09:25</time><p>再从那里反弹出去，看又撞到什么，一路把颜色带回来，这样倒影 阴影 玻璃，自然就都对了</p></div>
+<div class="transcript-row"><time>09:34</time><p>场景里有几百万个三角形，每根光线都要找出自己最先撞到哪一个，一个个去世，根本来不及</p></div>
+<div class="transcript-row"><time>09:41</time><p>办法像找人，先问在哪栋楼，再问哪一层，再问哪个房间，整个场景先用一层层大盒子装起来</p></div>
+<div class="transcript-row"><time>09:49</time><p>光线只需要钻进自己撞到的那几个盒子，光追核心就是专门做钻盒子判断撞没撞的硬件</p></div>
+<div class="transcript-row"><time>09:56</time><p>光追太费力，于是有了DLSS GPU，只认真画一张低分辨率的画面，让AI补成高清</p></div>
+<div class="transcript-row"><time>10:03</time><p>再在两张真画面之间，插进几张猜出来的画面，按英伟达的说法，在最新的DLSS四下16个相数里</p></div>
+<div class="transcript-row"><time>10:11</time><p>最多有15个是AI生成的，AI模型说到底就是一大堆数字，它回答你一句话，就是先把你的画变成一串数字</p></div>
+<div class="transcript-row"><time>10:22</time><p>再和一层又一层巨大的数字表格相乘相加，这种一整张表乘一整张表的计算，叫矩阵乘法</p></div>
+<div class="transcript-row"><time>10:29</time><p>里面每一个乘法都会不会影响，正是工厂最擅长的货，普通核心一次算一个乘法，再加一次</p></div>
+<div class="transcript-row"><time>10:37</time><p>张量核心一次能把一小块表格整块乘完，相当于一口气做几十上百个乘价，AI的计算绝大部分都是矩阵乘法</p></div>
+<div class="transcript-row"><time>10:46</time><p>所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位</p></div>
+<div class="transcript-row"><time>10:55</time><p>AI发现用8位，甚至4位也够用，数字短了，一次能算的就多，仓库也能装得更多</p></div>
+<div class="transcript-row"><time>11:03</time><p>最新的AI GPU宣传的最高算力，就是按4位来算的，但AI还有一个更大的难题</p></div>
+<div class="transcript-row"><time>11:11</time><p>一个700亿参数的模型，每个参数存成8位，就有70GB，它每说出一个字，几乎都要把这70GB从头读一遍</p></div>
+<div class="transcript-row"><time>11:19</time><p>用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字</p></div>
+<div class="transcript-row"><time>11:27</time><p>这时候速度不卡在工人算的多快，而是卡在仓库的路有多宽，所以AI用的GPU换了一种显存</p></div>
+<div class="transcript-row"><time>11:34</time><p>叫HBM高带宽内存，把8-12层存储芯片叠成一络，紧贴著GPU放在同一块地板上</p></div>
+<div class="transcript-row"><time>11:42</time><p>每一络和芯片之间都有上千根数据线，B200周围有8络，一共192GB，每秒能搬8TB</p></div>
+<div class="transcript-row"><time>11:50</time><p>是5090的4倍多，今天AI芯片最贵，最紧缺的部件之一就是它，模型再大一些</p></div>
+<div class="transcript-row"><time>11:58</time><p>一张卡就装不下了，只能切开分给很多张卡一起算，卡和卡之间要不停地交换结果</p></div>
+<div class="transcript-row"><time>12:06</time><p>英伟达又做了专门的高速连线，叫OnlyLink，把72颗GPU连成一整台机器</p></div>
+<div class="transcript-row"><time>12:11</time><p>今天比的已经不只是一颗芯片，而是一整个机柜，从帮CPU填像素，到今天撑起整个AI行业</p></div>
+<div class="transcript-row"><time>12:20</time><p>GPU的思路其实从没变过，把一件大事，拆成上万件一模一样的小事，再让所有人同时去做</p></div>
 </div>
 </div></details></section>
 </article></main>

@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2180" viewBox="0 0 1320 2180">
+  <foreignObject x="0" y="0" width="1320" height="2180">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>如何从data scientist转MLE：简历篇📝</h1>
   <div><span class="tag">职场</span><span class="tag">求职</span><span class="tag">管理</span></div>
-  <p class="summary-line">上期呢我们讲到了如果想转MLE的话</p>
-  <div class="card"><h3>上期呢我们讲到了如果想转MLE的话</h3><p>上期呢我们讲到了如果想转MLE的话</p></div><div class="card"><h3>你现在需要补齐的这些知识点</h3><p>你现在需要补齐的这些知识点</p></div><div class="card"><h3>如果某些岗位有朋友帮你去做referral</h3><p>如果某些岗位有朋友帮你去做referral</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">上期呢我们讲到了如果想转MLE的话<br/>你的项目具体怎么补<br/>这一期呢我想跟大家具体来聊一下<br/>转MLE的情况下你的简历应该怎么改<br/>第一步呢我们来怎么写我们的MLE experience</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">同样的经历，换一种写法，HR 看到的就是 MLE 而不是 DS</p>
+  <div class="card"><h3>HR 看到的就是 MLE 而不是 DS</h3><p>同样的经历，换一种写法，HR 看到的就是 MLE 而不是 DS。我从 DS 转 MLE 时，简历是这样改的。</p></div><div class="card"><h3>📌 1 end to end经验用star框架写</h3><p>- 两种业务背景：搜广推（数据 pipeline。</p></div><div class="card"><h3>- 按 STAR 写：业务背景、方法、问题、结果</h3><p>这一段把「- 按 STAR 写：业务背景、方法、问题、结果」落成可判断、可执行的标准，并说明适用边界。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">同样的经历，换一种写法，HR 看到的就是 MLE 而不是 DS<br/>我从 DS 转 MLE 时，简历是这样改的<br/>📌 1 end to end经验用star框架写<br/>- 两种业务背景：搜广推（数据 pipeline<br/>- 按 STAR 写：业务背景、方法、问题、结果</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>职场观点分享；不同公司文化差异大。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>上期呢我们讲到了如果想转MLE的话</p></div>
+  <div class="conclusion"><h2>结论</h2><p>同样的经历，换一种写法，HR 看到的就是 MLE 而不是 DS</p></div>
   <p class="footer">来源：小红书 · Peilu · 2026-11-29</p>
 </div>
     </div>

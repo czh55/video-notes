@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2303" viewBox="0 0 1320 2303">
+  <foreignObject x="0" y="0" width="1320" height="2303">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>这话耳熟吗</h1>
   <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">其实我对你是有些失望的</p>
-  <div class="card"><h3>其实我对你是有些失望的</h3><p>其实我对你是有些失望的</p></div><div class="card"><h3>调整反馈不应该是您</h3><p>调整反馈不应该是您</p></div><div class="card"><h3>如果你们觉得这两个月</h3><p>如果你们觉得这两个月</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">其实我对你是有些失望的<br/>一开始把你招进来<br/>我们对你的能力定级是比较高的<br/>你要有体系化思考的能力<br/>你做的事情</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">我不问就说我不沟通，但是我问的时候又说我不动脑子，甚至直接让我去问AI，要人协助人招不到</p>
+  <div class="card"><h3>你需要有自己的判断力</h3><p>你需要有自己的判断力，你要用解决方案来说服我，而不是我说什么你就做什么，我对公司也是有些失望的。来回改稿，我更需要的是内容思维，用户洞察，数据复盘和迭代的方法，调整反馈不应该是您。</p></div><div class="card"><h3>没达到你们的领导</h3><p>没达到你们的领导，首先公司试用期有六个月，现在才刚到两个月，人员需要融合是正常的。就说明我是你们当时的候选人，当做适配度最高的一个了，如果你们觉得这两个月。</p></div><div class="card"><h3>我不问就说我不沟通</h3><p>我不问就说我不沟通，但是我问的时候又说我不动脑子，甚至直接让我去问AI，要人协助人招不到。以及管理人的能力，我以前的项目成绩是真的，说明我明明是一把好刀，以前的公司领导都能用好。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">我不问就说我不沟通，但是我问的时候又说我不动脑子，甚至直接让我去问AI，要人协助人招不到<br/>你需要有自己的判断力，你要用解决方案来说服我，而不是我说什么你就做什么，我对公司也是有些失望的<br/>没达到你们的领导，首先公司试用期有六个月，现在才刚到两个月，人员需要融合是正常的<br/>来回改稿，我更需要的是内容思维，用户洞察，数据复盘和迭代的方法，调整反馈不应该是您<br/>就说明我是你们当时的候选人，当做适配度最高的一个了，如果你们觉得这两个月</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>短视频/图文速览；细节以原笔记为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>其实我对你是有些失望的</p></div>
+  <div class="conclusion"><h2>结论</h2><p>我不问就说我不沟通，但是我问的时候又说我不动脑子，甚至直接让我去问AI，要人协助人招不到</p></div>
   <p class="footer">来源：小红书 · 阿兰拿铁 · 2026-11-29</p>
 </div>
     </div>

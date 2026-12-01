@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2172" viewBox="0 0 1320 2172">
-  <foreignObject x="0" y="0" width="1320" height="2172">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2303" viewBox="0 0 1320 2303">
+  <foreignObject x="0" y="0" width="1320" height="2303">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
 body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
@@ -27,13 +27,13 @@ td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-alig
 <div class="container">
   <h1>英伟达GPU工作原理？为什么AI计算都靠它？</h1>
   <div><span class="tag">科技</span><span class="tag">原理</span><span class="tag">硬核</span></div>
-  <p class="summary-line">這一期我們把GPU講透</p>
-  <div class="card"><h3>這一期我們把GPU講透</h3><p>這一期我們把GPU講透</p></div><div class="card"><h3>天氣</h3><p>天氣</p></div><div class="card"><h3>一組32個人裡</h3><p>一組32個人裡</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">這一期我們把GPU講透<br/>GPU就是顯卡上那顆芯片<br/>叫圖形處理器<br/>一句話說<br/>它像一座有上萬名工人的工廠</div>
-  <div class='pitfall'>口播可能有同音错字；菜单名/参数以软件实机为准。</div>
+  <p class="summary-line">所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位</p>
+  <div class="card"><h3>9万个像素，游戏每秒要画120张，算下来每秒就是10亿个</h3><p>而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素。靠它因为达成了全世界，市值最高的公司之一，接近4万亿美元，这一期先讲它和CPU有什么不同。</p></div><div class="card"><h3>170×128就是前面说的21760，仓库在芯片外</h3><p>170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小。从GeForce256算起，翻了大约两万倍，它们也不再单独干活，而是72颗连成一整个机柜。</p></div><div class="card"><h3>这时候速度不卡在工人算的多快</h3><p>这时候速度不卡在工人算的多快，而是卡在仓库的路有多宽，所以AI用的GPU换了一种显存。所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位<br/>170×128就是前面说的21760，仓库在芯片外面跑一趟要等很久，所以芯片里还有几层更小<br/>再在两张真画面之间，插进几张猜出来的画面，按英伟达的说法，在最新的DLSS四下16个相数里<br/>用H100来算，它的显存一秒能搬3.35TB，所以给一个人回答时，一秒最多也就说40多个字<br/>而是因为人多路宽，一块4K屏幕有829万个像素，游戏每秒要画120张，算下来每秒就是10亿个像素</div>
+  <div class='pitfall'>口播已转简体并过滤口头禅；专有名词以原视频为准。</div>
   <div class='bound'>技术科普；细节以原笔记与公开资料为准。</div>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>這一期我們把GPU講透</p></div>
+  <div class="conclusion"><h2>结论</h2><p>所以今天AI芯片的算力主要来自张量核心，另一个办法是把数字写短一点，普通计算里每个数用32位</p></div>
   <p class="footer">来源：小红书 · 克劳德知识科普 · 2026-11-29</p>
 </div>
     </div>
