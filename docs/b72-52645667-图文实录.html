@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="今天这期视频讲解跟踪器的使用；大家需要先使用窗口工具；在这里我已经使用曲线工具。">
+<title>达芬奇必看｜手把手教你用“跟踪器”｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>达芬奇必看｜手把手教你用“跟踪器”</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">2分钟</span>
+    <span class="meta-tag tag-topic">视频 · 创作 · 技巧</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/8cl6BOZhdqB" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">今天这期视频讲解跟踪器的使用</a>
+<a href="#ch2">进行颜色去除</a>
+<a href="#ch3">再对发生偏移的位置进行调整</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>今天这期视频讲解跟踪器的使用；大家需要先使用窗口工具；在这里我已经使用曲线工具。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–00:40]</span><div><strong>今天这期视频讲解跟踪器的使用</strong><p>00:00到00:40，画面上先后出现「今天这期视频讲解跟踪器的使用」；「大家需要先使用窗口工具」；「在这里我已经使用曲线工具」；「同时增加了一些颜色」；「就是我们框定好的部分」。同一时段口播说到「今天这期视频讲解跟踪器的使用在进行跟踪前大家需要先使用窗口工具」；「创建好一个选区在这里我已经使用曲线工具提前把选区框选出来了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:40–01:20]</span><div><strong>进行颜色去除</strong><p>00:40到01:20，画面上先后出现「进行颜色去除」；「大家还可以双击对窗口进行命名」；「框选好后」；「就可以发现这部分的颜色被除去了」；「我们也要对它进行正反跟踪」。同一时段口播说到「大家还可以双击对窗口进行命名便于区分框选好后点击蒙版就可以发现这部分的颜色被除去了」；「经框选出来的区域我们也要对它进行正反跟踪现在观察我们的选区」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:20–02:00]</span><div><strong>再对发生偏移的位置进行调整</strong><p>01:20到02:00，画面上先后出现「再对发生偏移的位置进行调整」；「在调整的位置多了一个小白点」；「大家可以按键盘的左右键来播放画面」；「不用对每一帧都进行调整」；「全部调整好后」。同一时段口播说到「这就是关键针大家可以按键盘的左右键来播放画面便于观察不用对每一针都进行调整」；「可以间隔几针再调整一下全部调整好后再按空格播放观察一下整体跟踪效果」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>今天这期视频讲解跟踪器的使用</li><li>进行颜色去除</li><li>再对发生偏移的位置进行调整</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>今天这期视频讲解跟踪器的使用</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:40</span>今天这期视频讲解跟踪器的使用</h2><p>00:00到00:40，画面上先后出现「今天这期视频讲解跟踪器的使用」；「大家需要先使用窗口工具」；「在这里我已经使用曲线工具」；「同时增加了一些颜色」；「就是我们框定好的部分」。同一时段口播说到「今天这期视频讲解跟踪器的使用在进行跟踪前大家需要先使用窗口工具」；「创建好一个选区在这里我已经使用曲线工具提前把选区框选出来了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-52645667/shot-01.jpg" alt="在这里我已经使用曲线工具" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:07] 在这里我已经使用曲线工具</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/cd8fdffc8714.mp3" type="button" aria-label="Play English audio">🔊</button><span>here I have already used the curve tool</span></div>
+<audio class="cap-audio" src="audio/cd8fdffc8714.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-52645667/shot-02.jpg" alt="可以左右拖动播放头" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:22] 可以左右拖动播放头</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/09c201bd53be.mp3" type="button" aria-label="Play English audio">🔊</button><span>you can drag the playhead left and right</span></div>
+<audio class="cap-audio" src="audio/09c201bd53be.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-52645667/shot-03.jpg" alt="就要使用窗口工具中的蒙版" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:37] 就要使用窗口工具中的蒙版</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4cabeb7e8264.mp3" type="button" aria-label="Play English audio">🔊</button><span>then use the mask in the window tool</span></div>
+<audio class="cap-audio" src="audio/4cabeb7e8264.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:40–01:20</span>进行颜色去除</h2><p>00:40到01:20，画面上先后出现「进行颜色去除」；「大家还可以双击对窗口进行命名」；「框选好后」；「就可以发现这部分的颜色被除去了」；「我们也要对它进行正反跟踪」。同一时段口播说到「大家还可以双击对窗口进行命名便于区分框选好后点击蒙版就可以发现这部分的颜色被除去了」；「经框选出来的区域我们也要对它进行正反跟踪现在观察我们的选区」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-52645667/shot-04.jpg" alt="就可以发现这部分的颜色被除去了" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:52] 就可以发现这部分的颜色被除去了</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2ddf2530e454.mp3" type="button" aria-label="Play English audio">🔊</button><span>you can see this part of the color has been removed</span></div>
+<audio class="cap-audio" src="audio/2ddf2530e454.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-52645667/shot-05.jpg" alt="它没有很好的覆盖我们选定的区域" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:07] 它没有很好的覆盖我们选定的区域</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/fe3ca6abdacd.mp3" type="button" aria-label="Play English audio">🔊</button><span>it did not cover the selected area well</span></div>
+<audio class="cap-audio" src="audio/fe3ca6abdacd.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">01:20–02:00</span>再对发生偏移的位置进行调整</h2><p>01:20到02:00，画面上先后出现「再对发生偏移的位置进行调整」；「在调整的位置多了一个小白点」；「大家可以按键盘的左右键来播放画面」；「不用对每一帧都进行调整」；「全部调整好后」。同一时段口播说到「这就是关键针大家可以按键盘的左右键来播放画面便于观察不用对每一针都进行调整」；「可以间隔几针再调整一下全部调整好后再按空格播放观察一下整体跟踪效果」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-52645667/shot-06.jpg" alt="在调整的位置多了一个小白点" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:22] 在调整的位置多了一个小白点</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/fb8ade8db49d.mp3" type="button" aria-label="Play English audio">🔊</button><span>a small white dot appeared at the adjusted position</span></div>
+<audio class="cap-audio" src="audio/fb8ade8db49d.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-52645667/shot-07.jpg" alt="全部调整好后" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:37] 全部调整好后</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8ccdf91b16a4.mp3" type="button" aria-label="Play English audio">🔊</button><span>after everything is adjusted</span></div>
+<audio class="cap-audio" src="audio/8ccdf91b16a4.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-52645667/shot-08.jpg" alt="以上就是跟踪器工具的全部内容" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:52] 以上就是跟踪器工具的全部内容</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/46a788aa2405.mp3" type="button" aria-label="Play English audio">🔊</button><span>that is the whole tracker tool</span></div>
+<audio class="cap-audio" src="audio/46a788aa2405.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（56段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>今天这期视频讲解跟踪器的使用</p></div>
+<div class="transcript-row"><time>00:02</time><p>在进行跟踪前</p></div>
+<div class="transcript-row"><time>00:04</time><p>大家需要先使用窗口工具</p></div>
+<div class="transcript-row"><time>00:05</time><p>创建好一个选区</p></div>
+<div class="transcript-row"><time>00:07</time><p>在这里我已经使用曲线工具</p></div>
+<div class="transcript-row"><time>00:09</time><p>提前把选区框选出来了</p></div>
+<div class="transcript-row"><time>00:11</time><p>同时增加了一些颜色便于大家观看</p></div>
+<div class="transcript-row"><time>00:14</time><p>跟踪器跟踪的区域</p></div>
+<div class="transcript-row"><time>00:16</time><p>就是我们框定好的部分</p></div>
+<div class="transcript-row"><time>00:18</time><p>确定了选区</p></div>
+<div class="transcript-row"><time>00:19</time><p>就可以点击正反跟踪进行跟踪了</p></div>
+<div class="transcript-row"><time>00:22</time><p>跟踪完成后</p></div>
+<div class="transcript-row"><time>00:23</time><p>可以左右拖动拨放头</p></div>
+<div class="transcript-row"><time>00:25</time><p>来观察跟踪的区域是否完整</p></div>
+<div class="transcript-row"><time>00:27</time><p>在这里我们就可以发现</p></div>
+<div class="transcript-row"><time>00:29</time><p>随着汽车的行驶跟踪的区域</p></div>
+<div class="transcript-row"><time>00:31</time><p>也发生了一些遮挡</p></div>
+<div class="transcript-row"><time>00:33</time><p>如果要解决这个问题</p></div>
+<div class="transcript-row"><time>00:34</time><p>就要使用窗口工具中的蒙版</p></div>
+<div class="transcript-row"><time>00:37</time><p>把不需要跟踪的部分</p></div>
+<div class="transcript-row"><time>00:38</time><p>单独抠选出来进行颜色去除</p></div>
+<div class="transcript-row"><time>00:41</time><p>在有多个窗口的情况下</p></div>
+<div class="transcript-row"><time>00:43</time><p>大家还可以双击对窗口进行命名</p></div>
+<div class="transcript-row"><time>00:45</time><p>便于区分</p></div>
+<div class="transcript-row"><time>00:47</time><p>框选好后点击蒙版</p></div>
+<div class="transcript-row"><time>00:49</time><p>就可以发现这部分的颜色被除去了</p></div>
+<div class="transcript-row"><time>00:52</time><p>经框选出来的区域</p></div>
+<div class="transcript-row"><time>00:54</time><p>我们也要对它进行正反跟踪</p></div>
+<div class="transcript-row"><time>00:56</time><p>现在观察我们的选区</p></div>
+<div class="transcript-row"><time>00:59</time><p>确认不会再影响到其他部分就可以了</p></div>
+<div class="transcript-row"><time>01:02</time><p>但是现在还存在另外一个问题</p></div>
+<div class="transcript-row"><time>01:05</time><p>选区的位置发生了偏移</p></div>
+<div class="transcript-row"><time>01:08</time><p>它没有很好的覆盖我们选定的区域</p></div>
+<div class="transcript-row"><time>01:11</time><p>拖动一下拨放头</p></div>
+<div class="transcript-row"><time>01:12</time><p>观察具体是在哪一针发生了偏移</p></div>
+<div class="transcript-row"><time>01:15</time><p>找到之后</p></div>
+<div class="transcript-row"><time>01:16</time><p>我们要先把模式切换为针模式</p></div>
+<div class="transcript-row"><time>01:19</time><p>再对发生偏移的位置进行调整</p></div>
+<div class="transcript-row"><time>01:21</time><p>调整后就可以发现</p></div>
+<div class="transcript-row"><time>01:23</time><p>在调整的位置多了一个小白点</p></div>
+<div class="transcript-row"><time>01:25</time><p>这就是关键针</p></div>
+<div class="transcript-row"><time>01:27</time><p>大家可以按键盘的左右键</p></div>
+<div class="transcript-row"><time>01:29</time><p>来播放画面便于观察</p></div>
+<div class="transcript-row"><time>01:31</time><p>不用对每一针都进行调整</p></div>
+<div class="transcript-row"><time>01:33</time><p>可以间隔几针再调整一下</p></div>
+<div class="transcript-row"><time>01:36</time><p>全部调整好后</p></div>
+<div class="transcript-row"><time>01:37</time><p>再按空格播放</p></div>
+<div class="transcript-row"><time>01:38</time><p>观察一下整体跟踪效果</p></div>
+<div class="transcript-row"><time>01:40</time><p>可以看到经过调整的区域</p></div>
+<div class="transcript-row"><time>01:42</time><p>跟踪效果已经达到我们的预期了</p></div>
+<div class="transcript-row"><time>01:46</time><p>受时间限制</p></div>
+<div class="transcript-row"><time>01:47</time><p>我只调整了视频的后半部分</p></div>
+<div class="transcript-row"><time>01:49</time><p>前半部分的内容</p></div>
+<div class="transcript-row"><time>01:50</time><p>我就不调整了</p></div>
+<div class="transcript-row"><time>01:52</time><p>以上就是跟踪器工具的全部内容</p></div>
+<div class="transcript-row"><time>01:54</time><p>希望会对你有所帮助</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2772" viewBox="0 0 1320 2772">
+  <foreignObject x="0" y="0" width="1320" height="2772">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>一张图看懂6 大硬核啤酒花</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">很多刚入坑精酿的朋友经常问我：</p>
+  <div class="card"><h3>六大核心啤酒花</h3><p>第1/4页能读到的文字是：六大核心啤酒花。Top 6 Iconic Hops。卡斯卡特（Cascade）。西楚（Citra）：。美式经典·柑橘香气。热带果香·IPA灵魂。马赛克（M</p></div><div class="card"><h3>【01卡斯卡特·美式柑橘灵魂】</h3><p>第2/4页能读到的文字是：【01卡斯卡特·美式柑橘灵魂】。卡斯卡特。Cascade。诞生于美国西北产区，以明亮。亮柑橘香气奠定美式IPA。卡斯卡特。基础，清爽上扬，是精酿。世界的经</p></div><div class="card"><h3>【03马赛克·蓝莓松脂风味】</h3><p>第3/4页能读到的文字是：【03马赛克·蓝莓松脂风味】。马赛克。Mosaic。兼具蓝莓甜香与松脂草本气。息，层次丰富如马赛克拼图。是浑浊IPA的王牌搭档。香气复杂却平衡柔和。【04</p></div><div class="card"><h3>【05哈拉道·德式拉格标杆】</h3><p>第4/4页能读到的文字是：【05哈拉道·德式拉格标杆】。哈拉道。Hallertau。德国巴伐利亚经典酒花，香气温和内敛，略。带草本与淡淡花香，是德式拉格、慕尼黑。标配，沉稳平衡，塑</p></div><div class="card"><h3>把各页收成结论</h3><p>这篇图文围绕「一张图看懂6 大硬核啤酒花」。笔记正文的核心是：很多刚入坑精酿的朋友经常问我：。图上读不清的内容没有补写，细节以原笔记为准。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">很多刚入坑精酿的朋友经常问我：<br/>“想喝带果味的选哪个？”<br/>“为什么有的啤酒有花香味？”<br/>其实答案全在【啤酒花】里！🌿<br/>今天真诚分享我熬夜整理的——【精酿必知的6大核心酒花】</div>
+  <div class='pitfall'>不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
+  <div class='bound'>图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>很多刚入坑精酿的朋友经常问我：</p></div>
+  <p class="footer">来源：小红书 · 精酿小跟班 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

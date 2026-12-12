@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微调色相和饱和度。转黑白看明度，明度不对先调明度，别动颜色。">
+<title>你以为在调颜色，其实一直在调亮度，这才是｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>你以为在调颜色，其实一直在调亮度，这才是</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">12页图文</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/1dHmb1Z6Vw1" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">你以为在调颜色</a>
+<a href="#ch2">你有没有过这种经历：照片颜色不对</a>
+<a href="#ch3">黄、绿。明度是“这个颜色有多亮”一深</a>
+<a href="#ch4">三个最常见的例子</a>
+<a href="#ch5">是绿色明度不均匀一一亮部的绿太暗、暗部</a>
+<a href="#ch6">黑白版本里，肤色是一块均匀的灰色</a>
+<a href="#ch7">四、四步处理</a>
+<a href="#ch8">肤色发灰：橙色明度+8～+12</a>
+<a href="#ch9">层次拉开。不要用饱和度，饱和度解决不</a>
+<a href="#ch10">绿明度差拉开</a>
+<a href="#ch11">过曝、像塑料。+8～+12，透起来就停</a>
+<a href="#ch12">下次觉得颜色不对，先转黑白看一眼</a>
+<a href="#ch-end">把各页收成结论</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微调色相和饱和度。转黑白看明度，明度不对先调明度，别动颜色。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[1/12–1/12]</span><div><strong>你以为在调颜色</strong><p>第1/12页能读到的文字是：你以为在调颜色。其实一直在调亮。度，这才是调色翻。车的根源。右划查看全文。以上句子按图上可读文字整理，读不清的字没有补写。</p></div></div>
+<div class="summary-row"><span class="time-marker">[2/12–2/12]</span><div><strong>你有没有过这种经历：照片颜色不对</strong><p>第2/12页能读到的文字是：你有没有过这种经历：照片颜色不对。你进HSL拉了半天，红橙黄绿青蓝紫挨个。调，颜色是变了，但画面看着就是“不对。劲”。说不上哪里怪，但就是不舒服。问题不</p></div></div>
+<div class="summary-row"><span class="time-marker">[3/12–3/12]</span><div><strong>黄、绿。明度是“这个颜色有多亮”一深</strong><p>第3/12页能读到的文字是：黄、绿。明度是“这个颜色有多亮”一深。红、浅红、暗红、亮红。大多数人调色，只动色相和饱和度，不。动明度。结果颜色是“对”了，但画。面“平”了、“闷”了、</p></div></div>
+<div class="summary-row"><span class="time-marker">[4/12–4/12]</span><div><strong>三个最常见的例子</strong><p>第4/12页能读到的文字是：三个最常见的例子。第一个：肤色发灰。你以为是橙色饱和。度不够，于是加饱和。拉完肤色是浓了，但。灰没去掉，反而更“腻”了。真正的病根是。橙色明度不够。明度</p></div></div>
+<div class="summary-row"><span class="time-marker">[5/12–5/12]</span><div><strong>是绿色明度不均匀一一亮部的绿太暗、暗部</strong><p>第5/12页能读到的文字是：是绿色明度不均匀一一亮部的绿太暗、暗部。的绿太灰。把绿色明度拉开，树叶立。刻“透”了，色相根本不用动。三个例子，一个规律：你觉得“颜色不。对”的时候，先</p></div></div>
+<div class="summary-row"><span class="time-marker">[6/12–6/12]</span><div><strong>黑白版本里，肤色是一块均匀的灰色</strong><p>第6/12页能读到的文字是：黑白版本里，肤色是一块均匀的灰色。没有亮部暗部的过渡一一橙色明度不够，或。者明度层次没拉开。黑白版本里，天空是一块死板的灰，没。有从深到浅的渐变一一蓝色</p></div></div>
+<div class="summary-row"><span class="time-marker">[7/12–7/12]</span><div><strong>四、四步处理</strong><p>第7/12页能读到的文字是：四、四步处理。第一步：转黑白，看明度。调颜色之前，先把饱和度归零，看黑白。版本。问三个问题：最暗的地方够不够扎。实？最亮的地方有没有层次？从暗到亮的过。</p></div></div>
+<div class="summary-row"><span class="time-marker">[8/12–8/12]</span><div><strong>肤色发灰：橙色明度+8～+12</strong><p>第8/12页能读到的文字是：肤色发灰：橙色明度+8～+12。天空发闷：蓝色明度+8～+12。树叶发脏：绿色明度+10～+15，同时。把亮部绿和暗部绿的明度差拉开。明度一提，颜色立刻</p></div></div>
+<div class="summary-row"><span class="time-marker">[9/12–9/12]</span><div><strong>层次拉开。不要用饱和度，饱和度解决不</strong><p>第9/12页能读到的文字是：层次拉开。不要用饱和度，饱和度解决不。了“平”。第四步：最后再动色相和饱和度。明度对了、层次对了，最后再微调色相。和饱和度。这时候你会发现，色相和饱和度</p></div></div>
+<div class="summary-row"><span class="time-marker">[10/12–10/12]</span><div><strong>绿明度差拉开</strong><p>第10/12页能读到的文字是：绿明度差拉开。画面发平：对比度+5～+8。整体发闷：黑色色阶-10～-15，白色色。阶+8～+12。顺序：先明度，再对比度，最后色相和。饱和度。六、三</p></div></div>
+<div class="summary-row"><span class="time-marker">[11/12–11/12]</span><div><strong>过曝、像塑料。+8～+12，透起来就停</strong><p>第11/12页能读到的文字是：过曝、像塑料。+8～+12，透起来就停。用饱和度解决“平”：画面平不是饱和。度的问题，是明度层次不够。饱和度拉得越。多，画面越腻。七、底层逻辑。调色不</p></div></div>
+<div class="summary-row"><span class="time-marker">[12/12–12/12]</span><div><strong>下次觉得颜色不对，先转黑白看一眼</strong><p>第12/12页能读到的文字是：下次觉得颜色不对，先转黑白看一眼。黑白不对，先调明度，别动颜色。完整版纯文字课程我放在主页店铺了：。手机摄影调色、手机摄影教程、相机摄影入。门、摄影接</p></div></div>
+<div class="summary-row"><span class="time-marker">[12/12–12/12]</span><div><strong>把各页收成结论</strong><p>这篇图文围绕「你以为在调颜色，其实一直在调亮度，这才是」。笔记正文的核心是：调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微调色相和饱和度。转黑白看明度，明度不对先调明度，别动颜色</p></div>
+  <div class="bound"><strong>适用边界</strong>：图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div><div class="pitfall"><strong>踩坑</strong>：不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">1/12–1/12</span>你以为在调颜色</h2><p>第1/12页能读到的文字是：你以为在调颜色。其实一直在调亮。度，这才是调色翻。车的根源。右划查看全文。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-01.jpg" alt="第1/12页：图上文字无法确认" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[1/12] 第1/12页：图上文字无法确认</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c843b20794a0.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 1 of 12: the text on the image could not be confirmed</span></div>
+<audio class="cap-audio" src="audio/c843b20794a0.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">2/12–2/12</span>你有没有过这种经历：照片颜色不对</h2><p>第2/12页能读到的文字是：你有没有过这种经历：照片颜色不对。你进HSL拉了半天，红橙黄绿青蓝紫挨个。调，颜色是变了，但画面看着就是“不对。劲”。说不上哪里怪，但就是不舒服。问题不在颜色上。你以为你在调颜色。其实你调的一直是亮度。一、颜色和亮度。不是一回事。人眼判断一个颜色，看的是两个东西：。色相和明度。色相是“这是什么颜色”。一红、橙。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-02.jpg" alt="第2/12页：你有没有过这种经历：照片颜色不对" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[2/12] 第2/12页：你有没有过这种经历：照片颜色不对</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/45a70a913db4.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 2 of 12: have you had a photo whose color felt wrong</span></div>
+<audio class="cap-audio" src="audio/45a70a913db4.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">3/12–3/12</span>黄、绿。明度是“这个颜色有多亮”一深</h2><p>第3/12页能读到的文字是：黄、绿。明度是“这个颜色有多亮”一深。红、浅红、暗红、亮红。大多数人调色，只动色相和饱和度，不。动明度。结果颜色是“对”了，但画。面“平”了、“闷”了、“假”了。因为明度才是决定颜色“活不活”的关。键。同样是橙色，明度高的橙色。是“透”的、有气色的；明度低的橙色。是“闷”的、灰暗的。肤色好不好看，一大。半取决于橙色明度，不是橙色色相。二、为什么你觉得颜色。不对，其实是明度不对。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-03.jpg" alt="第3/12页：黄、绿。明度是“这个颜色有多亮”一深" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[3/12] 第3/12页：黄、绿。明度是“这个颜色有多亮”一深</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/668f02691da4.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 3 of 12: yellow and green. Lightness is how bright a color is, from deep</span></div>
+<audio class="cap-audio" src="audio/668f02691da4.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch4"><h2><span class="time-marker">4/12–4/12</span>三个最常见的例子</h2><p>第4/12页能读到的文字是：三个最常见的例子。第一个：肤色发灰。你以为是橙色饱和。度不够，于是加饱和。拉完肤色是浓了，但。灰没去掉，反而更“腻”了。真正的病根是。橙色明度不够。明度一提，肤色立。刻“透”了，饱和度根本不用动。第二个：天空发闷。你以为是蓝色饱和。度不够，于是加饱和。拉完天空是蓝了。但“闷”没解决，反而像“油漆蓝”。真正。的病根是蓝色明度太低。明度一提，天空立。刻“清”了，饱和不用加。第三个：树叶发脏。你以为是绿色色相。偏了，于是拉色相。拉完树叶是“正”了。但脏没去掉，反而更“假”了。真正的病根。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-04.jpg" alt="第4/12页：三个最常见的例子" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[4/12] 第4/12页：三个最常见的例子</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e3491d96b779.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 4 of 12: three of the most common examples</span></div>
+<audio class="cap-audio" src="audio/e3491d96b779.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch5"><h2><span class="time-marker">5/12–5/12</span>是绿色明度不均匀一一亮部的绿太暗、暗部</h2><p>第5/12页能读到的文字是：是绿色明度不均匀一一亮部的绿太暗、暗部。的绿太灰。把绿色明度拉开，树叶立。刻“透”了，色相根本不用动。三个例子，一个规律：你觉得“颜色不。对”的时候，先看明度，不要看色相。三、怎么判断。问题出在明度上。一个方法：把图转成黑白。如果黑白版本看着“平”“灰”“没层。次”，说明明度出了问题，不是颜色出了问。题。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-05.jpg" alt="第5/12页：是绿色明度不均匀一一亮部的绿太暗、暗部" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[5/12] 第5/12页：是绿色明度不均匀一一亮部的绿太暗、暗部</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4ce8b1a0a483.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 5 of 12: green lightness is uneven, the bright greens are too dark, and the shadows</span></div>
+<audio class="cap-audio" src="audio/4ce8b1a0a483.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch6"><h2><span class="time-marker">6/12–6/12</span>黑白版本里，肤色是一块均匀的灰色</h2><p>第6/12页能读到的文字是：黑白版本里，肤色是一块均匀的灰色。没有亮部暗部的过渡一一橙色明度不够，或。者明度层次没拉开。黑白版本里，天空是一块死板的灰，没。有从深到浅的渐变一一蓝色明度太低，或者。明度分布太均匀。黑白版本里，树叶是一团模糊的灰，没。有亮部和暗部的区分一绿色明度没分层。黑白版本看明度，彩色版本看颜色。黑。白不对，先调明度，别动颜色。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-06.jpg" alt="第6/12页：黑白版本里，肤色是一块均匀的灰色" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[6/12] 第6/12页：黑白版本里，肤色是一块均匀的灰色</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b739442975ce.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 6 of 12: in the black-and-white version, skin is an even gray</span></div>
+<audio class="cap-audio" src="audio/b739442975ce.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch7"><h2><span class="time-marker">7/12–7/12</span>四、四步处理</h2><p>第7/12页能读到的文字是：四、四步处理。第一步：转黑白，看明度。调颜色之前，先把饱和度归零，看黑白。版本。问三个问题：最暗的地方够不够扎。实？最亮的地方有没有层次？从暗到亮的过。渡丰不丰富？。三个问题有一个答“否”，先调影调。别调颜色。第二步：用明度滑块调“透。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-07.jpg" alt="第7/12页：四、四步处理" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[7/12] 第7/12页：四、四步处理</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a66f7e332a97.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 7 of 12: four, a four-step treatment</span></div>
+<audio class="cap-audio" src="audio/a66f7e332a97.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch8"><h2><span class="time-marker">8/12–8/12</span>肤色发灰：橙色明度+8～+12</h2><p>第8/12页能读到的文字是：肤色发灰：橙色明度+8～+12。天空发闷：蓝色明度+8～+12。树叶发脏：绿色明度+10～+15，同时。把亮部绿和暗部绿的明度差拉开。明度一提，颜色立刻“透”。这一步做。完，再回头看颜色，大概率已经不需要调色。相和饱和度了。第三步：用对比度调“层次”。明度提上来之后，画面可能还。是“平”。用对比度微调+5～+8，把明暗。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-08.jpg" alt="第8/12页：肤色发灰：橙色明度+8～+12" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[8/12] 第8/12页：肤色发灰：橙色明度+8～+12</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2d8ab8b52e2f.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 8 of 12: grayish skin, raise orange lightness by 8 to 12</span></div>
+<audio class="cap-audio" src="audio/2d8ab8b52e2f.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch9"><h2><span class="time-marker">9/12–9/12</span>层次拉开。不要用饱和度，饱和度解决不</h2><p>第9/12页能读到的文字是：层次拉开。不要用饱和度，饱和度解决不。了“平”。第四步：最后再动色相和饱和度。明度对了、层次对了，最后再微调色相。和饱和度。这时候你会发现，色相和饱和度。只需要动一点点，画面就到位了。五、参考参数。肤色发灰：橙色明度+8～+12。天空发闷：蓝色明度+8～+12。树叶发脏：绿色明度+10~+15，亮暗。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-09.jpg" alt="第9/12页：层次拉开。不要用饱和度，饱和度解决不" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[9/12] 第9/12页：层次拉开。不要用饱和度，饱和度解决不</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f0eb067bef07.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 9 of 12: separate the layers. Do not use saturation, because saturation cannot solve</span></div>
+<audio class="cap-audio" src="audio/f0eb067bef07.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch10"><h2><span class="time-marker">10/12–10/12</span>绿明度差拉开</h2><p>第10/12页能读到的文字是：绿明度差拉开。画面发平：对比度+5～+8。整体发闷：黑色色阶-10～-15，白色色。阶+8～+12。顺序：先明度，再对比度，最后色相和。饱和度。六、三个翻车点。一上来就动HSL：颜色不对先拉色相和。饱和度，越拉越假。先转黑白看明度。明度提太高：橙色明度+20以上，皮肤。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-10.jpg" alt="第10/12页：绿明度差拉开" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[10/12] 第10/12页：绿明度差拉开</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/84e44b82b67c.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 10 of 12: pull apart the lightness difference in the greens</span></div>
+<audio class="cap-audio" src="audio/84e44b82b67c.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch11"><h2><span class="time-marker">11/12–11/12</span>过曝、像塑料。+8～+12，透起来就停</h2><p>第11/12页能读到的文字是：过曝、像塑料。+8～+12，透起来就停。用饱和度解决“平”：画面平不是饱和。度的问题，是明度层次不够。饱和度拉得越。多，画面越腻。七、底层逻辑。调色不是“调颜色”，是“调亮度”。颜色好不好看，一大半取决于明度对不对。明度对了，颜色自然就对了。明度不。对，色相和饱和度怎么拉都是白拉。ra rednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-11.jpg" alt="第11/12页：过曝、像塑料。+8～+12，透起来就停" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[11/12] 第11/12页：过曝、像塑料。+8～+12，透起来就停</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/95e3b81fe0a2.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 11 of 12: overexposed and plastic-looking. Add 8 to 12, and stop once it looks clear</span></div>
+<audio class="cap-audio" src="audio/95e3b81fe0a2.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch12"><h2><span class="time-marker">12/12–12/12</span>下次觉得颜色不对，先转黑白看一眼</h2><p>第12/12页能读到的文字是：下次觉得颜色不对，先转黑白看一眼。黑白不对，先调明度，别动颜色。完整版纯文字课程我放在主页店铺了：。手机摄影调色、手机摄影教程、相机摄影入。门、摄影接单实战。有需要的可以按需查。看，课程内容都写在里面。rarednote。以上句子按图上可读文字整理，读不清的字没有补写。</p><figure><img src="assets/b72-c00e7edd/shot-12.jpg" alt="第12/12页：下次觉得颜色不对，先转黑白看一眼" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[12/12] 第12/12页：下次觉得颜色不对，先转黑白看一眼</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c4d7f3c47272.mp3" type="button" aria-label="Play English audio">🔊</button><span>Page 12 of 12: next time the color feels wrong, switch to black and white first</span></div>
+<audio class="cap-audio" src="audio/c4d7f3c47272.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch-end"><h2><span class="time-marker">12/12–12/12</span>把各页收成结论</h2><p>这篇图文围绕「你以为在调颜色，其实一直在调亮度，这才是」。笔记正文的核心是：调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微调色相和饱和度。转黑白看明度，明度不对先调明度，别动颜色。图上读不清的内容没有补写，细节以原笔记为准。</p></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（12段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>1/12</time><p>你以为在调颜色；其实一直在调亮；度，这才是调色翻；车的根源；右划查看全文</p></div>
+<div class="transcript-row"><time>2/12</time><p>你有没有过这种经历：照片颜色不对；你进HSL拉了半天，红橙黄绿青蓝紫挨个；调，颜色是变了，但画面看着就是“不对；劲”。说不上哪里怪，但就是不舒服；问题不在颜色上。你以为你在调颜色；其实你调的一直是亮度；一、颜色和亮度；不是一回事；人眼判断一个颜色，看的是两个东西：；色相和明度；色相是“这是什么颜色”；一红、橙；ra rednote</p></div>
+<div class="transcript-row"><time>3/12</time><p>黄、绿。明度是“这个颜色有多亮”一深；红、浅红、暗红、亮红；大多数人调色，只动色相和饱和度，不；动明度。结果颜色是“对”了，但画；面“平”了、“闷”了、“假”了；因为明度才是决定颜色“活不活”的关；键。同样是橙色，明度高的橙色；是“透”的、有气色的；明度低的橙色；是“闷”的、灰暗的。肤色好不好看，一大；半取决于橙色明度，不是橙色色相；二、为什么你觉得颜色；不对，其实是明度不对；ra rednote</p></div>
+<div class="transcript-row"><time>4/12</time><p>三个最常见的例子；第一个：肤色发灰。你以为是橙色饱和；度不够，于是加饱和。拉完肤色是浓了，但；灰没去掉，反而更“腻”了。真正的病根是；橙色明度不够。明度一提，肤色立；刻“透”了，饱和度根本不用动；第二个：天空发闷。你以为是蓝色饱和；度不够，于是加饱和。拉完天空是蓝了；但“闷”没解决，反而像“油漆蓝”。真正；的病根是蓝色明度太低。明度一提，天空立；刻“清”了，饱和不用加；第三个：树叶发脏。你以为是绿色色相；偏了，于是拉色相。拉完树叶是“正”了；但脏没去掉，反而更“假”了。真正的病根；ra rednote</p></div>
+<div class="transcript-row"><time>5/12</time><p>是绿色明度不均匀一一亮部的绿太暗、暗部；的绿太灰。把绿色明度拉开，树叶立；刻“透”了，色相根本不用动；三个例子，一个规律：你觉得“颜色不；对”的时候，先看明度，不要看色相；三、怎么判断；问题出在明度上；一个方法：把图转成黑白；如果黑白版本看着“平”“灰”“没层；次”，说明明度出了问题，不是颜色出了问；题；ra rednote</p></div>
+<div class="transcript-row"><time>6/12</time><p>黑白版本里，肤色是一块均匀的灰色；没有亮部暗部的过渡一一橙色明度不够，或；者明度层次没拉开；黑白版本里，天空是一块死板的灰，没；有从深到浅的渐变一一蓝色明度太低，或者；明度分布太均匀；黑白版本里，树叶是一团模糊的灰，没；有亮部和暗部的区分一绿色明度没分层；黑白版本看明度，彩色版本看颜色。黑；白不对，先调明度，别动颜色；ra rednote</p></div>
+<div class="transcript-row"><time>7/12</time><p>四、四步处理；第一步：转黑白，看明度；调颜色之前，先把饱和度归零，看黑白；版本。问三个问题：最暗的地方够不够扎；实？最亮的地方有没有层次？从暗到亮的过；渡丰不丰富？；三个问题有一个答“否”，先调影调；别调颜色；第二步：用明度滑块调“透；ra rednote</p></div>
+<div class="transcript-row"><time>8/12</time><p>肤色发灰：橙色明度+8～+12；天空发闷：蓝色明度+8～+12；树叶发脏：绿色明度+10～+15，同时；把亮部绿和暗部绿的明度差拉开；明度一提，颜色立刻“透”。这一步做；完，再回头看颜色，大概率已经不需要调色；相和饱和度了；第三步：用对比度调“层次”；明度提上来之后，画面可能还；是“平”。用对比度微调+5～+8，把明暗；ra rednote</p></div>
+<div class="transcript-row"><time>9/12</time><p>层次拉开。不要用饱和度，饱和度解决不；了“平”；第四步：最后再动色相和饱和度；明度对了、层次对了，最后再微调色相；和饱和度。这时候你会发现，色相和饱和度；只需要动一点点，画面就到位了；五、参考参数；肤色发灰：橙色明度+8～+12；天空发闷：蓝色明度+8～+12；树叶发脏：绿色明度+10~+15，亮暗；ra rednote</p></div>
+<div class="transcript-row"><time>10/12</time><p>绿明度差拉开；画面发平：对比度+5～+8；整体发闷：黑色色阶-10～-15，白色色；阶+8～+12；顺序：先明度，再对比度，最后色相和；饱和度；六、三个翻车点；一上来就动HSL：颜色不对先拉色相和；饱和度，越拉越假。先转黑白看明度；明度提太高：橙色明度+20以上，皮肤；ra rednote</p></div>
+<div class="transcript-row"><time>11/12</time><p>过曝、像塑料。+8～+12，透起来就停；用饱和度解决“平”：画面平不是饱和；度的问题，是明度层次不够。饱和度拉得越；多，画面越腻；七、底层逻辑；调色不是“调颜色”，是“调亮度”；颜色好不好看，一大半取决于明度对不对；明度对了，颜色自然就对了。明度不；对，色相和饱和度怎么拉都是白拉；ra rednote</p></div>
+<div class="transcript-row"><time>12/12</time><p>下次觉得颜色不对，先转黑白看一眼；黑白不对，先调明度，别动颜色；完整版纯文字课程我放在主页店铺了：；手机摄影调色、手机摄影教程、相机摄影入；门、摄影接单实战。有需要的可以按需查；看，课程内容都写在里面；rarednote</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

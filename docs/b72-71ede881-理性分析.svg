@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
+  <foreignObject x="0" y="0" width="1320" height="2340">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>岭回归和套索回归，Lasso and Ridge</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">这一批瓜，规律总结得很细</p>
+  <div class="card"><h3>这一批瓜，规律总结得很细</h3><p>00:00到01:18，画面上先后出现「这一批瓜，规律总结得很细」；「换一批瓜，就不灵了，星期三买的」；「窍门记多了，就成了画蛇添足」；「挑西瓜的窍门，为什么越记越不准？」；「你挑过20个瓜，每个都量了糖度」。同一时段口播说到「挑西瓜的窍门一条比一条悬这一批瓜规律总结的很细个个都对换一批瓜就不灵了」；「窍门计多了就成了化舌天足让领回归和套索回归来解决这个问题」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>直接看式子：给一条窍门加一点分量</h3><p>01:18到02:37，画面上先后出现「直接看式子：给一条窍门加一点分量」；「猜错的少一点，罚款多一点」；「岭回归罚入β²，导数是2入β，猜错的少一点」；「头一点几乎白送，总要加上一点」；「套索回归罚入β丨，导数是入」。同一时段口播说到「猜错的少一点罚款多一点罚款多多少看它的倒数领回归的倒数是2栏目达β」；「份量是0的时候倒数也是0头一点几乎白送总要加上一点套索回归的倒数是栏目达」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>一大堆里只有几个管用</h3><p>02:37到03:55，画面上先后出现「一大堆里只有几个管用」；「看着复杂，中心思想就一个：」；「变量一多，模型就从学习变成了背诵」；「中心思想就一个，换一道新题」；「罚款，就是不让它背课本」。同一时段口播说到「用套索回归顺手把变量调了看著复杂中心思想就一个电量一多模型就从学习变成了背诵」；「像背课本课本上的题倒倒都对换一道新题就不会了罚款就是不让他背课本」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">这一批瓜，规律总结得很细<br/>直接看式子：给一条窍门加一点分量<br/>一大堆里只有几个管用</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>这一批瓜，规律总结得很细</p></div>
+  <p class="footer">来源：小红书 · 城北朱公 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

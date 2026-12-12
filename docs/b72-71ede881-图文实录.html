@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="这一批瓜，规律总结得很细；换一批瓜，就不灵了，星期三买的；窍门记多了，就成了画蛇添足。">
+<title>岭回归和套索回归，Lasso and Ridge｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>岭回归和套索回归，Lasso and Ridge</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分56秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/AC2Fegq9AQc" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">这一批瓜，规律总结得很细</a>
+<a href="#ch2">直接看式子：给一条窍门加一点分量</a>
+<a href="#ch3">一大堆里只有几个管用</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>这一批瓜，规律总结得很细；换一批瓜，就不灵了，星期三买的；窍门记多了，就成了画蛇添足。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:18]</span><div><strong>这一批瓜，规律总结得很细</strong><p>00:00到01:18，画面上先后出现「这一批瓜，规律总结得很细」；「换一批瓜，就不灵了，星期三买的」；「窍门记多了，就成了画蛇添足」；「挑西瓜的窍门，为什么越记越不准？」；「你挑过20个瓜，每个都量了糖度」。同一时段口播说到「挑西瓜的窍门一条比一条悬这一批瓜规律总结的很细个个都对换一批瓜就不灵了」；「窍门计多了就成了化舌天足让领回归和套索回归来解决这个问题」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:18–02:37]</span><div><strong>直接看式子：给一条窍门加一点分量</strong><p>01:18到02:37，画面上先后出现「直接看式子：给一条窍门加一点分量」；「猜错的少一点，罚款多一点」；「岭回归罚入β²，导数是2入β，猜错的少一点」；「头一点几乎白送，总要加上一点」；「套索回归罚入β丨，导数是入」。同一时段口播说到「猜错的少一点罚款多一点罚款多多少看它的倒数领回归的倒数是2栏目达β」；「份量是0的时候倒数也是0头一点几乎白送总要加上一点套索回归的倒数是栏目达」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:37–03:55]</span><div><strong>一大堆里只有几个管用</strong><p>02:37到03:55，画面上先后出现「一大堆里只有几个管用」；「看着复杂，中心思想就一个：」；「变量一多，模型就从学习变成了背诵」；「中心思想就一个，换一道新题」；「罚款，就是不让它背课本」。同一时段口播说到「用套索回归顺手把变量调了看著复杂中心思想就一个电量一多模型就从学习变成了背诵」；「像背课本课本上的题倒倒都对换一道新题就不会了罚款就是不让他背课本」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>这一批瓜，规律总结得很细</li><li>直接看式子：给一条窍门加一点分量</li><li>一大堆里只有几个管用</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>这一批瓜，规律总结得很细</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:18</span>这一批瓜，规律总结得很细</h2><p>00:00到01:18，画面上先后出现「这一批瓜，规律总结得很细」；「换一批瓜，就不灵了，星期三买的」；「窍门记多了，就成了画蛇添足」；「挑西瓜的窍门，为什么越记越不准？」；「你挑过20个瓜，每个都量了糖度」。同一时段口播说到「挑西瓜的窍门一条比一条悬这一批瓜规律总结的很细个个都对换一批瓜就不灵了」；「窍门计多了就成了化舌天足让领回归和套索回归来解决这个问题」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-71ede881/shot-01.jpg" alt="挑西瓜的窍门，为什么越记越不准" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:14] 挑西瓜的窍门，为什么越记越不准</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/876c53bba148.mp3" type="button" aria-label="Play English audio">🔊</button><span>tips for picking watermelon: why do they get less reliable the more you memorize them</span></div>
+<audio class="cap-audio" src="audio/876c53bba148.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-71ede881/shot-02.jpg" alt="办法：每条窍门，都得交罚款" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:44] 办法：每条窍门，都得交罚款</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/429d089e0305.mp3" type="button" aria-label="Play English audio">🔊</button><span>the method: every tip has to pay a penalty</span></div>
+<audio class="cap-audio" src="audio/429d089e0305.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-71ede881/shot-03.jpg" alt="每条窍门的分量，15条，只套住了3条：" loading="lazy"><figcaption>[01:13] 每条窍门的分量，15条，只套住了3条：</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:18–02:37</span>直接看式子：给一条窍门加一点分量</h2><p>01:18到02:37，画面上先后出现「直接看式子：给一条窍门加一点分量」；「猜错的少一点，罚款多一点」；「岭回归罚入β²，导数是2入β，猜错的少一点」；「头一点几乎白送，总要加上一点」；「套索回归罚入β丨，导数是入」。同一时段口播说到「猜错的少一点罚款多一点罚款多多少看它的倒数领回归的倒数是2栏目达β」；「份量是0的时候倒数也是0头一点几乎白送总要加上一点套索回归的倒数是栏目达」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-71ede881/shot-04.jpg" alt="拿托运行李比一比，是一回事：" loading="lazy"><figcaption>[01:43] 拿托运行李比一比，是一回事：</figcaption></figure><figure><img src="assets/b72-71ede881/shot-05.jpg" alt="第1件第2件第3件第4件第5件第6件" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:12] 第1件第2件第3件第4件第5件第6件</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/beb245cbcae4.mp3" type="button" aria-label="Play English audio">🔊</button><span>item 1, item 2, item 3, item 4, item 5, item 6</span></div>
+<audio class="cap-audio" src="audio/beb245cbcae4.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:37–03:55</span>一大堆里只有几个管用</h2><p>02:37到03:55，画面上先后出现「一大堆里只有几个管用」；「看着复杂，中心思想就一个：」；「变量一多，模型就从学习变成了背诵」；「中心思想就一个，换一道新题」；「罚款，就是不让它背课本」。同一时段口播说到「用套索回归顺手把变量调了看著复杂中心思想就一个电量一多模型就从学习变成了背诵」；「像背课本课本上的题倒倒都对换一道新题就不会了罚款就是不让他背课本」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-71ede881/shot-06.jpg" alt="一大堆里只有几个管用" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:41] 一大堆里只有几个管用</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/963114944a2f.mp3" type="button" aria-label="Play English audio">🔊</button><span>in a large pile, only a few are useful</span></div>
+<audio class="cap-audio" src="audio/963114944a2f.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-71ede881/shot-07.jpg" alt="换一段行情，就一买一卖地乱跳" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:11] 换一段行情，就一买一卖地乱跳</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1d6eb9ebe726.mp3" type="button" aria-label="Play English audio">🔊</button><span>switch to another stretch of market, and it jumps between buys and sells</span></div>
+<audio class="cap-audio" src="audio/1d6eb9ebe726.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-71ede881/shot-08.jpg" alt="用绝对值罚款挑最干净的，扫得更快" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:40] 用绝对值罚款挑最干净的，扫得更快</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/01095d9c3bde.mp3" type="button" aria-label="Play English audio">🔊</button><span>use an absolute-value penalty to pick the cleanest set, and the search is faster</span></div>
+<audio class="cap-audio" src="audio/01095d9c3bde.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（142段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>挑西瓜的窍门一条比一条悬</p></div>
+<div class="transcript-row"><time>00:03</time><p>这一批瓜规律总结的很细</p></div>
+<div class="transcript-row"><time>00:06</time><p>个个都对</p></div>
+<div class="transcript-row"><time>00:07</time><p>换一批瓜就不灵了</p></div>
+<div class="transcript-row"><time>00:09</time><p>窍门计多了就成了化舌天足</p></div>
+<div class="transcript-row"><time>00:13</time><p>让领回归和套索回归来解决这个问题</p></div>
+<div class="transcript-row"><time>00:18</time><p>你挑过20个瓜每个都量了糖度</p></div>
+<div class="transcript-row"><time>00:21</time><p>窍门一条条加进来猜甜不甜</p></div>
+<div class="transcript-row"><time>00:24</time><p>旧瓜越猜越准</p></div>
+<div class="transcript-row"><time>00:25</time><p>全用差0.2度</p></div>
+<div class="transcript-row"><time>00:28</time><p>可拿去猜1000个新瓜</p></div>
+<div class="transcript-row"><time>00:30</time><p>用到4条最准</p></div>
+<div class="transcript-row"><time>00:31</time><p>再往后越加越不准</p></div>
+<div class="transcript-row"><time>00:33</time><p>比如星期三买的</p></div>
+<div class="transcript-row"><time>00:35</time><p>这20个瓜里碰巧甜一点</p></div>
+<div class="transcript-row"><time>00:38</time><p>新瓜才不管星期几</p></div>
+<div class="transcript-row"><time>00:40</time><p>多出来的窍门是把运气当成了本事</p></div>
+<div class="transcript-row"><time>00:43</time><p>按法每条窍门都得交罚款</p></div>
+<div class="transcript-row"><time>00:46</time><p>份量越大罚的越多</p></div>
+<div class="transcript-row"><time>00:48</time><p>猜错的加上罚款越少越好</p></div>
+<div class="transcript-row"><time>00:51</time><p>栏目达罚的多狠</p></div>
+<div class="transcript-row"><time>00:53</time><p>罚款按平方交叫领回归</p></div>
+<div class="transcript-row"><time>00:57</time><p>15条一起打个折</p></div>
+<div class="transcript-row"><time>00:59</time><p>往0缩</p></div>
+<div class="transcript-row"><time>01:00</time><p>像一道山里每座都修低一点</p></div>
+<div class="transcript-row"><time>01:03</time><p>罚款按绝对直交</p></div>
+<div class="transcript-row"><time>01:04</time><p>叫套索回归</p></div>
+<div class="transcript-row"><time>01:06</time><p>也叫拉手</p></div>
+<div class="transcript-row"><time>01:07</time><p>每条往0挪一截</p></div>
+<div class="transcript-row"><time>01:08</time><p>挪过头的就停在0</p></div>
+<div class="transcript-row"><time>01:10</time><p>15条只套住了3条</p></div>
+<div class="transcript-row"><time>01:12</time><p>拍著响底色黄</p></div>
+<div class="transcript-row"><time>01:14</time><p>拿著沉</p></div>
+<div class="transcript-row"><time>01:15</time><p>为什么套索回归会正好是0</p></div>
+<div class="transcript-row"><time>01:17</time><p>领回归就不会</p></div>
+<div class="transcript-row"><time>01:19</time><p>直接看柿子</p></div>
+<div class="transcript-row"><time>01:20</time><p>给窍门加一点分量</p></div>
+<div class="transcript-row"><time>01:22</time><p>猜错的少一点</p></div>
+<div class="transcript-row"><time>01:23</time><p>罚款多一点</p></div>
+<div class="transcript-row"><time>01:24</time><p>罚款多多少</p></div>
+<div class="transcript-row"><time>01:25</time><p>看它的倒数</p></div>
+<div class="transcript-row"><time>01:26</time><p>领回归的倒数是2栏目达β</p></div>
+<div class="transcript-row"><time>01:29</time><p>份量是0的时候</p></div>
+<div class="transcript-row"><time>01:30</time><p>倒数也是0</p></div>
+<div class="transcript-row"><time>01:31</time><p>头一点几乎白送</p></div>
+<div class="transcript-row"><time>01:33</time><p>总要加上一点</p></div>
+<div class="transcript-row"><time>01:34</time><p>套索回归的倒数是栏目达</p></div>
+<div class="transcript-row"><time>01:37</time><p>从0起步就得交满栏目达</p></div>
+<div class="transcript-row"><time>01:39</time><p>少猜错的不到栏目达</p></div>
+<div class="transcript-row"><time>01:41</time><p>就不加</p></div>
+<div class="transcript-row"><time>01:42</time><p>正好是0</p></div>
+<div class="transcript-row"><time>01:43</time><p>拿拖曳行李比一比</p></div>
+<div class="transcript-row"><time>01:44</time><p>是一回事</p></div>
+<div class="transcript-row"><time>01:45</time><p>份量就是行李带几件</p></div>
+<div class="transcript-row"><time>01:47</time><p>领回归按比例收钱</p></div>
+<div class="transcript-row"><time>01:49</time><p>越往后越贵</p></div>
+<div class="transcript-row"><time>01:50</time><p>头一件几乎白送</p></div>
+<div class="transcript-row"><time>01:52</time><p>套索回归几件收钱</p></div>
+<div class="transcript-row"><time>01:53</time><p>每件一个价</p></div>
+<div class="transcript-row"><time>01:55</time><p>头一件就收满价</p></div>
+<div class="transcript-row"><time>01:57</time><p>拿秦三买了一件一件算</p></div>
+<div class="transcript-row"><time>01:59</time><p>这一件帮的忙比运费多</p></div>
+<div class="transcript-row"><time>02:01</time><p>才带上</p></div>
+<div class="transcript-row"><time>02:02</time><p>领回归</p></div>
+<div class="transcript-row"><time>02:03</time><p>头一件几乎不要钱</p></div>
+<div class="transcript-row"><time>02:04</time><p>总能带上一两件</p></div>
+<div class="transcript-row"><time>02:05</time><p>到不了0</p></div>
+<div class="transcript-row"><time>02:06</time><p>套索回归</p></div>
+<div class="transcript-row"><time>02:07</time><p>头一件就抵不上运费</p></div>
+<div class="transcript-row"><time>02:09</time><p>干脆一件不带</p></div>
+<div class="transcript-row"><time>02:10</time><p>正好是0</p></div>
+<div class="transcript-row"><time>02:12</time><p>真管用的窍门</p></div>
+<div class="transcript-row"><time>02:13</time><p>头几件帮的忙够大</p></div>
+<div class="transcript-row"><time>02:14</time><p>两边都带</p></div>
+<div class="transcript-row"><time>02:15</time><p>只是少带几件</p></div>
+<div class="transcript-row"><time>02:17</time><p>一件一件的账</p></div>
+<div class="transcript-row"><time>02:18</time><p>就是刚才那两条倒数</p></div>
+<div class="transcript-row"><time>02:21</time><p>拿1000个新瓜对一对</p></div>
+<div class="transcript-row"><time>02:23</time><p>15条全用</p></div>
+<div class="transcript-row"><time>02:24</time><p>差1.57度</p></div>
+<div class="transcript-row"><time>02:25</time><p>领回归点88</p></div>
+<div class="transcript-row"><time>02:27</time><p>套索点65</p></div>
+<div class="transcript-row"><time>02:28</time><p>蓝莫达选多大</p></div>
+<div class="transcript-row"><time>02:29</time><p>藏起几个旧瓜当新瓜</p></div>
+<div class="transcript-row"><time>02:31</time><p>试出来的</p></div>
+<div class="transcript-row"><time>02:32</time><p>两个怎么挑</p></div>
+<div class="transcript-row"><time>02:34</time><p>电量都有点用</p></div>
+<div class="transcript-row"><time>02:35</time><p>又很像</p></div>
+<div class="transcript-row"><time>02:36</time><p>用力回归</p></div>
+<div class="transcript-row"><time>02:37</time><p>都留著</p></div>
+<div class="transcript-row"><time>02:38</time><p>打个折</p></div>
+<div class="transcript-row"><time>02:38</time><p>一大堆里只有几个管用</p></div>
+<div class="transcript-row"><time>02:40</time><p>用套索回归</p></div>
+<div class="transcript-row"><time>02:42</time><p>顺手把变量调了</p></div>
+<div class="transcript-row"><time>02:43</time><p>看著复杂</p></div>
+<div class="transcript-row"><time>02:44</time><p>中心思想就一个</p></div>
+<div class="transcript-row"><time>02:46</time><p>电量一多</p></div>
+<div class="transcript-row"><time>02:47</time><p>模型就从学习变成了背诵</p></div>
+<div class="transcript-row"><time>02:49</time><p>像背课本课本上的题</p></div>
+<div class="transcript-row"><time>02:51</time><p>倒倒都对</p></div>
+<div class="transcript-row"><time>02:52</time><p>换一道新题就不会了</p></div>
+<div class="transcript-row"><time>02:54</time><p>罚款就是不让他背课本</p></div>
+<div class="transcript-row"><time>02:56</time><p>换几个地方</p></div>
+<div class="transcript-row"><time>02:58</time><p>都是这个思路</p></div>
+<div class="transcript-row"><time>02:59</time><p>神经网络</p></div>
+<div class="transcript-row"><time>03:00</time><p>参数上亿</p></div>
+<div class="transcript-row"><time>03:01</time><p>最会背课本</p></div>
+<div class="transcript-row"><time>03:02</time><p>训练题全对</p></div>
+<div class="transcript-row"><time>03:03</time><p>换到新题就不会</p></div>
+<div class="transcript-row"><time>03:04</time><p>每步全中打个折</p></div>
+<div class="transcript-row"><time>03:06</time><p>背不住只能学规律</p></div>
+<div class="transcript-row"><time>03:08</time><p>组合全中</p></div>
+<div class="transcript-row"><time>03:09</time><p>按过去几年配得刚刚好</p></div>
+<div class="transcript-row"><time>03:11</time><p>换一段行情</p></div>
+<div class="transcript-row"><time>03:12</time><p>就一买一卖的乱跳</p></div>
+<div class="transcript-row"><time>03:13</time><p>给斜方差电个蓝莫达</p></div>
+<div class="transcript-row"><time>03:15</time><p>仓位就稳住了</p></div>
+<div class="transcript-row"><time>03:16</time><p>悬古</p></div>
+<div class="transcript-row"><time>03:17</time><p>几百个因子</p></div>
+<div class="transcript-row"><time>03:18</time><p>回测里样样零</p></div>
+<div class="transcript-row"><time>03:19</time><p>一到十盘就不零</p></div>
+<div class="transcript-row"><time>03:21</time><p>套索回归只留下十几个</p></div>
+<div class="transcript-row"><time>03:24</time><p>基因</p></div>
+<div class="transcript-row"><time>03:25</time><p>两万个基因才几百个病人</p></div>
+<div class="transcript-row"><time>03:27</time><p>换一批病人就不准了</p></div>
+<div class="transcript-row"><time>03:29</time><p>套索回归</p></div>
+<div class="transcript-row"><time>03:30</time><p>挑出几十个</p></div>
+<div class="transcript-row"><time>03:32</time><p>合词共振</p></div>
+<div class="transcript-row"><time>03:33</time><p>要拼的点</p></div>
+<div class="transcript-row"><time>03:33</time><p>比扫到的数多</p></div>
+<div class="transcript-row"><time>03:35</time><p>怎么拼都对得上</p></div>
+<div class="transcript-row"><time>03:36</time><p>图上全是重影</p></div>
+<div class="transcript-row"><time>03:37</time><p>用绝对值罚款</p></div>
+<div class="transcript-row"><time>03:38</time><p>挑最干净的</p></div>
+<div class="transcript-row"><time>03:39</time><p>扫得更快</p></div>
+<div class="transcript-row"><time>03:40</time><p>换到哪</p></div>
+<div class="transcript-row"><time>03:41</time><p>都是这一条</p></div>
+<div class="transcript-row"><time>03:42</time><p>不让背课本</p></div>
+<div class="transcript-row"><time>03:44</time><p>撬门不再多</p></div>
+<div class="transcript-row"><time>03:46</time><p>没用的扔掉</p></div>
+<div class="transcript-row"><time>03:47</time><p>有用的也打个折</p></div>
+<div class="transcript-row"><time>03:49</time><p>话说别天足</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

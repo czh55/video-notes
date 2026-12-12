@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="一个有点理想主义；创造性的工作，精选明片；上学的时候我。">
+<title>学了七年设计，领导比我懂，AI比我快｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>学了七年设计，领导比我懂，AI比我快</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">6分44秒</span>
+    <span class="meta-tag tag-topic">职场 · 求职 · 管理</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/2l8aWnIGS4Z" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">一个有点理想主义</a>
+<a href="#ch2">的方案以后说说</a>
+<a href="#ch3">而且客不容缓，精选明片</a>
+<a href="#ch4">做设计师的，大众点洋</a>
+<a href="#ch5">然后替代他，精选切片</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>一个有点理想主义；创造性的工作，精选明片；上学的时候我。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:20]</span><div><strong>一个有点理想主义</strong><p>00:00到01:20，画面上先后出现「一个有点理想主义」；「创造性的工作，精选明片」；「上学的时候我」；「精造明片，稍等片刻」；「精造明片」。同一时段口播说到「去年讲了一堆社畜的段子但其实我是一个有点理想主义的人我是喜欢做那种有创造性的工作」；「所以我大学选了设计专业上学的时候我想设计汽车机器人甚至是宇宙飞船」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:20–02:41]</span><div><strong>的方案以后说说</strong><p>01:20到02:41，画面上先后出现「的方案以后说说」；「精选明片」；「感觉官跟」；「你能不能反，大众点秤」；「给我气的」。同一时段口播说到「客户看了我的方案以后说说你这玩意设计跟吹风机似的我说Pardon」；「客户说我是感觉它跟市面上的吹风机都一样千篇一律你能不能反其道而行之」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:41–04:02]</span><div><strong>而且客不容缓，精选明片</strong><p>02:41到04:02，画面上先后出现「而且客不容缓，精选明片」；「名大众点界」；「所以有时候」；「领导的底股」；「（精选钥片」。同一时段口播说到「我有时候脑袋里边有再多想法也得服从领导的决定我决定不了脑袋」；「屁股决定脑袋所以有时候客户否定我的方案他其实不是在打我的脸」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[04:02–05:22]</span><div><strong>做设计师的，大众点洋</strong><p>04:02到05:22，画面上先后出现「做设计师的，大众点洋」；「精选明片」；「精选钥片」；「精选动片」；「有可能这位设计师」。同一时段口播说到「通过重重面试被录取然后设计出玫瑰花空调网友吐槽但是老板非常喜欢」；「把他提拔成设计总监我说这个人折磨完同事折磨消费者最后自己生了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[05:22–06:43]</span><div><strong>然后替代他，精选切片</strong><p>05:22到06:43，画面上先后出现「精选明片」；「不着我杀吧」；「然后替代他，精选切片」；「精选切片」；「精选明片，所以其实」。同一时段口播说到「我说我能接受审美多元但它也不能一万多元我感觉还是没学明白设计」；「所以我又去读研接着学设计我本科和研究上学了七年设计终于迎来了AI设计」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>一个有点理想主义</li><li>的方案以后说说</li><li>而且客不容缓，精选明片</li><li>做设计师的，大众点洋</li><li>然后替代他，精选切片</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>一个有点理想主义</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:20</span>一个有点理想主义</h2><p>00:00到01:20，画面上先后出现「一个有点理想主义」；「创造性的工作，精选明片」；「上学的时候我」；「精造明片，稍等片刻」；「精造明片」。同一时段口播说到「去年讲了一堆社畜的段子但其实我是一个有点理想主义的人我是喜欢做那种有创造性的工作」；「所以我大学选了设计专业上学的时候我想设计汽车机器人甚至是宇宙飞船」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-f23ec28b/shot-01.jpg" alt="精造明片，稍等片刻" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:25] 精造明片，稍等片刻</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/28deb5bedc59.mp3" type="button" aria-label="Play English audio">🔊</button><span>crafting the film still, please wait a moment</span></div>
+<audio class="cap-audio" src="audio/28deb5bedc59.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-f23ec28b/shot-02.jpg" alt="精选明片" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:15] 精选明片</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9c02400a7c20.mp3" type="button" aria-label="Play English audio">🔊</button><span>selected film still</span></div>
+<audio class="cap-audio" src="audio/9c02400a7c20.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:20–02:41</span>的方案以后说说</h2><p>01:20到02:41，画面上先后出现「的方案以后说说」；「精选明片」；「感觉官跟」；「你能不能反，大众点秤」；「给我气的」。同一时段口播说到「客户看了我的方案以后说说你这玩意设计跟吹风机似的我说Pardon」；「客户说我是感觉它跟市面上的吹风机都一样千篇一律你能不能反其道而行之」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-f23ec28b/shot-03.jpg" alt="最后我们设计组长" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:06] 最后我们设计组长</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/3fef905616b1.mp3" type="button" aria-label="Play English audio">🔊</button><span>finally our design lead</span></div>
+<audio class="cap-audio" src="audio/3fef905616b1.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:41–04:02</span>而且客不容缓，精选明片</h2><p>02:41到04:02，画面上先后出现「而且客不容缓，精选明片」；「名大众点界」；「所以有时候」；「领导的底股」；「（精选钥片」。同一时段口播说到「我有时候脑袋里边有再多想法也得服从领导的决定我决定不了脑袋」；「屁股决定脑袋所以有时候客户否定我的方案他其实不是在打我的脸」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-f23ec28b/shot-04.jpg" alt="所以有时候" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:56] 所以有时候</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/fb1dd8edf04f.mp3" type="button" aria-label="Play English audio">🔊</button><span>so sometimes</span></div>
+<audio class="cap-audio" src="audio/fb1dd8edf04f.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-f23ec28b/shot-05.jpg" alt="因为它看着" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:47] 因为它看着</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/09483c2e27af.mp3" type="button" aria-label="Play English audio">🔊</button><span>because it looks</span></div>
+<audio class="cap-audio" src="audio/09483c2e27af.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch4"><h2><span class="time-marker">04:02–05:22</span>做设计师的，大众点洋</h2><p>04:02到05:22，画面上先后出现「做设计师的，大众点洋」；「精选明片」；「精选钥片」；「精选动片」；「有可能这位设计师」。同一时段口播说到「通过重重面试被录取然后设计出玫瑰花空调网友吐槽但是老板非常喜欢」；「把他提拔成设计总监我说这个人折磨完同事折磨消费者最后自己生了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-f23ec28b/shot-06.jpg" alt="有可能这位设计师" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:37] 有可能这位设计师</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1bb8a0274e69.mp3" type="button" aria-label="Play English audio">🔊</button><span>maybe this designer</span></div>
+<audio class="cap-audio" src="audio/1bb8a0274e69.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch5"><h2><span class="time-marker">05:22–06:43</span>然后替代他，精选切片</h2><p>05:22到06:43，画面上先后出现「精选明片」；「不着我杀吧」；「然后替代他，精选切片」；「精选切片」；「精选明片，所以其实」。同一时段口播说到「我说我能接受审美多元但它也不能一万多元我感觉还是没学明白设计」；「所以我又去读研接着学设计我本科和研究上学了七年设计终于迎来了AI设计」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-f23ec28b/shot-07.jpg" alt="精选明片" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[05:28] 精选明片</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9c02400a7c20.mp3" type="button" aria-label="Play English audio">🔊</button><span>selected film still</span></div>
+<audio class="cap-audio" src="audio/9c02400a7c20.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-f23ec28b/shot-08.jpg" alt="翘钱什么工作" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[06:18] 翘钱什么工作</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/bfe4440c21b5.mp3" type="button" aria-label="Play English audio">🔊</button><span>what kind of work pays</span></div>
+<audio class="cap-audio" src="audio/bfe4440c21b5.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（183段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>去年讲了一堆社畜的段子</p></div>
+<div class="transcript-row"><time>00:02</time><p>但其实我是一个有点理想主义的人</p></div>
+<div class="transcript-row"><time>00:05</time><p>我是喜欢做那种有创造性的工作</p></div>
+<div class="transcript-row"><time>00:09</time><p>所以我大学选了设计专业</p></div>
+<div class="transcript-row"><time>00:11</time><p>上学的时候我想设计汽车</p></div>
+<div class="transcript-row"><time>00:13</time><p>机器人</p></div>
+<div class="transcript-row"><time>00:14</time><p>甚至是宇宙飞船</p></div>
+<div class="transcript-row"><time>00:16</time><p>简单来说就是想当马斯克</p></div>
+<div class="transcript-row"><time>00:20</time><p>但等我毕业真的做了设计才发现</p></div>
+<div class="transcript-row"><time>00:22</time><p>设计界的马斯克指的是</p></div>
+<div class="transcript-row"><time>00:24</time><p>马上就好 四面马赛 稍等片刻</p></div>
+<div class="transcript-row"><time>00:30</time><p>哈哈哈哈</p></div>
+<div class="transcript-row"><time>00:32</time><p>一个纯粹的服务行业</p></div>
+<div class="transcript-row"><time>00:34</time><p>有时候我态度再好</p></div>
+<div class="transcript-row"><time>00:36</time><p>客户还是会质疑和否定我的专业能力</p></div>
+<div class="transcript-row"><time>00:39</time><p>看着我方案站那抱个胳膊</p></div>
+<div class="transcript-row"><time>00:41</time><p>我说不上哪儿不对</p></div>
+<div class="transcript-row"><time>00:43</time><p>但是不对</p></div>
+<div class="transcript-row"><time>00:45</time><p>我那一刻特别羡慕我学医的那些同学们</p></div>
+<div class="transcript-row"><time>00:48</time><p>起码人家那个客户尊重专业</p></div>
+<div class="transcript-row"><time>00:50</time><p>不会有人做一半手术突然说</p></div>
+<div class="transcript-row"><time>00:52</time><p>大夫</p></div>
+<div class="transcript-row"><time>00:53</time><p>刚才那一刀</p></div>
+<div class="transcript-row"><time>00:55</time><p>不是我想要的感觉</p></div>
+<div class="transcript-row"><time>00:56</time><p>哈哈哈哈</p></div>
+<div class="transcript-row"><time>00:58</time><p>我也说不上哪儿不对</p></div>
+<div class="transcript-row"><time>00:59</time><p>但是</p></div>
+<div class="transcript-row"><time>01:01</time><p>已经说这一刀呢</p></div>
+<div class="transcript-row"><time>01:03</time><p>这一刀呢</p></div>
+<div class="transcript-row"><time>01:04</time><p>怎么不说话了</p></div>
+<div class="transcript-row"><time>01:09</time><p>没感觉了</p></div>
+<div class="transcript-row"><time>01:16</time><p>有时候客户给你提的那个修改意见真气人</p></div>
+<div class="transcript-row"><time>01:20</time><p>我当时做一款吹风机的设计</p></div>
+<div class="transcript-row"><time>01:22</time><p>客户看了我的方案以后说</p></div>
+<div class="transcript-row"><time>01:24</time><p>说你这玩意设计</p></div>
+<div class="transcript-row"><time>01:25</time><p>跟吹风机似的</p></div>
+<div class="transcript-row"><time>01:28</time><p>我说Pardon</p></div>
+<div class="transcript-row"><time>01:31</time><p>客户说我是感觉它跟市面上的吹风机都一样</p></div>
+<div class="transcript-row"><time>01:34</time><p>千篇一律</p></div>
+<div class="transcript-row"><time>01:35</time><p>你能不能反其道而行之</p></div>
+<div class="transcript-row"><time>01:38</time><p>我说怎么反呢</p></div>
+<div class="transcript-row"><time>01:39</time><p>给我气的</p></div>
+<div class="transcript-row"><time>01:40</time><p>第二版方案我给他交了个吸尘器</p></div>
+<div class="transcript-row"><time>01:47</time><p>吹风机吸尘器吧</p></div>
+<div class="transcript-row"><time>01:50</time><p>我说头发只要能吹干咱就能吸干</p></div>
+<div class="transcript-row"><time>01:53</time><p>对</p></div>
+<div class="transcript-row"><time>01:54</time><p>实在不行我还有抽油烟机</p></div>
+<div class="transcript-row"><time>01:57</time><p>客户给我一顿臭骂</p></div>
+<div class="transcript-row"><time>01:59</time><p>最后我们设计组长亲自出了一版方案</p></div>
+<div class="transcript-row"><time>02:02</time><p>客户看了以后又说</p></div>
+<div class="transcript-row"><time>02:03</time><p>说你也不能</p></div>
+<div class="transcript-row"><time>02:05</time><p>纯抄某身</p></div>
+<div class="transcript-row"><time>02:08</time><p>给我们组长委屈坏了</p></div>
+<div class="transcript-row"><time>02:10</time><p>说没有啊</p></div>
+<div class="transcript-row"><time>02:10</time><p>我抄的是某米</p></div>
+<div class="transcript-row"><time>02:18</time><p>而且这个在我们设计圈不叫抄</p></div>
+<div class="transcript-row"><time>02:20</time><p>这个叫致敬</p></div>
+<div class="transcript-row"><time>02:23</time><p>客户很满意</p></div>
+<div class="transcript-row"><time>02:24</time><p>找了一家更便宜的设计公司</p></div>
+<div class="transcript-row"><time>02:26</time><p>把我们给致敬了</p></div>
+<div class="transcript-row"><time>02:29</time><p>有时候想做点原创设计真挺难的</p></div>
+<div class="transcript-row"><time>02:32</time><p>都说审美是主观的</p></div>
+<div class="transcript-row"><time>02:34</time><p>但工作以后我发现</p></div>
+<div class="transcript-row"><time>02:35</time><p>主观上我有审美</p></div>
+<div class="transcript-row"><time>02:37</time><p>客观上我有领导</p></div>
+<div class="transcript-row"><time>02:39</time><p>设计师的审美就是得主随客便</p></div>
+<div class="transcript-row"><time>02:42</time><p>而且客不容缓</p></div>
+<div class="transcript-row"><time>02:46</time><p>我有时候脑袋里边有再多想法</p></div>
+<div class="transcript-row"><time>02:48</time><p>也得服从领导的决定</p></div>
+<div class="transcript-row"><time>02:50</time><p>我决定不了脑袋</p></div>
+<div class="transcript-row"><time>02:52</time><p>屁股决定脑袋</p></div>
+<div class="transcript-row"><time>02:55</time><p>所以有时候客户否定我的方案</p></div>
+<div class="transcript-row"><time>02:57</time><p>他其实不是在打我的脸</p></div>
+<div class="transcript-row"><time>02:59</time><p>他是在打领导的屁股</p></div>
+<div class="transcript-row"><time>03:08</time><p>但我也发现就是</p></div>
+<div class="transcript-row"><time>03:09</time><p>如果你都迎合领导</p></div>
+<div class="transcript-row"><time>03:10</time><p>都跟着领导的审美走</p></div>
+<div class="transcript-row"><time>03:12</time><p>设计出来的产品就会很奇怪</p></div>
+<div class="transcript-row"><time>03:14</time><p>大家有没有听过一款产品叫</p></div>
+<div class="transcript-row"><time>03:16</time><p>玫瑰花空调</p></div>
+<div class="transcript-row"><time>03:19</time><p>很厉害的产品</p></div>
+<div class="transcript-row"><time>03:20</time><p>那是一个励志空调</p></div>
+<div class="transcript-row"><time>03:21</time><p>它的外观你可以想象是</p></div>
+<div class="transcript-row"><time>03:23</time><p>一条白色的深海大鱿鱼</p></div>
+<div class="transcript-row"><time>03:26</time><p>爬到你家客厅里面</p></div>
+<div class="transcript-row"><time>03:27</time><p>然后站起来了</p></div>
+<div class="transcript-row"><time>03:29</time><p>你一按开机</p></div>
+<div class="transcript-row"><time>03:30</time><p>它的头顶会升起一朵粉色的玫瑰</p></div>
+<div class="transcript-row"><time>03:34</time><p>然后发出粉色的光</p></div>
+<div class="transcript-row"><time>03:36</time><p>一万多一台</p></div>
+<div class="transcript-row"><time>03:38</time><p>我分析了一下</p></div>
+<div class="transcript-row"><time>03:39</time><p>其实这个设计很高级</p></div>
+<div class="transcript-row"><time>03:41</time><p>它已经超出了视觉的边界</p></div>
+<div class="transcript-row"><time>03:44</time><p>怎么讲呢</p></div>
+<div class="transcript-row"><time>03:45</time><p>黑灯都能摸出来</p></div>
+<div class="transcript-row"><time>03:46</time><p>怕臭窝</p></div>
+<div class="transcript-row"><time>03:51</time><p>因为它看着辣眼睛</p></div>
+<div class="transcript-row"><time>03:52</time><p>它摸着还割手</p></div>
+<div class="transcript-row"><time>03:55</time><p>我第一次看到这个产品</p></div>
+<div class="transcript-row"><time>03:56</time><p>我是真崩溃了朋友</p></div>
+<div class="transcript-row"><time>03:58</time><p>我说这设计师是不是不懂设计</p></div>
+<div class="transcript-row"><time>04:00</time><p>但是根据我的经验</p></div>
+<div class="transcript-row"><time>04:02</time><p>就是能进这种大公司做设计师的</p></div>
+<div class="transcript-row"><time>04:04</time><p>他肯定都是得过各种设计大奖</p></div>
+<div class="transcript-row"><time>04:06</time><p>通过重重面试被录取</p></div>
+<div class="transcript-row"><time>04:08</time><p>然后设计出玫瑰花空调</p></div>
+<div class="transcript-row"><time>04:13</time><p>网友吐槽</p></div>
+<div class="transcript-row"><time>04:14</time><p>但是老板非常喜欢</p></div>
+<div class="transcript-row"><time>04:16</time><p>把他提拔成设计总监</p></div>
+<div class="transcript-row"><time>04:18</time><p>我说这个人</p></div>
+<div class="transcript-row"><time>04:19</time><p>折磨完同事</p></div>
+<div class="transcript-row"><time>04:20</time><p>折磨消费者</p></div>
+<div class="transcript-row"><time>04:21</time><p>最后自己生了</p></div>
+<div class="transcript-row"><time>04:23</time><p>我说这真是</p></div>
+<div class="transcript-row"><time>04:24</time><p>谁的意见都不管</p></div>
+<div class="transcript-row"><time>04:25</time><p>他不懂设计</p></div>
+<div class="transcript-row"><time>04:26</time><p>懂老板</p></div>
+<div class="transcript-row"><time>04:29</time><p>当然还有一种可能性</p></div>
+<div class="transcript-row"><time>04:30</time><p>还有一种可能性</p></div>
+<div class="transcript-row"><time>04:31</time><p>有可能这位设计师最开始设计的</p></div>
+<div class="transcript-row"><time>04:33</time><p>也是一款简约现代的空调</p></div>
+<div class="transcript-row"><time>04:36</time><p>但是反复改稿把他给逼疯了</p></div>
+<div class="transcript-row"><time>04:39</time><p>反复改稿逼疯了</p></div>
+<div class="transcript-row"><time>04:40</time><p>改到半夜马上要下班</p></div>
+<div class="transcript-row"><time>04:41</time><p>老板亲自来了</p></div>
+<div class="transcript-row"><time>04:43</time><p>指着他的方案</p></div>
+<div class="transcript-row"><time>04:44</time><p>说你要让他高端大气</p></div>
+<div class="transcript-row"><time>04:46</time><p>加上玫瑰加上灯带</p></div>
+<div class="transcript-row"><time>04:47</time><p>这里你得改造行啊</p></div>
+<div class="transcript-row"><time>04:49</time><p>他说好</p></div>
+<div class="transcript-row"><time>04:50</time><p>那我要让他比你看得过的</p></div>
+<div class="transcript-row"><time>04:52</time><p>听得过的所有话里</p></div>
+<div class="transcript-row"><time>04:53</time><p>我说加在一起还要顶</p></div>
+<div class="transcript-row"><time>04:59</time><p>这就可以</p></div>
+<div class="transcript-row"><time>05:00</time><p>加完还像玫瑰花吗</p></div>
+<div class="transcript-row"><time>05:02</time><p>像麒麟</p></div>
+<div class="transcript-row"><time>05:05</time><p>麒麟就可以</p></div>
+<div class="transcript-row"><time>05:06</time><p>我为啥对这个东西</p></div>
+<div class="transcript-row"><time>05:07</time><p>会有这么大情绪</p></div>
+<div class="transcript-row"><time>05:09</time><p>因为我前两年老家房子装修</p></div>
+<div class="transcript-row"><time>05:11</time><p>我妈也像种玫瑰花空调</p></div>
+<div class="transcript-row"><time>05:14</time><p>我用我毕生所学跟她整论</p></div>
+<div class="transcript-row"><time>05:17</time><p>结果就是</p></div>
+<div class="transcript-row"><time>05:18</time><p>粉色玫瑰进我家</p></div>
+<div class="transcript-row"><time>05:20</time><p>空调逼我等我嘛</p></div>
+<div class="transcript-row"><time>05:25</time><p>我说我能接受审美多元</p></div>
+<div class="transcript-row"><time>05:28</time><p>但它也不能一万多元</p></div>
+<div class="transcript-row"><time>05:32</time><p>我感觉还是没学明白设计</p></div>
+<div class="transcript-row"><time>05:33</time><p>所以我又去读研接着学设计</p></div>
+<div class="transcript-row"><time>05:36</time><p>我本科和研究上学了七年设计</p></div>
+<div class="transcript-row"><time>05:38</time><p>终于迎来了AI设计</p></div>
+<div class="transcript-row"><time>05:42</time><p>我说你不能追着我杀吧</p></div>
+<div class="transcript-row"><time>05:45</time><p>前辈们跟我说AI时代设计已死</p></div>
+<div class="transcript-row"><time>05:48</time><p>说AI可以学习一个设计师</p></div>
+<div class="transcript-row"><time>05:50</time><p>过往全部的作品</p></div>
+<div class="transcript-row"><time>05:51</time><p>然后替代他做设计</p></div>
+<div class="transcript-row"><time>05:53</time><p>但他替代不了我</p></div>
+<div class="transcript-row"><time>05:54</time><p>因为我没有作品</p></div>
+<div class="transcript-row"><time>05:57</time><p>我那些东西是称不上是作品</p></div>
+<div class="transcript-row"><time>05:59</time><p>所以其实</p></div>
+<div class="transcript-row"><time>06:01</time><p>考虑到现在设计行业的环境</p></div>
+<div class="transcript-row"><time>06:03</time><p>我觉得AI不是来替代设计师</p></div>
+<div class="transcript-row"><time>06:06</time><p>是来解放设计师的</p></div>
+<div class="transcript-row"><time>06:08</time><p>我们这批人</p></div>
+<div class="transcript-row"><time>06:08</time><p>起码率先实现了这个</p></div>
+<div class="transcript-row"><time>06:10</time><p>择业自由</p></div>
+<div class="transcript-row"><time>06:12</time><p>现在我们这批人</p></div>
+<div class="transcript-row"><time>06:13</time><p>除了设计以外</p></div>
+<div class="transcript-row"><time>06:14</time><p>想找什么工作就找什么工作</p></div>
+<div class="transcript-row"><time>06:17</time><p>我跟我的同行们</p></div>
+<div class="transcript-row"><time>06:18</time><p>现在分布在网约车</p></div>
+<div class="transcript-row"><time>06:20</time><p>保险</p></div>
+<div class="transcript-row"><time>06:22</time><p>以及脱口秀等行业</p></div>
+<div class="transcript-row"><time>06:24</time><p>当然了</p></div>
+<div class="transcript-row"><time>06:25</time><p>我们也只是暂避锋芒</p></div>
+<div class="transcript-row"><time>06:27</time><p>可能过两年AI设计不行了</p></div>
+<div class="transcript-row"><time>06:29</time><p>我们还会杀回去</p></div>
+<div class="transcript-row"><time>06:31</time><p>因为我是相信</p></div>
+<div class="transcript-row"><time>06:32</time><p>人类的设计文明不会熄灭</p></div>
+<div class="transcript-row"><time>06:35</time><p>起码我家的空调</p></div>
+<div class="transcript-row"><time>06:36</time><p>会一直发出粉色的光</p></div>
+<div class="transcript-row"><time>06:39</time><p>虽然这不是我想要的感觉</p></div>
+<div class="transcript-row"><time>06:42</time><p>讲完了 谢谢各位 谢谢</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

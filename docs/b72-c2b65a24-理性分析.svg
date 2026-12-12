@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2457" viewBox="0 0 1320 2457">
+  <foreignObject x="0" y="0" width="1320" height="2457">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>一次看懂主流咖啡豆豆种风味</h1>
+  <div><span class="tag">咖啡</span><span class="tag">冲煮</span><span class="tag">技巧</span></div>
+  <p class="summary-line">±1~2 分 · 决定基因发挥到几成</p>
+  <div class="card"><h3>咖啡豆种风味雷达</h3><p>第1/3页能读到的文字是：咖啡豆种风味雷达。@手冲Vila。瑰夏。Geisha。埃塞原生种。Heirloom。铁皮卡。Typica。香气。香气。香气。10。9。余韵9。9风味。余韵</p></div><div class="card"><h3>紫=竞赛新贵·绿=高产实用</h3><p>第2/3页能读到的文字是：手冲。Vila。紫=竞赛新贵·绿=高产实用。WushWush。希爪 Sida。帕卡马拉。Pacamara。香气。香气。香气。余韵。风味。余韵。8。9风味。</p></div><div class="card"><h3>六维基因排序</h3><p>第3/3页能读到的文字是：@。手冲Vila。六维基因排序。香气基因。风味基因。瑰夏。瑰夏/WushWush/Sidra。m10。WushWush/Sidra/帕卡马拉。埃塞原生种/</p></div><div class="card"><h3>把各页收成结论</h3><p>这篇图文围绕「一次看懂主流咖啡豆豆种风味」。笔记正文的核心是：±1~2 分 · 决定基因发挥到几成。图上读不清的内容没有补写，细节以原笔记为准。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">±1~2 分 · 决定基因发挥到几成<br/>同一豆种换个产区，分数立刻分层：海拔 1800m+ 让酸质明亮、醇厚转轻；火山土壤给醇厚加成；瑰<br/>用法：买豆时产区信息越具体越好（庄园 &gt; 处理站 &gt; 产区 &gt; 国家）；&#x27;瑰夏&#x27;不标产区的，默认<br/>±1~2 分 · 相当于换半个画像<br/>同一支波旁：水洗把酸质和干净度放大（+酸），日晒把香气和醇厚放大（+香+厚），蜜处理把甜感圆润化</div>
+  <div class='pitfall'>不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
+  <div class='bound'>图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>±1~2 分 · 决定基因发挥到几成</p></div>
+  <p class="footer">来源：小红书 · 手冲Vila不拉花 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

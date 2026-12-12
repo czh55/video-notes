@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2384" viewBox="0 0 1320 2384">
+  <foreignObject x="0" y="0" width="1320" height="2384">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>让图片变3D交互网页｜3分钟学会</h1>
+  <div><span class="tag">学习</span><span class="tag">方法</span><span class="tag">表达</span></div>
+  <p class="summary-line">前两天发了一个这个网页</p>
+  <div class="card"><h3>前两天发了一个这个网页</h3><p>00:00到01:19，画面上先后出现「前两天发了一个这个网页」；「复原图从来只是一种说法」；「流程是啥」；「手这一是出土的石头，头夜了，下」；「左：55广角，前后被拉开，右：26长重，深压」。同一时段口播说到「前两天发了一个这个网页看到有不少朋友对他的制作流程比较感兴趣」；「今天就和大家聊聊我是怎么做这个网页的流程是啥用到了哪些工具」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>那就只剩下用AI跑图这一条路了</h3><p>01:19到02:39，画面上先后出现「那就只剩下用AI跑图这一条路了」；「它相对来讲可以让美术变得更可控」；「复原图从来只是一种说法」；「就是比较想要水彩水墨的那种氛围」；「那把我这个场景拆开的所有」。同一时段口播说到「它相对来讲可以让美术变得更可控不会把美术交给代码任由代码跑先」；「那我做这个西夏灵的项目就是比较想要水彩水墨的那种氛围当然这个氛围也是多次和AI聊出来的」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>右远处按能溶进纸色最后一层蜡纹</h3><p>02:39到03:58，画面上先后出现「右远处按能溶进纸色最后一层蜡纹」；「后的像素比来定，别拉伸。沿乙轴把它们从近到远错开排：最远的天际线放到一百米开外，中景」；「排，地面草独用一联骑平药面片或者」；「档排在中间，最近的元件放在相机前十几米，同一档里的东西在×和乙上再各自错开一点，不要整整齐齐站成一」；「还处按距离溶进抵色：最后一级纹」。同一时段口播说到「第二个就是相机设置如果用默认的广角的话它会把前后拉得太开」；「看着就容易像一块平面图就没有那种透视的感觉所以需要让它用长焦把纵声压平」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">前两天发了一个这个网页<br/>那就只剩下用AI跑图这一条路了<br/>右远处按能溶进纸色最后一层蜡纹</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>前两天发了一个这个网页</p></div>
+  <p class="footer">来源：小红书 · 泡椒肥汤圆 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

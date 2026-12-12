@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2384" viewBox="0 0 1320 2384">
+  <foreignObject x="0" y="0" width="1320" height="2384">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>协方差矩阵，是怎么来的？</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">说出来的象，各不一样</p>
+  <div class="card"><h3>说出来的象，各不一样</h3><p>00:00到00:59，画面上先后出现「说出来的象，各不一样」；「可要是来的不是一头，是一群呢？」；「四个人，每人只量一样：，x：一头象的四个数」；「x：一头象的四个数，一头接一头」；「每个人，只精通自己量的这一样」。同一时段口播说到「盲人摸象 四个人 每人只摸一处说出来的象 各不一样可要是来的不是一头 是一群呢」；「四个人 每人质量一样尾巴多长 腿多粗 耳朵多大 鼻子多长」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>再看两样：腿和耳朵。每头象是一个点</h3><p>00:59到01:59，画面上先后出现「再看两样：腿和耳朵。每头象是一个点」；「都比平均小」；「一大一小，才是负的」；「七个乘积取平均：407，这两样一起变」；「回到式子：x－μ，是一头象的四个偏差」。同一时段口播说到「一大一小 才是负的七个乘积取平均 407 两样一起变回到式子 X-μ 是一头象的偏差」；「一列乘一行 四个偏差两两相乘七头象 七张小表 取平均就是西格码」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>1是一条线，0是没关系，负的是反着变</h3><p>01:59到02:59，画面上先后出现「1是一条线，0是没关系，负的是反着变」；「体重和腿围，几乎排成一条线：很高」；「肤色和腿围，各变各的：接近0」；「写成矩阵是D-1ZD1，也别被吓到：」；「左边除每一行，右边除每一列：还是除法」。同一时段口播说到「1是一条线 0是没关系 负的是反著变体重和腿围几乎排成一条线 很高」；「肤色和腿围各变各的 接近0写成矩阵的样子 也别被吓到左边除每一行 右边除每一列 还是除法」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">说出来的象，各不一样<br/>再看两样：腿和耳朵。每头象是一个点<br/>1是一条线，0是没关系，负的是反着变</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>说出来的象，各不一样</p></div>
+  <p class="footer">来源：小红书 · 城北朱公 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

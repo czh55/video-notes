@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4964" viewBox="0 0 1320 4964">
+  <foreignObject x="0" y="0" width="1320" height="4964">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>你以为在调颜色，其实一直在调亮度，这才是</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微调色相和饱和度。转黑白看明度，明度不对先调明度，别动颜色</p>
+  <div class="card"><h3>你以为在调颜色</h3><p>第1/12页能读到的文字是：你以为在调颜色。其实一直在调亮。度，这才是调色翻。车的根源。右划查看全文。以上句子按图上可读文字整理，读不清的字没有补写。</p></div><div class="card"><h3>你有没有过这种经历：照片颜色不对</h3><p>第2/12页能读到的文字是：你有没有过这种经历：照片颜色不对。你进HSL拉了半天，红橙黄绿青蓝紫挨个。调，颜色是变了，但画面看着就是“不对。劲”。说不上哪里怪，但就是不舒服。问题不</p></div><div class="card"><h3>黄、绿。明度是“这个颜色有多亮”一深</h3><p>第3/12页能读到的文字是：黄、绿。明度是“这个颜色有多亮”一深。红、浅红、暗红、亮红。大多数人调色，只动色相和饱和度，不。动明度。结果颜色是“对”了，但画。面“平”了、“闷”了、</p></div><div class="card"><h3>三个最常见的例子</h3><p>第4/12页能读到的文字是：三个最常见的例子。第一个：肤色发灰。你以为是橙色饱和。度不够，于是加饱和。拉完肤色是浓了，但。灰没去掉，反而更“腻”了。真正的病根是。橙色明度不够。明度</p></div><div class="card"><h3>是绿色明度不均匀一一亮部的绿太暗、暗部</h3><p>第5/12页能读到的文字是：是绿色明度不均匀一一亮部的绿太暗、暗部。的绿太灰。把绿色明度拉开，树叶立。刻“透”了，色相根本不用动。三个例子，一个规律：你觉得“颜色不。对”的时候，先</p></div><div class="card"><h3>黑白版本里，肤色是一块均匀的灰色</h3><p>第6/12页能读到的文字是：黑白版本里，肤色是一块均匀的灰色。没有亮部暗部的过渡一一橙色明度不够，或。者明度层次没拉开。黑白版本里，天空是一块死板的灰，没。有从深到浅的渐变一一蓝色</p></div><div class="card"><h3>四、四步处理</h3><p>第7/12页能读到的文字是：四、四步处理。第一步：转黑白，看明度。调颜色之前，先把饱和度归零，看黑白。版本。问三个问题：最暗的地方够不够扎。实？最亮的地方有没有层次？从暗到亮的过。</p></div><div class="card"><h3>肤色发灰：橙色明度+8～+12</h3><p>第8/12页能读到的文字是：肤色发灰：橙色明度+8～+12。天空发闷：蓝色明度+8～+12。树叶发脏：绿色明度+10～+15，同时。把亮部绿和暗部绿的明度差拉开。明度一提，颜色立刻</p></div><div class="card"><h3>层次拉开。不要用饱和度，饱和度解决不</h3><p>第9/12页能读到的文字是：层次拉开。不要用饱和度，饱和度解决不。了“平”。第四步：最后再动色相和饱和度。明度对了、层次对了，最后再微调色相。和饱和度。这时候你会发现，色相和饱和度</p></div><div class="card"><h3>绿明度差拉开</h3><p>第10/12页能读到的文字是：绿明度差拉开。画面发平：对比度+5～+8。整体发闷：黑色色阶-10～-15，白色色。阶+8～+12。顺序：先明度，再对比度，最后色相和。饱和度。六、三</p></div><div class="card"><h3>过曝、像塑料。+8～+12，透起来就停</h3><p>第11/12页能读到的文字是：过曝、像塑料。+8～+12，透起来就停。用饱和度解决“平”：画面平不是饱和。度的问题，是明度层次不够。饱和度拉得越。多，画面越腻。七、底层逻辑。调色不</p></div><div class="card"><h3>下次觉得颜色不对，先转黑白看一眼</h3><p>第12/12页能读到的文字是：下次觉得颜色不对，先转黑白看一眼。黑白不对，先调明度，别动颜色。完整版纯文字课程我放在主页店铺了：。手机摄影调色、手机摄影教程、相机摄影入。门、摄影接</p></div><div class="card"><h3>把各页收成结论</h3><p>这篇图文围绕「你以为在调颜色，其实一直在调亮度，这才是」。笔记正文的核心是：调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次</div>
+  <div class='pitfall'>不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
+  <div class='bound'>图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>调色时先看明度，明度决定颜色“活不活”。肤色、天空、树叶发灰、闷、脏，先提明度，再用对比度拉层次，最后微调色相和饱和度。转黑白看明度，明度不对先调明度，别动颜色</p></div>
+  <p class="footer">来源：小红书 · 川阅视觉笔记 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

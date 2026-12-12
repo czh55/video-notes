@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
+  <foreignObject x="0" y="0" width="1320" height="2340">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>世界级比赛的选手，居然还会这样战术性“使坏”</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">二小时完基版见主页置顶视质</p>
+  <div class="card"><h3>二小时完基版见主页置顶视质</h3><p>00:00到00:38，画面上先后出现「二小时完基版见主页置顶视质」；「二小时完基版见主页置顶视频」；「大家拼的不是技术和心理素质」；「就是谁会使坏招了一，张国伟?罗永浩」；「我会拍他肩膀」。同一时段口播说到「很多人都给你使坏招包括有时候故意会推你一下这是你能看到的招」；「看不到的招更硬只要到达一定高水平的话大家拼的不是技术和心理素质」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>张国伟?罗永浩，身体凉了</h3><p>00:38到01:16，画面上先后出现「张国伟?罗永浩，身体凉了」；「他一定会骂你，张国伟·罗永浩」；「他一定会骂你」；「二小时完版见主页置顶视频」；「我就在这弧线，张国伟·罗永浩」。同一时段口播说到「我要跳他一定会骂你不管是怎么说有一第一比赛垫他一定会骂你」；「但这个时候他就会容易出现失误这也是一种战术别人也给我用招」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>这全都是些损招</h3><p>01:16到01:54，画面上先后出现「这全都是些损招」；「这些招教练也会教你们吗」；「他上哪教你这些招」；「这些招都得靠自己悟」；「二小时完基版见主页置顶视频」。同一时段口播说到「为了激怒你这是你能看到的招对看不到的招更硬你们学习的时候在体校」；「这些招教练也会教你们吗教练都不懂教练他都没拿过世界冠军他上哪教你这些招」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">二小时完基版见主页置顶视质<br/>张国伟?罗永浩，身体凉了<br/>这全都是些损招</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>二小时完基版见主页置顶视质</p></div>
+  <p class="footer">来源：小红书 · 罗永浩的十字路口 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

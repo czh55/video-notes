@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
+  <foreignObject x="0" y="0" width="1320" height="2340">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>尚雯婕一句话点透杜海涛的英语学习误区</h1>
+  <div><span class="tag">学习</span><span class="tag">方法</span><span class="tag">表达</span></div>
+  <p class="summary-line">就是就咱就说就行</p>
+  <div class="card"><h3>就是就咱就说就行</h3><p>00:00到00:59，画面上先后出现「就是就咱就说就行」；「我有几个小小的」；「你学英文要学到什么程度」；「你的志向是真的很远大的」；「因为不管是采访马斯克」。同一时段口播说到「I don&#x27;t like don&#x27;t like face」；「You don&#x27;t like what faceDon&#x27;t like face」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>然后再有枝条</h3><p>00:59到01:58，画面上先后出现「然后再有枝条」；「然后枝条上再去长很多的那个树叶」；「你这根树干还没有建起来」；「你在这里再一搭一片树叶」；「我前两天看到你有一个片段」。同一时段口播说到「你这根树干还没有建起来但是你现在的每天做的工作你在这里再搭一片树叶」；「那里搭一片树叶这些树叶搭上去以后因为它没有树干它就会掉它就很容易忘」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>你先不会正确地读出来</h3><p>01:58到02:57，画面上先后出现「你先不会正确地读出来」；「但是你连发音关都没有过」；「小朋友在6岁之前学外语的方法」；「因为小孩的大脑跟我们成人不一样」；「6岁前他是一个有USB口的硬盘」。同一时段口播说到「但是你连发音官都没有过你现在学习外语的方法有点像小朋友在6岁之前写外语的方法」；「因为小孩的大脑跟我们成人不一样6岁前它是一个有USB口的一个硬盘」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">就是就咱就说就行<br/>然后再有枝条<br/>你先不会正确地读出来</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>就是就咱就说就行</p></div>
+  <p class="footer">来源：小红书 · Florine Stettheimer · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

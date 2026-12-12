@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="同一束光，早上斜着照；中午直着照，差不多1块；光的方格，换成了地上的一块：。">
+<title>行列式，到底在算什么｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>行列式，到底在算什么</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">1分59秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/5QN55kpyw83" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">同一束光，早上斜着照</a>
+<a href="#ch2">每一小格，都变成一样的小平行四边形</a>
+<a href="#ch3">统计里：一个班的成绩，一人一个点</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>同一束光，早上斜着照；中午直着照，差不多1块；光的方格，换成了地上的一块：。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–00:39]</span><div><strong>同一束光，早上斜着照</strong><p>00:00到00:39，画面上先后出现「同一束光，早上斜着照」；「中午直着照，差不多1块」；「光的方格，换成了地上的一块：」；「就是开头那张表，地上的一块」；「行列式，到底在算什么？」。同一时段口播说到「早上凉中午热同一个太阳差在哪同一束光早上斜着照地上布成两块」；「中午直着照差不多一块光挤在一起就热光的方格换成了地上的一块」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:39–01:19]</span><div><strong>每一小格，都变成一样的小平行四边形</strong><p>00:39到01:19，画面上先后出现「每一小格，都变成一样的小平行四边形」；「画个圆，也是放大5倍：一个数就够」；「地方大了5倍，每一格就只剩五分之一：」；「行列式，就是这个换算率：」；「光、沙子、概率，密度都按它换算」。同一时段口播说到「一粒没多一粒没少一方大了5倍每一格就只剩五分之一行列式就是这个换算率」；「光沙子概率密度都按它换算早上的光就是这样吸成一半的两边一换面积还是5」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:19–01:59]</span><div><strong>统计里：一个班的成绩，一人一个点</strong><p>01:19到01:59，画面上先后出现「统计里：一个班的成绩，一人一个点」；「数学按两倍计分：行列式2」；「点散开了：地方×2，密度÷2，40人·示意数据」；「（再平移一下，不改行列式）」；「换成总分和平均分：行列式0」。同一时段口播说到「行列式是2点散开了地方大的两倍密度除以2标准化两门都除以标准差10」；「行列式是百分之一挤成一团密度乘100换成总分和平均分行列式是0」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>同一束光，早上斜着照</li><li>每一小格，都变成一样的小平行四边形</li><li>统计里：一个班的成绩，一人一个点</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>同一束光，早上斜着照</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:39</span>同一束光，早上斜着照</h2><p>00:00到00:39，画面上先后出现「同一束光，早上斜着照」；「中午直着照，差不多1块」；「光的方格，换成了地上的一块：」；「就是开头那张表，地上的一块」；「行列式，到底在算什么？」。同一时段口播说到「早上凉中午热同一个太阳差在哪同一束光早上斜着照地上布成两块」；「中午直着照差不多一块光挤在一起就热光的方格换成了地上的一块」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c1e56f4b/shot-01.jpg" alt="中午直着照，差不多1块" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:07] 中午直着照，差不多1块</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/53a7cf7b0f48.mp3" type="button" aria-label="Play English audio">🔊</button><span>at noon, shining straight down, almost 1 piece</span></div>
+<audio class="cap-audio" src="audio/53a7cf7b0f48.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c1e56f4b/shot-02.jpg" alt="行列式，到底在算什么" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:22] 行列式，到底在算什么</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1ba4f201cbf6.mp3" type="button" aria-label="Play English audio">🔊</button><span>what a determinant is actually computing</span></div>
+<audio class="cap-audio" src="audio/1ba4f201cbf6.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c1e56f4b/shot-03.jpg" alt="面积是5：公式ad-bc，算的就是它" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:37] 面积是5：公式ad-bc，算的就是它</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/496e2c6fd5bc.mp3" type="button" aria-label="Play English audio">🔊</button><span>the area is 5: the formula ad minus bc computes exactly that</span></div>
+<audio class="cap-audio" src="audio/496e2c6fd5bc.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:39–01:19</span>每一小格，都变成一样的小平行四边形</h2><p>00:39到01:19，画面上先后出现「每一小格，都变成一样的小平行四边形」；「画个圆，也是放大5倍：一个数就够」；「地方大了5倍，每一格就只剩五分之一：」；「行列式，就是这个换算率：」；「光、沙子、概率，密度都按它换算」。同一时段口播说到「一粒没多一粒没少一方大了5倍每一格就只剩五分之一行列式就是这个换算率」；「光沙子概率密度都按它换算早上的光就是这样吸成一半的两边一换面积还是5」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c1e56f4b/shot-04.jpg" alt="行列式，就是这个换算率：" loading="lazy"><figcaption>[00:52] 行列式，就是这个换算率：</figcaption></figure><figure><img src="assets/b72-c1e56f4b/shot-05.jpg" alt="两条边落在一条线上，面积是0：" loading="lazy"><figcaption>[01:07] 两条边落在一条线上，面积是0：</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">01:19–01:59</span>统计里：一个班的成绩，一人一个点</h2><p>01:19到01:59，画面上先后出现「统计里：一个班的成绩，一人一个点」；「数学按两倍计分：行列式2」；「点散开了：地方×2，密度÷2，40人·示意数据」；「（再平移一下，不改行列式）」；「换成总分和平均分：行列式0」。同一时段口播说到「行列式是2点散开了地方大的两倍密度除以2标准化两门都除以标准差10」；「行列式是百分之一挤成一团密度乘100换成总分和平均分行列式是0」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c1e56f4b/shot-06.jpg" alt="统计里：一个班的成绩，一人一个点" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:22] 统计里：一个班的成绩，一人一个点</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e69a295e767c.mp3" type="button" aria-label="Play English audio">🔊</button><span>in statistics: one class of scores, one point per person</span></div>
+<audio class="cap-audio" src="audio/e69a295e767c.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c1e56f4b/shot-07.jpg" alt="换成总分和平均分：行列式0" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:36] 换成总分和平均分：行列式0</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/0d9a408910a7.mp3" type="button" aria-label="Play English audio">🔊</button><span>switch to total score and average score: the determinant is 0</span></div>
+<audio class="cap-audio" src="audio/0d9a408910a7.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c1e56f4b/shot-08.jpg" alt="密度：除以行列式（绝对值）" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:51] 密度：除以行列式（绝对值）</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/0b5ac4b75104.mp3" type="button" aria-label="Play English audio">🔊</button><span>density: divide by the absolute value of the determinant</span></div>
+<audio class="cap-audio" src="audio/0b5ac4b75104.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（82段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>早上凉中午热</p></div>
+<div class="transcript-row"><time>00:01</time><p>同一个太阳差在哪</p></div>
+<div class="transcript-row"><time>00:03</time><p>同一束光</p></div>
+<div class="transcript-row"><time>00:04</time><p>早上斜着照</p></div>
+<div class="transcript-row"><time>00:05</time><p>地上布成两块</p></div>
+<div class="transcript-row"><time>00:07</time><p>中午直着照</p></div>
+<div class="transcript-row"><time>00:08</time><p>差不多一块</p></div>
+<div class="transcript-row"><time>00:09</time><p>光挤在一起就热</p></div>
+<div class="transcript-row"><time>00:11</time><p>光的方格换成了地上的一块</p></div>
+<div class="transcript-row"><time>00:14</time><p>就是开头那张表</p></div>
+<div class="transcript-row"><time>00:16</time><p>布成了几块就是它的行列式</p></div>
+<div class="transcript-row"><time>00:19</time><p>行列式到底在算什么</p></div>
+<div class="transcript-row"><time>00:23</time><p>表的两列</p></div>
+<div class="transcript-row"><time>00:24</time><p>方格的两条边换到了哪</p></div>
+<div class="transcript-row"><time>00:27</time><p>一条拉长两倍</p></div>
+<div class="transcript-row"><time>00:28</time><p>一条不动</p></div>
+<div class="transcript-row"><time>00:29</time><p>面积是2边斜着出去</p></div>
+<div class="transcript-row"><time>00:31</time><p>方格就成了平行四边形</p></div>
+<div class="transcript-row"><time>00:33</time><p>面积是5</p></div>
+<div class="transcript-row"><time>00:34</time><p>AD-BC</p></div>
+<div class="transcript-row"><time>00:35</time><p>算的就是它</p></div>
+<div class="transcript-row"><time>00:37</time><p>每一小格</p></div>
+<div class="transcript-row"><time>00:38</time><p>都变成一样的小平行四边形</p></div>
+<div class="transcript-row"><time>00:41</time><p>8个圆也是放大5倍</p></div>
+<div class="transcript-row"><time>00:42</time><p>一个数就够</p></div>
+<div class="transcript-row"><time>00:44</time><p>撒在上面的沙子</p></div>
+<div class="transcript-row"><time>00:46</time><p>一粒没多</p></div>
+<div class="transcript-row"><time>00:47</time><p>一粒没少</p></div>
+<div class="transcript-row"><time>00:47</time><p>一方大了5倍</p></div>
+<div class="transcript-row"><time>00:48</time><p>每一格就只剩五分之一</p></div>
+<div class="transcript-row"><time>00:51</time><p>行列式就是这个换算率</p></div>
+<div class="transcript-row"><time>00:53</time><p>光</p></div>
+<div class="transcript-row"><time>00:54</time><p>沙子</p></div>
+<div class="transcript-row"><time>00:54</time><p>概率</p></div>
+<div class="transcript-row"><time>00:55</time><p>密度</p></div>
+<div class="transcript-row"><time>00:55</time><p>都按它换算</p></div>
+<div class="transcript-row"><time>00:56</time><p>早上的光</p></div>
+<div class="transcript-row"><time>00:57</time><p>就是这样吸成一半的</p></div>
+<div class="transcript-row"><time>01:00</time><p>两边一换面积还是5</p></div>
+<div class="transcript-row"><time>01:01</time><p>行列式成了负5</p></div>
+<div class="transcript-row"><time>01:04</time><p>负号说的是</p></div>
+<div class="transcript-row"><time>01:04</time><p>翻了个面</p></div>
+<div class="transcript-row"><time>01:05</time><p>左手成了右手</p></div>
+<div class="transcript-row"><time>01:07</time><p>两条边落在一条线上</p></div>
+<div class="transcript-row"><time>01:08</time><p>面积是0</p></div>
+<div class="transcript-row"><time>01:10</time><p>压扁了</p></div>
+<div class="transcript-row"><time>01:10</time><p>就倒不回去</p></div>
+<div class="transcript-row"><time>01:12</time><p>连着换两次</p></div>
+<div class="transcript-row"><time>01:13</time><p>先放大两倍</p></div>
+<div class="transcript-row"><time>01:14</time><p>再放大三倍</p></div>
+<div class="transcript-row"><time>01:15</time><p>一共六倍</p></div>
+<div class="transcript-row"><time>01:16</time><p>表成起来</p></div>
+<div class="transcript-row"><time>01:17</time><p>行列式也成起来</p></div>
+<div class="transcript-row"><time>01:19</time><p>统计里</p></div>
+<div class="transcript-row"><time>01:20</time><p>一个班的成绩</p></div>
+<div class="transcript-row"><time>01:21</time><p>一人一个点</p></div>
+<div class="transcript-row"><time>01:22</time><p>数学按两倍计分</p></div>
+<div class="transcript-row"><time>01:24</time><p>行列式是2</p></div>
+<div class="transcript-row"><time>01:25</time><p>点散开了</p></div>
+<div class="transcript-row"><time>01:26</time><p>地方大的两倍</p></div>
+<div class="transcript-row"><time>01:27</time><p>密度除以2</p></div>
+<div class="transcript-row"><time>01:28</time><p>标准化两门</p></div>
+<div class="transcript-row"><time>01:29</time><p>都除以标准差10</p></div>
+<div class="transcript-row"><time>01:31</time><p>行列式是百分之一</p></div>
+<div class="transcript-row"><time>01:32</time><p>挤成一团</p></div>
+<div class="transcript-row"><time>01:33</time><p>密度乘100</p></div>
+<div class="transcript-row"><time>01:35</time><p>换成总分和平均分</p></div>
+<div class="transcript-row"><time>01:36</time><p>行列式是0</p></div>
+<div class="transcript-row"><time>01:37</time><p>点全落在一条线上</p></div>
+<div class="transcript-row"><time>01:39</time><p>倒不回各颗</p></div>
+<div class="transcript-row"><time>01:40</time><p>回归理叫共线性</p></div>
+<div class="transcript-row"><time>01:42</time><p>系数定不下来</p></div>
+<div class="transcript-row"><time>01:44</time><p>数学换成丢了几分</p></div>
+<div class="transcript-row"><time>01:45</time><p>行列式是负1</p></div>
+<div class="transcript-row"><time>01:47</time><p>左右镜像</p></div>
+<div class="transcript-row"><time>01:48</time><p>密度不变</p></div>
+<div class="transcript-row"><time>01:49</time><p>只看绝对值</p></div>
+<div class="transcript-row"><time>01:50</time><p>换圆公式里</p></div>
+<div class="transcript-row"><time>01:51</time><p>密度就除以它的绝对值</p></div>
+<div class="transcript-row"><time>01:54</time><p>行列式</p></div>
+<div class="transcript-row"><time>01:55</time><p>空间</p></div>
+<div class="transcript-row"><time>01:55</time><p>放大了几倍</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

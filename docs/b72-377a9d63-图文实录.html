@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="不知道你有没有放大看过；同一棵树；树枝是一团一团软软的。">
+<title>为何iPhone锐化的照片这么丑？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>为何iPhone锐化的照片这么丑？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">5分03秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/1wIISfd4g38" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">不知道你有没有放大看过</a>
+<a href="#ch2">老的iPhone也有这个问题</a>
+<a href="#ch3">前排一位老太太的百头发</a>
+<a href="#ch4">一会儿暗一点，13泡椒肥汤圆</a>
+<a href="#ch5">手一抖或者人一动，隔16.9秒的一张</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>不知道你有没有放大看过；同一棵树；树枝是一团一团软软的。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:00]</span><div><strong>不知道你有没有放大看过</strong><p>00:00到01:00，画面上先后出现「不知道你有没有放大看过」；「同一棵树」；「树枝是一团一团软软的」；「每根枝条」；「像被人拿笔描了一圈」。同一时段口播说到「不知道你有没有放大看过iPhone拍的照片同一个瞬间 同一个树」；「左边是老iPhone的样子 右边是现在的iPhone我们再放大看树梢」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:00–02:01]</span><div><strong>老的iPhone也有这个问题</strong><p>01:00到02:01，画面上先后出现「本来就偏软」；「老的iPhone也有这个问题」；「拍出来的灯管是一团软软的光」；「非要这么用力，那它为什么」；「光线一暗」。同一时段口播说到「每台数码相机都会锐化一点老的iPhone也有这个问题只是老iPhone它下手轻」；「拍出来的灯管是一团软软的光慢慢散在墙上的现在的iPhone问题就在于用力过猛呢」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:01–03:01]</span><div><strong>前排一位老太太的百头发</strong><p>02:01到03:01，画面上先后出现「前排一位老太太的百头发」；「可放大一看」；「原本毛茸茸的猫毛」；「也被抹成了平整的一块块的颜色」；「再拿锐化把边描出来」。同一时段口播说到「可放大一看一根一根的头发丝已经没了糊成了一片还有随手拍的这只猫」；「放大看原本毛茸茸的猫毛也被抹成了平整的一块块的颜色照片糊了看着就不清楚」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[03:01–04:02]</span><div><strong>一会儿暗一点，13泡椒肥汤圆</strong><p>03:01到04:02，画面上先后出现「那光一少」；「一会儿暗一点，13泡椒肥汤圆」；「还是用这张电影院拍的照片」；「iPhone传感器拿到的原始数据」；「放大看满屏都是颗粒」。同一时段口播说到「一会亮一点一会暗一点颗粒就是这么来的还是用这张电影院拍的照片」；「还是前排这位老太太这回看的是iPhone传感器拿到的原始数据」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[04:02–05:02]</span><div><strong>手一抖或者人一动，隔16.9秒的一张</strong><p>04:02到05:02，画面上先后出现「手一抖或者人一动，隔16.9秒的一张」；「对不上的地方就叠不上了」；「容不得照片里留这么多颗粒」；「抹完了再交给锐化」；「只不过平时在手机相册里看图片」。同一时段口播说到「手一抖或者人一动猫一晃对不上的地方就叠不上了颗粒还是会流下来」；「现在的iPhone又容不得照片里流这么多颗粒叠不掉的就只能交给抹」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>不知道你有没有放大看过</li><li>老的iPhone也有这个问题</li><li>前排一位老太太的百头发</li><li>一会儿暗一点，13泡椒肥汤圆</li><li>手一抖或者人一动，隔16.9秒的一张</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>不知道你有没有放大看过</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:00</span>不知道你有没有放大看过</h2><p>00:00到01:00，画面上先后出现「不知道你有没有放大看过」；「同一棵树」；「树枝是一团一团软软的」；「每根枝条」；「像被人拿笔描了一圈」。同一时段口播说到「不知道你有没有放大看过iPhone拍的照片同一个瞬间 同一个树」；「左边是老iPhone的样子 右边是现在的iPhone我们再放大看树梢」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-377a9d63/shot-01.jpg" alt="像被人拿笔描了一圈" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:18] 像被人拿笔描了一圈</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c52676b9912c.mp3" type="button" aria-label="Play English audio">🔊</button><span>as if someone traced an outline with a pen</span></div>
+<audio class="cap-audio" src="audio/c52676b9912c.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-377a9d63/shot-02.jpg" alt="都这么拉一遍的语" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:56] 都这么拉一遍的语</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/27d8b37aee2e.mp3" type="button" aria-label="Play English audio">🔊</button><span>if everything is pulled this way</span></div>
+<audio class="cap-audio" src="audio/27d8b37aee2e.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:00–02:01</span>老的iPhone也有这个问题</h2><p>01:00到02:01，画面上先后出现「本来就偏软」；「老的iPhone也有这个问题」；「拍出来的灯管是一团软软的光」；「非要这么用力，那它为什么」；「光线一暗」。同一时段口播说到「每台数码相机都会锐化一点老的iPhone也有这个问题只是老iPhone它下手轻」；「拍出来的灯管是一团软软的光慢慢散在墙上的现在的iPhone问题就在于用力过猛呢」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-377a9d63/shot-03.jpg" alt="去的办法是拿每个像素" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:34] 去的办法是拿每个像素</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/be7761f85590.mp3" type="button" aria-label="Play English audio">🔊</button><span>the way out is to take each pixel</span></div>
+<audio class="cap-audio" src="audio/be7761f85590.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:01–03:01</span>前排一位老太太的百头发</h2><p>02:01到03:01，画面上先后出现「前排一位老太太的百头发」；「可放大一看」；「原本毛茸茸的猫毛」；「也被抹成了平整的一块块的颜色」；「再拿锐化把边描出来」。同一时段口播说到「可放大一看一根一根的头发丝已经没了糊成了一片还有随手拍的这只猫」；「放大看原本毛茸茸的猫毛也被抹成了平整的一块块的颜色照片糊了看着就不清楚」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-377a9d63/shot-04.jpg" alt="可放大一看" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:12] 可放大一看</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f049057520ee.mp3" type="button" aria-label="Play English audio">🔊</button><span>but look closer</span></div>
+<audio class="cap-audio" src="audio/f049057520ee.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-377a9d63/shot-05.jpg" alt="那后面那一圈线" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:50] 那后面那一圈线</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4377230a045f.mp3" type="button" aria-label="Play English audio">🔊</button><span>that ring of lines behind</span></div>
+<audio class="cap-audio" src="audio/4377230a045f.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch4"><h2><span class="time-marker">03:01–04:02</span>一会儿暗一点，13泡椒肥汤圆</h2><p>03:01到04:02，画面上先后出现「那光一少」；「一会儿暗一点，13泡椒肥汤圆」；「还是用这张电影院拍的照片」；「iPhone传感器拿到的原始数据」；「放大看满屏都是颗粒」。同一时段口播说到「一会亮一点一会暗一点颗粒就是这么来的还是用这张电影院拍的照片」；「还是前排这位老太太这回看的是iPhone传感器拿到的原始数据」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-377a9d63/shot-06.jpg" alt="苹果一开始想的办法" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:28] 苹果一开始想的办法</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4d55b9570044.mp3" type="button" aria-label="Play English audio">🔊</button><span>the method Apple first thought of</span></div>
+<audio class="cap-audio" src="audio/4d55b9570044.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch5"><h2><span class="time-marker">04:02–05:02</span>手一抖或者人一动，隔16.9秒的一张</h2><p>04:02到05:02，画面上先后出现「手一抖或者人一动，隔16.9秒的一张」；「对不上的地方就叠不上了」；「容不得照片里留这么多颗粒」；「抹完了再交给锐化」；「只不过平时在手机相册里看图片」。同一时段口播说到「手一抖或者人一动猫一晃对不上的地方就叠不上了颗粒还是会流下来」；「现在的iPhone又容不得照片里流这么多颗粒叠不掉的就只能交给抹」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-377a9d63/shot-07.jpg" alt="手一抖或者人一动，隔16.9秒的一张" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:05] 手一抖或者人一动，隔16.9秒的一张</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/5c372849dc21.mp3" type="button" aria-label="Play English audio">🔊</button><span>a hand shake or a person moving, one frame every 16.9 seconds</span></div>
+<audio class="cap-audio" src="audio/5c372849dc21.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-377a9d63/shot-08.jpg" alt="我们怀念老手机拍照" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:43] 我们怀念老手机拍照</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/3ecc47e28e0c.mp3" type="button" aria-label="Play English audio">🔊</button><span>we miss photos from old phones</span></div>
+<audio class="cap-audio" src="audio/3ecc47e28e0c.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（129段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>不知道你有没有放大看过iPhone拍的照片</p></div>
+<div class="transcript-row"><time>00:03</time><p>同一个瞬间 同一个树</p></div>
+<div class="transcript-row"><time>00:04</time><p>左边是老iPhone的样子 右边是现在的iPhone</p></div>
+<div class="transcript-row"><time>00:08</time><p>我们再放大看树梢</p></div>
+<div class="transcript-row"><time>00:10</time><p>老iPhone这边 树枝是一团一团软软的慢慢融进天空里</p></div>
+<div class="transcript-row"><time>00:14</time><p>现在的iPhone每根枝条 每束叶子的边上都偏硬</p></div>
+<div class="transcript-row"><time>00:18</time><p>像被人拿笔描了一圈</p></div>
+<div class="transcript-row"><time>00:20</time><p>地上的落叶 招牌上的字也一样</p></div>
+<div class="transcript-row"><time>00:23</time><p>拍出来的每样东西外面都多了一圈线</p></div>
+<div class="transcript-row"><time>00:25</time><p>这圈线就是大家骂了好多年的iPhone锐化</p></div>
+<div class="transcript-row"><time>00:29</time><p>这期我就从这圈线开始一层一层往回拆</p></div>
+<div class="transcript-row"><time>00:33</time><p>看看iPhone到底对你的照片做了什么</p></div>
+<div class="transcript-row"><time>00:36</time><p>先说这圈线是怎么来的</p></div>
+<div class="transcript-row"><time>00:37</time><p>锐化干的事情很简单</p></div>
+<div class="transcript-row"><time>00:39</time><p>就是找到画面里亮和暗的交界</p></div>
+<div class="transcript-row"><time>00:42</time><p>让亮的更亮 暗的更暗</p></div>
+<div class="transcript-row"><time>00:44</time><p>人眼扫过去就会觉得画面清楚了不少</p></div>
+<div class="transcript-row"><time>00:47</time><p>这根霓虹灯管紧挨着它边上的墙本来没这么黑的</p></div>
+<div class="transcript-row"><time>00:51</time><p>就是被锐化硬压出来的</p></div>
+<div class="transcript-row"><time>00:53</time><p>整张照片所有的边都这么拉一边的话</p></div>
+<div class="transcript-row"><time>00:56</time><p>每样东西外面就像被人描了一层线稿</p></div>
+<div class="transcript-row"><time>00:59</time><p>照片就会变得很难看</p></div>
+<div class="transcript-row"><time>01:01</time><p>其实镜头和传感器拍出来的画面本来就偏软</p></div>
+<div class="transcript-row"><time>01:04</time><p>每台数码相机都会锐化一点</p></div>
+<div class="transcript-row"><time>01:07</time><p>老的iPhone也有这个问题</p></div>
+<div class="transcript-row"><time>01:09</time><p>只是老iPhone它下手轻</p></div>
+<div class="transcript-row"><time>01:11</time><p>拍出来的灯管是一团软软的光慢慢散在墙上的</p></div>
+<div class="transcript-row"><time>01:15</time><p>现在的iPhone问题就在于用力过猛呢</p></div>
+<div class="transcript-row"><time>01:25</time><p>因为在锐化之前照片已经被抹过一遍了</p></div>
+<div class="transcript-row"><time>01:28</time><p>光线一按照片上就会浮起一层细细的颗粒</p></div>
+<div class="transcript-row"><time>01:31</time><p>其实就是噪点</p></div>
+<div class="transcript-row"><time>01:33</time><p>那iPhone要先把它去掉</p></div>
+<div class="transcript-row"><time>01:34</time><p>去的办法是拿每个像素跟周围比一比</p></div>
+<div class="transcript-row"><time>01:37</time><p>只要显得太亮或者太暗就把它抹匀</p></div>
+<div class="transcript-row"><time>01:41</time><p>这么一来颗粒是不见的</p></div>
+<div class="transcript-row"><time>01:42</time><p>但那片暗处也变得干干净净</p></div>
+<div class="transcript-row"><time>01:45</time><p>和草叶 发丝 还有猫身上的毛</p></div>
+<div class="transcript-row"><time>01:48</time><p>在照片里也是一两个像素大小</p></div>
+<div class="transcript-row"><time>01:51</time><p>忽亮忽暗的小点</p></div>
+<div class="transcript-row"><time>01:53</time><p>算法它分不清哪些是噪点哪些是细节</p></div>
+<div class="transcript-row"><time>01:56</time><p>就只好一起抹掉</p></div>
+<div class="transcript-row"><time>01:57</time><p>所以抹完之后原本有纹理的地方全糊了</p></div>
+<div class="transcript-row"><time>02:00</time><p>比如这张在电影院里拍的</p></div>
+<div class="transcript-row"><time>02:02</time><p>前排一位老太太的白头发</p></div>
+<div class="transcript-row"><time>02:04</time><p>在手机屏幕上看是一头蓬蓬的卷发</p></div>
+<div class="transcript-row"><time>02:07</time><p>可放大一看</p></div>
+<div class="transcript-row"><time>02:08</time><p>一根一根的头发丝已经没了</p></div>
+<div class="transcript-row"><time>02:10</time><p>糊成了一片</p></div>
+<div class="transcript-row"><time>02:17</time><p>还有随手拍的这只猫</p></div>
+<div class="transcript-row"><time>02:19</time><p>放大看原本毛茸茸的猫毛</p></div>
+<div class="transcript-row"><time>02:21</time><p>也被抹成了平整的一块块的颜色</p></div>
+<div class="transcript-row"><time>02:24</time><p>照片糊了看着就不清楚</p></div>
+<div class="transcript-row"><time>02:26</time><p>于是系统只好再拿锐化把边描出来</p></div>
+<div class="transcript-row"><time>02:29</time><p>那问题又来了</p></div>
+<div class="transcript-row"><time>02:30</time><p>锐化它只能描边</p></div>
+<div class="transcript-row"><time>02:32</time><p>变不出一根被抹掉的头发</p></div>
+<div class="transcript-row"><time>02:34</time><p>也变不出一根猫毛</p></div>
+<div class="transcript-row"><time>02:35</time><p>所以到最后这头白发就是猫毛</p></div>
+<div class="transcript-row"><time>02:38</time><p>里面就糊成了一片</p></div>
+<div class="transcript-row"><time>02:40</time><p>而外面却描了一圈硬硬的线</p></div>
+<div class="transcript-row"><time>02:42</time><p>大家平时吐槽的油画感就是这么来的</p></div>
+<div class="transcript-row"><time>02:45</time><p>前面抹得越狠照片越糊</p></div>
+<div class="transcript-row"><time>02:47</time><p>那后面那一圈线就描得越重</p></div>
+<div class="transcript-row"><time>02:50</time><p>所谓的锐化的感觉也会越明显</p></div>
+<div class="transcript-row"><time>02:54</time><p>因为光不够</p></div>
+<div class="transcript-row"><time>02:55</time><p>手机镜头再怎么升级</p></div>
+<div class="transcript-row"><time>02:57</time><p>传感器也就支架盖那么大</p></div>
+<div class="transcript-row"><time>02:59</time><p>跟真正的相机没法比</p></div>
+<div class="transcript-row"><time>03:01</time><p>光线一按每个像素分到的光还是太少</p></div>
+<div class="transcript-row"><time>03:03</time><p>那光一少</p></div>
+<div class="transcript-row"><time>03:04</time><p>每个像素该亮多少就测不准</p></div>
+<div class="transcript-row"><time>03:06</time><p>一会亮一点一会暗一点</p></div>
+<div class="transcript-row"><time>03:08</time><p>颗粒就是这么来的</p></div>
+<div class="transcript-row"><time>03:10</time><p>还是用这张电影院拍的照片</p></div>
+<div class="transcript-row"><time>03:13</time><p>还是前排这位老太太</p></div>
+<div class="transcript-row"><time>03:15</time><p>这回看的是iPhone传感器拿到的原始数据</p></div>
+<div class="transcript-row"><time>03:18</time><p>没抹也没锐化</p></div>
+<div class="transcript-row"><time>03:19</time><p>放大看满屏都是颗粒</p></div>
+<div class="transcript-row"><time>03:21</time><p>屏幕上那片紫色</p></div>
+<div class="transcript-row"><time>03:23</time><p>它头后面那片暗处</p></div>
+<div class="transcript-row"><time>03:25</time><p>全是密密麻麻的彩色小点</p></div>
+<div class="transcript-row"><time>03:27</time><p>苹果一开始想的办法是多拍几张</p></div>
+<div class="transcript-row"><time>03:30</time><p>因为颗粒是乱跳的</p></div>
+<div class="transcript-row"><time>03:32</time><p>每一张都不一样</p></div>
+<div class="transcript-row"><time>03:33</time><p>可墙上的纹路</p></div>
+<div class="transcript-row"><time>03:34</time><p>人的头发丝</p></div>
+<div class="transcript-row"><time>03:36</time><p>每一张都在同一个地方</p></div>
+<div class="transcript-row"><time>03:38</time><p>所以把几张叠在一起</p></div>
+<div class="transcript-row"><time>03:39</time><p>同一个位置</p></div>
+<div class="transcript-row"><time>03:40</time><p>这张偏亮</p></div>
+<div class="transcript-row"><time>03:41</time><p>那张偏暗</p></div>
+<div class="transcript-row"><time>03:43</time><p>再取一个中间值</p></div>
+<div class="transcript-row"><time>03:44</time><p>颗粒就被冲淡了</p></div>
+<div class="transcript-row"><time>03:45</time><p>2019年iPhone11发布的时候</p></div>
+<div class="transcript-row"><time>03:48</time><p>苹果讲过一个功能叫deep fusion</p></div>
+<div class="transcript-row"><time>03:50</time><p>干的就是这件事</p></div>
+<div class="transcript-row"><time>03:52</time><p>你还没按快门</p></div>
+<div class="transcript-row"><time>03:53</time><p>它已经在后台先拍好了八张</p></div>
+<div class="transcript-row"><time>03:55</time><p>按下去再补一张</p></div>
+<div class="transcript-row"><time>03:56</time><p>然后一个像素</p></div>
+<div class="transcript-row"><time>03:57</time><p>一个像素的合成一张给你</p></div>
+<div class="transcript-row"><time>03:59</time><p>可几张得对齐了才能叠</p></div>
+<div class="transcript-row"><time>04:02</time><p>如果你拍的时候</p></div>
+<div class="transcript-row"><time>04:03</time><p>手一抖或者人一动</p></div>
+<div class="transcript-row"><time>04:05</time><p>猫一晃</p></div>
+<div class="transcript-row"><time>04:06</time><p>对不上的地方就叠不上了</p></div>
+<div class="transcript-row"><time>04:08</time><p>颗粒还是会流下来</p></div>
+<div class="transcript-row"><time>04:09</time><p>现在的iPhone又容不得</p></div>
+<div class="transcript-row"><time>04:11</time><p>照片里流这么多颗粒</p></div>
+<div class="transcript-row"><time>04:12</time><p>叠不掉的就只能交给抹</p></div>
+<div class="transcript-row"><time>04:14</time><p>抹完了再交给锐化</p></div>
+<div class="transcript-row"><time>04:16</time><p>所以一个死循环就这么形成了</p></div>
+<div class="transcript-row"><time>04:19</time><p>只不过平时在手机相册里看图片</p></div>
+<div class="transcript-row"><time>04:22</time><p>三四个像素挤成一个点</p></div>
+<div class="transcript-row"><time>04:23</time><p>这圈黑边会被冲淡</p></div>
+<div class="transcript-row"><time>04:25</time><p>第一眼看着反而挺俐落的</p></div>
+<div class="transcript-row"><time>04:27</time><p>这也是算法敢下手重重的原因</p></div>
+<div class="transcript-row"><time>04:30</time><p>可一旦你两根手指放大</p></div>
+<div class="transcript-row"><time>04:32</time><p>那圈硬线和底下抹平的色块</p></div>
+<div class="transcript-row"><time>04:35</time><p>就全都露出来了</p></div>
+<div class="transcript-row"><time>04:42</time><p>视频最后我想说的是</p></div>
+<div class="transcript-row"><time>04:44</time><p>我们怀念脑相机拍照</p></div>
+<div class="transcript-row"><time>04:46</time><p>其实不是想倒退回去</p></div>
+<div class="transcript-row"><time>04:48</time><p>只是看累了</p></div>
+<div class="transcript-row"><time>04:49</time><p>这种被算法硬修出来的清楚</p></div>
+<div class="transcript-row"><time>04:51</time><p>我们有时候真的不需要</p></div>
+<div class="transcript-row"><time>04:53</time><p>这么聪明的算法去替我们做决定</p></div>
+<div class="transcript-row"><time>04:56</time><p>有时候笨拙的算法和笨拙的相机</p></div>
+<div class="transcript-row"><time>04:59</time><p>反而会让一张照片更接近真实</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

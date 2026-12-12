@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="你去别人家做客，发现酒杯里有一条小蛇；弓，照进杯里；换成一条蛇，也是这道弯影。">
+<title>矩阵的逆：为什么有的倒不回去？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>矩阵的逆：为什么有的倒不回去？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">2分58秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/7VQNMAs96rA" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">你去别人家做客，发现酒杯里有一条小蛇</a>
+<a href="#ch2">A&quot;1怎么来？把A拆成两步：先歪</a>
+<a href="#ch3">进少出多也不行：两盏灯，照出红绿蓝三个数</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>你去别人家做客，发现酒杯里有一条小蛇；弓，照进杯里；换成一条蛇，也是这道弯影。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–00:59]</span><div><strong>你去别人家做客，发现酒杯里有一条小蛇</strong><p>00:00到00:59，画面上先后出现「你去别人家做客，发现酒杯里有一条小蛇」；「弓，照进杯里」；「换成一条蛇，也是这道弯影」；「从东西到影子，记成一个A」；「从影子倒回去找东西，就是A1」。同一时段口播说到「你去别人家做客发现酒杯里有一条小蛇但抬头一看原来墙上挂了一把弓」；「弓照进杯里是一道蜿蜒换成一条蛇也是这道蜿蜒从东西到影子计成一个A」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:59–01:58]</span><div><strong>A&quot;1怎么来？把A拆成两步：先歪</strong><p>00:59到01:58，画面上先后出现「A&quot;1怎么来？把A拆成两步：先歪」；「每步都好倒：窄一半就拉宽一倍，歪了回去」；「倒着一步步退回去，就是A1」；「2×2的式子哪来？就是从y解出x：」；「第一行乘d、第二行乘b，一减，x2就消掉了：」。同一时段口播说到「歪了歪回去倒著一步步退回去就是A腻二乘二的柿子哪来从Y解出X」；「两行各乘DB一解X2就没了同样消掉X1两个一拼就是现成的柿子」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:58–02:58]</span><div><strong>进少出多也不行：两盏灯，照出红绿蓝三个数</strong><p>01:58到02:58，画面上先后出现「进少出多也不行：两盏灯，照出红绿蓝三个数」；「绿色怎么拧都调不出来：不是每个都有来处」；「连着换两次：先穿袜子B，再穿鞋A，是ABx」；「脱的时候先脱鞋，再脱袜子：（AB)&quot;1=B&quot;1A1」；「大的表，电脑也是拆成一串小步，倒着退回去」。同一时段口播说到「毕色怎么拎都调不出来不是每个都有来处连著换两次先穿袜子B」；「再穿鞋A拖的时候反过来先拖鞋再拖袜子大的表电脑也是拆成一串小木」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>你去别人家做客，发现酒杯里有一条小蛇</li><li>A&quot;1怎么来？把A拆成两步：先歪</li><li>进少出多也不行：两盏灯，照出红绿蓝三个数</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>你去别人家做客，发现酒杯里有一条小蛇</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:59</span>你去别人家做客，发现酒杯里有一条小蛇</h2><p>00:00到00:59，画面上先后出现「你去别人家做客，发现酒杯里有一条小蛇」；「弓，照进杯里」；「换成一条蛇，也是这道弯影」；「从东西到影子，记成一个A」；「从影子倒回去找东西，就是A1」。同一时段口播说到「你去别人家做客发现酒杯里有一条小蛇但抬头一看原来墙上挂了一把弓」；「弓照进杯里是一道蜿蜒换成一条蛇也是这道蜿蜒从东西到影子计成一个A」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c7bd9db1/shot-01.jpg" alt="换成一条蛇，也是这道弯影" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:11] 换成一条蛇，也是这道弯影</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9084f8c93d42.mp3" type="button" aria-label="Play English audio">🔊</button><span>switch to a snake, and it is still this curved shadow</span></div>
+<audio class="cap-audio" src="audio/9084f8c93d42.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c7bd9db1/shot-02.jpg" alt="为什么有的能倒回去，有的倒不回去" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:33] 为什么有的能倒回去，有的倒不回去</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b30751ccb9c2.mp3" type="button" aria-label="Play English audio">🔊</button><span>why some can be reversed and some cannot</span></div>
+<audio class="cap-audio" src="audio/b30751ccb9c2.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c7bd9db1/shot-03.jpg" alt="先A再A1，等于什么都没做：，y幕布上的影子" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:55] 先A再A1，等于什么都没做：，y幕布上的影子</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1191445a5941.mp3" type="button" aria-label="Play English audio">🔊</button><span>A then A inverse does nothing; the shadow on the screen</span></div>
+<audio class="cap-audio" src="audio/1191445a5941.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:59–01:58</span>A&quot;1怎么来？把A拆成两步：先歪</h2><p>00:59到01:58，画面上先后出现「A&quot;1怎么来？把A拆成两步：先歪」；「每步都好倒：窄一半就拉宽一倍，歪了回去」；「倒着一步步退回去，就是A1」；「2×2的式子哪来？就是从y解出x：」；「第一行乘d、第二行乘b，一减，x2就消掉了：」。同一时段口播说到「歪了歪回去倒著一步步退回去就是A腻二乘二的柿子哪来从Y解出X」；「两行各乘DB一解X2就没了同样消掉X1两个一拼就是现成的柿子」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c7bd9db1/shot-04.jpg" alt="第一行乘d、第二行乘b，一减，x2就消掉了：" loading="lazy"><figcaption>[01:17] 第一行乘d、第二行乘b，一减，x2就消掉了：</figcaption></figure><figure><img src="assets/b72-c7bd9db1/shot-05.jpg" alt="y幕布上的影子，影子抖一点点" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:40] y幕布上的影子，影子抖一点点</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/0067e12171ee.mp3" type="button" aria-label="Play English audio">🔊</button><span>the shadow on the screen; the shadow shakes a little</span></div>
+<audio class="cap-audio" src="audio/0067e12171ee.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">01:58–02:58</span>进少出多也不行：两盏灯，照出红绿蓝三个数</h2><p>01:58到02:58，画面上先后出现「进少出多也不行：两盏灯，照出红绿蓝三个数」；「绿色怎么拧都调不出来：不是每个都有来处」；「连着换两次：先穿袜子B，再穿鞋A，是ABx」；「脱的时候先脱鞋，再脱袜子：（AB)&quot;1=B&quot;1A1」；「大的表，电脑也是拆成一串小步，倒着退回去」。同一时段口播说到「毕色怎么拎都调不出来不是每个都有来处连著换两次先穿袜子B」；「再穿鞋A拖的时候反过来先拖鞋再拖袜子大的表电脑也是拆成一串小木」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c7bd9db1/shot-06.jpg" alt="进少出多也不行：两盏灯，照出红绿蓝三个数" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:02] 进少出多也不行：两盏灯，照出红绿蓝三个数</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/522a148fc8fe.mp3" type="button" aria-label="Play English audio">🔊</button><span>too few inputs and too many outputs also fails: two lamps produce three numbers, red green and blue</span></div>
+<audio class="cap-audio" src="audio/522a148fc8fe.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c7bd9db1/shot-07.jpg" alt="A把面积缩成一半，A1就放大两倍" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:24] A把面积缩成一半，A1就放大两倍</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2081a73711b1.mp3" type="button" aria-label="Play English audio">🔊</button><span>if A halves the area, A inverse doubles it</span></div>
+<audio class="cap-audio" src="audio/2081a73711b1.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c7bd9db1/shot-08.jpg" alt="实在回不来，就退一步：找照出来最接近的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:46] 实在回不来，就退一步：找照出来最接近的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a59525ceee01.mp3" type="button" aria-label="Play English audio">🔊</button><span>if it truly cannot return, step back and find the closest projection</span></div>
+<audio class="cap-audio" src="audio/a59525ceee01.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（113段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>你去别人家做客</p></div>
+<div class="transcript-row"><time>00:02</time><p>发现酒杯里有一条小蛇</p></div>
+<div class="transcript-row"><time>00:04</time><p>但抬头一看原来墙上挂了一把弓</p></div>
+<div class="transcript-row"><time>00:07</time><p>弓照进杯里是一道蜿蜒</p></div>
+<div class="transcript-row"><time>00:11</time><p>换成一条蛇也是这道蜿蜒</p></div>
+<div class="transcript-row"><time>00:14</time><p>从东西到影子</p></div>
+<div class="transcript-row"><time>00:16</time><p>计成一个A</p></div>
+<div class="transcript-row"><time>00:17</time><p>从影子倒回去找东西就是A腻</p></div>
+<div class="transcript-row"><time>00:20</time><p>可只看影子分不清是弓还是蛇</p></div>
+<div class="transcript-row"><time>00:24</time><p>课本论文代码里</p></div>
+<div class="transcript-row"><time>00:26</time><p>到处都在往回倒</p></div>
+<div class="transcript-row"><time>00:28</time><p>遇真的腻</p></div>
+<div class="transcript-row"><time>00:29</time><p>为什么有的能倒回去</p></div>
+<div class="transcript-row"><time>00:31</time><p>有的倒不回去</p></div>
+<div class="transcript-row"><time>00:33</time><p>皮影系</p></div>
+<div class="transcript-row"><time>00:34</time><p>灯在后面照</p></div>
+<div class="transcript-row"><time>00:35</time><p>影子落在幕布上</p></div>
+<div class="transcript-row"><time>00:37</time><p>你把小人一转</p></div>
+<div class="transcript-row"><time>00:38</time><p>影子就跟著变窄</p></div>
+<div class="transcript-row"><time>00:40</time><p>灯挂的高</p></div>
+<div class="transcript-row"><time>00:41</time><p>光斜著照下来</p></div>
+<div class="transcript-row"><time>00:42</time><p>影子还歪了</p></div>
+<div class="transcript-row"><time>00:43</time><p>光照过去</p></div>
+<div class="transcript-row"><time>00:44</time><p>就是成一张表A</p></div>
+<div class="transcript-row"><time>00:46</time><p>把人身上的点</p></div>
+<div class="transcript-row"><time>00:47</time><p>换成幕布上的点</p></div>
+<div class="transcript-row"><time>00:50</time><p>从影子倒回人身上</p></div>
+<div class="transcript-row"><time>00:52</time><p>又是一张表</p></div>
+<div class="transcript-row"><time>00:53</time><p>这就是A的腻</p></div>
+<div class="transcript-row"><time>00:55</time><p>先A再A腻等于什么都没做</p></div>
+<div class="transcript-row"><time>00:59</time><p>A腻怎么来</p></div>
+<div class="transcript-row"><time>01:00</time><p>把A拆两步</p></div>
+<div class="transcript-row"><time>01:01</time><p>先歪</p></div>
+<div class="transcript-row"><time>01:02</time><p>再窄一半</p></div>
+<div class="transcript-row"><time>01:03</time><p>每步都豪倒</p></div>
+<div class="transcript-row"><time>01:04</time><p>窄一半就拉宽一倍</p></div>
+<div class="transcript-row"><time>01:06</time><p>歪了</p></div>
+<div class="transcript-row"><time>01:07</time><p>歪回去</p></div>
+<div class="transcript-row"><time>01:08</time><p>倒著一步步退回去</p></div>
+<div class="transcript-row"><time>01:09</time><p>就是A腻</p></div>
+<div class="transcript-row"><time>01:10</time><p>二乘二的柿子哪来</p></div>
+<div class="transcript-row"><time>01:12</time><p>从Y解出X</p></div>
+<div class="transcript-row"><time>01:13</time><p>两行各乘DB一解</p></div>
+<div class="transcript-row"><time>01:15</time><p>X2就没了</p></div>
+<div class="transcript-row"><time>01:17</time><p>同样消掉X1</p></div>
+<div class="transcript-row"><time>01:19</time><p>两个一拼</p></div>
+<div class="transcript-row"><time>01:20</time><p>就是现成的柿子</p></div>
+<div class="transcript-row"><time>01:21</time><p>分母AD-BC叫行列式</p></div>
+<div class="transcript-row"><time>01:23</time><p>A腻叫行列式</p></div>
+<div class="transcript-row"><time>01:24</time><p>面积变几倍</p></div>
+<div class="transcript-row"><time>01:25</time><p>影子是人面积的一半</p></div>
+<div class="transcript-row"><time>01:27</time><p>倒回去就除以0.5</p></div>
+<div class="transcript-row"><time>01:29</time><p>转到侧屏</p></div>
+<div class="transcript-row"><time>01:30</time><p>面积成了0</p></div>
+<div class="transcript-row"><time>01:31</time><p>行列式等于0</p></div>
+<div class="transcript-row"><time>01:32</time><p>手和后肩落到同一个点</p></div>
+<div class="transcript-row"><time>01:34</time><p>分不清是谁</p></div>
+<div class="transcript-row"><time>01:35</time><p>A腻要除以0</p></div>
+<div class="transcript-row"><time>01:36</time><p>算不出来</p></div>
+<div class="transcript-row"><time>01:38</time><p>快测屏时</p></div>
+<div class="transcript-row"><time>01:39</time><p>行列式只剩0.017</p></div>
+<div class="transcript-row"><time>01:41</time><p>除以它就放大57倍</p></div>
+<div class="transcript-row"><time>01:43</time><p>影子一抖</p></div>
+<div class="transcript-row"><time>01:44</time><p>人就乱了</p></div>
+<div class="transcript-row"><time>01:45</time><p>所以</p></div>
+<div class="transcript-row"><time>01:46</time><p>有腻要两条</p></div>
+<div class="transcript-row"><time>01:47</time><p>表是方的</p></div>
+<div class="transcript-row"><time>01:48</time><p>行列式不等于0</p></div>
+<div class="transcript-row"><time>01:50</time><p>卑躬蛇影的表</p></div>
+<div class="transcript-row"><time>01:51</time><p>就不是方的</p></div>
+<div class="transcript-row"><time>01:52</time><p>弓在空间里三个树</p></div>
+<div class="transcript-row"><time>01:54</time><p>九面上的影子只有两个</p></div>
+<div class="transcript-row"><time>01:56</time><p>甚至光的远近被压没了</p></div>
+<div class="transcript-row"><time>01:58</time><p>弓和蛇就分不清</p></div>
+<div class="transcript-row"><time>01:59</time><p>近少出多也不行</p></div>
+<div class="transcript-row"><time>02:01</time><p>两盏灯照出红绿蓝</p></div>
+<div class="transcript-row"><time>02:03</time><p>毕色怎么拎都调不出来</p></div>
+<div class="transcript-row"><time>02:05</time><p>不是每个都有来处</p></div>
+<div class="transcript-row"><time>02:07</time><p>连著换两次</p></div>
+<div class="transcript-row"><time>02:08</time><p>先穿袜子B</p></div>
+<div class="transcript-row"><time>02:09</time><p>再穿鞋A</p></div>
+<div class="transcript-row"><time>02:11</time><p>拖的时候反过来</p></div>
+<div class="transcript-row"><time>02:12</time><p>先拖鞋再拖袜子</p></div>
+<div class="transcript-row"><time>02:14</time><p>大的表</p></div>
+<div class="transcript-row"><time>02:15</time><p>电脑也是拆成一串小木</p></div>
+<div class="transcript-row"><time>02:17</time><p>倒著退回去</p></div>
+<div class="transcript-row"><time>02:18</time><p>倒回去的再倒回去</p></div>
+<div class="transcript-row"><time>02:20</time><p>就是原来的A</p></div>
+<div class="transcript-row"><time>02:22</time><p>A把面积缩成一半</p></div>
+<div class="transcript-row"><time>02:24</time><p>A腻就放大两倍</p></div>
+<div class="transcript-row"><time>02:26</time><p>最常用的解方程</p></div>
+<div class="transcript-row"><time>02:27</time><p>知道B倒推X</p></div>
+<div class="transcript-row"><time>02:29</time><p>视频存</p></div>
+<div class="transcript-row"><time>02:30</time><p>亮度色差</p></div>
+<div class="transcript-row"><time>02:31</time><p>播放成腻</p></div>
+<div class="transcript-row"><time>02:32</time><p>换回红绿蓝</p></div>
+<div class="transcript-row"><time>02:33</time><p>扫描App</p></div>
+<div class="transcript-row"><time>02:34</time><p>斜拍的纸</p></div>
+<div class="transcript-row"><time>02:35</time><p>成一个腻</p></div>
+<div class="transcript-row"><time>02:36</time><p>就拉正了</p></div>
+<div class="transcript-row"><time>02:37</time><p>游戏</p></div>
+<div class="transcript-row"><time>02:38</time><p>世界成摄像机那张表的腻</p></div>
+<div class="transcript-row"><time>02:40</time><p>挪到镜头前</p></div>
+<div class="transcript-row"><time>02:41</time><p>密码</p></div>
+<div class="transcript-row"><time>02:42</time><p>成一张表加密</p></div>
+<div class="transcript-row"><time>02:43</time><p>收信的人成他的腻解开</p></div>
+<div class="transcript-row"><time>02:45</time><p>实在回不来</p></div>
+<div class="transcript-row"><time>02:46</time><p>就退一步</p></div>
+<div class="transcript-row"><time>02:47</time><p>找照出来最接近的</p></div>
+<div class="transcript-row"><time>02:49</time><p>矩阵的腻</p></div>
+<div class="transcript-row"><time>02:50</time><p>把换过去的换回来</p></div>
+<div class="transcript-row"><time>02:52</time><p>压扁了</p></div>
+<div class="transcript-row"><time>02:53</time><p>就回不来</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

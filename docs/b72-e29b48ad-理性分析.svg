@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="3075" viewBox="0 0 1320 3075">
+  <foreignObject x="0" y="0" width="1320" height="3075">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>画面白平衡偏色直接调“色温”你就错了</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">大家好欢迎来到大马奔腾调色暗房</p>
+  <div class="card"><h3>大家好欢迎来到大马奔腾调色暗房</h3><p>00:00到01:53，画面上先后出现「大家好欢迎来到大马奔腾调色暗房」；「本期视频我们还是来讲一些基础工具的运用」；「这样大家在平常调色中遇到的一些误区也会迎着而解了」；「在调色的时候我们遇到画面偏色的情况」；「比如说画面偏黄偏蓝偏绿偏品等等」。同一时段口播说到「大家好 欢迎来到大马奔腾调算房本期视频我们还是来讲一些基础工具的运用」；「这样大家在平常调色中遇到的一些误区也会迎刃而解在调色的时候 我们遇到画面偏色的情况」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>画面很单薄染色很奇怪的这种问题</h3><p>01:53到03:46，画面上先后出现「画面很单薄染色很奇怪的这种问题」；「就是色温还有色调的工具」；「它对画面的亮区影响是比较严重的」；「但对画面偏暗的这个部分」；「这种情况就会导致我们的染色不均匀」。同一时段口播说到「画面很单薄 染色很奇怪的这种问题这里我们就可以得到一个结论」；「就是色温含有色调的工具它对画面的亮区影响是比较严重的但对画面偏暗的部分它是没有什么影响的」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>这个画面还是有一些逆光的</h3><p>03:46到05:39，画面上先后出现「这个画面还是有一些逆光的」；「所以说我们可以给它调的偏灰一点」；「在LUT的基础上」；「好四号节点」；「有小孩子的镜头」。同一时段口播说到「好 亮部 中灰起来一点这个画面还是有一些逆光的所以说我们可以给它调的偏灰一点」；「好好看一下对吧 在这个LUT的基础上我们把这个细节都给它找回」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>当然它这里有很多的默认</h3><p>05:39到07:33，画面上先后出现「当然它这里有很多的默认」；「这里有一个高光柔化裁切」；「阴影柔化裁切也可以点上」；「好下面有一个色调光」；「让画面暖一些」。同一时段口播说到「我们随便选一个对吧 这个太夸张了好 我们手动调一下这里有一个高光柔化裁切」；「把它点开让这个高光稍微柔化一点不要看起来这么锐利阴影柔化裁切也可以点上」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>好大概一个这样的感觉</h3><p>07:33到09:26，画面上先后出现「好大概一个这样的感觉」；「像这个画面我们就可以给它做一个颗粒上去」；「把颗粒的大小开的大一些」；「简单的小暗角就可以了」；「人物也是被突出的」。同一时段口播说到「像这个画面我们就可以给它做一个颗粒上去把胶面颗粒放上去紧颗粒」；「把颗粒的大小开的大一些主体只在中间所以说我们可以给它做一个」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">大家好欢迎来到大马奔腾调色暗房<br/>画面很单薄染色很奇怪的这种问题<br/>这个画面还是有一些逆光的<br/>当然它这里有很多的默认<br/>好大概一个这样的感觉</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>大家好欢迎来到大马奔腾调色暗房</p></div>
+  <p class="footer">来源：小红书 · DAMA奔腾调色暗房 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

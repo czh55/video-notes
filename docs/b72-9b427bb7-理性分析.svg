@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
+  <foreignObject x="0" y="0" width="1320" height="2340">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>口播自媒体 不用逐字稿</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">你有逐字稿吗</p>
+  <div class="card"><h3>你有逐字稿吗</h3><p>00:00到01:34，画面上先后出现「你有逐字稿吗」；「第一次看到自媒体博主不看手机逐字稿。我其实一直学不」；「我待会可以跟大家分享一下」；「主po的表达能力也非常好，而且没有那么多来自其他人的」；「是怎么能够比较清晰」。同一时段口播说到「你有竹子稿吗如果你没有竹子稿为什么你表达这么流畅这是我上一条视频」；「很多人都在问的一句话我确实没有竹子稿因为我待会可以跟大家分享一下」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>你第一个方法是什么</h3><p>01:34到03:08，画面上先后出现「你第一个方法是什么」；「你这三个每一个它都可以用」；「你就记住哈」；「很多很多人有这样的问题啊」；「第二个你要给出例子，提问-例子-结论」。同一时段口播说到「那你接下来要分岔了你第一个方法是什么你第二个方法是什么你第三个方法是什么」；「你这三个每一个它都可以用接下来的这个结构你就记住啊提问怎么样才能做到」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>所以你的表达目的要把</h3><p>03:08到04:42，画面上先后出现「所以你的表达目的要把」；「你时刻知道你这段在说什么」；「最后第三个就是你的呈现」；「自然比体面更重要」；「你的大纲里可以有以下的原则。就」。同一时段口播说到「要把要比你的方法更重要你时刻知道你这段在说什么就ok了最后第三个就是你的呈现」；「我最大的心得体会就是自然比体面更重要像我现在录这条视频我一直都是有一个蒙板在我面前」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">你有逐字稿吗<br/>你第一个方法是什么<br/>所以你的表达目的要把</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>你有逐字稿吗</p></div>
+  <p class="footer">来源：小红书 · 曹富贵儿本人 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

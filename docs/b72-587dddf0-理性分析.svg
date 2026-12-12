@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1998" viewBox="0 0 1320 1998">
+  <foreignObject x="0" y="0" width="1320" height="1998">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>博四对博0的忠告</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">来，刚上博的你，坐下，听我跟你唠几句掏心窝子的大白话。别嫌我啰嗦，我读博四年踩过的坑，真不想你再踩一遍</p>
+  <div class="card"><h3>博四对博0的</h3><p>第1/1页图上可确认的文字只有：博四对博0的、忠告。这一页图上没有读出完整正文。笔记文字说明里写了：来，刚上博的你，坐下，听我跟你唠几句掏心窝子的大白话。别嫌我啰嗦，我读博四年踩过</p></div><div class="card"><h3>把各页收成结论</h3><p>这篇图文围绕「博四对博0的忠告」。笔记正文的核心是：来，刚上博的你，坐下，听我跟你唠几句掏心窝子的大白话。别嫌我啰嗦，我读博四年踩过的坑，真不想你再踩一遍。图上读不清的内容没有补写</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">来，刚上博的你，坐下，听我跟你唠几句掏心窝子的大白话。别嫌我啰嗦，我读博四年踩过的坑，真不想你再<br/>一、先把心态稳住，读博八成的难受，都是心态先崩了<br/>别把读博还当上学。它不是大学接着念，它更像上班，全职搞科研。没有期末60分万岁，也没人天天催你。<br/>实验失败太正常了，十个实验九个黄。重复、没结果、数据翻车，都是家常便饭。别一次不成，就觉得自己不<br/>别等完美了再动手。先跑第一组实验，先写第一段字。半成品也比空想强，先完成，再慢慢改</div>
+  <div class='pitfall'>不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
+  <div class='bound'>图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>来，刚上博的你，坐下，听我跟你唠几句掏心窝子的大白话。别嫌我啰嗦，我读博四年踩过的坑，真不想你再踩一遍</p></div>
+  <p class="footer">来源：小红书 · 初加浅安 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

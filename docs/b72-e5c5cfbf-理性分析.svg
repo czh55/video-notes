@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4068" viewBox="0 0 1320 4068">
+  <foreignObject x="0" y="0" width="1320" height="4068">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>色调分离是什么？达芬奇调色不脏的核心思路</h1>
+  <div><span class="tag">视频</span><span class="tag">创作</span><span class="tag">技巧</span></div>
+  <p class="summary-line">这两个词代表什么意思呢</p>
+  <div class="card"><h3>这两个词代表什么意思呢</h3><p>00:00到01:30，画面上先后出现「这两个词代表什么意思呢」；「按曝光把画面分成高光、暗部，分别去染色。这个分区染色的动作，就」；「当我们给一个画面想要做」；「那么我们会下意识的给」；「但是你会感觉它像是」。同一时段口播说到「不知大家有没有看过这两个词,色调分离和分离色调,这两个词代表着什么意思呢,其实本质上是一件事,分离色调代表着我们的行为,而色调分离则是我们的目的,先看结果,当我们给一个画面想要做整体的某一个颜色倾向,比如说暖色,那么我们会下意识地给画面整体加一点色温,那此时画面虽然变暖了,但是你会感觉它像是一个彩色滤镜糊在表面,画面没有层次显得脏,而如果我们」；「先做色调分离,也就是让画面中存在以曝光作为分区的染色行为,比如说高光暖暗不冷,我这里用的行为是用一级交色轮,亮不色轮往左上,暗不色轮往右下,你会发现高光部分加上了暖,而暗不加上了冷,对不对,那做完了这个色调分离之后,再给画面整体加暖的话,你会发现颜色比起刚刚要舒服一些,具体舒服在哪呢,我们放大看,这个是」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>老叉的达芬奇线下调色训练营城市规划</h3><p>01:30到03:00，画面上先后出现「老叉的达芬奇线下调色训练营城市规划」；「也是不够立体的」；「高光的暖」；「你会发现就算没有做曝光的修正」；「这就是第二个核心的目的」。同一时段口播说到「到底是怎么操作的,我的这个行为不再是用一胶色轮了,而是用并行节点染色法,我建立了一个并行节点,在上面这个节点中给它降色温,给整体加冷,因为这个画面,其实你看还原后的画面,它其实缺点冷的不够冷,我们给它先加冷,加完冷了之后,皮肤不会也受到影响吧,所以在并行节点下面这个节点中,用蜘蛛网来把它的皮肤的色相和饱和度给它纠正回来,那么这样的一个调整,就能让你的画面中出现了暖与冷的一个情况,那至于最后这个蜘蛛网的节点」；「希望这个蓝能够再轻一点的话,你可以再加个节点去调整啊,这都可以随便你,你会发现为了做色调分离,调着调着,清晨色调就出来了,这也是为什么我一直重复这句话,染色也好,色彩的风格化也好,它一定不是我们的目的,而是我们的结果,一定是我们在调整画面的过程中产生了这个结果,让你意识到,哎,这是一种风格,再或者这个画面,这一期我们用到的所有的素材呢,我都传到了现场分享平台,大家可以私信或者看我剪辑来加入后免费自取,还有打分级的线上系统课程和线下调色训练�」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>因为人物的亮一定是</h3><p>03:00到04:31，画面上先后出现「因为人物的亮一定是」；「从窗户延伸过来照射他啊」；「我们画好了遮罩之后呢」；「组合来给人物这一部分」；「好大概到这个程度」。同一时段口播说到「这个程度你做不了太多,因为你太亮的话也会很怪,对不对,稍微有那么一个调整就行了,再然后建立一个并行节点,这一部分我们要调的是进出的这个桌子啊,这个桌子呢,它其实也是比较抢习,而且它也比较亮,对不对,所以我们画一个渐变遮罩,盖住它这一部分,然后呢,通过降低阴影滑块的行为给它压压,还是那句话,要压压你就不能只压压,你还得提亮,所以我又稍微提高了点高光滑块,让它本来就是受光的部分,不要丢掉太多的高光,好,大概到这个情况,最后就是右侧」；「这一部分它其实没有什么表达的意义,所以我们更应该把它给稍微压压一点,同样我们给它降低阴影滑块,再稍微提高一点点高光滑块,好,大概到这个情况可以再来一点,那经过这样的调整,我们通过曝光是能够让画面整体有一个主体突出的一个效果,但还是因为这个画面场景太混乱了,只靠曝光不是很高,所以我们还需要再借助颜色的分区,也就是分离色调,因为我们已经做好了曝光分区,人物是亮面,对不对,所以呢,我们就可以通过」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>老叉的达芬奇线下调色训练营城市规划</h3><p>04:31到06:01，画面上先后出现「老叉的达芬奇线下调色训练营城市规划」；「如果你觉得他这个皮肤有问题的话」；「我觉得微调下吧」；「你会发现很神奇的一件事情啊」；「好神奇对吧」。同一时段口播说到「特殊性啊,我们可以通过颜色的附加来侧面调整画面的曝光啊,这个呢,我们一会再说,单从颜色结果来看,主体或者是我们希望观众能看到的部分是暖色的,而这些不该被看到的部分,它会偏冷,对吧,包括这一部分,它都会偏冷,那么这样的一个结果呢,就是我们想要的一个效果,那我们再回到刚刚说的,为什么调整颜色能改变画面的曝光,我们还是基于这个画面,我们不做调整了,此时我们看波星图,当我给整个画面向左移动色温华快,也就是给画面整体加蓝,你会发现曝光」；「是不再往下降,而如果我给它向右移动增加暖的话,它的曝光再往上提,那这就是色彩的一个显色指数的一个情况,在相同曝光的前提下,蓝色最暗,绿色最亮,具体的原理和过程我们不用太在意,但是你得知道的一个点就是,我们给暗部加冷这个行为会让暗部更暗,这个非常的实用,那你说四轮染色我掌握的有点不太到位啊,如果你不到位,你可以看看我主页有好几期关于四轮染色的这个视频啊,你可以去翻翻看,但如果你还是掌握不到位的话,我们有什么更好的办法」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>老叉的达芬奇线下票色训练营城市规划</h3><p>06:01到07:32，画面上先后出现「老叉的达芬奇线下票色训练营城市规划」；「柯达的2383拖到节点上之后」；「那此时画面会有一点问题对不对」；「解决它这个画面产生的问题」；「稍微有点暗了」。同一时段口播说到「色温也稍微动一动,再给它加一点饱和度,好,大概是这个情况,那此时画面就变得稍微正常了一点对吧,但是我不喜欢这种紫色,我觉得这种紫色怪怪的,所以呢,我在后面建立了一个节点,用蜘蛛网把这个蓝色这一根往青色方向稍微移动一点点,然后橙色稍微动一下吧,因为它这个刚刚一开始,这个皮肤有点红嘛,让橙色这一根往黄色方向动一动,紫色也是一样啊,紫色我不喜欢,你看这里紫色,给它稍微往下走一点,好」；「那么简单效果还是不错的对不对,所以我们也可以通过2383快速的实现色调分离,你会发现受光面包括这里的灯,这里的灯和人物这里,它就是暖的,而且部分会相对偏冷,所以这也是为什么很多调色是它会把2383作为一个铺底起始的行为,先让画面有一个不错的底子,然后再去做微调,如果你只是给它做下简单的还原的话,你会发现画面太平了对不对,所以色调分离非常非常重要啊,能够看到这种效果,但是必须要注意的是啊,色调分离它不是必做的,如果你的画面就想」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">这两个词代表什么意思呢<br/>老叉的达芬奇线下调色训练营城市规划<br/>因为人物的亮一定是<br/>老叉的达芬奇线下调色训练营城市规划<br/>老叉的达芬奇线下票色训练营城市规划</div>
+  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>这两个词代表什么意思呢</p></div>
+  <p class="footer">来源：小红书 · 老叉的摄影教室 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="当你用达芬奇去做调色的时候；你的肤色就会变得非常好控制；就是只给大家去讲肤色的控制。">
+<title>色轮曲线都会用却拉不出想要的颜色？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>色轮曲线都会用却拉不出想要的颜色？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">4分27秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/7GAAaQhReiW" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">当你用达芬奇去做调色的时候</a>
+<a href="#ch2">不是我们首要处理的内容</a>
+<a href="#ch3">红色输出，绿色输出</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>当你用达芬奇去做调色的时候；你的肤色就会变得非常好控制；就是只给大家去讲肤色的控制。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:29]</span><div><strong>当你用达芬奇去做调色的时候</strong><p>00:00到01:29，画面上先后出现「当你用达芬奇去做调色的时候」；「你的肤色就会变得非常好控制」；「就是只给大家去讲肤色的控制」；「等一些工具你都会用」；「那我们同样还是以这个」。同一时段口播说到「当你用达米奇去做调色的时候你解决了这个画面的什么部分你的肤色就会变得非常好控制」；「那我们接下来的这个视频就是直接给大家去讲肤色的控制尤其是大家刚学调色」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:29–02:58]</span><div><strong>不是我们首要处理的内容</strong><p>01:29到02:58，画面上先后出现「不是我们首要处理的内容」；「如果说是颜色的问题」；「比如说偏白色一点」；「前提一定是要」；「那分离成什么样子都可以」。同一时段口播说到「我们手要处理的内容这个大家能懂第二种如果说是颜色的问题我们该怎么去评侯」；「那大家一定要知道是不管你的皮肤要做比如说偏白色一点偏品色一点」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:58–04:27]</span><div><strong>红色输出，绿色输出</strong><p>02:58到04:27，画面上先后出现「红色输出，绿色输出」；「刚刚的绿色转换回了一点点橙黄色」；「那你的后续处理会是什么」；「你需要给皮肤加红和加绿」；「你是需要给皮肤减去一点点」。同一时段口播说到「那就OK那此时大家就可以看到皮肤就由刚刚的绿色转换回了一点点橙黄色」；「那你的后续处理会是什么放大皮肤的这个颜色的饱和如果说你要橙黄色的话」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>当你用达芬奇去做调色的时候</li><li>不是我们首要处理的内容</li><li>红色输出，绿色输出</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>当你用达芬奇去做调色的时候</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:29</span>当你用达芬奇去做调色的时候</h2><p>00:00到01:29，画面上先后出现「当你用达芬奇去做调色的时候」；「你的肤色就会变得非常好控制」；「就是只给大家去讲肤色的控制」；「等一些工具你都会用」；「那我们同样还是以这个」。同一时段口播说到「当你用达米奇去做调色的时候你解决了这个画面的什么部分你的肤色就会变得非常好控制」；「那我们接下来的这个视频就是直接给大家去讲肤色的控制尤其是大家刚学调色」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-d48b4d17/shot-01.jpg" alt="那我们同样还是以这个" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:16] 那我们同样还是以这个</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/922bc5ee9e88.mp3" type="button" aria-label="Play English audio">🔊</button><span>then we still use this</span></div>
+<audio class="cap-audio" src="audio/922bc5ee9e88.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-d48b4d17/shot-02.jpg" alt="它的过程应该是怎么样的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:50] 它的过程应该是怎么样的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c3b5ea78d8b2.mp3" type="button" aria-label="Play English audio">🔊</button><span>what should the process be</span></div>
+<audio class="cap-audio" src="audio/c3b5ea78d8b2.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-d48b4d17/shot-03.jpg" alt="我们初步看到的蓝色的话" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:23] 我们初步看到的蓝色的话</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a333171597b4.mp3" type="button" aria-label="Play English audio">🔊</button><span>if we first see blue</span></div>
+<audio class="cap-audio" src="audio/a333171597b4.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:29–02:58</span>不是我们首要处理的内容</h2><p>01:29到02:58，画面上先后出现「不是我们首要处理的内容」；「如果说是颜色的问题」；「比如说偏白色一点」；「前提一定是要」；「那分离成什么样子都可以」。同一时段口播说到「我们手要处理的内容这个大家能懂第二种如果说是颜色的问题我们该怎么去评侯」；「那大家一定要知道是不管你的皮肤要做比如说偏白色一点偏品色一点」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-d48b4d17/shot-04.jpg" alt="想要实现隔离的话" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:56] 想要实现隔离的话</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/36f79de73048.mp3" type="button" aria-label="Play English audio">🔊</button><span>if we want isolation</span></div>
+<audio class="cap-audio" src="audio/36f79de73048.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-d48b4d17/shot-05.jpg" alt="它的颜色分离会更加明确" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:30] 它的颜色分离会更加明确</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b8f73b3137ad.mp3" type="button" aria-label="Play English audio">🔊</button><span>its color separation will be clearer</span></div>
+<audio class="cap-audio" src="audio/b8f73b3137ad.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:58–04:27</span>红色输出，绿色输出</h2><p>02:58到04:27，画面上先后出现「红色输出，绿色输出」；「刚刚的绿色转换回了一点点橙黄色」；「那你的后续处理会是什么」；「你需要给皮肤加红和加绿」；「你是需要给皮肤减去一点点」。同一时段口播说到「那就OK那此时大家就可以看到皮肤就由刚刚的绿色转换回了一点点橙黄色」；「那你的后续处理会是什么放大皮肤的这个颜色的饱和如果说你要橙黄色的话」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-d48b4d17/shot-06.jpg" alt="刚刚的绿色转换回了一点点橙黄色" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:03] 刚刚的绿色转换回了一点点橙黄色</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/22f9003292f1.mp3" type="button" aria-label="Play English audio">🔊</button><span>the green just now shifted back a little toward orange-yellow</span></div>
+<audio class="cap-audio" src="audio/22f9003292f1.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-d48b4d17/shot-07.jpg" alt="背景的蓝色我觉得它的饱和不够" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:37] 背景的蓝色我觉得它的饱和不够</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/d68bd5357d95.mp3" type="button" aria-label="Play English audio">🔊</button><span>I think the background blue is not saturated enough</span></div>
+<audio class="cap-audio" src="audio/d68bd5357d95.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-d48b4d17/shot-08.jpg" alt="回到我们最开始的这个节点" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[04:10] 回到我们最开始的这个节点</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e955ebcb932a.mp3" type="button" aria-label="Play English audio">🔊</button><span>return to the node we started with</span></div>
+<audio class="cap-audio" src="audio/e955ebcb932a.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（157段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>当你用达米奇去做调色的时候</p></div>
+<div class="transcript-row"><time>00:01</time><p>你解决了这个画面的什么部分</p></div>
+<div class="transcript-row"><time>00:03</time><p>你的肤色就会变得非常好控制</p></div>
+<div class="transcript-row"><time>00:05</time><p>那我们接下来的这个视频</p></div>
+<div class="transcript-row"><time>00:06</time><p>就是直接给大家去讲肤色的控制</p></div>
+<div class="transcript-row"><time>00:08</time><p>尤其是大家刚学调色</p></div>
+<div class="transcript-row"><time>00:09</time><p>你会觉得你的色轮曲线等一些工具</p></div>
+<div class="transcript-row"><time>00:11</time><p>你都会用</p></div>
+<div class="transcript-row"><time>00:12</time><p>但就是拉不出来你想做的这个颜色</p></div>
+<div class="transcript-row"><time>00:15</time><p>那我们同样还是以这个水价的素材</p></div>
+<div class="transcript-row"><time>00:17</time><p>来给大家分析</p></div>
+<div class="transcript-row"><time>00:18</time><p>大家在调色的时候</p></div>
+<div class="transcript-row"><time>00:20</time><p>怎么一步步分析你的画面</p></div>
+<div class="transcript-row"><time>00:21</time><p>进而去选定出来你要调整的工具</p></div>
+<div class="transcript-row"><time>00:24</time><p>可以看到的是我在这边</p></div>
+<div class="transcript-row"><time>00:25</time><p>你看有很多的这个节点</p></div>
+<div class="transcript-row"><time>00:27</time><p>第一部分是在前面的这些节点</p></div>
+<div class="transcript-row"><time>00:29</time><p>都是对画面颜色的平衡</p></div>
+<div class="transcript-row"><time>00:30</time><p>只有这个东西平衡出来</p></div>
+<div class="transcript-row"><time>00:32</time><p>你的后边的整个画面的控制节点</p></div>
+<div class="transcript-row"><time>00:34</time><p>才会有效</p></div>
+<div class="transcript-row"><time>00:34</time><p>那在后边的话</p></div>
+<div class="transcript-row"><time>00:35</time><p>大家可以看到都是一些明暗亮度的调整</p></div>
+<div class="transcript-row"><time>00:38</time><p>大概是这些东西</p></div>
+<div class="transcript-row"><time>00:39</time><p>既然这期视频只给大家去讲肤色</p></div>
+<div class="transcript-row"><time>00:41</time><p>那我们就尽可能只说肤色的控制</p></div>
+<div class="transcript-row"><time>00:42</time><p>我把这些节点全都停掉</p></div>
+<div class="transcript-row"><time>00:44</time><p>并且添加了一个调色版本</p></div>
+<div class="transcript-row"><time>00:45</time><p>大家来看它的过程应该是怎么样的</p></div>
+<div class="transcript-row"><time>00:48</time><p>这个素材以及这些节点</p></div>
+<div class="transcript-row"><time>00:49</time><p>都会传到我们香客学院的素材库</p></div>
+<div class="transcript-row"><time>00:51</time><p>大家可以自己去下载</p></div>
+<div class="transcript-row"><time>00:52</time><p>如果有新关注的小伙伴</p></div>
+<div class="transcript-row"><time>00:53</time><p>想要拿到一个练习的版本</p></div>
+<div class="transcript-row"><time>00:55</time><p>也可以给你们单独发一个练习的素材</p></div>
+<div class="transcript-row"><time>00:57</time><p>做一个初步的还原</p></div>
+<div class="transcript-row"><time>00:59</time><p>那我这边只说我的初步调整</p></div>
+<div class="transcript-row"><time>01:01</time><p>我可能会来曲线这边去做一些明暗的处理</p></div>
+<div class="transcript-row"><time>01:06</time><p>那比如说</p></div>
+<div class="transcript-row"><time>01:06</time><p>我的初步的处理处理到这个程度</p></div>
+<div class="transcript-row"><time>01:08</time><p>请问此时在这个画面上</p></div>
+<div class="transcript-row"><time>01:10</time><p>你发现它有什么问题</p></div>
+<div class="transcript-row"><time>01:12</time><p>你想要实现肤色和环境中的水的隔离</p></div>
+<div class="transcript-row"><time>01:14</time><p>你要处理这个画面的什么部分</p></div>
+<div class="transcript-row"><time>01:16</time><p>这么重的蓝色</p></div>
+<div class="transcript-row"><time>01:17</time><p>它究竟是饱和的问题</p></div>
+<div class="transcript-row"><time>01:18</time><p>还是颜色的问题</p></div>
+<div class="transcript-row"><time>01:20</time><p>这个你要搞清楚</p></div>
+<div class="transcript-row"><time>01:21</time><p>那显然在这个画面里面</p></div>
+<div class="transcript-row"><time>01:22</time><p>我们初步看到的蓝色的话</p></div>
+<div class="transcript-row"><time>01:24</time><p>那即便我们把它的饱和都拉下来</p></div>
+<div class="transcript-row"><time>01:26</time><p>那这样的蓝色会被减弱</p></div>
+<div class="transcript-row"><time>01:27</time><p>但肤色的问题依旧没有被处理掉</p></div>
+<div class="transcript-row"><time>01:29</time><p>显然降低蓝色的饱和都不是</p></div>
+<div class="transcript-row"><time>01:31</time><p>我们手要处理的内容</p></div>
+<div class="transcript-row"><time>01:33</time><p>这个大家能懂</p></div>
+<div class="transcript-row"><time>01:34</time><p>第二种</p></div>
+<div class="transcript-row"><time>01:35</time><p>如果说是颜色的问题</p></div>
+<div class="transcript-row"><time>01:36</time><p>我们该怎么去评侯</p></div>
+<div class="transcript-row"><time>01:37</time><p>那大家一定要知道是</p></div>
+<div class="transcript-row"><time>01:38</time><p>不管你的皮肤要做</p></div>
+<div class="transcript-row"><time>01:39</time><p>比如说偏白色一点</p></div>
+<div class="transcript-row"><time>01:40</time><p>偏品色一点</p></div>
+<div class="transcript-row"><time>01:41</time><p>偏成黄一点的前提</p></div>
+<div class="transcript-row"><time>01:44</time><p>一定是要你的皮肤的颜色和水的颜色分离</p></div>
+<div class="transcript-row"><time>01:46</time><p>那分离成什么样子都可以</p></div>
+<div class="transcript-row"><time>01:48</time><p>但是它们绝对不能是颜色融在一起的</p></div>
+<div class="transcript-row"><time>01:51</time><p>那理解这个之后</p></div>
+<div class="transcript-row"><time>01:52</time><p>我们直接来前边串联一个节点</p></div>
+<div class="transcript-row"><time>01:54</time><p>大家来看在这个节点上</p></div>
+<div class="transcript-row"><time>01:56</time><p>想要实现隔离的话</p></div>
+<div class="transcript-row"><time>01:57</time><p>其实要做的只有一件事</p></div>
+<div class="transcript-row"><time>01:58</time><p>我要减弱这个部分的蓝色</p></div>
+<div class="transcript-row"><time>02:00</time><p>来到曲线上去做一个简单的调整</p></div>
+<div class="transcript-row"><time>02:03</time><p>这个简单的调整</p></div>
+<div class="transcript-row"><time>02:04</time><p>不需要一步到位把这个皮肤的颜色做好</p></div>
+<div class="transcript-row"><time>02:07</time><p>只需要完成初步的颜色隔离</p></div>
+<div class="transcript-row"><time>02:09</time><p>那它就是可以的</p></div>
+<div class="transcript-row"><time>02:10</time><p>那这一步大家能懂吗</p></div>
+<div class="transcript-row"><time>02:12</time><p>那我们之后的节点还会继续强化</p></div>
+<div class="transcript-row"><time>02:13</time><p>这个颜色分离的结果</p></div>
+<div class="transcript-row"><time>02:15</time><p>所以说我会首选LGB混合器这边</p></div>
+<div class="transcript-row"><time>02:17</time><p>继续放大这个颜色的分离</p></div>
+<div class="transcript-row"><time>02:18</time><p>这边的绿色有了</p></div>
+<div class="transcript-row"><time>02:19</time><p>所以说这个时候我要做的是</p></div>
+<div class="transcript-row"><time>02:21</time><p>一定是这样的调整</p></div>
+<div class="transcript-row"><time>02:22</time><p>要让它做到这种程度</p></div>
+<div class="transcript-row"><time>02:24</time><p>此时的颜色分离会比我们刚刚只做了一号节点</p></div>
+<div class="transcript-row"><time>02:27</time><p>它的颜色分离会更加明确</p></div>
+<div class="transcript-row"><time>02:28</time><p>当你完成这一步之后</p></div>
+<div class="transcript-row"><time>02:30</time><p>我们想把皮肤做成橙黄色</p></div>
+<div class="transcript-row"><time>02:32</time><p>此时皮肤是绿色</p></div>
+<div class="transcript-row"><time>02:33</time><p>你需要给它加什么色</p></div>
+<div class="transcript-row"><time>02:34</time><p>它就会过到橙黄色</p></div>
+<div class="transcript-row"><time>02:36</time><p>那我们在调色相纲上给大家说过的</p></div>
+<div class="transcript-row"><time>02:38</time><p>任何的颜色你不用去记相加或者说补色</p></div>
+<div class="transcript-row"><time>02:42</time><p>你直接去看色轮</p></div>
+<div class="transcript-row"><time>02:43</time><p>两个颜色相夹的这个颜色</p></div>
+<div class="transcript-row"><time>02:44</time><p>就是它相加的颜色</p></div>
+<div class="transcript-row"><time>02:46</time><p>如果你要得橙黄色的话</p></div>
+<div class="transcript-row"><time>02:48</time><p>此时是绿色</p></div>
+<div class="transcript-row"><time>02:48</time><p>你一定要需要给它加红</p></div>
+<div class="transcript-row"><time>02:49</time><p>所以说回到这边</p></div>
+<div class="transcript-row"><time>02:50</time><p>直接去给绿色里边去加大量的红</p></div>
+<div class="transcript-row"><time>02:54</time><p>加到什么程度</p></div>
+<div class="transcript-row"><time>02:55</time><p>加到皮肤</p></div>
+<div class="transcript-row"><time>02:56</time><p>你能看出来它有明显的这种橙黄色的时候</p></div>
+<div class="transcript-row"><time>03:00</time><p>那就OK</p></div>
+<div class="transcript-row"><time>03:01</time><p>那此时大家就可以看到</p></div>
+<div class="transcript-row"><time>03:02</time><p>皮肤就由刚刚的绿色转换回了一点点橙黄色</p></div>
+<div class="transcript-row"><time>03:06</time><p>那你的后续处理会是什么</p></div>
+<div class="transcript-row"><time>03:08</time><p>放大皮肤的这个颜色的饱和</p></div>
+<div class="transcript-row"><time>03:10</time><p>如果说你要橙黄色的话</p></div>
+<div class="transcript-row"><time>03:11</time><p>你需要给皮肤加红和加绿</p></div>
+<div class="transcript-row"><time>03:13</time><p>如果说你希望你的皮肤偏品色</p></div>
+<div class="transcript-row"><time>03:15</time><p>你是需要给皮肤减去一点点绿色</p></div>
+<div class="transcript-row"><time>03:19</time><p>皮肤减绿的话</p></div>
+<div class="transcript-row"><time>03:20</time><p>绿色的补色刚好是品色</p></div>
+<div class="transcript-row"><time>03:22</time><p>那在减的同时</p></div>
+<div class="transcript-row"><time>03:23</time><p>蓝色通到这边</p></div>
+<div class="transcript-row"><time>03:24</time><p>你要往上补</p></div>
+<div class="transcript-row"><time>03:25</time><p>可以根据自己的需求息控</p></div>
+<div class="transcript-row"><time>03:26</time><p>那这个时候大家就可以发现</p></div>
+<div class="transcript-row"><time>03:28</time><p>你的颜色就由最开始的这个样子</p></div>
+<div class="transcript-row"><time>03:31</time><p>已经分离到这个程度了</p></div>
+<div class="transcript-row"><time>03:33</time><p>当你一旦到达这个程度</p></div>
+<div class="transcript-row"><time>03:34</time><p>你其实后边就都会调了</p></div>
+<div class="transcript-row"><time>03:35</time><p>背景的蓝色</p></div>
+<div class="transcript-row"><time>03:36</time><p>我觉得它的饱和不够</p></div>
+<div class="transcript-row"><time>03:37</time><p>我背景的蓝青色的饱和更高一点</p></div>
+<div class="transcript-row"><time>03:40</time><p>OK</p></div>
+<div class="transcript-row"><time>03:40</time><p>如果说我觉得皮肤的此时得到这个颜色</p></div>
+<div class="transcript-row"><time>03:43</time><p>我觉得它不够强</p></div>
+<div class="transcript-row"><time>03:44</time><p>那你要做什么</p></div>
+<div class="transcript-row"><time>03:45</time><p>你一定要做的是这个东西</p></div>
+<div class="transcript-row"><time>03:46</time><p>那你可以看到</p></div>
+<div class="transcript-row"><time>03:47</time><p>皮肤这个颜色就会被进一步的增强</p></div>
+<div class="transcript-row"><time>03:49</time><p>那这个时候你会发现</p></div>
+<div class="transcript-row"><time>03:50</time><p>你后续所有的调整就会特别好做了</p></div>
+<div class="transcript-row"><time>03:52</time><p>比如说拆分曲线一些明暗的调整</p></div>
+<div class="transcript-row"><time>03:54</time><p>画面噪点的问题</p></div>
+<div class="transcript-row"><time>03:55</time><p>想要做前置的降噪</p></div>
+<div class="transcript-row"><time>03:56</time><p>再或者说大家在做调色的时候</p></div>
+<div class="transcript-row"><time>03:58</time><p>经常会喜欢做的就是一些穿过折罩</p></div>
+<div class="transcript-row"><time>04:01</time><p>这个时候你都可以随便去加了</p></div>
+<div class="transcript-row"><time>04:03</time><p>因为你的颜色分离已经相对做得不错了</p></div>
+<div class="transcript-row"><time>04:05</time><p>那具体到这里边颜色细节的问题</p></div>
+<div class="transcript-row"><time>04:07</time><p>在每一个节点里边</p></div>
+<div class="transcript-row"><time>04:08</time><p>你可以细细的再去打磨你的竖直</p></div>
+<div class="transcript-row"><time>04:11</time><p>就可以回到我们最开始的这个节点</p></div>
+<div class="transcript-row"><time>04:14</time><p>这不就是我们已经搭建好的节点内容吗</p></div>
+<div class="transcript-row"><time>04:16</time><p>后边简单曲线做了一点点对比</p></div>
+<div class="transcript-row"><time>04:18</time><p>然后最后就是最简单的一些局部调整</p></div>
+<div class="transcript-row"><time>04:21</time><p>你想做就做不想做就不做</p></div>
+<div class="transcript-row"><time>04:23</time><p>两个节点这个好理解吗</p></div>
+<div class="transcript-row"><time>04:24</time><p>好了</p></div>
+<div class="transcript-row"><time>04:25</time><p>那这个视频到这也就给大家去讲这么多</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

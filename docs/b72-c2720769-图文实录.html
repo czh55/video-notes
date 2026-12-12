@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="前两天发了一个这个网页；复原图从来只是一种说法；流程是啥。">
+<title>让图片变3D交互网页｜3分钟学会｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>让图片变3D交互网页｜3分钟学会</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分59秒</span>
+    <span class="meta-tag tag-topic">学习 · 方法 · 表达</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/x2P0XOXuDP" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">前两天发了一个这个网页</a>
+<a href="#ch2">那就只剩下用AI跑图这一条路了</a>
+<a href="#ch3">右远处按能溶进纸色最后一层蜡纹</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>前两天发了一个这个网页；复原图从来只是一种说法；流程是啥。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:19]</span><div><strong>前两天发了一个这个网页</strong><p>00:00到01:19，画面上先后出现「前两天发了一个这个网页」；「复原图从来只是一种说法」；「流程是啥」；「手这一是出土的石头，头夜了，下」；「左：55广角，前后被拉开，右：26长重，深压」。同一时段口播说到「前两天发了一个这个网页看到有不少朋友对他的制作流程比较感兴趣」；「今天就和大家聊聊我是怎么做这个网页的流程是啥用到了哪些工具」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:19–02:39]</span><div><strong>那就只剩下用AI跑图这一条路了</strong><p>01:19到02:39，画面上先后出现「那就只剩下用AI跑图这一条路了」；「它相对来讲可以让美术变得更可控」；「复原图从来只是一种说法」；「就是比较想要水彩水墨的那种氛围」；「那把我这个场景拆开的所有」。同一时段口播说到「它相对来讲可以让美术变得更可控不会把美术交给代码任由代码跑先」；「那我做这个西夏灵的项目就是比较想要水彩水墨的那种氛围当然这个氛围也是多次和AI聊出来的」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:39–03:58]</span><div><strong>右远处按能溶进纸色最后一层蜡纹</strong><p>02:39到03:58，画面上先后出现「右远处按能溶进纸色最后一层蜡纹」；「后的像素比来定，别拉伸。沿乙轴把它们从近到远错开排：最远的天际线放到一百米开外，中景」；「排，地面草独用一联骑平药面片或者」；「档排在中间，最近的元件放在相机前十几米，同一档里的东西在×和乙上再各自错开一点，不要整整齐齐站成一」；「还处按距离溶进抵色：最后一级纹」。同一时段口播说到「第二个就是相机设置如果用默认的广角的话它会把前后拉得太开」；「看着就容易像一块平面图就没有那种透视的感觉所以需要让它用长焦把纵声压平」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>前两天发了一个这个网页</li><li>那就只剩下用AI跑图这一条路了</li><li>右远处按能溶进纸色最后一层蜡纹</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>前两天发了一个这个网页</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:19</span>前两天发了一个这个网页</h2><p>00:00到01:19，画面上先后出现「前两天发了一个这个网页」；「复原图从来只是一种说法」；「流程是啥」；「手这一是出土的石头，头夜了，下」；「左：55广角，前后被拉开，右：26长重，深压」。同一时段口播说到「前两天发了一个这个网页看到有不少朋友对他的制作流程比较感兴趣」；「今天就和大家聊聊我是怎么做这个网页的流程是啥用到了哪些工具」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c2720769/shot-01.jpg" alt="复原图从来只是一种说法" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:14] 复原图从来只是一种说法</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/08e3b1a7ff63.mp3" type="button" aria-label="Play English audio">🔊</button><span>a restored image is only ever one account</span></div>
+<audio class="cap-audio" src="audio/08e3b1a7ff63.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c2720769/shot-02.jpg" alt="距高雾让远处的东西溶进天空底色里" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:44] 距高雾让远处的东西溶进天空底色里</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/6d6e02dcdf66.mp3" type="button" aria-label="Play English audio">🔊</button><span>distance haze makes far things dissolve into the sky&#x27;s base color</span></div>
+<audio class="cap-audio" src="audio/6d6e02dcdf66.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c2720769/shot-03.jpg" alt="党项人在这里立国一百八十九年" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:14] 党项人在这里立国一百八十九年</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b2e6e79669d6.mp3" type="button" aria-label="Play English audio">🔊</button><span>the Tangut people founded a state here for 189 years</span></div>
+<audio class="cap-audio" src="audio/b2e6e79669d6.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:19–02:39</span>那就只剩下用AI跑图这一条路了</h2><p>01:19到02:39，画面上先后出现「那就只剩下用AI跑图这一条路了」；「它相对来讲可以让美术变得更可控」；「复原图从来只是一种说法」；「就是比较想要水彩水墨的那种氛围」；「那把我这个场景拆开的所有」。同一时段口播说到「它相对来讲可以让美术变得更可控不会把美术交给代码任由代码跑先」；「那我做这个西夏灵的项目就是比较想要水彩水墨的那种氛围当然这个氛围也是多次和AI聊出来的」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c2720769/shot-04.jpg" alt="那把我这个场景拆开的所有" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:44] 那把我这个场景拆开的所有</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8b259dd47b46.mp3" type="button" aria-label="Play English audio">🔊</button><span>then all the parts that split this scene of mine</span></div>
+<audio class="cap-audio" src="audio/8b259dd47b46.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c2720769/shot-05.jpg" alt="底色：取四条边框像素的中位数当作纸色，再算每个像素离这个底色有多远" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:14] 底色：取四条边框像素的中位数当作纸色，再算每个像素离这个底色有多远</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/1cb1eca30338.mp3" type="button" aria-label="Play English audio">🔊</button><span>base color: take the median of pixels on the four borders as paper color, then measure how far each pixel is from that base</span></div>
+<audio class="cap-audio" src="audio/1cb1eca30338.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:39–03:58</span>右远处按能溶进纸色最后一层蜡纹</h2><p>02:39到03:58，画面上先后出现「右远处按能溶进纸色最后一层蜡纹」；「后的像素比来定，别拉伸。沿乙轴把它们从近到远错开排：最远的天际线放到一百米开外，中景」；「排，地面草独用一联骑平药面片或者」；「档排在中间，最近的元件放在相机前十几米，同一档里的东西在×和乙上再各自错开一点，不要整整齐齐站成一」；「还处按距离溶进抵色：最后一级纹」。同一时段口播说到「第二个就是相机设置如果用默认的广角的话它会把前后拉得太开」；「看着就容易像一块平面图就没有那种透视的感觉所以需要让它用长焦把纵声压平」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-c2720769/shot-06.jpg" alt="后的像素比来定，别拉伸" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:44] 后的像素比来定，别拉伸</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/372472d6f111.mp3" type="button" aria-label="Play English audio">🔊</button><span>set by the later pixel ratio; do not stretch</span></div>
+<audio class="cap-audio" src="audio/372472d6f111.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c2720769/shot-07.jpg" alt="右：远处按距高准进纸色，最后叠一层纸纹" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:13] 右：远处按距高准进纸色，最后叠一层纸纹</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/70c936f18b20.mp3" type="button" aria-label="Play English audio">🔊</button><span>right: distant areas move toward paper color by distance haze, then overlay a paper texture</span></div>
+<audio class="cap-audio" src="audio/70c936f18b20.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-c2720769/shot-08.jpg" alt="这条轮事是推的，不是挖的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:43] 这条轮事是推的，不是挖的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/5dae193f9280.mp3" type="button" aria-label="Play English audio">🔊</button><span>this line was pushed, not dug out</span></div>
+<audio class="cap-audio" src="audio/5dae193f9280.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（112段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>前两天发了一个这个网页</p></div>
+<div class="transcript-row"><time>00:01</time><p>看到有不少朋友对他的制作流程比较感兴趣</p></div>
+<div class="transcript-row"><time>00:04</time><p>今天就和大家聊聊我是怎么做这个网页的流程</p></div>
+<div class="transcript-row"><time>00:08</time><p>是啥用到了哪些工具</p></div>
+<div class="transcript-row"><time>00:10</time><p>当然我之前多次说过</p></div>
+<div class="transcript-row"><time>00:12</time><p>我讲的教程不会让你去登出来一个和我这个一样的</p></div>
+<div class="transcript-row"><time>00:15</time><p>我觉得那个没什么意思</p></div>
+<div class="transcript-row"><time>00:17</time><p>你也很难学到开发思路去设计自己的网页</p></div>
+<div class="transcript-row"><time>00:19</time><p>不过我依然会努力让整个学习过程无痛</p></div>
+<div class="transcript-row"><time>00:22</time><p>简单好上手</p></div>
+<div class="transcript-row"><time>00:23</time><p>那这个网页的开发流程简单</p></div>
+<div class="transcript-row"><time>00:25</time><p>说的话就两个东西</p></div>
+<div class="transcript-row"><time>00:26</time><p>先用AI跑图片资产</p></div>
+<div class="transcript-row"><time>00:28</time><p>再让agent学代码去摆放图片</p></div>
+<div class="transcript-row"><time>00:30</time><p>去给图片增加交互动效</p></div>
+<div class="transcript-row"><time>00:32</time><p>你们看到这个网页里面像什么城墙</p></div>
+<div class="transcript-row"><time>00:35</time><p>还有石像</p></div>
+<div class="transcript-row"><time>00:36</time><p>还有灌木呀土石堆这些都是2D图</p></div>
+<div class="transcript-row"><time>00:40</time><p>摆出来的尾3D没有一个3D模型</p></div>
+<div class="transcript-row"><time>00:42</time><p>先说跑图这个部分</p></div>
+<div class="transcript-row"><time>00:43</time><p>首先这属于是我想偷懒但失败之后的无奈之举</p></div>
+<div class="transcript-row"><time>00:48</time><p>虽然我做过挺多的前段项目了</p></div>
+<div class="transcript-row"><time>00:50</time><p>可是一到干活的时候还是希望one shot的一把爽缩</p></div>
+<div class="transcript-row"><time>00:53</time><p>那出来的结果显然就不可能好的嘛</p></div>
+<div class="transcript-row"><time>00:56</time><p>就是这种意料之内的代码集合美术</p></div>
+<div class="transcript-row"><time>00:58</time><p>也就是所谓的没有风格</p></div>
+<div class="transcript-row"><time>01:00</time><p>模型也都是方块拼的没有质感</p></div>
+<div class="transcript-row"><time>01:02</time><p>这也是为啥有的朋友用那种爆款one shot的提示词</p></div>
+<div class="transcript-row"><time>01:05</time><p>说不出来那种人家吓到瘫痪的效果</p></div>
+<div class="transcript-row"><time>01:08</time><p>因为人家根本不是用的one shot跑的呀</p></div>
+<div class="transcript-row"><time>01:10</time><p>那说回我这个项目其实本来是很适合走3D模型的</p></div>
+<div class="transcript-row"><time>01:13</time><p>我之前也做过多期聊3D的教程</p></div>
+<div class="transcript-row"><time>01:16</time><p>但是我懒得弄</p></div>
+<div class="transcript-row"><time>01:18</time><p>那就只剩下用AI跑图这条路了</p></div>
+<div class="transcript-row"><time>01:20</time><p>用AI跑图它有个好处</p></div>
+<div class="transcript-row"><time>01:22</time><p>它相对来讲可以让美术变得更可控</p></div>
+<div class="transcript-row"><time>01:25</time><p>不会把美术交给代码任由代码跑先</p></div>
+<div class="transcript-row"><time>01:27</time><p>那我做这个西夏灵的项目</p></div>
+<div class="transcript-row"><time>01:29</time><p>就是比较想要水彩水墨的那种氛围</p></div>
+<div class="transcript-row"><time>01:32</time><p>当然这个氛围也是多次和AI聊出来的</p></div>
+<div class="transcript-row"><time>01:34</time><p>一开始我也不知道要做啥</p></div>
+<div class="transcript-row"><time>01:36</time><p>所以大家做项目开始写代码前</p></div>
+<div class="transcript-row"><time>01:38</time><p>也可以和AI多聊几轮</p></div>
+<div class="transcript-row"><time>01:41</time><p>会非常有帮助</p></div>
+<div class="transcript-row"><time>01:42</time><p>那把我这个场景拆开的所有图片</p></div>
+<div class="transcript-row"><time>01:44</time><p>子船都需要一张一张去跑</p></div>
+<div class="transcript-row"><time>01:46</time><p>才便于后面的抠图和分层摆放</p></div>
+<div class="transcript-row"><time>01:48</time><p>这里的图片模型的话</p></div>
+<div class="transcript-row"><time>01:51</time><p>我自己的话用的是NANA还有GPT image 2</p></div>
+<div class="transcript-row"><time>01:55</time><p>还有SD5其实都行</p></div>
+<div class="transcript-row"><time>01:57</time><p>那这种偏国风一点的话</p></div>
+<div class="transcript-row"><time>01:59</time><p>可能SD5效果会稍微好一点</p></div>
+<div class="transcript-row"><time>02:01</time><p>图片准备好了以后</p></div>
+<div class="transcript-row"><time>02:02</time><p>第二步就是让Agent帮你搭场景</p></div>
+<div class="transcript-row"><time>02:04</time><p>如果你的电脑没有Agent</p></div>
+<div class="transcript-row"><time>02:05</time><p>可能需要先装一个</p></div>
+<div class="transcript-row"><time>02:06</time><p>这个现在很多的相关教程</p></div>
+<div class="transcript-row"><time>02:08</time><p>我觉得可以自己去看一下</p></div>
+<div class="transcript-row"><time>02:10</time><p>反正主流的话就是Codex</p></div>
+<div class="transcript-row"><time>02:12</time><p>还有那几个国内的</p></div>
+<div class="transcript-row"><time>02:14</time><p>那在模型的选择上</p></div>
+<div class="transcript-row"><time>02:15</time><p>做这种设计到前端开发3D场景的常任务</p></div>
+<div class="transcript-row"><time>02:18</time><p>OPUS5 Max和K3 Max</p></div>
+<div class="transcript-row"><time>02:20</time><p>在这个阶段会一直是我的首选</p></div>
+<div class="transcript-row"><time>02:23</time><p>用起来会省事很多</p></div>
+<div class="transcript-row"><time>02:24</time><p>好了不管你用什么Agent</p></div>
+<div class="transcript-row"><time>02:25</time><p>都可以在对话框里用这个方法</p></div>
+<div class="transcript-row"><time>02:27</time><p>这个提示词里面大概就是</p></div>
+<div class="transcript-row"><time>02:29</time><p>让Agent写代码做三件事情</p></div>
+<div class="transcript-row"><time>02:31</time><p>第一件事情就是负责空间排布</p></div>
+<div class="transcript-row"><time>02:35</time><p>这个需要让Agent把刚才跑的图</p></div>
+<div class="transcript-row"><time>02:37</time><p>从前到后错开摆放</p></div>
+<div class="transcript-row"><time>02:39</time><p>这个主要为了让整个场景的</p></div>
+<div class="transcript-row"><time>02:41</time><p>前后纵声先冲起来</p></div>
+<div class="transcript-row"><time>02:44</time><p>第二个就是相机设置</p></div>
+<div class="transcript-row"><time>02:46</time><p>如果用默认的广角的话</p></div>
+<div class="transcript-row"><time>02:47</time><p>它会把前后拉得太开</p></div>
+<div class="transcript-row"><time>02:49</time><p>看着就容易像一块平面图</p></div>
+<div class="transcript-row"><time>02:51</time><p>就没有那种透视的感觉</p></div>
+<div class="transcript-row"><time>02:53</time><p>所以需要让它用长焦把纵声压平</p></div>
+<div class="transcript-row"><time>02:55</time><p>这样鼠标在滚动镜头的时候</p></div>
+<div class="transcript-row"><time>02:57</time><p>那种3D的视察效果才会出来</p></div>
+<div class="transcript-row"><time>02:59</time><p>第三个就是氛围</p></div>
+<div class="transcript-row"><time>03:01</time><p>这里需要让它写Shadow</p></div>
+<div class="transcript-row"><time>03:02</time><p>把远处的图按照不同的距离</p></div>
+<div class="transcript-row"><time>03:05</time><p>融进背景的底色里面</p></div>
+<div class="transcript-row"><time>03:07</time><p>这个会让图片看起来融合得更自然一点</p></div>
+<div class="transcript-row"><time>03:10</time><p>它让它看起来更像一个整体</p></div>
+<div class="transcript-row"><time>03:11</time><p>而不是很分散的一张一张的图</p></div>
+<div class="transcript-row"><time>03:14</time><p>贴上去的那种感觉</p></div>
+<div class="transcript-row"><time>03:15</time><p>这些听起来可能有点复杂</p></div>
+<div class="transcript-row"><time>03:16</time><p>不过没关系</p></div>
+<div class="transcript-row"><time>03:17</time><p>你直接复制我这个提示词到你的Agen里面去</p></div>
+<div class="transcript-row"><time>03:19</time><p>就可以实现的大差不差</p></div>
+<div class="transcript-row"><time>03:22</time><p>当然前提是你也和我用一样的Harness</p></div>
+<div class="transcript-row"><time>03:25</time><p>还有模型</p></div>
+<div class="transcript-row"><time>03:25</time><p>这样下来一个带景深和视察的3D场景</p></div>
+<div class="transcript-row"><time>03:28</time><p>那种基础的体验基本就能出来</p></div>
+<div class="transcript-row"><time>03:30</time><p>剩下的工作就是多轮对话</p></div>
+<div class="transcript-row"><time>03:32</time><p>慢慢打磨细节了</p></div>
+<div class="transcript-row"><time>03:33</time><p>所以总结下来</p></div>
+<div class="transcript-row"><time>03:34</time><p>其实这套开发思路其实特别清晰</p></div>
+<div class="transcript-row"><time>03:37</time><p>原则就是无痛实现尾3D的效果</p></div>
+<div class="transcript-row"><time>03:40</time><p>不用去刻3D模型</p></div>
+<div class="transcript-row"><time>03:42</time><p>所有的核心的美术都是来自2D图片资产</p></div>
+<div class="transcript-row"><time>03:45</time><p>那在空间排布和代码上</p></div>
+<div class="transcript-row"><time>03:47</time><p>全都交给Agen让他去完成</p></div>
+<div class="transcript-row"><time>03:49</time><p>这样的话</p></div>
+<div class="transcript-row"><time>03:50</time><p>其实后面不管你要做什么样的风格画的网页</p></div>
+<div class="transcript-row"><time>03:54</time><p>其实用这个方法都比较容易搞定</p></div>
+<div class="transcript-row"><time>03:56</time><p>好了就这样吧</p></div>
+<div class="transcript-row"><time>03:56</time><p>有问题我们再说</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

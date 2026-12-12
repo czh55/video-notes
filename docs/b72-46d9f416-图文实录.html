@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="同一只老鼠，不同生物，反应各不一样；把4维的描述，变成3维的感受；这种领域之间的切换，真算起来很复杂。">
+<title>矩阵乘法，到底在干什么？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>矩阵乘法，到底在干什么？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分19秒</span>
+    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/2jEOfBTJMvJ" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">同一只老鼠，不同生物，反应各不一样</a>
+<a href="#ch2">心动这一行：0.63。三行，就是y，个头小毛茸茸</a>
+<a href="#ch3">你只用看：进去几维，出来几维</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>同一只老鼠，不同生物，反应各不一样；把4维的描述，变成3维的感受；这种领域之间的切换，真算起来很复杂。</p>
+  <h3>知识结构</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–01:06]</span><div><strong>同一只老鼠，不同生物，反应各不一样</strong><p>00:00到01:06，画面上先后出现「同一只老鼠，不同生物，反应各不一样」；「把4维的描述，变成3维的感受」；「这种领域之间的切换，真算起来很复杂」；「x乘上它，出来的3个数，正好对上反应」；「描述得再细一点，多加几维：」。同一时段口播说到「欲振相承你算得很快可它到底在干什么咱先看这只老鼠同一只老鼠不同生物反应各不一样」；「每种生物都有复杂的感知机制把四维的描述变成三维的感受领域之间的切换算起来很复杂」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:06–02:12]</span><div><strong>心动这一行：0.63。三行，就是y，个头小毛茸茸</strong><p>01:06到02:12，画面上先后出现「心动这一行：0.63。三行，就是y，个头小毛茸茸」；「各取一列再加起来，个头小毛茸茸」；「猫心里的这张表，是打个比方」；「可人的眼晴里，真有这么一张表」；「七种颜色各有多强，7个数，就是x」。同一时段口播说到「各取一列再加起来还是这三个数猫心里这张表是打个比方可人的眼睛里真有这么一张表」；「哪一束光红成黄绿青蓝紫七种颜色各多强七个树是X光进了眼睛」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:12–03:18]</span><div><strong>你只用看：进去几维，出来几维</strong><p>02:12到03:18，画面上先后出现「你只用看：进去几维，出来几维」；「矮胖：降维」；「它在切换领域，也在切换维度：」；「这才是矩阵乘法的直觉」；「两边都叫得出名字，到处都在换领域：」。同一时段口播说到「高瘦的进二围是升围它在切换领域也在切换维度这才是矩阵惩罚的直觉」；「到处都在换领域有的两边有名字推荐一边是商品特征便宜好看另一边是」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
+
+  <div class="steps"><strong>总步骤</strong><ol><li>同一只老鼠，不同生物，反应各不一样</li><li>心动这一行：0.63。三行，就是y，个头小毛茸茸</li><li>你只用看：进去几维，出来几维</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>同一只老鼠，不同生物，反应各不一样</p></div>
+  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–01:06</span>同一只老鼠，不同生物，反应各不一样</h2><p>00:00到01:06，画面上先后出现「同一只老鼠，不同生物，反应各不一样」；「把4维的描述，变成3维的感受」；「这种领域之间的切换，真算起来很复杂」；「x乘上它，出来的3个数，正好对上反应」；「描述得再细一点，多加几维：」。同一时段口播说到「欲振相承你算得很快可它到底在干什么咱先看这只老鼠同一只老鼠不同生物反应各不一样」；「每种生物都有复杂的感知机制把四维的描述变成三维的感受领域之间的切换算起来很复杂」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-46d9f416/shot-01.jpg" alt="把4维的描述，变成3维的感受" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:12] 把4维的描述，变成3维的感受</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/0f4dd76a076b.mp3" type="button" aria-label="Play English audio">🔊</button><span>turn a 4-dimensional description into a 3-dimensional feeling</span></div>
+<audio class="cap-audio" src="audio/0f4dd76a076b.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-46d9f416/shot-02.jpg" alt="谁的感知看到谁，y=Wx就是矩阵乘法：" loading="lazy"><figcaption>[00:37] 谁的感知看到谁，y=Wx就是矩阵乘法：</figcaption></figure><figure><img src="assets/b72-46d9f416/shot-03.jpg" alt="1和0.5最大：猫想吃又小又会窜的" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:02] 1和0.5最大：猫想吃又小又会窜的</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/d6c49f29f545.mp3" type="button" aria-label="Play English audio">🔊</button><span>1 and 0.5 are largest: the cat wants something small that can dart</span></div>
+<audio class="cap-audio" src="audio/d6c49f29f545.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">01:06–02:12</span>心动这一行：0.63。三行，就是y，个头小毛茸茸</h2><p>01:06到02:12，画面上先后出现「心动这一行：0.63。三行，就是y，个头小毛茸茸」；「各取一列再加起来，个头小毛茸茸」；「猫心里的这张表，是打个比方」；「可人的眼晴里，真有这么一张表」；「七种颜色各有多强，7个数，就是x」。同一时段口播说到「各取一列再加起来还是这三个数猫心里这张表是打个比方可人的眼睛里真有这么一张表」；「哪一束光红成黄绿青蓝紫七种颜色各多强七个树是X光进了眼睛」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-46d9f416/shot-04.jpg" alt="七种颜色各有多强，7个数，就是x" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:26] 七种颜色各有多强，7个数，就是x</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e89caa159d24.mp3" type="button" aria-label="Play English audio">🔊</button><span>how strong each of the seven colors is; those 7 numbers are x</span></div>
+<audio class="cap-audio" src="audio/e89caa159d24.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-46d9f416/shot-05.jpg" alt="换算表：光的领域→眼晴的领域" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:51] 换算表：光的领域→眼晴的领域</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2f43986fcbeb.mp3" type="button" aria-label="Play English audio">🔊</button><span>conversion table: the domain of light to the domain of the eye</span></div>
+<audio class="cap-audio" src="audio/2f43986fcbeb.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">02:12–03:18</span>你只用看：进去几维，出来几维</h2><p>02:12到03:18，画面上先后出现「你只用看：进去几维，出来几维」；「矮胖：降维」；「它在切换领域，也在切换维度：」；「这才是矩阵乘法的直觉」；「两边都叫得出名字，到处都在换领域：」。同一时段口播说到「高瘦的进二围是升围它在切换领域也在切换维度这才是矩阵惩罚的直觉」；「到处都在换领域有的两边有名字推荐一边是商品特征便宜好看另一边是」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-46d9f416/shot-06.jpg" alt="你只用看：进去几维，出来几维" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:16] 你只用看：进去几维，出来几维</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b700ea201276.mp3" type="button" aria-label="Play English audio">🔊</button><span>you only need to see how many dimensions go in and how many come out</span></div>
+<audio class="cap-audio" src="audio/b700ea201276.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-46d9f416/shot-07.jpg" alt="真的推荐：几十个特征→几百万人的打分，P是&quot;几百万×几十" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:41] 真的推荐：几十个特征→几百万人的打分，P是&quot;几百万×几十</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/d6fc6b865984.mp3" type="button" aria-label="Play English audio">🔊</button><span>a real recommendation: dozens of features to millions of scores; P is millions by dozens</span></div>
+<audio class="cap-audio" src="audio/d6fc6b865984.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-46d9f416/shot-08.jpg" alt="换过去的那边，叫不出名字" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:06] 换过去的那边，叫不出名字</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/5abb9ea58307.mp3" type="button" aria-label="Play English audio">🔊</button><span>the side it was converted into has no ready name</span></div>
+<audio class="cap-audio" src="audio/5abb9ea58307.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>口述/画面要点（124段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>欲振相承你算得很快</p></div>
+<div class="transcript-row"><time>00:02</time><p>可它到底在干什么</p></div>
+<div class="transcript-row"><time>00:04</time><p>咱先看这只老鼠</p></div>
+<div class="transcript-row"><time>00:06</time><p>同一只老鼠不同生物反应各不一样</p></div>
+<div class="transcript-row"><time>00:09</time><p>每种生物都有复杂的感知机制</p></div>
+<div class="transcript-row"><time>00:11</time><p>把四维的描述变成三维的感受</p></div>
+<div class="transcript-row"><time>00:14</time><p>领域之间的切换算起来很复杂</p></div>
+<div class="transcript-row"><time>00:17</time><p>但可以先用一个矩阵来表示</p></div>
+<div class="transcript-row"><time>00:19</time><p>W X乘上它</p></div>
+<div class="transcript-row"><time>00:21</time><p>出来的三个数正好对上反应</p></div>
+<div class="transcript-row"><time>00:23</time><p>描述的再细一点</p></div>
+<div class="transcript-row"><time>00:24</time><p>多加几维</p></div>
+<div class="transcript-row"><time>00:25</time><p>矩阵多几列</p></div>
+<div class="transcript-row"><time>00:26</time><p>出来还是这三维</p></div>
+<div class="transcript-row"><time>00:28</time><p>每种生物的矩阵是固定的</p></div>
+<div class="transcript-row"><time>00:30</time><p>左边换成别的动物</p></div>
+<div class="transcript-row"><time>00:32</time><p>右边照样出这三维</p></div>
+<div class="transcript-row"><time>00:35</time><p>Y等于W乘X</p></div>
+<div class="transcript-row"><time>00:37</time><p>就是矩阵乘法</p></div>
+<div class="transcript-row"><time>00:38</time><p>它到底在干什么</p></div>
+<div class="transcript-row"><time>00:40</time><p>先只看猫这一行</p></div>
+<div class="transcript-row"><time>00:41</time><p>写成矩阵</p></div>
+<div class="transcript-row"><time>00:42</time><p>进去的是老鼠的六个特征</p></div>
+<div class="transcript-row"><time>00:44</time><p>个头小毛茸茸会乱窜</p></div>
+<div class="transcript-row"><time>00:46</time><p>长尾巴会爬树叫声大</p></div>
+<div class="transcript-row"><time>00:48</time><p>出来的是猫的三种感受</p></div>
+<div class="transcript-row"><time>00:51</time><p>想吃害怕心动</p></div>
+<div class="transcript-row"><time>00:53</time><p>W把老鼠的特征换成了猫的感受</p></div>
+<div class="transcript-row"><time>00:56</time><p>横着独想吃这一行量一下老鼠</p></div>
+<div class="transcript-row"><time>00:59</time><p>一和0.5最大</p></div>
+<div class="transcript-row"><time>01:00</time><p>猫想吃又小又会窜</p></div>
+<div class="transcript-row"><time>01:02</time><p>害怕这一行</p></div>
+<div class="transcript-row"><time>01:03</time><p>个头小是-1</p></div>
+<div class="transcript-row"><time>01:04</time><p>越小越不怕</p></div>
+<div class="transcript-row"><time>01:05</time><p>心动这一行0.63</p></div>
+<div class="transcript-row"><time>01:07</time><p>三行就是三种感受</p></div>
+<div class="transcript-row"><time>01:09</time><p>竖着独会乱窜的0.9取这一列</p></div>
+<div class="transcript-row"><time>01:12</time><p>各取一列再加起来</p></div>
+<div class="transcript-row"><time>01:13</time><p>还是这三个数</p></div>
+<div class="transcript-row"><time>01:15</time><p>猫心里这张表是打个比方</p></div>
+<div class="transcript-row"><time>01:17</time><p>可人的眼睛里真有这么一张表</p></div>
+<div class="transcript-row"><time>01:20</time><p>哪一束光红成黄绿青蓝紫</p></div>
+<div class="transcript-row"><time>01:22</time><p>七种颜色各多强</p></div>
+<div class="transcript-row"><time>01:24</time><p>七个树是X</p></div>
+<div class="transcript-row"><time>01:25</time><p>光进了眼睛</p></div>
+<div class="transcript-row"><time>01:26</time><p>落在视网膜上</p></div>
+<div class="transcript-row"><time>01:28</time><p>可是外面的光有七种颜色</p></div>
+<div class="transcript-row"><time>01:30</time><p>感光的视追细胞却只有三种</p></div>
+<div class="transcript-row"><time>01:33</time><p>分别对蓝绿黄最敏感</p></div>
+<div class="transcript-row"><time>01:35</time><p>各被刺激多少</p></div>
+<div class="transcript-row"><time>01:37</time><p>三个树是Y</p></div>
+<div class="transcript-row"><time>01:38</time><p>W的每一格</p></div>
+<div class="transcript-row"><time>01:39</time><p>这种细胞对这种光多敏感</p></div>
+<div class="transcript-row"><time>01:42</time><p>同一束光</p></div>
+<div class="transcript-row"><time>01:43</time><p>颜色这边是七个树</p></div>
+<div class="transcript-row"><time>01:44</time><p>到了眼睛这边是三个树</p></div>
+<div class="transcript-row"><time>01:46</time><p>W把光的领域换成了眼睛的领域</p></div>
+<div class="transcript-row"><time>01:49</time><p>定下来后</p></div>
+<div class="transcript-row"><time>01:50</time><p>谁来都按这张表换</p></div>
+<div class="transcript-row"><time>01:52</time><p>换一束光</p></div>
+<div class="transcript-row"><time>01:53</time><p>左边变了</p></div>
+<div class="transcript-row"><time>01:54</time><p>右边跟着变</p></div>
+<div class="transcript-row"><time>01:56</time><p>猫的这张W</p></div>
+<div class="transcript-row"><time>01:57</time><p>不只能看老鼠</p></div>
+<div class="transcript-row"><time>01:58</time><p>仓鼠松鼠大狗猫</p></div>
+<div class="transcript-row"><time>02:00</time><p>每只一列</p></div>
+<div class="transcript-row"><time>02:02</time><p>矩阵成矩阵</p></div>
+<div class="transcript-row"><time>02:03</time><p>每一列都是猫的感受</p></div>
+<div class="transcript-row"><time>02:05</time><p>大狗出来是害怕</p></div>
+<div class="transcript-row"><time>02:06</time><p>另一只猫出来是心动</p></div>
+<div class="transcript-row"><time>02:08</time><p>看到矩阵惩罚</p></div>
+<div class="transcript-row"><time>02:09</time><p>先把怎么算扔掉</p></div>
+<div class="transcript-row"><time>02:11</time><p>算交给计算机</p></div>
+<div class="transcript-row"><time>02:13</time><p>你只用看</p></div>
+<div class="transcript-row"><time>02:14</time><p>进去几围</p></div>
+<div class="transcript-row"><time>02:15</time><p>出来几围</p></div>
+<div class="transcript-row"><time>02:16</time><p>矮胖的</p></div>
+<div class="transcript-row"><time>02:17</time><p>进六围</p></div>
+<div class="transcript-row"><time>02:18</time><p>出三围</p></div>
+<div class="transcript-row"><time>02:19</time><p>是降围</p></div>
+<div class="transcript-row"><time>02:20</time><p>高瘦的</p></div>
+<div class="transcript-row"><time>02:21</time><p>进二围</p></div>
+<div class="transcript-row"><time>02:22</time><p>是升围</p></div>
+<div class="transcript-row"><time>02:23</time><p>它在切换领域</p></div>
+<div class="transcript-row"><time>02:24</time><p>也在切换维度</p></div>
+<div class="transcript-row"><time>02:26</time><p>这才是矩阵惩罚的直觉</p></div>
+<div class="transcript-row"><time>02:29</time><p>到处都在换领域</p></div>
+<div class="transcript-row"><time>02:30</time><p>有的两边有名字</p></div>
+<div class="transcript-row"><time>02:32</time><p>推荐</p></div>
+<div class="transcript-row"><time>02:33</time><p>一边是商品特征</p></div>
+<div class="transcript-row"><time>02:34</time><p>便宜好看</p></div>
+<div class="transcript-row"><time>02:35</time><p>另一边是</p></div>
+<div class="transcript-row"><time>02:36</time><p>每个人给它打几分</p></div>
+<div class="transcript-row"><time>02:38</time><p>一行一个人的口味</p></div>
+<div class="transcript-row"><time>02:39</time><p>商品换到了人这边</p></div>
+<div class="transcript-row"><time>02:41</time><p>高竖一边是盒子长宽高</p></div>
+<div class="transcript-row"><time>02:43</time><p>各边一点</p></div>
+<div class="transcript-row"><time>02:44</time><p>另一边是体积和表面积</p></div>
+<div class="transcript-row"><time>02:46</time><p>变多少</p></div>
+<div class="transcript-row"><time>02:47</time><p>棒大以后</p></div>
+<div class="transcript-row"><time>02:48</time><p>弯的也是矩阵</p></div>
+<div class="transcript-row"><time>02:50</time><p>牙壳比矩阵</p></div>
+<div class="transcript-row"><time>02:51</time><p>还有的</p></div>
+<div class="transcript-row"><time>02:52</time><p>换过去那边</p></div>
+<div class="transcript-row"><time>02:53</time><p>没有名字</p></div>
+<div class="transcript-row"><time>02:54</time><p>神经网络</p></div>
+<div class="transcript-row"><time>02:55</time><p>一边是一张图的像素</p></div>
+<div class="transcript-row"><time>02:57</time><p>城上训练出来的矩阵</p></div>
+<div class="transcript-row"><time>02:59</time><p>出来几个竖</p></div>
+<div class="transcript-row"><time>03:00</time><p>每个是什么</p></div>
+<div class="transcript-row"><time>03:01</time><p>说不清</p></div>
+<div class="transcript-row"><time>03:02</time><p>没有名字的领域</p></div>
+<div class="transcript-row"><time>03:03</time><p>embedding</p></div>
+<div class="transcript-row"><time>03:04</time><p>一个词</p></div>
+<div class="transcript-row"><time>03:05</time><p>只有它内阁是1</p></div>
+<div class="transcript-row"><time>03:07</time><p>一成</p></div>
+<div class="transcript-row"><time>03:08</time><p>正好取出一列</p></div>
+<div class="transcript-row"><time>03:09</time><p>这个词的几个竖</p></div>
+<div class="transcript-row"><time>03:10</time><p>没有名字</p></div>
+<div class="transcript-row"><time>03:11</time><p>但依次进的词</p></div>
+<div class="transcript-row"><time>03:12</time><p>竖也进</p></div>
+<div class="transcript-row"><time>03:14</time><p>预阵成瓦</p></div>
+<div class="transcript-row"><time>03:15</time><p>换个领域</p></div>
+<div class="transcript-row"><time>03:16</time><p>看问题</p></div>
+</div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

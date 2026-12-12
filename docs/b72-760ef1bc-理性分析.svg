@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2087" viewBox="0 0 1320 2087">
+  <foreignObject x="0" y="0" width="1320" height="2087">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
+ul{padding-left:24px}
+.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
+.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
+.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
+.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
+.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
+.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
+th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
+td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
+      
+<div class="container">
+  <h1>本人研究生三年总结出的有效读文献方法：</h1>
+  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
+  <p class="summary-line">主包目前研三，前段时间一直在忙毕业论文和申博，最近终于在论文送审前顺利定稿。回顾这三年，阅读文献是贯穿始终的核心任务，踩过不少坑，也慢慢摸索出一套自己的方法，今</p>
+  <div class="card"><h3>童社区服</h3><p>第1/1页图上可确认的文字只有：童社区服、小狗的愿望、就是天天开心、1、Q rednote。这一页图上没有读出完整正文。笔记文字说明里写了：主包目前研三，前段时间一直在忙毕业论文和</p></div><div class="card"><h3>把各页收成结论</h3><p>这篇图文围绕「本人研究生三年总结出的有效读文献方法：」。笔记正文的核心是：主包目前研三，前段时间一直在忙毕业论文和申博，最近终于在论文送审前顺利定稿。回顾这三年，阅读文献是贯穿始终</p></div>
+  <div class="card"><h3>行动清单</h3><div class="action">主包目前研三，前段时间一直在忙毕业论文和申博，最近终于在论文送审前顺利定稿。回顾这三年，阅读文献<br/>我觉得刚开始看论文最大的痛点就是分辨不清楚什么是有效论文。其实大部分的文献都是copy来copy<br/>我的筛选逻辑是这样的：先用UPDF的文献搜索与图谱功能，输入我的研究主题，用一个可视化图谱，清晰<br/>通过这个图谱，我可以轻松锁定那些必读的顶刊和经典论文。在此基础上，再重点筛查近三年的研究动态，把<br/>最后快速初筛，通过快速阅读摘要、结论、图表这三个部分，迅速判断这篇文献是否符合需求</div>
+  <div class='pitfall'>不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
+  <div class='bound'>图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div>
+  </div>
+  <div class="conclusion"><h2>结论</h2><p>主包目前研三，前段时间一直在忙毕业论文和申博，最近终于在论文送审前顺利定稿。回顾这三年，阅读文献是贯穿始终的核心任务，踩过不少坑，也慢慢摸索出一套自己的方法，今</p></div>
+  <p class="footer">来源：小红书 · 曲奇大王 · 2026-12-12</p>
+</div>
+    </div>
+  </foreignObject>
+</svg>
