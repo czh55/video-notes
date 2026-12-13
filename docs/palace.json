@@ -18,109 +18,109 @@
      "slot": "N-2-1",
      "key": "topic:cat-color-grade",
      "kind": "topic",
-     "hook": "【待补】调色后期 · 核心观点"
+     "hook": "调色师拿橡皮擦颜色，先把曝光扶正"
     },
     {
      "slot": "N-2-2",
      "key": "topic:cat-photo",
      "kind": "topic",
-     "hook": "【待补】摄影拍摄 · 核心观点"
+     "hook": "摄影师举灯追光，喊模特只动小指"
     },
     {
      "slot": "N-2-3",
      "key": "topic:cat-video",
      "kind": "topic",
-     "hook": "【待补】视频制作 · 核心观点"
+     "hook": "剪辑师倒立搭金字塔，转场靠一拳"
     },
     {
      "slot": "N-2-4",
      "key": "topic:cat-workplace",
      "kind": "topic",
-     "hook": "【待补】职场表达 · 核心观点"
+     "hook": "复述员背着保险箱交付每一句承诺"
     },
     {
      "slot": "N-2-5",
      "key": "topic:cat-fashion",
      "kind": "topic",
-     "hook": "【待补】穿搭造型 · 核心观点"
+     "hook": "裁缝用放大镜数针脚，衣架排成廓形"
     },
     {
      "slot": "N-2-6",
      "key": "topic:cat-makeup",
      "kind": "topic",
-     "hook": "【待补】美妆化妆 · 核心观点"
+     "hook": "化妆刷当凿子，在脸上雕出骨相"
     },
     {
      "slot": "E-2-1",
      "key": "topic:cat-sports",
      "kind": "topic",
-     "hook": "【待补】运动动作 · 核心观点"
+     "hook": "泳者跑者共用一根腹横肌腰带"
     },
     {
      "slot": "E-2-2",
      "key": "topic:cat-coffee",
      "kind": "topic",
-     "hook": "【待补】咖啡手作 · 核心观点"
+     "hook": "八个浓缩杯扛着两根摆动的手指"
     },
     {
      "slot": "E-2-3",
      "key": "topic:cat-painting",
      "kind": "topic",
-     "hook": "【待补】绘画造型 · 核心观点"
+     "hook": "灰阶梯子上纯色颜料往近处爬"
     },
     {
      "slot": "E-2-4",
      "key": "topic:cat-film",
      "kind": "topic",
-     "hook": "【待补】影视视听 · 核心观点"
+     "hook": "放映机把情绪翻译成机位和音效"
     },
     {
      "slot": "E-2-5",
      "key": "topic:cat-auto-digital",
      "kind": "topic",
-     "hook": "【待补】汽车数码 · 核心观点"
+     "hook": "倒车时后轮先报到，悬挂按住轮胎"
     },
     {
      "slot": "E-2-6",
      "key": "topic:cat-home",
      "kind": "topic",
-     "hook": "【待补】家装空间 · 核心观点"
+     "hook": "三盏灯叠罗汉，米色墙往后退一步"
     },
     {
      "slot": "S-2-1",
      "key": "a6700-slog-sunrise-practice",
      "kind": "note",
-     "hook": "【待补】a6700 日出日落拍 S-Log："
+     "hook": "太阳刚冒头，ND镜片挡住高光溢出"
     },
     {
      "slot": "S-2-2",
      "key": "dachang-career-interview-playbook",
      "kind": "note",
-     "hook": "【待补】大厂应届选岗与面试打法：阿里 / 小"
+     "hook": "应届生举着八条清单闯四道面试门"
     },
     {
      "slot": "S-2-3",
      "key": "liuxi-monet-value-seeing",
      "kind": "note",
-     "hook": "【待补】留晞看印象派：明度、九调与「看见」"
+     "hook": "莫奈在倒影里数出明度九个台阶"
     },
     {
      "slot": "S-2-4",
      "key": "color-grade-retouch-mnemonics",
      "kind": "note",
-     "hook": "【待补】调色与修图双二十口诀"
+     "hook": "四十句口诀排队：先修皮再讲故事"
     },
     {
      "slot": "S-2-5",
      "key": "log-color-grading-notes",
      "kind": "note",
-     "hook": "【待补】Log 调色与色彩管理"
+     "hook": "灰蒙Log片吞下LUT，吐出标准色彩"
     },
     {
      "slot": "S-2-6",
      "key": "davinci-colorist-workflow",
      "kind": "note",
-     "hook": "【待补】达芬奇调色师操作动线"
+     "hook": "调色师沿九站地铁线从节点坐到交付"
     }
    ]
   },
