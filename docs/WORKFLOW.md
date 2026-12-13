@@ -967,8 +967,21 @@ XML 注意事项：
    - 分房错了可写 `{"hook": "...", "room": "coffee"}`；`room` 只在**首次入住**时生效
    - 新条目**不得以「【待补】」占位钩子发布**
 2. **生成**：`python3 scripts/build_palace.py`（默认读取 `scripts/palace-hooks/*.json`）。输出 `rooms= loci= added= pending_hooks= missing=`，确认 `added` 等于本批条数；`+ slug` 列表会显示新位点
-3. **校验**：再跑 `python3 scripts/build_palace.py --check`，退出码必须为 0（无未入住、无失效位点）
-4. **只增不挪**：已有位点、钩子、关系线、必记 3 条、房间坐标和路线永不重排；房间满 72 位自动开 II/III 隔间。不要删除 `docs/palace.json` 重新生成
+3. **校验**：再跑 `python3 scripts/build_palace.py --check --base-ref origin/main`，退出码必须为 0：无未入住、无失效位点，且相对 `main` 新增的位点没有「【待补】」钩子。GitHub Pages 部署前会跑同一检查（`palace-check` 任务），不通过就不部署
+4. **只增不挪**：已有位点、钩子、关系线、必记 3 条、房间坐标和路线永不重排；房间满 72 位自动开 II/III 隔间。不要删除 `docs/palace.json` 重新生成。唯一例外：杂物间里钩子仍是「【待补】」的条目尚未形成记忆，一旦有更合适的房间会自动搬走（输出 `→ 杂物间搬家`）
+
+### 分房规则与新类别
+
+- 分房依据 `docs/taxonomy.json`：每个受控主类都带 `"palace": {"room": "房间 id"}`。`primary: other` 的条目按 `build_palace.py` 里的标签/标题关键词（`OTHER_RULES`）就近分房，都不命中才进**杂物间**
+- **杂物间是孵化区**：暂时分不进主题的条目先住这里，钩子照写、回忆照走。同一标签攒到 8 条时，脚本输出 `? 建议开新房：…`
+- **新增类别**（例如 `pet`）：在 `taxonomy.json` 的 `primaries` 里加主类时必须同时配房间，否则 `build_palace.py` 直接报错退出：
+  ```json
+  { "id": "pet", "label": "萌宠", "description": "…", "palace": { "room": "pet", "name": "萌宠 宠物屋", "theme": "pet" } }
+  ```
+  - `name`/`theme` 表示新开一间房，追加在路线末尾、占地图上下一个空地块；只写 `room` 表示并入已有房间
+  - 杂物间里属于新类别、且钩子还没写的条目会自动搬进新房；已写钩子的保持原位
+  - 新主题没有专属颜色和摆件时，前端用灰色与默认木箱摆件；需要时在 `docs/palace/rooms.js` 的 `THEME_COLORS` 与 `buildProp` 里补
+  - 新房间的必记 3 条取自 `category-summaries/content.json` 对应主类的前三个观点（跑完 `generate-category-summaries.py` 后再跑一次 `build_palace.py` 即可补上）；新类目导读会作为专栏位点进入入口大厅，同样要写钩子
 5. 可选：在 `docs/palace.json` 的 `links` 里补关系线 `{"from": slugA, "to": slugB, "type": "延伸|对立|因果", "note": "≤20字"}`
 
 ---

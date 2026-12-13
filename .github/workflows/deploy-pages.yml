@@ -15,7 +15,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  palace-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # 所有条目已入住宫殿、taxonomy 主类都有房间、本次推送新增的位点不带待补钩子
+      - name: Memory palace check
+        run: python3 scripts/build_palace.py --check --base-ref "${{ github.event.before }}"
+
   deploy:
+    needs: palace-check
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

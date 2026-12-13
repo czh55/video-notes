@@ -5,13 +5,20 @@
   python3 scripts/build_palace.py                      # 新条目追加到对应房间的下一个空位点
   python3 scripts/build_palace.py --hooks a.json b.json  # 合并记忆钩子：{slug: "钩子"} 或 {slug: {"hook": "钩子", "room": "voice"}}
   python3 scripts/build_palace.py --check              # 只校验，不写文件
+  python3 scripts/build_palace.py --check --base-ref origin/main  # 另外拦截相对 main 新增却仍是待补钩子的位点
 
 位点以 slug 为键；专题位点键为 topic:{id}。
 已有位点（slot / hook / links / must_remember / grid / route）一律保持不动，保证空间记忆稳定。
+唯一例外：杂物间里钩子仍是【待补】的条目尚未形成记忆，有了更合适的房间会自动搬走。
+
+taxonomy.json 的每个受控主类都必须对应一间房：
+  "palace": {"room": "已有房间 id"}                         # 并入已有房间
+  "palace": {"room": "pet", "name": "宠物 萌宠屋", "theme": "pet"}  # 新开房间（追加在路线末尾）
 """
 import argparse
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -20,6 +27,9 @@ DOCS = ROOT / "docs"
 PALACE = DOCS / "palace.json"
 CATEGORY_CONTENT = DOCS / "category-summaries" / "content.json"
 HOOKS_DIR = ROOT / "scripts" / "palace-hooks"
+TAXONOMY = DOCS / "taxonomy.json"
+SUGGEST_MIN = 8  # 杂物间同一标签攒够这么多条时提示开新房
+GENERIC_TAGS = {"笔记", "小红书", "B站", "视频", "分享", "干货", "观点", "搞笑", "互动"}
 
 PENDING = "【待补】"
 
@@ -66,10 +76,27 @@ PRIMARY_TO_ROOM = {
     "business": "city", "finance": "city",
 }
 
-CONTROLLED_PRIMARIES = {
-    "color-grade", "photo", "video", "workplace", "fashion", "makeup", "sports",
-    "coffee", "painting", "film", "auto-digital", "home",
-}
+# 受控主类 → 房间，由 apply_taxonomy() 依据 taxonomy.json 填充
+CONTROLLED = {}
+
+
+def apply_taxonomy(tax):
+    """返回没有落到任何房间的受控主类。palace 配置带 name 时就地新开房间。"""
+    unmapped = []
+    for p in tax.get("primaries", []):
+        pid = p["id"]
+        if pid == "other":
+            continue
+        cfg = p.get("palace") or {}
+        room = cfg.get("room") or PRIMARY_TO_ROOM.get(pid)
+        if room and room not in ROOM_IDS and cfg.get("name"):
+            ROOM_DEFS.insert(len(ROOM_DEFS) - 1, {"id": room, "name": cfg["name"], "theme": cfg.get("theme") or room})
+            ROOM_IDS.add(room)
+        if not room or room not in ROOM_IDS:
+            unmapped.append(pid)
+            continue
+        CONTROLLED[pid] = room
+    return unmapped
 
 # primary 为 other / 缺失 / 非受控时，按标签 + 标题关键词选房间；顺序决定优先级
 OTHER_RULES = [
@@ -143,8 +170,8 @@ def infer_room(item):
     if item.get("platform") == "personal":
         return "hall"
     primary = item.get("primary") or "other"
-    if primary in CONTROLLED_PRIMARIES:
-        return PRIMARY_TO_ROOM[primary]
+    if primary in CONTROLLED:
+        return CONTROLLED[primary]
     blob = " ".join([" ".join(item.get("tags") or []), item.get("title") or ""]).lower()
     for room_id, kws in OTHER_RULES:
         if any(kw.lower() in blob for kw in kws):
@@ -202,7 +229,7 @@ def category_must():
     for primary, block in content.items():
         titles = [v.get("title") for v in block.get("viewpoints") or [] if v.get("title")]
         if titles:
-            out[PRIMARY_TO_ROOM.get(primary, primary)] = titles[:3]
+            out.setdefault(CONTROLLED.get(primary) or PRIMARY_TO_ROOM.get(primary, primary), titles[:3])
     return out
 
 
@@ -221,6 +248,7 @@ def build(palace, index, topics, hooks):
 
     placed = {l["key"] for r in rooms for l in r["loci"]}
     added = []
+    moved = []
 
     def place(defn_id, locus):
         candidates = [r for r in rooms if r["id"] == defn_id or r.get("parent") == defn_id]
@@ -234,6 +262,21 @@ def build(palace, index, topics, hooks):
         rooms.append(room)
         by_id[room["id"]] = room
         room["loci"].append({"slot": free_slot(room), **locus})
+
+    # 杂物间里还没写钩子的笔记：有了更合适的房间就搬走（尚未形成记忆，搬家无代价）
+    by_slug = {x["slug"]: x for x in index}
+    for room in [r for r in rooms if r["id"] == "misc" or r.get("parent") == "misc"]:
+        for l in sorted(room["loci"], key=lambda x: all_slots().index(x["slot"])):
+            item = by_slug.get(l["key"])
+            if l["kind"] != "note" or not item or not l["hook"].startswith(PENDING):
+                continue
+            _, override = hook_entry(hooks, l["key"])
+            target = override or infer_room(item)
+            if target == "misc":
+                continue
+            room["loci"].remove(l)
+            place(target, {k: v for k, v in l.items() if k != "slot"})
+            moved.append((l["key"], target))
 
     for t in topics:
         key = f"topic:{t['id']}"
@@ -301,7 +344,32 @@ def build(palace, index, topics, hooks):
                 l["missing"] = True
 
     rooms.sort(key=lambda r: route.index(r["id"]))
-    return added
+    return added, moved
+
+
+def suggest_rooms(palace, index, noise):
+    by_slug = {x["slug"]: x for x in index}
+    counts = {}
+    for r in palace["rooms"]:
+        if r["id"] != "misc" and r.get("parent") != "misc":
+            continue
+        for l in r["loci"]:
+            for tag in set((by_slug.get(l["key"]) or {}).get("tags") or []):
+                if tag not in noise:
+                    counts[tag] = counts.get(tag, 0) + 1
+    return sorted(((n, t) for t, n in counts.items() if n >= SUGGEST_MIN), reverse=True)
+
+
+def base_keys(ref):
+    """读取某个 git 版本里的 palace.json 位点键；取不到时返回 None。"""
+    if not ref or set(ref) == {"0"}:
+        return None
+    try:
+        raw = subprocess.run(["git", "show", f"{ref}:docs/palace.json"], cwd=ROOT,
+                             capture_output=True, text=True, check=True).stdout
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        return None
+    return {l["key"] for r in json.loads(raw)["rooms"] for l in r["loci"]}
 
 
 def main():
@@ -309,10 +377,18 @@ def main():
     ap.add_argument("--hooks", nargs="*", default=None,
                     help="JSON 文件：{slug: hook} 或 {slug: {hook, room}}；缺省读取 scripts/palace-hooks/*.json")
     ap.add_argument("--check", action="store_true", help="只校验不写入")
+    ap.add_argument("--base-ref", help="git 版本；相对它新增的位点不得仍是待补钩子（CI 用 github.event.before）")
     args = ap.parse_args()
     if args.hooks is None:
         args.hooks = sorted(str(p) for p in HOOKS_DIR.glob("*.json"))
 
+    tax = load_json(TAXONOMY, {})
+    unmapped = apply_taxonomy(tax)
+    if unmapped:
+        sys.exit(
+            "taxonomy.json 里这些主类还没有对应房间: " + ", ".join(unmapped)
+            + '\n在该主类下加 "palace": {"room": "已有房间 id"}，或 {"room": "新 id", "name": "房间名", "theme": "主题"} 新开房间'
+        )
     index = load_json(DOCS / "index.json", [])
     topics = load_json(DOCS / "topics.json", [])
     palace = load_json(PALACE, {})
@@ -327,7 +403,7 @@ def main():
     if long_hooks:
         sys.exit("钩子超过 18 字: " + ", ".join(long_hooks[:10]))
 
-    added = build(palace, index, topics, hooks)
+    added, moved = build(palace, index, topics, hooks)
 
     loci = [l for r in palace["rooms"] for l in r["loci"]]
     missing = [l["key"] for l in loci if l.get("missing")]
@@ -338,9 +414,24 @@ def main():
             print("  + " + key)
     for key in missing:
         print("  ! 已不在索引中: " + key)
+    for key, target in moved:
+        print(f"  → 杂物间搬家: {key} → {target}")
+    for n, tag in suggest_rooms(palace, index, set(tax.get("noise_tags") or []) | GENERIC_TAGS):
+        print(f"  ? 建议开新房：杂物间有 {n} 条带「{tag}」，可在 taxonomy.json 加主类并配 palace 房间")
+
+    failed = bool(added or missing or moved) if args.check else False
+    if args.base_ref is not None:
+        base = base_keys(args.base_ref)
+        if base is None:
+            print(f"  (跳过待补检查：取不到 {args.base_ref or '空版本'} 的 palace.json)")
+        else:
+            fresh_pending = [k for k in pending if k not in base]
+            for key in fresh_pending:
+                print("  ✗ 新增位点仍是待补钩子: " + key)
+            failed = failed or bool(fresh_pending)
 
     if args.check:
-        sys.exit(1 if added or missing else 0)
+        sys.exit(1 if failed else 0)
     with PALACE.open("w", encoding="utf-8") as f:
         json.dump(palace, f, ensure_ascii=False, indent=1)
         f.write("\n")

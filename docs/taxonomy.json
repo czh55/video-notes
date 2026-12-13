@@ -5,62 +5,98 @@
     {
       "id": "color-grade",
       "label": "调色后期",
-      "description": "达芬奇/Lightroom/PS 调色、LUT、仿色、一级二级校色"
+      "description": "达芬奇/Lightroom/PS 调色、LUT、仿色、一级二级校色",
+      "palace": {
+        "room": "color-grade"
+      }
     },
     {
       "id": "photo",
       "label": "摄影拍摄",
-      "description": "拍摄技巧、构图、布光、器材、人像/街拍/旅拍"
+      "description": "拍摄技巧、构图、布光、器材、人像/街拍/旅拍",
+      "palace": {
+        "room": "photo"
+      }
     },
     {
       "id": "video",
       "label": "视频制作",
-      "description": "剪辑、运镜、Vlog、分镜、导出；不含纯调色教程"
+      "description": "剪辑、运镜、Vlog、分镜、导出；不含纯调色教程",
+      "palace": {
+        "room": "video"
+      }
     },
     {
       "id": "workplace",
       "label": "职场表达",
-      "description": "面试、沟通、管理、求职、话术"
+      "description": "面试、沟通、管理、求职、话术",
+      "palace": {
+        "room": "workplace"
+      }
     },
     {
       "id": "fashion",
       "label": "穿搭造型",
-      "description": "穿搭、买衣、服装工艺与显贵细节"
+      "description": "穿搭、买衣、服装工艺与显贵细节",
+      "palace": {
+        "room": "fashion"
+      }
     },
     {
       "id": "makeup",
       "label": "美妆化妆",
-      "description": "化妆、面部分析、变美审美（偏妆容脸型，非绘画课）"
+      "description": "化妆、面部分析、变美审美（偏妆容脸型，非绘画课）",
+      "palace": {
+        "room": "makeup"
+      }
     },
     {
       "id": "sports",
       "label": "运动动作",
-      "description": "游泳、跑步、动作教学与纠正"
+      "description": "游泳、跑步、动作教学与纠正",
+      "palace": {
+        "room": "sports"
+      }
     },
     {
       "id": "coffee",
       "label": "咖啡手作",
-      "description": "咖啡、拉花、奶泡"
+      "description": "咖啡、拉花、奶泡",
+      "palace": {
+        "room": "coffee"
+      }
     },
     {
       "id": "painting",
       "label": "绘画造型",
-      "description": "绘画课、色彩构成、透视体块、名画赏析类创作基础"
+      "description": "绘画课、色彩构成、透视体块、名画赏析类创作基础",
+      "palace": {
+        "room": "painting"
+      }
     },
     {
       "id": "film",
       "label": "影视视听",
-      "description": "拉片、视听语言、电影分析（非调色仿色）"
+      "description": "拉片、视听语言、电影分析（非调色仿色）",
+      "palace": {
+        "room": "film"
+      }
     },
     {
       "id": "auto-digital",
       "label": "汽车数码",
-      "description": "汽车驾驶与数码消费品"
+      "description": "汽车驾驶与数码消费品",
+      "palace": {
+        "room": "auto-digital"
+      }
     },
     {
       "id": "home",
       "label": "家装空间",
-      "description": "家装设计、小户型、家居灯光与空间美学"
+      "description": "家装设计、小户型、家居灯光与空间美学",
+      "palace": {
+        "room": "home"
+      }
     },
     {
       "id": "other",
@@ -118,7 +154,6 @@
     "蒙版": "color-grade",
     "液化": "color-grade",
     "婚纱照": "color-grade",
-
     "职场": "workplace",
     "面试": "workplace",
     "求职": "workplace",
@@ -130,7 +165,6 @@
     "职业规划": "workplace",
     "晋升": "workplace",
     "跳槽": "workplace",
-
     "赵老师绘画课": "painting",
     "梵高": "painting",
     "莫奈": "painting",
@@ -141,12 +175,10 @@
     "纯度": "painting",
     "冷暖": "painting",
     "赵吾象": "painting",
-
     "咖啡": "coffee",
     "拉花": "coffee",
     "奶泡": "coffee",
     "咖啡培训": "coffee",
-
     "游泳": "sports",
     "自由泳": "sports",
     "蛙泳": "sports",
@@ -168,13 +200,11 @@
     "爵士舞": "sports",
     "舞蹈": "sports",
     "体态": "sports",
-
     "家装设计": "home",
     "家居美学": "home",
     "小户型": "home",
     "家装灯光": "home",
     "装修": "home",
-
     "穿搭": "fashion",
     "买衣技巧": "fashion",
     "方圆脸": "fashion",
@@ -188,7 +218,6 @@
     "通勤穿搭": "fashion",
     "亚系穿搭": "fashion",
     "私服": "fashion",
-
     "化妆": "makeup",
     "美妆": "makeup",
     "妆容": "makeup",
@@ -210,21 +239,18 @@
     "颜值": "makeup",
     "骨相": "makeup",
     "面部美学": "makeup",
-
     "影视": "film",
     "视听分析": "film",
     "周星驰": "film",
     "拉片": "film",
     "视听语言": "film",
     "镜头语言": "film",
-
     "汽车": "auto-digital",
     "驾驶": "auto-digital",
     "汽车用品": "auto-digital",
     "中国汽车": "auto-digital",
     "新能源": "auto-digital",
     "数码": "auto-digital",
-
     "视频制作": "video",
     "剪辑干货": "video",
     "视频剪辑": "video",
@@ -256,7 +282,6 @@
     "动画": "video",
     "动画科普": "video",
     "关键帧": "video",
-
     "摄影": "photo",
     "摄影技巧": "photo",
     "拍摄技巧": "photo",
@@ -298,11 +323,9 @@
     "摆姿": "photo",
     "表情管理": "photo",
     "摄影锐评": "photo",
-
     "旅行Vlog": "video",
     "拍摄": "video",
     "短剧": "video",
-
     "理财": "workplace",
     "创业": "workplace",
     "销售": "workplace",
