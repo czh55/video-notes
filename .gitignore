@@ -22,6 +22,8 @@
 !docs/topics.json
 !docs/search-index.json
 !docs/taxonomy.json
+!docs/palace.json
+!scripts/palace-hooks/*.json
 !docs/category-summaries/content.json
 !meta/*.json
 !scripts/scene-data/*.json

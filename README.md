@@ -15,7 +15,9 @@ video-notes/
 ├── svg-auto-height.mjs   # SVG 自动测高与 XML 修复
 ├── docs/
 │   ├── WORKFLOW.md       # Automation 执行规范（权威）
-│   ├── index.html        # GitHub Pages 首页
+│   ├── index.html        # GitHub Pages 首页：三维记忆宫殿（palace/ + vendor/three/）
+│   ├── timeline.html     # 列表、分类与全文搜索
+│   ├── palace.json       # 宫殿位点数据（scripts/build_palace.py 增量生成）
 │   ├── index.json        # 总结条目索引
 │   ├── assets/<slug>/    # 视频关键画面
 │   ├── *-图文实录.html   # 纪实叙述、截图与完整转录

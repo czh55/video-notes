@@ -74,6 +74,7 @@ Task Progress:
 - [ ] 7. 生成 SVG 理性分析
 - [ ] 8. 双产物质量自检
 - [ ] 9. 更新 docs/index.json
+- [ ] 9.5 记忆宫殿入住：给每条新笔记写记忆钩子，运行 `scripts/build_palace.py` 更新 `docs/palace.json`
 - [ ] 10. 在开发分支提交推送，并主动合并到 `main`
 - [ ] 11. 清理临时文件
 ```
@@ -924,7 +925,7 @@ XML 注意事项：
 }
 ```
 
-- `primary`：**必填**（视频总结）。取自 [`docs/taxonomy.json`](taxonomy.json) 的 `primaries[].id`（如 `color-grade` / `photo` / `workplace`）。首页分类栏只认此字段，不再用自由 tags 模糊匹配。漏写则归入 `other`；批量补全可跑 `python3 scripts/propose-taxonomy.py --apply`
+- `primary`：**必填**（视频总结）。取自 [`docs/taxonomy.json`](taxonomy.json) 的 `primaries[].id`（如 `color-grade` / `photo` / `workplace`）。列表页（`timeline.html`）分类栏与记忆宫殿分房都只认此字段，不再用自由 tags 模糊匹配。漏写则归入 `other`；批量补全可跑 `python3 scripts/propose-taxonomy.py --apply`
 - `skills`：可选，0–4 个，优先用词表 `skills` 列表中的受控词
 - `creator` / `tool` / `series`：可选；取值见词表 `creators` / `tools` / `series` 的 **value**（如 `laocha`、`davinci`），供主类下的二级筛选
 - `tags`：3–6 个长尾检索词；**不要**写平台名（小红书/B站已有 `platform`）；不要依赖 tags 驱动分类栏
@@ -944,13 +945,31 @@ XML 注意事项：
 
 1. `url` 使用稳定本地标识，如 `personal:{slug}`
 2. 仍须双轨：`{slug}-图文实录.html` + `{slug}-理性分析.svg`
-3. 首页顶栏 Tab **「个人专栏」**（`#personal`）单独展示，banner 样式参考 drama-analysis english-hub；**不要**混入视频总结分类条
+3. 列表页 `timeline.html` 顶栏 Tab **「个人专栏」**（`#personal`；旧链接 `index.html#personal` 会自动跳转）单独展示，banner 样式参考 drama-analysis english-hub；**不要**混入视频总结分类条
 4. 标签建议含 `个人专栏`；不展示「原视频」链接；**不必**填 `primary`（视频分类栏不展示专栏）
 5. 视频总结时间线与搜索排除 `platform: personal`，避免与搬运总结混排
 
 **增强/替换既有文章后必须同步索引**：若只是增强或替换某个既有条目（如新增大量截图），必须同步更新该条目的 `screenshot_count`（以及变化了的 `transcript_segments`、`svg_height` 等字段），保持索引与实际产物一致；不要只更新 HTML 而留下过期的元数据。
 
-首页必须在同一卡片中展示“图文实录”和“理性分析”两个入口。失败时写入含 `"error": true` 和 `error_message` 的条目；缺少任一产物均视为失败。
+列表页必须在同一卡片中展示“图文实录”和“理性分析”两个入口。失败时写入含 `"error": true` 和 `error_message` 的条目；缺少任一产物均视为失败。
+
+---
+
+## Step 9.5：记忆宫殿入住（新条目必须带钩子）
+
+站点首页 `/`（`docs/index.html`）是三维**记忆宫殿**：每条笔记固定占一个墙面位点；原来的列表与全文搜索页在 `timeline.html`（旧的 `index.html#personal`、`#topics/…`、`?q=` 会自动跳过去）。数据在 `docs/palace.json`，由 `scripts/build_palace.py` 依据 `index.json` 增量生成。Step 9 写完 `index.json` 之后再执行这一步。
+
+1. **写钩子**：在 `scripts/palace-hooks/{room}.json`（按房间分文件，如 `coffee.json`）里给每个新 slug 写一条记忆钩子：
+   ```json
+   { "b73-xxxxxxxx": "拉花缸里游出一只天鹅抢奶泡" }
+   ```
+   - 钩子 ≤18 字，必须是**具体、夸张、带动作的画面**，从文章内容提炼核心判断，不是标题缩写
+   - 分房错了可写 `{"hook": "...", "room": "coffee"}`；`room` 只在**首次入住**时生效
+   - 新条目**不得以「【待补】」占位钩子发布**
+2. **生成**：`python3 scripts/build_palace.py`（默认读取 `scripts/palace-hooks/*.json`）。输出 `rooms= loci= added= pending_hooks= missing=`，确认 `added` 等于本批条数；`+ slug` 列表会显示新位点
+3. **校验**：再跑 `python3 scripts/build_palace.py --check`，退出码必须为 0（无未入住、无失效位点）
+4. **只增不挪**：已有位点、钩子、关系线、必记 3 条、房间坐标和路线永不重排；房间满 72 位自动开 II/III 隔间。不要删除 `docs/palace.json` 重新生成
+5. 可选：在 `docs/palace.json` 的 `links` 里补关系线 `{"from": slugA, "to": slugB, "type": "延伸|对立|因果", "note": "≤20字"}`
 
 ---
 
@@ -976,6 +995,7 @@ git checkout "{dev-branch}"
 - `translations.json`（若新增图注翻译）
 - `docs/{slug}-场景英译.html`（若产出 `html_en`）
 - `docs/index.json`
+- `docs/palace.json` 与 `scripts/palace-hooks/*.json`（Step 9.5）
 
 `_work/` 目录（抽帧、预览、拼图等过程文件）已被 `.gitignore` 忽略，不得 `git add -A` 全量暂存后再手动排除；只暂存上述产物文件。
 
@@ -983,7 +1003,8 @@ git checkout "{dev-branch}"
 
 ```bash
 git add "docs/{slug}-图文实录.html" "docs/{slug}-理性分析.svg" \
-  "docs/assets/{slug}" "docs/audio" translations.json docs/index.json
+  "docs/assets/{slug}" "docs/audio" translations.json docs/index.json \
+  docs/palace.json scripts/palace-hooks
 git commit -m "content: add dual-view summary for {视频标题}"
 git pull --rebase origin main
 git push -u origin "{dev-branch}"

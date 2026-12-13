@@ -123,7 +123,7 @@ def page_html(primary: dict, body: dict, items: list, slug_map: dict) -> str:
 </head>
 <body>
 <main class="container">
-<a class="back" href="../index.html">← 返回总结墙</a>
+<a class="back" href="../timeline.html">← 返回总结墙</a>
 <header>
 <h1>{html.escape(label)} · 核心观点总结</h1>
 <div class="meta-row">
