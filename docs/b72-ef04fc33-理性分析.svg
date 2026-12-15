@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1995" viewBox="0 0 1320 1995">
-  <foreignObject x="0" y="0" width="1320" height="1995">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4683" viewBox="0 0 1320 4683">
+  <foreignObject x="0" y="0" width="1320" height="4683">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>唱歌｜高音不能“挤喉咙”</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">主演及导演歌剧十余部</p>
-  <div class="card"><h3>主演及导演歌剧十余部</h3><p>00:00到00:26，画面上先后出现「主演及导演歌剧十余部」；「高音”不能“挤喉咙，一到高声区」；「其实这个是不对的」；「只是说我们的」；「然后声音在高位置上要变得」。同一时段口播说到「我们很多人唱歌在中低声区的时候它是放松的一到高声区它才开始用力」；「就整个都紧张起来其实这个是不对的高声区其实我们更应该放松」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>没办法形成高音需要的</h3><p>00:26到00:53，画面上先后出现「没办法形成高音需要的」；「所以高音应该是」；「是没有头腔共鸣就，变成了大白嗓」；「高音一定要放松喉咙」；「然后让声音变得更加集中的」。同一时段口播说到「所以你的高音就会极卡会上不去所以高音应该是而不是这样的话你的声音全部极卡在这」；「是没有头腔共鸣就变成了大白嗓所以高音一定要放松喉咙要增加我们的气压」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">主演及导演歌剧十余部<br/>没办法形成高音需要的</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">声乐</span><span class="tag tag-blue">唱歌</span><span class="tag tag-blue">高音</span>
+    <span class="tag tag-gray">53秒</span>
+    <span class="tag tag-purple">理性分析 · 声乐</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>主演及导演歌剧十余部</p></div>
-  <p class="footer">来源：小红书 · 北大朝阳老师-教声乐 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/9wsF1SL8GRC">原视频链接</a>
+  <div class="summary-line">核心问题：唱高音时喉咙该不该用力？作者的结论是越往高越要放松喉咙——高音要加强的是气息压力和声音集中度，喉咙一挤，声音发僵、到不了头腔，形成不了头腔共鸣，高音就挤卡上不去，变成大白嗓。证据形式为声乐老师的口播讲解与正误示范演唱。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">点出错误：一到高声区就全身用力</div></div><div class="timeline-item"><div class="timeline-time">00:09</div><div class="timeline-text">反过来：高声区更应该放松</div></div><div class="timeline-item"><div class="timeline-time">00:11</div><div class="timeline-text">要变的是气息压力更积极、声音更集中</div></div><div class="timeline-item"><div class="timeline-time">00:21</div><div class="timeline-text">因果：喉咙用力 → 发僵 → 到不了头腔</div></div><div class="timeline-item"><div class="timeline-time">00:29</div><div class="timeline-text">结果：高音挤卡、上不去</div></div><div class="timeline-item"><div class="timeline-time">00:32</div><div class="timeline-text">正误示范演唱</div></div><div class="timeline-item"><div class="timeline-time">00:43</div><div class="timeline-text">没有头腔共鸣 = 大白嗓</div></div><div class="timeline-item"><div class="timeline-time">00:46</div><div class="timeline-text">口诀：松喉咙、加气压、声音集中</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>错误习惯</div><div style="font-size:12px;font-weight:600;margin-top:4px">一上高音就用力</div></div><div class="arrow">→</div><div class="node-orange"><div>正确分工</div><div style="font-size:12px;font-weight:600;margin-top:4px">气息加压、声音集中、喉咙放松</div></div><div class="arrow">→</div><div class="node-purple"><div>因果</div><div style="font-size:12px;font-weight:600;margin-top:4px">挤喉咙 → 无头腔共鸣</div></div><div class="arrow">→</div><div class="node-purple"><div>正误示范</div><div style="font-size:12px;font-weight:600;margin-top:4px">共鸣高音 vs 大白嗓</div></div><div class="arrow">→</div><div class="node-green"><div>口诀</div><div style="font-size:12px;font-weight:600;margin-top:4px">松喉、加气、集中</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：高音难，所以要多用力。纠偏：要用力的是气息，喉咙恰恰要更松。</p><p>误解：放松就是不用劲、声音变虚。纠偏：放松只针对喉咙，气息压力反而要更积极，声音还要更集中。</p><p>误解：大白嗓只是音色问题。纠偏：视频把它归因于喉咙挤住、缺少头腔共鸣。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-red"><h3>为什么错：用力的位置放反了</h3><p>一上高音就全身紧绷，把本该交给气息的力气压到了喉咙上。</p><div class="quote">一到高声区，它才开始用力……其实这个是不对的</div><div class="relation">错误习惯 → 喉咙用力 → 声音发僵</div></div>
+<div class="card card-green"><h3>怎么分工：气息和位置加力，喉咙减力</h3><p>高声区要变的是气息压力和声音位置的集中度，喉咙越高越松。</p><div class="quote">越高要越放松</div><div class="relation">气息压力 + 高位置集中 = 高音的支撑</div></div>
+<div class="card card-purple"><h3>因果链：挤喉咙为什么上不去</h3><p>喉咙用力让声音发僵，到不了头腔，没有头腔共鸣，高音就被卡住。</p><div class="quote">没办法形成高音需要的头腔共鸣</div><div class="relation">喉咙紧 → 发僵 → 无头腔共鸣 → 挤卡</div></div>
+<div class="card card-orange"><h3>边界：只讲原则，不是练习方案</h3><p>视频只讲原则和正误示范，没有给出练气息的具体方法。</p><div class="relation">教学观点 ≠ 完整训练体系</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>挤喉咙的高音</th><th>放松喉咙的高音</th></tr><tr><td>用力位置</td><td>喉咙、全身紧张</td><td>气息压力</td></tr><tr><td>声音状态</td><td>发僵、卡在喉咙</td><td>集中、在高位置</td></tr><tr><td>共鸣</td><td>到不了头腔</td><td>有头腔共鸣</td></tr><tr><td>听感</td><td>大白嗓、上不去</td><td>不发僵、上得去</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>极卡</td><td>挤卡</td><td>画面字幕</td></tr><tr><td>00:32–00:41 口播很少</td><td>穿插的正误示范演唱</td><td>画面动作与上下文</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>高声区比中低声区更需要放松喉咙。</li><li>用力放在气息压力和声音集中度上。</li><li>喉咙一挤就没有头腔共鸣，高音挤卡、变大白嗓。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>唱高音前对着镜子看肩膀和脖子是否绷紧。</li><li>同一句高音录两遍：一遍刻意放松喉咙、加强气息，一遍照旧，回放对比。</li><li>回看原视频 00:32–00:45 的正误示范，记住两种声音的差别。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把增加气压练成大声喊，喉咙跟着顶住。</li><li>把放松理解成整体泄劲，气息也跟着松掉。</li><li>喉咙疼痛还硬练。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：高音上不去就更用力 → 现在：先松喉咙，再加气息</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>
