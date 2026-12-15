@@ -47,10 +47,15 @@ def collect_captions() -> list[tuple[str, str]]:
     for f in sorted(DOCS.glob("*-图文实录.html")):
         html = f.read_text(encoding="utf-8")
         for fig in re.findall(r"<figure>.*?</figure>", html, re.S):
-            cap_m = re.search(r"<figcaption>(.*?)</figcaption>", fig, re.S)
-            if not cap_m:
-                continue
-            text = strip_html(cap_m.group(1))
+            # 双语图注优先读 .cap-zh，避免把英文朗读文案混进中文键
+            zh_m = re.search(r'class="cap-zh"[^>]*>(.*?)</div>', fig, re.S)
+            if zh_m:
+                text = strip_html(zh_m.group(1))
+            else:
+                cap_m = re.search(r"<figcaption[^>]*>(.*?)</figcaption>", fig, re.S)
+                if not cap_m:
+                    continue
+                text = strip_html(cap_m.group(1))
             time_m = TIME_RE.search(text)
             zh = text[time_m.end():].strip(" ：: ") if time_m else text
             zh = zh.strip()
