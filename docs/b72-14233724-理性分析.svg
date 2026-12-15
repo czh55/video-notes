@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
-  <foreignObject x="0" y="0" width="1320" height="2340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4922" viewBox="0 0 1320 4922">
+  <foreignObject x="0" y="0" width="1320" height="4922">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>新官上任，先向上对齐再管人</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">你刚刚当上部门负责人</p>
-  <div class="card"><h3>你刚刚当上部门负责人</h3><p>00:00到01:27，画面上先后出现「你刚刚当上部门负责人」；「很多人的第一反应是」；「苹果/BM/惠普/迪土尼等企业顾问」；「不是急着管理下属」；「而是先向上对齐」。同一时段口播说到「You have just been promoted to department head.」；「What should you do first?Many people&#x27;s first reaction is to call a meeting」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>你首先要弄清楚</h3><p>01:27到02:54，画面上先后出现「你首先要弄清楚」；「希望你解决什么问题」；「以及如何判断你做得好不好」；「却从未弄清楚组织真正需要」；「你可以主动和上级沟通」。同一时段口播说到「You first need to understand what your superior expects from the department」；「what problems they want you to solve」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>不要等到工作出了问题</h3><p>02:54到04:21，画面上先后出现「不要等到工作出了问题」；「才和上级沟通」；「你应该主动建立一个稳定的」；「遇到的困难」；「你要愿意听取上级的意见」。同一时段口播说到「Do not wait until something goes wrong」；「before talking to your superior.」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">你刚刚当上部门负责人<br/>你首先要弄清楚<br/>不要等到工作出了问题</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">管理</span><span class="tag tag-blue">领导力</span><span class="tag tag-blue">职场</span>
+    <span class="tag tag-gray">4分21秒</span>
+    <span class="tag tag-purple">理性分析 · 管理</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>你刚刚当上部门负责人</p></div>
-  <p class="footer">来源：小红书 · 罗伯特迪尔茨国际NLP大师 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/8gK1SSLWj5F">原视频链接</a>
+  <div class="summary-line">核心问题：新官上任第一件事该管人还是先向上对齐？结论：权来自上级信任与许可而非头衔，应先对齐目标、划清边界、建立持续沟通，再管团队。证据形式为罗伯特·迪尔茨商业智慧的二次整理口播与字幕要点。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">升职后别急着开会立威</div></div><div class="timeline-item"><div class="timeline-time">00:13</div><div class="timeline-text">先和上级对齐，而不是急着管人</div></div><div class="timeline-item"><div class="timeline-time">00:21</div><div class="timeline-text">权来自信任与许可，不是头衔</div></div><div class="timeline-item"><div class="timeline-time">00:47</div><div class="timeline-text">边界很少写在职位说明书里</div></div><div class="timeline-item"><div class="timeline-time">01:20</div><div class="timeline-text">第一步：对齐目标</div></div><div class="timeline-item"><div class="timeline-time">01:51</div><div class="timeline-text">三个月只优先一件事问什么</div></div><div class="timeline-item"><div class="timeline-time">02:06</div><div class="timeline-text">第二步：划清边界与底线</div></div><div class="timeline-item"><div class="timeline-time">02:51</div><div class="timeline-text">第三步：持续沟通与反馈</div></div><div class="timeline-item"><div class="timeline-time">03:28</div><div class="timeline-text">收束：真正领导力 + 书推</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>反常识</div><div style="font-size:12px;font-weight:600;margin-top:4px">先对齐上级，再管人</div></div><div class="arrow">→</div><div class="node-orange"><div>权的来源</div><div style="font-size:12px;font-weight:600;margin-top:4px">信任与许可 &gt; 头衔</div></div><div class="arrow">→</div><div class="node-purple"><div>对齐目标</div><div style="font-size:12px;font-weight:600;margin-top:4px">期望、考核、三月优先</div></div><div class="arrow">→</div><div class="node-purple"><div>划清边界</div><div style="font-size:12px;font-weight:600;margin-top:4px">自决 / 商量 / 跨部门</div></div><div class="arrow">→</div><div class="node-purple"><div>持续沟通</div><div style="font-size:12px;font-weight:600;margin-top:4px">节奏、反馈、信息流动</div></div><div class="arrow">→</div><div class="node-green"><div>领导力</div><div style="font-size:12px;font-weight:600;margin-top:4px">带团队 + 协同上级</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：新官上任先立威管人。纠偏：先和上级对齐目标与边界。</p><p>误解：向上沟通就是讨好或搞政治。纠偏：谈的是责任、权限与规则。</p><p>误解：头衔自动带来权威。纠偏：任命只是身份，权来自上级信任与许可。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-red"><h3>为什么先向上对齐</h3><p>头衔只是任命；能做什么、权有多大，取决于上级的信任与许可。</p><div class="quote">authority does not come from your job title</div><div class="relation">任命 ≠ 授权；信任才决定权限</div></div>
+<div class="card card-green"><h3>三步怎么做</h3><p>对齐目标（含三月优先一事）、划清自决/商量/跨部门边界、建立持续沟通反馈。</p><div class="quote">First, align your goals with your superior</div><div class="relation">目标 → 边界 → 节奏</div></div>
+<div class="card card-purple"><h3>向上沟通的性质</h3><p>不是讨好、不是政治，是责任、权限与规则；信息要在组织里流动。</p><div class="quote">responsibilities, authority and rules</div><div class="relation">基本功 ≠ 私人关系</div></div>
+<div class="card card-orange"><h3>边界：原则框架，不是完整课</h3><p>二次整理口播，给提问方向；无完整话术；片尾书推可分开看。</p><div class="relation">原则 ≠ 培训体系</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>急着管人</th><th>先向上对齐</th></tr><tr><td>第一动作</td><td>开会立规矩立威</td><td>和上级谈期望与边界</td></tr><tr><td>权的理解</td><td>头衔自动带来权威</td><td>信任与许可决定权限</td></tr><tr><td>风险</td><td>方向错、踩未知的线</td><td>目标一致、边界清楚</td></tr><tr><td>沟通</td><td>出事才找上级</td><td>固定节奏同步与反馈</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>Robert Diltz</td><td>Robert Dilts</td><td>画面署名与通行拼写</td></tr><tr><td>every 领导 / effective 领导</td><td>leader</td><td>中英混杂，按语境改</td></tr><tr><td>画面英文 Deertz</td><td>Dilts（角标误拼）</td><td>中文迪尔茨正确</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>新任管理者先向上对齐，再管下属。</li><li>权限边界、期望与支持很少写在职位说明书里，要主动谈。</li><li>三步：对齐目标、划清边界、建立持续沟通与反馈。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>上任一周内约上级做对齐谈话，带着「三月优先一件事」和边界三问。</li><li>把约定写成可复查清单：目标、自决范围、跨部门事项、沟通节奏。</li><li>大动作前先确认目标与边界已对齐，再推动团队。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把向上对齐做成凡事请示，失去主动空间。</li><li>把澄清边界理解成推卸，而不是为了敢做事且可控。</li><li>只对齐一次，没有持续沟通节奏。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：升职先立威管人 → 现在：先对齐上级再带队</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

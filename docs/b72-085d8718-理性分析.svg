@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
-  <foreignObject x="0" y="0" width="1320" height="2340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5264" viewBox="0 0 1320 5264">
+  <foreignObject x="0" y="0" width="1320" height="5264">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>这两年好多在国外发展的内地人来香港了</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">这两年好多在在国外的</p>
-  <div class="card"><h3>这两年好多在在国外的</h3><p>00:00到01:05，画面上先后出现「这两年好多在在国外的」；「不是从内地直接过来的」；「他是在海外就发展了很多年」；「又重新回到香港发展」；「他们为什么来呢」。同一时段口播说到「我发现啊这两年啊好多在海外的内地人啊都搬来香港工作生活了」；「啊包括在美国的在英国的啊在澳洲的在加拿大的我现在不是做那个工厂办公室租给优财高财吗」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>香港没有太多产业可以做</h3><p>01:05到02:11，画面上先后出现「香港没有太多产业可以做」；「一个中国人去了海外」；「职业天花板其实非常低」；「你看现在老黄他不都遇到了」；「而且另外呢」。同一时段口播说到「你的这个职业填滑板他其实非常低你很难很难几少的概率做得很好」；「你看现在老黄他不都遇到了这个职业发展的困难了吗而且另外呢香港是不是物价高啊」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>事业，工作，家庭</h3><p>02:11到03:17，画面上先后出现「事业，工作，家庭」；「我发现什么」；「虽然表面上和政策上都没有歧视」；「但是人性就在那里」；「就算你沟通无障碍」。同一时段口播说到「另外呢就是在西方发展啊我发现什么呢如果你周边全是白人虽然表面上和政策上都没有歧视」；「但是人性就在那里啊你长得不一样就算你英语流利啊就算你沟通无障碍」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">这两年好多在在国外的<br/>香港没有太多产业可以做<br/>事业，工作，家庭</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">香港</span><span class="tag tag-blue">大湾区</span><span class="tag tag-blue">港漂</span>
+    <span class="tag tag-gray">3分18秒</span>
+    <span class="tag tag-purple">理性分析 · 香港生活</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>这两年好多在在国外的</p></div>
-  <p class="footer">来源：小红书 · 港漂戴哥 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/5AVUtbXih4O">原视频链接</a>
+  <div class="summary-line">核心问题：为何海外内地人回流香港？作者结论是近家乡、税与文化适应、背靠大湾区带来跨境与家庭平衡，相对海外天花板与生活压力更划算；房价贵可用大湾区周末住对冲。证据为个人见闻与对比，非官方统计。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">现象：海外内地人搬来港</div></div><div class="timeline-item"><div class="timeline-time">00:19</div><div class="timeline-text">客群：海外多年再回港，非内地直达</div></div><div class="timeline-item"><div class="timeline-time">00:36</div><div class="timeline-text">拉力：离家近、税低、易适应</div></div><div class="timeline-item"><div class="timeline-time">01:00</div><div class="timeline-text">背靠大湾区更舒服</div></div><div class="timeline-item"><div class="timeline-time">01:13</div><div class="timeline-text">海外职业天花板低</div></div><div class="timeline-item"><div class="timeline-time">01:24</div><div class="timeline-text">物价相对化 + 跨境生意</div></div><div class="timeline-item"><div class="timeline-time">02:00</div><div class="timeline-text">兼顾父母与家庭</div></div><div class="timeline-item"><div class="timeline-time">02:17</div><div class="timeline-text">西方隐性受限体感</div></div><div class="timeline-item"><div class="timeline-time">02:38</div><div class="timeline-text">房子贵 → 大湾区周末住</div></div><div class="timeline-item"><div class="timeline-time">03:05</div><div class="timeline-text">综合：这边更好</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>回流现象</div><div style="font-size:12px;font-weight:600;margin-top:4px">海外多年 → 再落港</div></div><div class="arrow">→</div><div class="node-orange"><div>地理拉力</div><div style="font-size:12px;font-weight:600;margin-top:4px">近家乡、靠大湾区</div></div><div class="arrow">→</div><div class="node-purple"><div>职业比较</div><div style="font-size:12px;font-weight:600;margin-top:4px">港有限 vs 海外天花板更低</div></div><div class="arrow">→</div><div class="node-purple"><div>成本相对化</div><div style="font-size:12px;font-weight:600;margin-top:4px">港贵，海外通胀与就业更劝退</div></div><div class="arrow">→</div><div class="node-purple"><div>家庭</div><div style="font-size:12px;font-weight:600;margin-top:4px">高铁回乡、父母难出海</div></div><div class="arrow">→</div><div class="node-green"><div>住房对冲</div><div style="font-size:12px;font-weight:600;margin-top:4px">工作在港、周末大湾区</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：回港的都是内地直接过来的。纠偏：作者强调很大一部分是海外发展多年后再来。</p><p>误解：他说香港物价低。纠偏：他承认港贵，是相对英/美通胀与就业做比较。</p><p>误解：房子贵无解。纠偏：他给出的解法是大湾区置业、周末居住（需自身条件允许）。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>客群画像：海外回流</h3><p>共享办公室里优才/高才租户，不少是在海外待过再回港，不是内地直达。</p><div class="quote">他不是从内地过来的，他是在海外就发展了很多年的内地人</div><div class="relation">海外经历 → 再选择香港</div></div>
+<div class="card card-green"><h3>核心拉力：近 + 大湾区</h3><p>离家近、税低、文化易适应，高铁回乡；背靠大湾区可做跨境、周末居住。</p><div class="quote">首先香港离家近</div><div class="relation">地理与文化 → 适应成本低</div></div>
+<div class="card card-purple"><h3>相对海外的账</h3><p>港产业有限，但海外天花板可能更低；物价与就业要跨国对比，不能只看港的标价。</p><div class="quote">你的这个职业天花板其实非常低</div><div class="relation">绝对贵 ≠ 相对最差</div></div>
+<div class="card card-orange"><h3>边界：个人观察</h3><p>无样本量；歧视体感与「老黄」个例不能外推成普遍定律。</p><div class="relation">见闻 ≠ 迁移统计</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>继续留在海外</th><th>回流香港（作者视角）</th></tr><tr><td>离家/父母</td><td>远，父母难随行</td><td>近，高铁可回</td></tr><tr><td>文化适应</td><td>可能更费劲</td><td>相通、易适应</td></tr><tr><td>职业空间</td><td>天花板可能更低</td><td>有限但跨境可补</td></tr><tr><td>住房</td><td>因地而异</td><td>小贵，可用大湾区对冲</td></tr><tr><td>作者倾向</td><td>他已不想移民澳洲</td><td>综合更舒服</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>工厂办公室租给优财高财</td><td>共享办公室租给优才高才</td><td>画面字幕「共享」+ 优才/高才语境</td></tr><tr><td>睡也很低</td><td>税也很低</td><td>语境</td></tr><tr><td>文化上无痛容辱</td><td>文化上相通容易</td><td>语境</td></tr><tr><td>职业填滑板</td><td>职业天花板</td><td>近音+语境</td></tr><tr><td>几少的概率</td><td>极少的概率</td><td>近音</td></tr><tr><td>如果父母让一起去海外</td><td>如果让父母一起去海外</td><td>语序</td></tr><tr><td>是不是风景就这边多好呢</td><td>是不是就这边最好呢</td><td>收束语境</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>回流者常是「海外多年 → 再来港」，不是单一路径。</li><li>吸引力在近家乡、大湾区、家庭平衡与相对机会。</li><li>房价硬伤可用「工作在港、生活向大湾区延伸」折中。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>列一张三地对比表：海外现居地 / 香港 / 内地家乡（收入、租金、父母、签证）。</li><li>若考虑「港+大湾区」组合，先算周末通勤时间与置业门槛，再听「好解决」。</li><li>把视频里的感受性判断（歧视、老黄）标成「待核实」，不直接写进决策理由。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把个人 vlog 当人口迁移报告。</li><li>忽略优才/高才与共享办公客群的筛选偏差。</li><li>低估大湾区跨城居住的真实成本与疲劳。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：只拿香港标价和海外比贵贱 → 现在：连同家庭距离、天花板、大湾区组合一起算</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>
