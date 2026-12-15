@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<meta name="description" content="南郭先生不会吹，混在里面装样子；同一个声部吹的一样，只差大声小声；每人吹的记成一行，成一个矩阵：。">
+<meta name="description" content="用南郭先生吹竽讲清矩阵的秩：它数的是一张表里真正不一样的行（或列）有几样；乘法表秩1、加法表秩2、乱填满秩，并串到大模型低秩微调、推荐补分与不可逆变换。">
 <title>矩阵的秩，在数什么？｜图文实录</title>
 <style>*{box-sizing:border-box}html{scroll-behavior:smooth}
 body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
@@ -56,86 +56,91 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
   <div class="meta-row">
     <span class="meta-tag tag-platform">小红书</span>
     <span class="meta-tag tag-duration">2分22秒</span>
-    <span class="meta-tag tag-topic">小红书 · 笔记</span>
+    <span class="meta-tag tag-topic">小红书 · 线性代数</span>
   </div>
   <a class="source-link" href="https://xhslink.com/o/7xzLAfaSxIi" target="_blank" rel="noopener">→ 原视频链接</a>
 </header>
 <nav class="toc"><h3>内容导航</h3>
-<a href="#ch1">南郭先生不会吹，混在里面装样子</a>
-<a href="#ch2">一列乘一行，铺满整张：秩1</a>
-<a href="#ch3">大模型也一样：一层就是一张大表W</a>
+<a href="#ch1">三百人吹竽，真正不一样的只有三行</a>
+<a href="#ch2">抛出问题：秩到底在数什么</a>
+<a href="#ch3">乘法表秩 1，加法表秩 2，乱填满秩 9</a>
+<a href="#ch4">三声部加起来就是整张表；杂音会抬高秩</a>
+<a href="#ch5">大模型、推荐、监控：都在吃低秩的红利</a>
+<a href="#ch6">秩不满：点挤成一团，就倒不回去了</a>
 <a href="#transcript">口述/画面要点</a>
 </nav>
 <article>
 <div class="content-points">
   <h2>内容要点</h2>
-  <p>南郭先生不会吹，混在里面装样子；同一个声部吹的一样，只差大声小声；每人吹的记成一行，成一个矩阵：。</p>
-  <h3>知识结构</h3>
-  <div class="summary-row"><span class="time-marker">[00:00–00:47]</span><div><strong>南郭先生不会吹，混在里面装样子</strong><p>00:00到00:47，画面上先后出现「南郭先生不会吹，混在里面装样子」；「同一个声部吹的一样，只差大声小声」；「每人吹的记成一行，成一个矩阵：」；「南郭先生那一行，全是0，每一拍多响→」；「每一拍多响→，看着三百行」。同一时段口播说到「三百人吹鱼分高中低三个声部南郭先生不会吹混在里面装样子同一个声部吹的一样」；「只差大声小声每人吹的继承一行罗成一个矩阵南郭先生那一行全是零」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
-<div class="summary-row"><span class="time-marker">[00:47–01:34]</span><div><strong>一列乘一行，铺满整张：秩1</strong><p>00:47到01:34，画面上先后出现「一列乘一行，铺满整张：秩1」；「加法表呢？每一行不再是倍数」；「第5行=蓝+5×红」；「到顶了，这就叫满秩，fullrank，秩最多到：行」；「回到乐队：三百行，只有三个声部」。同一时段口播说到「一列乘一行铺满整张质等于1加法表呢每一行不再是倍数可是用两行」；「就能凑出来质等于2随手乱填81个数一般质等于9到顶了这就叫满质」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
-<div class="summary-row"><span class="time-marker">[01:34–02:21]</span><div><strong>大模型也一样：一层就是一张大表W</strong><p>01:34到02:21，画面上先后出现「大模型也一样：一层就是一张大表W」；「一千六百多万个数，4096×4096，一千六百多万个数」；「B和A，就是8张一列乘一行，几个人就够：秩很低」；「几个人就够：秩很低，一千六百多万个数」；「照片也是一张数的表，留20张就认得出」。同一时段口播说到「大模型也一样一层就是一张大表四千多乘四千多一千六百多万个数」；「微调不用全换只请几个人加一段B和A就是八张一列乘一行六万五千个数」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div></div>
-
-  <div class="steps"><strong>总步骤</strong><ol><li>南郭先生不会吹，混在里面装样子</li><li>一列乘一行，铺满整张：秩1</li><li>大模型也一样：一层就是一张大表W</li></ol></div>
-  <div class="takeaway-box"><strong>总结</strong><p>南郭先生不会吹，混在里面装样子</p></div>
-  <div class="bound"><strong>适用边界</strong>：短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div><div class="pitfall"><strong>踩坑</strong>：口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
+  <p>这条视频用齐宣王乐队开场：三百人吹竽，高中低三个声部，同声部只差大声小声，三百行里真正不一样的只有三行——秩等于 3。作者再拿九九乘法表（秩 1）、加法表（秩 2）、随手乱填（满秩 9）对照，说明秩是「不一样的有几样」；接着用真乐队杂音、大模型低秩微调、推荐补分、监控抠人，最后落到几何：秩不满时点挤到一起，变换倒不回去。</p>
+  <h3>论证脉络</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–00:25]</span><div><strong>乐队：三百行，真正不一样的只有三行</strong><p>每人吹的记成一行落成矩阵；同声部只差倍数，南郭先生那行全零。看着三百行，真正不一样的只有三行，rank(A)=3。</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:26–00:33]</span><div><strong>问题：矩阵的秩到底在数什么</strong><p>大模型、推荐、照片、监控都在用它——抛出全片问题。</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:34–01:01]</span><div><strong>三张表：秩 1、秩 2、满秩 9</strong><p>乘法表每行是第一行的几倍→秩 1；加法表用两行凑出→秩 2；乱填一般秩 9＝满秩，秩最多到行数、列数里小的那个。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:02–01:33]</span><div><strong>回到乐队：三声部撑起整张表</strong><p>每个声部＝一列（谁吹多大声）乘一行（吹哪些音），三个加起来就是整张表。真乐队有杂音秩变大；齐宣王三个人一个声部一个就大致撑住曲子。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:34–01:59]</span><div><strong>应用：低秩处处省事</strong><p>大模型一层是大表 W；微调只请几个低秩 B、A（八张外积，约 6.5 万个数＝原来的 0.39%）。照片留二十张仍认得；推荐口味就几样、秩 2，空分补得出；监控背景秩低，剩下是走过的人。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:00–02:22]</span><div><strong>几何收尾：秩不满就倒不回去</strong><p>变换把每个点挪地方：满秩纸拉歪还能倒回；秩不满整张纸压成线，多个点落到同一处，分不清谁是谁。秩＝真正不一样的有几样。</p></div></div>
+  <div class="steps"><strong>怎么用（整理者建议）</strong><ol><li>看到一张大表，先问：有多少行其实只是别的行的倍数或组合？那个「独立声部」数就是秩的直觉。</li><li>核对上界：秩 ≤ min(行数, 列数)；相等才叫满秩。</li><li>读到 LoRA / 低秩近似时，把它想成「只请几个声部」去逼近整张大表。</li><li>推荐、补全类问题：若口味维度很少，矩阵接近低秩，空着的分才有机会补。</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>矩阵的秩不是在数格子有多少，而是在数这张表里真正不一样的信息有几样——能独立撑起整张表的「声部」有几个。声部少，表就冗余、可压缩、可补全；秩到顶叫满秩；秩一不满，变换会把不同的点压到一起，信息倒不回去。</p></div>
+  <div class="bound"><strong>适用边界</strong>：视频用乐队与倍数讲「线性相关」的直觉，没有给出线性无关、列空间维数等正式定义。LoRA 只展示「八张一列乘一行」与 0.39% 的数量级，未推导适配器公式。推荐、监控、照片均为类比，未给具体算法。</div><div class="pitfall"><strong>踩坑（整理者补充）</strong>：不要把「行数很多」当成「秩很大」——三百行乐队秩可以只有 3。另外，画面加法表示意「第 5 行 = 蓝 + 5×红」与口播「用两行就能凑出来」一致（补充验证）；乘法表第 7 行＝7×第 1 行，秩 1 无误。几何例矩阵 [[1, 0.5], [0.5, 0.25]] 第 2 行＝第 1 行×0.5，秩 1，与「一条虚线上的点全落到一个点」相符。 口播「若不是南郭先生那一行是零，就满秩了」是夸张说法：杂音抬高秩，不等于一定到满秩。</div>
 </div>
-<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:47</span>南郭先生不会吹，混在里面装样子</h2><p>00:00到00:47，画面上先后出现「南郭先生不会吹，混在里面装样子」；「同一个声部吹的一样，只差大声小声」；「每人吹的记成一行，成一个矩阵：」；「南郭先生那一行，全是0，每一拍多响→」；「每一拍多响→，看着三百行」。同一时段口播说到「三百人吹鱼分高中低三个声部南郭先生不会吹混在里面装样子同一个声部吹的一样」；「只差大声小声每人吹的继承一行罗成一个矩阵南郭先生那一行全是零」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-10fcc5b1/shot-01.jpg" alt="同一个声部吹的一样，只差大声小声" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:08] 同一个声部吹的一样，只差大声小声</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/6fd38f9c3eac.mp3" type="button" aria-label="Play English audio">🔊</button><span>the same voice part, blown the same way, differing only in loudness</span></div>
-<audio class="cap-audio" src="audio/6fd38f9c3eac.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-02.jpg" alt="大模型、推荐、照片、监控，都在用它" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:26] 大模型、推荐、照片、监控，都在用它</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/d2a1e074a5c6.mp3" type="button" aria-label="Play English audio">🔊</button><span>large models, recommenders, photos, and surveillance all use it</span></div>
-<audio class="cap-audio" src="audio/d2a1e074a5c6.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-03.jpg" alt="第7行是7倍：每行都是第一行的几倍" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[00:44] 第7行是7倍：每行都是第一行的几倍</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/7b2c75859d8a.mp3" type="button" aria-label="Play English audio">🔊</button><span>row 7 is 7 times: every row is a multiple of the first row</span></div>
-<audio class="cap-audio" src="audio/7b2c75859d8a.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:47–01:34</span>一列乘一行，铺满整张：秩1</h2><p>00:47到01:34，画面上先后出现「一列乘一行，铺满整张：秩1」；「加法表呢？每一行不再是倍数」；「第5行=蓝+5×红」；「到顶了，这就叫满秩，fullrank，秩最多到：行」；「回到乐队：三百行，只有三个声部」。同一时段口播说到「一列乘一行铺满整张质等于1加法表呢每一行不再是倍数可是用两行」；「就能凑出来质等于2随手乱填81个数一般质等于9到顶了这就叫满质」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-10fcc5b1/shot-04.jpg" alt="到顶了，这就叫满秩，fullrank，秩最多到：行" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[01:01] 到顶了，这就叫满秩，fullrank，秩最多到：行</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/62638130065c.mp3" type="button" aria-label="Play English audio">🔊</button><span>that is the top; this is called full rank, and rank can reach at most the number of rows</span></div>
-<audio class="cap-audio" src="audio/62638130065c.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-05.jpg" alt="一点杂音，秩就一下变大" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[01:19] 一点杂音，秩就一下变大</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/2b5893d03416.mp3" type="button" aria-label="Play English audio">🔊</button><span>a little noise, and the rank jumps up</span></div>
-<audio class="cap-audio" src="audio/2b5893d03416.mp3" preload="none"></audio>
-</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">01:34–02:21</span>大模型也一样：一层就是一张大表W</h2><p>01:34到02:21，画面上先后出现「大模型也一样：一层就是一张大表W」；「一千六百多万个数，4096×4096，一千六百多万个数」；「B和A，就是8张一列乘一行，几个人就够：秩很低」；「几个人就够：秩很低，一千六百多万个数」；「照片也是一张数的表，留20张就认得出」。同一时段口播说到「大模型也一样一层就是一张大表四千多乘四千多一千六百多万个数」；「微调不用全换只请几个人加一段B和A就是八张一列乘一行六万五千个数」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p><figure><img src="assets/b72-10fcc5b1/shot-06.jpg" alt="大模型也一样：一层就是一张大表W" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[01:37] 大模型也一样：一层就是一张大表W</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/d8d7c8d27567.mp3" type="button" aria-label="Play English audio">🔊</button><span>large models are the same: one layer is one big table W</span></div>
-<audio class="cap-audio" src="audio/d8d7c8d27567.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-07.jpg" alt="推荐：口味就几样，空着的分补得出来" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[01:54] 推荐：口味就几样，空着的分补得出来</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/705c65d2c021.mp3" type="button" aria-label="Play English audio">🔊</button><span>recommendation: tastes are only a few kinds, so the blank scores can be filled in</span></div>
-<audio class="cap-audio" src="audio/705c65d2c021.mp3" preload="none"></audio>
-</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-08.jpg" alt="一条虚线上的点，全落到一个点" loading="lazy"><figcaption class="cap-bilingual">
-<div class="cap-zh">[02:12] 一条虚线上的点，全落到一个点</div>
-<div class="cap-en"><button class="cap-speak" data-audio="audio/662f3f203a88.mp3" type="button" aria-label="Play English audio">🔊</button><span>every point on a dashed line falls onto one point</span></div>
-<audio class="cap-audio" src="audio/662f3f203a88.mp3" preload="none"></audio>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:25</span>三百人吹竽，真正不一样的只有三行</h2><p>视频用滥竽充数开场：齐宣王要三百人吹竽，南郭先生不会吹，混在里面装样子。高、中、低三个声部，同一声部吹的一样，只差大声小声——记成矩阵后，同声部的行只差一个倍数，南郭先生那一行全是零。</p><p>于是看着三百行，真正不一样的只有三行。秩在这里第一次落地：不是人数，是「不一样的声部」个数。</p><figure><img src="assets/b72-10fcc5b1/shot-01.jpg" alt="同声部只差大声小声；齐宣王乐队按高中低分排" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:08] 同声部只差大声小声；齐宣王乐队按高中低分排</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/298f386bfbfa.mp3" type="button" aria-label="Play English audio">🔊</button><span>Same part, only louder or softer; King Xuan&#x27;s band split into high/mid/low</span></div>
+<audio class="cap-audio" src="audio/298f386bfbfa.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:26–00:33</span>抛出问题：秩到底在数什么</h2><p>画面写出 rank(A)=3，并点出大模型、推荐、照片、监控都在用「矩阵的秩」，随即把问题立住：矩阵的秩，到底在数什么？</p><figure><img src="assets/b72-10fcc5b1/shot-02.jpg" alt="真正不一样的：3 行，rank(A)=3；引出大模型等应用" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:26] 真正不一样的：3 行，rank(A)=3；引出大模型等应用</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/9b092df4ff85.mp3" type="button" aria-label="Play English audio">🔊</button><span>Only 3 truly different rows, rank(A)=3; leading into large-model uses</span></div>
+<audio class="cap-audio" src="audio/9b092df4ff85.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">00:34–01:01</span>乘法表秩 1，加法表秩 2，乱填满秩 9</h2><p>先看背过的九九乘法表：81 个数，可第 2 行是第 1 行的 2 倍，第 7 行是 7 倍，每行都是第一行的几倍。所以只要「一列 1 到 9」乘「一行 1 到 9」就能铺满整张，秩等于 1。</p><p>加法表每一行不再是倍数，但用两行就能凑出来：画面给出蓝行 [1…9]、红行全 1，「第 5 行 = 蓝 + 5×红」，秩 2。随手乱填 81 个数，一般秩等于 9，到顶了叫满秩（full rank）；秩最多到行数、列数里小的那个。</p><figure><img src="assets/b72-10fcc5b1/shot-03.jpg" alt="九九乘法表：第 7 行是 7 倍，每行都是第一行的几倍" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:44] 九九乘法表：第 7 行是 7 倍，每行都是第一行的几倍</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/95124e26fd99.mp3" type="button" aria-label="Play English audio">🔊</button><span>Times table: row 7 is ×7; every row is a multiple of the first</span></div>
+<audio class="cap-audio" src="audio/95124e26fd99.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-04.jpg" alt="加法表秩 2；乱填秩 9＝满秩，最多到行、列里小的那个" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:01] 加法表秩 2；乱填秩 9＝满秩，最多到行、列里小的那个</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/ac89a7e72ae3.mp3" type="button" aria-label="Play English audio">🔊</button><span>Addition table rank 2; random fill rank 9 = full rank, capped by min(rows, cols)</span></div>
+<audio class="cap-audio" src="audio/ac89a7e72ae3.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch4"><h2><span class="time-marker">01:02–01:33</span>三声部加起来就是整张表；杂音会抬高秩</h2><p>回到乐队：三百行只有三个声部，秩等于 3，离满秩还远。每个声部可以看成一列（谁吹、多大声）乘一行（吹哪些音）；三个声部加起来，就是整张表。</p><p>真的乐队没这么整齐：有人抢拍、跑调，一点杂音，秩就一下变大。若不是南郭先生那一行是零，就满秩了（口播原话；整理者注：此处「满秩」偏口语，严格说是秩被抬高、更接近满秩）。可齐宣王三个人就够——一个声部一个，吹出来大致都在，只是少了点味道；这首曲子，三个人确实撑了起来。</p><figure><img src="assets/b72-10fcc5b1/shot-05.jpg" alt="真乐队不整齐：抢拍跑调，杂音让秩变大" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:19] 真乐队不整齐：抢拍跑调，杂音让秩变大</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/8e6e9448d6d8.mp3" type="button" aria-label="Play English audio">🔊</button><span>A real band isn&#x27;t tidy: rushed beats and off-key notes inflate the rank</span></div>
+<audio class="cap-audio" src="audio/8e6e9448d6d8.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch5"><h2><span class="time-marker">01:34–01:59</span>大模型、推荐、监控：都在吃低秩的红利</h2><p>大模型也一样：一层就是一张大表 W，四千多乘四千多，一千六百多万个数。微调不用全换，只请几个低秩：B 和 A 就是八张「一列乘一行」，约六万五千个数，是原来的 0.39%（补充验证：按 4096×4096、秩 8 的两侧因子合计 65536，约占 0.39%）。</p><p>照片也是一张数的表，留二十张就认得出。推荐里口味就几样（画面写动作、爱情，秩 2），空着的分补得出来。监控里背景秩很低，剩下的是走过的人。</p><figure><img src="assets/b72-10fcc5b1/shot-06.jpg" alt="大模型一层就是一张大表 W" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:37] 大模型一层就是一张大表 W</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/2946398e7b13.mp3" type="button" aria-label="Play English audio">🔊</button><span>One layer of a large model is one big table W</span></div>
+<audio class="cap-audio" src="audio/2946398e7b13.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b72-10fcc5b1/shot-07.jpg" alt="推荐：口味动作/爱情，秩 2，空着的分补得出来" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:54] 推荐：口味动作/爱情，秩 2，空着的分补得出来</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e89728bdcf8d.mp3" type="button" aria-label="Play English audio">🔊</button><span>Recommendations: tastes like action/romance, rank 2, missing scores fillable</span></div>
+<audio class="cap-audio" src="audio/e89728bdcf8d.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch6"><h2><span class="time-marker">02:00–02:22</span>秩不满：点挤成一团，就倒不回去了</h2><p>变换也是个动作：把每个点挪个地方。满秩时纸被拉歪了还倒得回去；秩不满，整张纸压成了一条线，好几个点落到同一个地方，分不清谁是谁，就倒不回去了。画面例矩阵 [[1, 0.5], [0.5, 0.25]]，第 2 行＝第 1 行×0.5，秩 1，虚线上的点全落到一个点。</p><p>收尾回到定义式的白话：秩，一张表里真正不一样的有几样。</p><figure><img src="assets/b72-10fcc5b1/shot-08.jpg" alt="秩 1 矩阵：虚线上的点全落到一个点，分不清谁是谁" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:12] 秩 1 矩阵：虚线上的点全落到一个点，分不清谁是谁</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/a3dbc78a0cf1.mp3" type="button" aria-label="Play English audio">🔊</button><span>Rank-1 map: points on a dashed line collapse to one point — can&#x27;t tell which was which</span></div>
+<audio class="cap-audio" src="audio/a3dbc78a0cf1.mp3" preload="none"></audio>
 </figcaption></figure></section>
 <section class="transcript-section" id="transcript">
 <details class="transcript-collapsible"><summary>口述/画面要点（99段）</summary>
 <div class="transcript-body">
-<p class="transcript-note">结合 Whisper medium 与画面大字整理；专有名词已校对。</p>
-<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>三百人吹鱼分高中低三个声部</p></div>
+<p class="transcript-note">转录由 Whisper medium 识别，已对照画面公式与字幕校正：质→秩、吹鱼→吹竽、继承→记成、罗成→落成、推键→推荐、南国先生的内行→南郭先生那一行、齐玄王→齐宣王、口味就极啊→口味就几样、分补的出来→分补得出来、防表→变换、只请几个人加一段→只请几个低秩；背诵过→背过。LoRA 的 0.39% 与画面「八张一列乘一行」按 4096 维秩-8 因子做过核对。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>三百人吹竽分高中低三个声部</p></div>
 <div class="transcript-row"><time>00:03</time><p>南郭先生不会吹</p></div>
 <div class="transcript-row"><time>00:05</time><p>混在里面装样子</p></div>
 <div class="transcript-row"><time>00:07</time><p>同一个声部吹的一样</p></div>
 <div class="transcript-row"><time>00:08</time><p>只差大声小声</p></div>
-<div class="transcript-row"><time>00:11</time><p>每人吹的继承一行</p></div>
-<div class="transcript-row"><time>00:12</time><p>罗成一个矩阵</p></div>
+<div class="transcript-row"><time>00:11</time><p>每人吹的记成一行</p></div>
+<div class="transcript-row"><time>00:12</time><p>落成一个矩阵</p></div>
 <div class="transcript-row"><time>00:14</time><p>南郭先生那一行全是零</p></div>
 <div class="transcript-row"><time>00:17</time><p>同一个声部的行只差一个倍数</p></div>
 <div class="transcript-row"><time>00:20</time><p>看着三百行</p></div>
 <div class="transcript-row"><time>00:21</time><p>真正不一样的只有三行</p></div>
-<div class="transcript-row"><time>00:23</time><p>这张表的质就等于三</p></div>
+<div class="transcript-row"><time>00:23</time><p>这张表的秩就等于三</p></div>
 <div class="transcript-row"><time>00:26</time><p>大模型</p></div>
-<div class="transcript-row"><time>00:27</time><p>推键</p></div>
+<div class="transcript-row"><time>00:27</time><p>推荐</p></div>
 <div class="transcript-row"><time>00:27</time><p>照片</p></div>
 <div class="transcript-row"><time>00:28</time><p>监控</p></div>
 <div class="transcript-row"><time>00:29</time><p>都在用它</p></div>
-<div class="transcript-row"><time>00:29</time><p>矩阵的质</p></div>
+<div class="transcript-row"><time>00:29</time><p>矩阵的秩</p></div>
 <div class="transcript-row"><time>00:30</time><p>到底在数什么</p></div>
-<div class="transcript-row"><time>00:34</time><p>先看一张你背诵过的表</p></div>
+<div class="transcript-row"><time>00:34</time><p>先看一张你背过的表</p></div>
 <div class="transcript-row"><time>00:36</time><p>99乘法表</p></div>
 <div class="transcript-row"><time>00:37</time><p>81个数</p></div>
 <div class="transcript-row"><time>00:38</time><p>可第二行正好是第一行的两倍</p></div>
@@ -145,22 +150,22 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <div class="transcript-row"><time>00:46</time><p>一行一到九</p></div>
 <div class="transcript-row"><time>00:47</time><p>一列乘一行</p></div>
 <div class="transcript-row"><time>00:48</time><p>铺满整张</p></div>
-<div class="transcript-row"><time>00:49</time><p>质等于1</p></div>
+<div class="transcript-row"><time>00:49</time><p>秩等于1</p></div>
 <div class="transcript-row"><time>00:50</time><p>加法表呢</p></div>
 <div class="transcript-row"><time>00:51</time><p>每一行不再是倍数</p></div>
 <div class="transcript-row"><time>00:53</time><p>可是用两行</p></div>
 <div class="transcript-row"><time>00:54</time><p>就能凑出来</p></div>
-<div class="transcript-row"><time>00:55</time><p>质等于2</p></div>
+<div class="transcript-row"><time>00:55</time><p>秩等于2</p></div>
 <div class="transcript-row"><time>00:56</time><p>随手乱填81个数</p></div>
-<div class="transcript-row"><time>00:58</time><p>一般质等于9</p></div>
+<div class="transcript-row"><time>00:58</time><p>一般秩等于9</p></div>
 <div class="transcript-row"><time>00:59</time><p>到顶了</p></div>
-<div class="transcript-row"><time>01:00</time><p>这就叫满质</p></div>
+<div class="transcript-row"><time>01:00</time><p>这就叫满秩</p></div>
 <div class="transcript-row"><time>01:01</time><p>full rank</p></div>
 <div class="transcript-row"><time>01:02</time><p>回到乐队</p></div>
 <div class="transcript-row"><time>01:03</time><p>三百行</p></div>
 <div class="transcript-row"><time>01:03</time><p>只有三个声部</p></div>
-<div class="transcript-row"><time>01:05</time><p>质等于3</p></div>
-<div class="transcript-row"><time>01:06</time><p>离满质还差得远</p></div>
+<div class="transcript-row"><time>01:05</time><p>秩等于3</p></div>
+<div class="transcript-row"><time>01:06</time><p>离满秩还差得远</p></div>
 <div class="transcript-row"><time>01:07</time><p>每个声部是一列</p></div>
 <div class="transcript-row"><time>01:09</time><p>谁吹</p></div>
 <div class="transcript-row"><time>01:09</time><p>多大声</p></div>
@@ -171,10 +176,10 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <div class="transcript-row"><time>01:16</time><p>真的乐队没这么整齐</p></div>
 <div class="transcript-row"><time>01:17</time><p>有人抢拍跑调</p></div>
 <div class="transcript-row"><time>01:19</time><p>一点杂音</p></div>
-<div class="transcript-row"><time>01:20</time><p>质就一下变大</p></div>
-<div class="transcript-row"><time>01:22</time><p>要不是南国先生的内行是零</p></div>
-<div class="transcript-row"><time>01:23</time><p>就满质了</p></div>
-<div class="transcript-row"><time>01:25</time><p>可齐玄王三个人就够</p></div>
+<div class="transcript-row"><time>01:20</time><p>秩就一下变大</p></div>
+<div class="transcript-row"><time>01:22</time><p>要不是南郭先生那一行是零</p></div>
+<div class="transcript-row"><time>01:23</time><p>就满秩了</p></div>
+<div class="transcript-row"><time>01:25</time><p>可齐宣王三个人就够</p></div>
 <div class="transcript-row"><time>01:27</time><p>一个声部一个</p></div>
 <div class="transcript-row"><time>01:28</time><p>吹出来大致都在</p></div>
 <div class="transcript-row"><time>01:30</time><p>只是少了点味道</p></div>
@@ -185,7 +190,7 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <div class="transcript-row"><time>01:37</time><p>四千多乘四千多</p></div>
 <div class="transcript-row"><time>01:39</time><p>一千六百多万个数</p></div>
 <div class="transcript-row"><time>01:40</time><p>微调不用全换</p></div>
-<div class="transcript-row"><time>01:41</time><p>只请几个人加一段</p></div>
+<div class="transcript-row"><time>01:41</time><p>只请几个低秩：</p></div>
 <div class="transcript-row"><time>01:43</time><p>B和A</p></div>
 <div class="transcript-row"><time>01:44</time><p>就是八张一列乘一行</p></div>
 <div class="transcript-row"><time>01:46</time><p>六万五千个数</p></div>
@@ -193,25 +198,25 @@ figcaption{padding:14px 18px;color:#57534e;font-size:14px}
 <div class="transcript-row"><time>01:50</time><p>照片也是一张数的表</p></div>
 <div class="transcript-row"><time>01:51</time><p>留二十张就认得出</p></div>
 <div class="transcript-row"><time>01:53</time><p>推荐</p></div>
-<div class="transcript-row"><time>01:54</time><p>口味就极啊</p></div>
+<div class="transcript-row"><time>01:54</time><p>口味就几样</p></div>
 <div class="transcript-row"><time>01:55</time><p>空着的</p></div>
-<div class="transcript-row"><time>01:56</time><p>分补的出来</p></div>
+<div class="transcript-row"><time>01:56</time><p>分补得出来</p></div>
 <div class="transcript-row"><time>01:57</time><p>监控</p></div>
-<div class="transcript-row"><time>01:57</time><p>背景质很低</p></div>
+<div class="transcript-row"><time>01:57</time><p>背景秩很低</p></div>
 <div class="transcript-row"><time>01:58</time><p>剩下的是走过的人</p></div>
-<div class="transcript-row"><time>02:00</time><p>防表也是个动作</p></div>
+<div class="transcript-row"><time>02:00</time><p>变换也是个动作</p></div>
 <div class="transcript-row"><time>02:01</time><p>把每个点挪个地方</p></div>
-<div class="transcript-row"><time>02:03</time><p>满质</p></div>
+<div class="transcript-row"><time>02:03</time><p>满秩</p></div>
 <div class="transcript-row"><time>02:04</time><p>纸被拉歪了</p></div>
 <div class="transcript-row"><time>02:05</time><p>还倒得回去</p></div>
-<div class="transcript-row"><time>02:06</time><p>质不满</p></div>
+<div class="transcript-row"><time>02:06</time><p>秩不满</p></div>
 <div class="transcript-row"><time>02:07</time><p>整张纸</p></div>
 <div class="transcript-row"><time>02:08</time><p>压成了一条线</p></div>
 <div class="transcript-row"><time>02:09</time><p>好几个点</p></div>
 <div class="transcript-row"><time>02:10</time><p>落到了同一个地方</p></div>
 <div class="transcript-row"><time>02:12</time><p>分不清谁是谁</p></div>
 <div class="transcript-row"><time>02:13</time><p>就倒不回去了</p></div>
-<div class="transcript-row"><time>02:15</time><p>质</p></div>
+<div class="transcript-row"><time>02:15</time><p>秩</p></div>
 <div class="transcript-row"><time>02:15</time><p>一张表里</p></div>
 <div class="transcript-row"><time>02:16</time><p>真正不一样的</p></div>
 <div class="transcript-row"><time>02:17</time><p>有几样</p></div>

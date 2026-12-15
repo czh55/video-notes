@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2384" viewBox="0 0 1320 2384">
-  <foreignObject x="0" y="0" width="1320" height="2384">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5039" viewBox="0 0 1320 5039">
+  <foreignObject x="0" y="0" width="1320" height="5039">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>01 - 单板后刃一滑就变推坡？</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">后刃一滑就变推坡？，像铲雪车往下搓</p>
-  <div class="card"><h3>后刃一滑就变推坡？，像铲雪车往下搓</h3><p>00:00到01:07，画面上先后出现「后刃一滑就变推坡？，像铲雪车往下搓」；「使劲勾脚尖？，屁股往后坐？」；「练好后刃斜滑降，把「搓雪推坡」滑成「刃走一条线」」；「板横着往下搓·大片宽白印」；「第一件，眼睛看滑行方向」。同一时段口播说到「换到后刃想往雪道另一边滑怎么总变回推坡向产雪车往下搓往上说法一人一个」；「使劲勾脚尖屁股往后坐重心压前脚往山上倒越听越乱教练Melka Moore点破过」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>两手轻贴大腿外侧·只转头看侧墙一点</h3><p>01:07到02:15，画面上先后出现「两手轻贴大腿外侧·只转头看侧墙一点」；「第二件，挺直坐正」；「沿滑行方向前进的力，重力往山下拽的力」；「×板平贴雪面·抓不住地往下搓」；「支撑住雪板不往下掉·稳稳往前滑」。同一时段口播说到「就算滑行方向朝向边网斜坡重力仍在把板往山下拽板平贴雪面抓不住地」；「照样搓只有正确施压切近雪向切出轨道拖住雪板才会稳稳往前滑」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>那是换刃起步用的！</h3><p>02:15到03:23，画面上先后出现「那是换刃起步用的！」；「后脚失去压力·板尾切不进雪」；「板尾绕前脚甩横→变回推坡」；「斜滑降重心太靠前脚易甩尾；应回两脚均匀施压」；「常见错误」。同一时段口播说到「前脚定成转轴后脚失去压力板尾切不进血重力一拽绕前脚甩横便推坡」；「按Cassie教材的说法后刃斜滑降时重心应保持在两脚中间」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">后刃一滑就变推坡？，像铲雪车往下搓<br/>两手轻贴大腿外侧·只转头看侧墙一点<br/>那是换刃起步用的！</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">滑雪</span><span class="tag tag-blue">单板</span><span class="tag tag-blue">后刃</span>
+    <span class="tag tag-gray">3分23秒</span>
+    <span class="tag tag-purple">理性分析 · 滑雪</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>后刃一滑就变推坡？，像铲雪车往下搓</p></div>
-  <p class="footer">来源：小红书 · 🏂雪研所 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/9C0Ih5C7z0e">原视频链接</a>
+  <div class="summary-line">核心问题：单板后刃为什么一滑就变推坡？结论：关键是斜滑降——眼睛看滑行方向保住重力分力、挺直坐正把体重压到后刃上方切进雪、重心两脚居中避免板尾甩横；雪印细斜线才算真正切刃。证据形式为 3D 示意与教练要点转述。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">后刃变推坡，建议越听越乱</div></div><div class="timeline-item"><div class="timeline-time">00:14</div><div class="timeline-text">关键是斜滑降；雪印判别</div></div><div class="timeline-item"><div class="timeline-time">00:30</div><div class="timeline-text">①眼睛看方向；重力分力=动力</div></div><div class="timeline-item"><div class="timeline-time">01:04</div><div class="timeline-text">双手贴腿，身子与板平行</div></div><div class="timeline-item"><div class="timeline-time">01:12</div><div class="timeline-text">②挺直坐正；不靠勾脚尖</div></div><div class="timeline-item"><div class="timeline-time">01:53</div><div class="timeline-text">体重压后刃，脚尖自然翘</div></div><div class="timeline-item"><div class="timeline-time">02:10</div><div class="timeline-text">③重心两脚居中</div></div><div class="timeline-item"><div class="timeline-time">02:41</div><div class="timeline-text">宽雪印变细斜线</div></div><div class="timeline-item"><div class="timeline-time">03:08</div><div class="timeline-text">稳后刃是换刃起点</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>判别</div><div style="font-size:12px;font-weight:600;margin-top:4px">推坡搓雪 vs 细斜线切刃</div></div><div class="arrow">→</div><div class="node-orange"><div>眼睛</div><div style="font-size:12px;font-weight:600;margin-top:4px">看方向，保住前进分力</div></div><div class="arrow">→</div><div class="node-purple"><div>站姿</div><div style="font-size:12px;font-weight:600;margin-top:4px">挺直坐正压后刃</div></div><div class="arrow">→</div><div class="node-purple"><div>重心</div><div style="font-size:12px;font-weight:600;margin-top:4px">两脚居中，板尾不甩</div></div><div class="arrow">→</div><div class="node-purple"><div>验收</div><div style="font-size:12px;font-weight:600;margin-top:4px">一条细长斜线</div></div><div class="arrow">→</div><div class="node-green"><div>下期</div><div style="font-size:12px;font-weight:600;margin-top:4px">后刃换前刃</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：后刃要靠使劲勾脚尖。纠偏：硬勾靠小肌肉易酸；应体重压到后刃上方，脚尖自然翘。</p><p>误解：斜滑降也要重心八成压前脚。纠偏：那是换刃起步用的；斜滑降应两脚居中。</p><p>误解：推坡和斜滑降差不多。纠偏：看雪印——横搓/斜推是推坡，细斜线才是切刃斜滑降。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-red"><h3>为什么变推坡</h3><p>板拧横对着山下，前进分力归零；或后刃压不实、重心偏前脚，板尾切不进雪。</p><div class="quote">板一旦拧横对着山下，动力归零</div><div class="relation">动力丢失 / 刃吃不住 → 搓雪</div></div>
+<div class="card card-green"><h3>三件正确动作</h3><p>眼睛看方向、挺直坐正压后刃、重心两脚居中，让后刃切雪走细线。</p><div class="quote">眼睛看滑行方向 / 挺直坐正 / 重心在两脚当中</div><div class="relation">方向 → 施压 → 居中</div></div>
+<div class="card card-purple"><h3>用雪印验收</h3><p>横搓或斜着推是推坡；一条细长斜线说明后刃切进雪。</p><div class="quote">后刃切进雪 一条细长斜线</div><div class="relation">痕迹 = 是否真切刃</div></div>
+<div class="card card-orange"><h3>边界：只练这一关</h3><p>本集只打后刃斜滑降；换前刃与完整体系下期/另课。</p><div class="relation">单点突破 ≠ 全套课程</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>推坡</th><th>斜滑降</th></tr><tr><td>雪印</td><td>横搓 / 斜着推、宽痕</td><td>细长斜线</td></tr><tr><td>板与山下关系</td><td>拧横对着山下</td><td>刃切雪、斜穿前进</td></tr><tr><td>后刃压力</td><td>勾脚尖或撅屁股压不实</td><td>挺直坐正，体重在后刃上方</td></tr><tr><td>重心</td><td>死压前脚，板尾失压</td><td>两脚中间，板尾稳定</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>质量作证</td><td>挺直坐正</td><td>画面清单②</td></tr><tr><td>分立</td><td>分力</td><td>画面「重力…分力」</td></tr><tr><td>Melka / Welcome More</td><td>Malcolm Moore</td><td>画面署名</td></tr><tr><td>Nath Lapwood</td><td>Nev Lapwood</td><td>画面署名</td></tr><tr><td>血印/切进血</td><td>雪印/切进雪</td><td>同音误识</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>滑稳后刃的关键是斜滑降，用雪印区分推坡与切刃。</li><li>三件事：看方向、挺直坐正压后刃、重心两脚居中。</li><li>稳后刃斜滑降，才是流畅换刃的起点。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>绿道后刃斜穿，回头只看雪印是否细斜线。</li><li>靠墙微蹲练「体重落脚跟、脚尖自然翘」。</li><li>换后刃后指定道边目标物盯视，肩胯板平行再滑。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>硬勾脚尖立刃，小腿很快酸掉。</li><li>斜滑降仍死压前脚，板尾甩横。</li><li>眼睛盯坡底，板拧横变推坡。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：后刃不稳就改勾脚尖/坐姿偏方 → 现在：按三件事练斜滑降，用细斜线验收</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

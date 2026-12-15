@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1908" viewBox="0 0 1320 1908">
-  <foreignObject x="0" y="0" width="1320" height="1908">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4686" viewBox="0 0 1320 4686">
+  <foreignObject x="0" y="0" width="1320" height="4686">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>为什么视频一定要清晰</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">哎呀为什么视频要清晰</p>
-  <div class="card"><h3>哎呀为什么视频要清晰</h3><p>00:00到00:10，画面上先后出现「哎呀为什么视频要清晰」；「为什么一定要去不停地堆参数」；「那确实也许TA有TA的道理」；「梦是模糊的」；「我们留住的影像是清晰的」。同一时段口播说到「什么视频要清晰为什么一定要去不停的对参数那确实也许它有它的道理」；「但是梦是模糊的我们留住的影像是清晰的我相信当一个人看到这种清晰影像的时候」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>这种清晰影像的时候</h3><p>00:10到00:21，画面上先后出现「这种清晰影像的时候」；「这种感觉和感动是天然会产生的」；「这可能就是热爱影像的人这种感觉吧」。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">哎呀为什么视频要清晰<br/>这种清晰影像的时候</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">影像</span><span class="tag tag-blue">视频</span><span class="tag tag-blue">清晰度</span>
+    <span class="tag tag-gray">21秒</span>
+    <span class="tag tag-purple">理性分析 · 影像</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>哎呀为什么视频要清晰</p></div>
-  <p class="footer">来源：小红书 · 丘大大 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/2pA5TeKtYNT">原视频链接</a>
+  <div class="summary-line">核心问题：为什么视频要清晰、要堆参数？作者承认或许有道理，但用对照作答——梦模糊，留住的影像清晰；人看到清晰影像时感觉与感动天然产生，这就是热爱影像者的感觉。证据为口播观点加户外清晰样片。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">设问：为什么要清晰</div></div><div class="timeline-item"><div class="timeline-time">00:01</div><div class="timeline-text">为什么不停堆参数</div></div><div class="timeline-item"><div class="timeline-time">00:03</div><div class="timeline-text">让步：或许有道理</div></div><div class="timeline-item"><div class="timeline-time">00:05</div><div class="timeline-text">梦是模糊的</div></div><div class="timeline-item"><div class="timeline-time">00:08</div><div class="timeline-text">留住的影像是清晰的</div></div><div class="timeline-item"><div class="timeline-time">00:10</div><div class="timeline-text">看到清晰影像时</div></div><div class="timeline-item"><div class="timeline-time">00:14</div><div class="timeline-text">感觉与感动天然产生</div></div><div class="timeline-item"><div class="timeline-time">00:17</div><div class="timeline-text">热爱影像的人的感觉</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>设问</div><div style="font-size:12px;font-weight:600;margin-top:4px">为何清晰 / 堆参数</div></div><div class="arrow">→</div><div class="node-orange"><div>让步</div><div style="font-size:12px;font-weight:600;margin-top:4px">或许有道理</div></div><div class="arrow">→</div><div class="node-purple"><div>对照</div><div style="font-size:12px;font-weight:600;margin-top:4px">梦模糊 vs 影像清晰</div></div><div class="arrow">→</div><div class="node-purple"><div>因果</div><div style="font-size:12px;font-weight:600;margin-top:4px">看见清晰 → 天然感动</div></div><div class="arrow">→</div><div class="node-green"><div>收束</div><div style="font-size:12px;font-weight:600;margin-top:4px">热爱影像者的感觉</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：要清晰就等于无脑堆最高参数。纠偏：作者让步参数路径有道理，但落点是影像能否被留下、被感到。</p><p>误解：模糊影像没有价值。纠偏：对比的是「梦」与「留住的影像」，不是否定一切模糊风格。</p><p>误解：感动来自器材品牌。纠偏：视频说的是看见清晰影像时的天然反应；水印只表明样片来源，未展开器材论证。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-orange"><h3>设问：清晰值不值得堆</h3><p>先把质疑讲出来，并承认堆参数求清晰或许有道理。</p><div class="quote">为什么一定要去不停地堆参数</div><div class="relation">观众质疑 → 作者让步</div></div>
+<div class="card card-purple"><h3>对照：梦 vs 留住的影像</h3><p>梦模糊，留住的影像清晰——清晰绑在「留住」上。</p><div class="quote">梦是模糊的，我们留住的影像是清晰的</div><div class="relation">模糊梦境 ↔ 清晰留影</div></div>
+<div class="card card-green"><h3>因果：看见就会被打动</h3><p>清晰影像被看见时，感觉和感动会天然产生。</p><div class="quote">这种感觉和感动是天然会产生的</div><div class="relation">清晰 → 天然感动</div></div>
+<div class="card card-red"><h3>边界：不是参数教程</h3><p>21 秒只给审美理由，不讲怎么选分辨率或镜头。</p><div class="relation">情感论证 ≠ 技术指南</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>梦</th><th>留住的影像</th></tr><tr><td>清晰度</td><td>模糊</td><td>清晰</td></tr><tr><td>能否留下</td><td>醒来易散</td><td>被记录、可回看</td></tr><tr><td>作者强调的反应</td><td>—</td><td>感觉与感动天然产生</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>什么视频要清晰</td><td>哎呀为什么视频要清晰</td><td>画面字幕</td></tr><tr><td>不停的对参数</td><td>不停地堆参数</td><td>画面大字 / 上下文</td></tr><tr><td>它有它的道理</td><td>TA有TA的道理</td><td>画面字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>质疑清晰与堆参数之后，作者仍用对照坚持：影像可以清晰地被留下。</li><li>梦模糊 vs 影像清晰，是整条片的中心句。</li><li>看见清晰影像时，感觉和感动会天然产生——热爱影像者的感觉。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>同一场景留一糊一清两版，回放只记第一下情绪。</li><li>写脚本时把「要清晰」改写成「要让人看清并留下什么」。</li><li>回看 00:09–00:21 户外段，对照字幕里的「清晰影像」。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>只卷参数表，不看画面是否真的「留得住」。</li><li>把「梦是模糊的」误读成禁止一切虚化或柔焦。</li><li>把样片水印当成唯一器材结论。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：清晰 = 参数必须拉满 → 现在：清晰 = 能留下并被天然感到的影像</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

@@ -69,9 +69,13 @@ def fix_transcript(page: str, fixes: list[list[str]]) -> str:
 
 def apply(path: Path) -> None:
     d = json.loads(path.read_text(encoding="utf-8"))
-    missing = [k for k in REQUIRED if not d.get(k)]
+    missing = [k for k in REQUIRED if k not in d]
     if missing:
         sys.exit(f"{path}: 缺少字段 {missing}")
+    empty = [k for k in ("slug", "description", "index_summary", "lead", "takeaway", "chapters", "svg")
+             if not d.get(k)]
+    if empty:
+        sys.exit(f"{path}: 字段为空 {empty}")
     slug = d["slug"]
     page_path = DOCS / f"{slug}-图文实录.html"
     page = page_path.read_text(encoding="utf-8")

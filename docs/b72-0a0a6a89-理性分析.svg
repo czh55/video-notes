@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1995" viewBox="0 0 1320 1995">
-  <foreignObject x="0" y="0" width="1320" height="1995">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5078" viewBox="0 0 1320 5078">
+  <foreignObject x="0" y="0" width="1320" height="5078">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>啤酒那么苦为啥人人爱喝？原来苦只是前奏</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">为什么全世界的烧烤摊上</p>
-  <div class="card"><h3>为什么全世界的烧烤摊上</h3><p>00:00到00:44，画面上先后出现「为什么全世界的烧烤摊上」；「先打破一个误解：苦，只是前奏」；「是藏在后面的丰富风味」；「而决定这杯酒是苦水还是仙露的」；「主要是这四样东西8」。同一时段口播说到「啤酒又苦又充为什么全世界的烧烤摊上人手都要来一杯先打破一个误解」；「苦只是前奏真正的正片是藏在后面的丰富风味而决定这杯酒是苦水还是鲜露的」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>淀粉酶把它们变成一锅香甜的麦汁</h3><p>00:44到01:28，画面上先后出现「淀粉酶把它们变成一锅香甜的麦汁」；「再请酵母出场：」；「干净清爽」；「浓烈奔放」；「降温提纯、过滤澄清、木桶陈酿」。同一时段口播说到「8-12度低温发酵的拉格干净清爽18-22度高温发酵的艾尔」；「浓烈奔放最后还有后处理降温提纯过滤成青木桶成酿每一步微调都在决定最终的口感」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">为什么全世界的烧烤摊上<br/>淀粉酶把它们变成一锅香甜的麦汁</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">啤酒</span><span class="tag tag-blue">酿造</span><span class="tag tag-blue">饮食</span>
+    <span class="tag tag-gray">1分28秒</span>
+    <span class="tag tag-purple">理性分析 · 饮食</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>为什么全世界的烧烤摊上</p></div>
-  <p class="footer">来源：小红书 · AI私房菜 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/5D4tfLRRaLM">原视频链接</a>
+  <div class="summary-line">核心问题：啤酒那么苦，为什么还人人爱喝？结论：苦只是前奏，真正的正片是四样原料（麦芽、水、啤酒花、酵母）经制麦、糖化、加酒花、发酵与后处理调出的丰富风味；拉格清爽、艾尔奔放，酸甜苦香交织才让人上头，适量就好。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">设问：又苦又冲为何人手一杯</div></div><div class="timeline-item"><div class="timeline-time">00:08</div><div class="timeline-text">破误解：苦是前奏</div></div><div class="timeline-item"><div class="timeline-time">00:14</div><div class="timeline-text">正片：丰富风味</div></div><div class="timeline-item"><div class="timeline-time">00:21</div><div class="timeline-text">四样：麦芽、水、酒花、酵母</div></div><div class="timeline-item"><div class="timeline-time">00:31</div><div class="timeline-text">关口：制麦→糖化→酒花→发酵</div></div><div class="timeline-item"><div class="timeline-time">00:52</div><div class="timeline-text">拉格 8–12℃ 清爽</div></div><div class="timeline-item"><div class="timeline-time">00:56</div><div class="timeline-text">艾尔 18–22℃ 奔放</div></div><div class="timeline-item"><div class="timeline-time">01:02</div><div class="timeline-text">后处理微调口感</div></div><div class="timeline-item"><div class="timeline-time">01:14</div><div class="timeline-text">酸甜苦香交织</div></div><div class="timeline-item"><div class="timeline-time">01:19</div><div class="timeline-text">干杯，适量就好</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>设问</div><div style="font-size:12px;font-weight:600;margin-top:4px">苦为何仍爱喝</div></div><div class="arrow">→</div><div class="node-orange"><div>破除</div><div style="font-size:12px;font-weight:600;margin-top:4px">苦＝前奏</div></div><div class="arrow">→</div><div class="node-purple"><div>原料</div><div style="font-size:12px;font-weight:600;margin-top:4px">麦芽水酒花酵母</div></div><div class="arrow">→</div><div class="node-purple"><div>工艺</div><div style="font-size:12px;font-weight:600;margin-top:4px">制麦到发酵</div></div><div class="arrow">→</div><div class="node-purple"><div>分路</div><div style="font-size:12px;font-weight:600;margin-top:4px">拉格 / 艾尔</div></div><div class="arrow">→</div><div class="node-green"><div>收束</div><div style="font-size:12px;font-weight:600;margin-top:4px">风味交织·适量</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：爱喝啤酒＝爱喝苦。纠偏：苦是前奏，吸引人的是后面的丰富风味。</p><p>误解：啤酒花只负责苦。纠偏：视频强调煮沸提香，苦与香一起进来。</p><p>误解：所有啤酒一个味道。纠偏：发酵温度把拉格清爽与艾尔奔放分开。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-red"><h3>误解在哪：把苦当成全部</h3><p>只盯着苦，会漏掉杯里真正的「正片」——丰富风味。</p><div class="quote">苦只是前奏</div><div class="relation">苦 → 前奏；风味 → 正片</div></div>
+<div class="card card"><h3>四样原料定走向</h3><p>麦芽、水、啤酒花、酵母，决定这杯是苦水还是鲜露。</p><div class="quote">主要是这四样东西</div><div class="relation">原料组合 → 风味底盘</div></div>
+<div class="card card-green"><h3>工艺是调音台</h3><p>制麦、糖化、酒花、发酵、后处理，每一步微调都改口感。</p><div class="quote">每一步微调都在决定最终的口感</div><div class="relation">同原料 ≠ 同口感</div></div>
+<div class="card card-orange"><h3>两条发酵性格</h3><p>低温拉格干净清爽，高温艾尔浓烈奔放。</p><div class="quote">浓烈奔放</div><div class="relation">温度 → 风格分叉</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>拉格</th><th>艾尔</th></tr><tr><td>发酵温度</td><td>8–12℃</td><td>18–22℃</td></tr><tr><td>口感印象</td><td>干净清爽</td><td>浓烈奔放</td></tr><tr><td>画面示意</td><td>雪花冷罐</td><td>太阳热罐</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>又苦又充</td><td>又苦又冲</td><td>口感用语</td></tr><tr><td>蔓芽 / 酱木</td><td>麦芽 / 酵母</td><td>画面四图标</td></tr><tr><td>芝麦</td><td>制麦</td><td>工艺四关并列</td></tr><tr><td>淀粉煤</td><td>淀粉酶</td><td>糖化语境</td></tr><tr><td>过滤成青 / 木桶成酿</td><td>过滤澄清 / 木桶陈酿</td><td>后处理用语</td></tr><tr><td>浇汁</td><td>交织</td><td>酸甜苦香语境</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>苦是前奏，丰富风味才是正片。</li><li>麦芽、水、啤酒花、酵母四样定底盘。</li><li>工艺与发酵温度把同一套原料调出不同性格。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>下次喝酒先辨：先苦后香，还是只有苦。</li><li>点单时用「清爽 / 奔放」对应拉格向 / 艾尔向。</li><li>记住结尾那句：干杯，适量就好。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>用灌来证明「不怕苦」，忽略风味层次。</li><li>把酒花只理解成苦味来源。</li><li>把科普温度当成家酿精确配方。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：啤酒＝苦，硬喝 → 现在：苦后面还有一整出风味正片</li><li>以前：分不清为什么有的清爽有的浓 → 现在：先看发酵温度这条分叉</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

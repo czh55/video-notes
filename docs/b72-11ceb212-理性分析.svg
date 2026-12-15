@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
-  <foreignObject x="0" y="0" width="1320" height="2340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5132" viewBox="0 0 1320 5132">
+  <foreignObject x="0" y="0" width="1320" height="5132">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>法国留学对我最大的改造不是将我更“浪漫化”</h1>
-  <div><span class="tag">学习</span><span class="tag">方法</span><span class="tag">表达</span></div>
-  <p class="summary-line">我在法国美院读书的时候</p>
-  <div class="card"><h3>我在法国美院读书的时候</h3><p>00:00到01:18，画面上先后出现「我在法国美院读书的时候」；「有一天她突然告诉我说」；「第二天一早再赶回来上课」；「她要去投票」；「她去巴黎的火车」。同一时段口播说到「我在法国美院读书的时候玩的最好的韩国朋友有一天他突然告诉我说」；「他晚上要坐两个小时去巴黎一趟第二天一早再赶回来上课我问他去巴黎干什么」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>从最开始的陌生、新奇</h3><p>01:18到02:36，画面上先后出现「从最开始的陌生、新奇」；「Ta们让我感受到一种年轻人的热血」；「哪怕很多事其实并不触及Ta们的利益」；「那Ta们站出来」；「有另外一件让我印象深刻的事」。同一时段口播说到「从最开始的陌生兴起到后来产生了感动他们让我感受到一种年轻人的热血」；「一个作为国家光明的责任感哪怕很多事其实并不触及他们的利益」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>当你放弃参与公共事务的机会的时候</h3><p>02:36到03:54，画面上先后出现「就可以了」；「当你放弃参与公共事务的机会的时候」；「而公共决策并不会因为你不关心」；「并且这种对政治的不关心」；「会悄悄延续到其他事件上」。同一时段口播说到「政治是一个比较遥远的概念它是新闻你的国家大事而我们普通人呢」；「好像就只需要把自己的日子过好就可以了但这些年我才明白当你放弃参与公共事务的」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">我在法国美院读书的时候<br/>从最开始的陌生、新奇<br/>当你放弃参与公共事务的机会的时候</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">留学</span><span class="tag tag-blue">公共事务</span><span class="tag tag-blue">社会意识</span>
+    <span class="tag tag-gray">3分54秒</span>
+    <span class="tag tag-purple">理性分析 · 留学与公共意识</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>我在法国美院读书的时候</p></div>
-  <p class="footer">来源：小红书 · 江酱的法语日记 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/TAn88KAlve">原视频链接</a>
+  <div class="summary-line">核心问题：法国留学最大的改造是什么？作者的结论不是更「浪漫」，而是把公共事务从遥远新闻拉回与自己有关——韩友跨城投票、法校园政治表达、同学为外国学生发声，让她看见放弃参与即放弃影响决策的能力，而决策仍塑造生活；收束于「个人的即是政治的」。证据形式为个人 vignette 与反思口播。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">韩友为投票去巴黎，成本数千人民币</div></div><div class="timeline-item"><div class="timeline-time">00:25</div><div class="timeline-text">作者当时：有必要吗？差一票有用吗？</div></div><div class="timeline-item"><div class="timeline-time">00:36</div><div class="timeline-text">朋友：万一就差我这一票</div></div><div class="timeline-item"><div class="timeline-time">00:43</div><div class="timeline-text">韩裔公众人物先捐款：不意外</div></div><div class="timeline-item"><div class="timeline-time">01:06</div><div class="timeline-text">法国：传单、厕所门上的政治表达</div></div><div class="timeline-item"><div class="timeline-time">01:42</div><div class="timeline-text">Vicky 打断老师，为外国同学争听懂的权利</div></div><div class="timeline-item"><div class="timeline-time">02:22</div><div class="timeline-text">希望那时开口的人是自己</div></div><div class="timeline-item"><div class="timeline-time">02:45</div><div class="timeline-text">放弃参与＝放弃影响决策的能力</div></div><div class="timeline-item"><div class="timeline-time">03:11</div><div class="timeline-text">个人的即是政治的</div></div><div class="timeline-item"><div class="timeline-time">03:37</div><div class="timeline-text">享受他人参与的成果，也可能需要被发声</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>触发 vignette</div><div style="font-size:12px;font-weight:600;margin-top:4px">韩友跨城投票</div></div><div class="arrow">→</div><div class="node-orange"><div>环境对照</div><div style="font-size:12px;font-weight:600;margin-top:4px">韩／法把政治当分内事</div></div><div class="arrow">→</div><div class="node-purple"><div>课堂 vignette</div><div style="font-size:12px;font-weight:600;margin-top:4px">Vicky 代外国同学发声</div></div><div class="arrow">→</div><div class="node-purple"><div>自省</div><div style="font-size:12px;font-weight:600;margin-top:4px">政治被推远的蔓延代价</div></div><div class="arrow">→</div><div class="node-purple"><div>命题收束</div><div style="font-size:12px;font-weight:600;margin-top:4px">个人的即是政治的</div></div><div class="arrow">→</div><div class="node-green"><div>行动取向</div><div style="font-size:12px;font-weight:600;margin-top:4px">对公共事务更敏感</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：留学改造＝变得更浪漫、更会生活。纠偏：视频实际论证的是公共参与意识，标题里的「浪漫化」几乎未展开。</p><p>误解：少我一票／少我一个发声没有意义。纠偏：作者用朋友的认真与后续自省指出，冷漠会连带关掉影响决策与互助的入口。</p><p>误解：「个人的即是政治的」要求放弃过小日子。纠偏：作者明确要经营小日子，同时承认自己也构成社会、可能需要也被发声。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-purple"><h3>成本可见的一票</h3><p>火车、酒店、奔波把「投票」从抽象权利变成可计价的行动，逼问：你觉得值不值得。</p><div class="quote">万一就差我这一票呢</div><div class="relation">真实成本 → 认真对待参与</div></div>
+<div class="card card-green"><h3>政治无处不在的日常</h3><p>课堂传单、厕所门上的议题，把政治从远处新闻搬进生活动线。</p><div class="quote">政治无处不在</div><div class="relation">日常可见 → 陌生变为感动</div></div>
+<div class="card card"><h3>代言之后的自我要求</h3><p>被同学替自己开口感动，几年后却希望开口的人是自己——礼貌、不卑不亢。</p><div class="quote">真希望那个时候能说出这句话的人是我自己</div><div class="relation">受惠于发声 → 渴望自己也能发声</div></div>
+<div class="card card-orange"><h3>边界：个人叙事不是制度结论</h3><p>三则 vignette 支撑的是作者价值观转变，不能直接推出某国国民性或体制优劣。</p><div class="relation">个人经验 ≠ 抽样证明</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>改造前的默认</th><th>改造后的默认</th></tr><tr><td>政治是什么</td><td>新闻里的国家大事</td><td>与自己有关的公共事务</td></tr><tr><td>普通人的任务</td><td>把小日子过好即可</td><td>经营小日子 + 保持敏感</td></tr><tr><td>少我一个</td><td>无所谓、差一票无区别</td><td>放弃参与＝放弃一部分影响能力</td></tr><tr><td>看到别人发声</td><td>多管闲事</td><td>珍贵的社会意识</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>含义公众人物</td><td>韩裔公众人物</td><td>韩国语境＋语义</td></tr><tr><td>国家光明</td><td>国家公民</td><td>搭配与口误常见误识</td></tr><tr><td>新闻你的国家大事</td><td>新闻里的国家大事</td><td>画面字幕「里的国家大事」</td></tr><tr><td>李文老师</td><td>理应，老师</td><td>上下文</td></tr><tr><td>梁杰彩／梁杰才</td><td>统一为梁杰才</td><td>口播前后一致；姓名未核实</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>留学改造的主线是公共意识，不是「更浪漫」。</li><li>放弃参与公共事务，不等于公共决策会绕开你。</li><li>为陌生人发声、把别人的遭遇看成相关公共事务，被作者视为珍贵的社会意识。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>把「与我无关」的一条公共规则，写成它影响你生活的一条具体路径。</li><li>练习一次礼貌、具体、不人身攻击的当面请求（课堂、社区、服务场景均可）。</li><li>回看 01:34–02:31：区分「感激被代言」和「自己也愿开口」。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把个人 vignette 夸大成「某国人人如此」。</li><li>把公共敏感练成网络对线，丢掉作者说的礼貌与不卑不亢。</li><li>用「个人的即是政治的」否定过好小日子的正当性。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：政治是别人的国家大事 → 现在：不参与也会被决策塑造，故要对公共事务更敏感</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>
