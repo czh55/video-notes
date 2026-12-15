@@ -17,6 +17,7 @@
 *.vtt
 *.tsv
 *.txt
+!scripts/editorial-baseline.txt
 *.json
 !docs/index.json
 !docs/topics.json

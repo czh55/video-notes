@@ -25,6 +25,18 @@ jobs:
       # 所有条目已入住宫殿、taxonomy 主类都有房间、本次推送新增的位点不带待补钩子
       - name: Memory palace check
         run: python3 scripts/build_palace.py --check --base-ref "${{ github.event.before }}"
+      # 正文不得是转录/字幕拼贴或模板拼装；历史存量名单只许减少
+      - name: Editorial quality check
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          pip install -q opencc-python-reimplemented
+          python3 scripts/check-editorial-quality.py
+          if [ -n "$BEFORE" ] && git cat-file -e "$BEFORE" 2>/dev/null; then
+            if git diff --unified=0 "$BEFORE" HEAD -- scripts/editorial-baseline.txt | grep -E '^\+[^+#]'; then
+              echo "editorial-baseline.txt 只许删除条目，不许新增"; exit 1
+            fi
+          fi
 
   deploy:
     needs: palace-check
