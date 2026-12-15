@@ -311,8 +311,6 @@ b72-e0dea5a5
 b72-e29b48ad
 b72-e5c5cfbf
 b72-e6544eec
-b72-ef04fc33
-b72-ef3bcfcd
 b72-f23ec28b
 b72-f8ae0089
 beginner-photo

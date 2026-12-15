@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2427" viewBox="0 0 1320 2427">
-  <foreignObject x="0" y="0" width="1320" height="2427">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5355" viewBox="0 0 1320 5355">
+  <foreignObject x="0" y="0" width="1320" height="5355">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>xxᵀ 你会算，但它在干什么？</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">可风是会变的：，只欠东风</p>
-  <div class="card"><h3>可风是会变的：，只欠东风</h3><p>00:00到00:50，画面上先后出现「可风是会变的：，只欠东风」；「东北风，顺着江跑了」；「x是从联军指向曹营的方向」；「y是风：方向、大小一直在变」；「只看一件事：风里有多少，是冲着曹营的」。同一时段口播说到「万事俱备只欠东风可风是会变的西北风或烧回自己东北风顺着江跑了」；「东南风正冲曹营X从联军指向曹营不动外是风方向大小都在变只看一件事儿」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>红的已经有了，减一下就是蓝的：</h3><p>00:50到01:41，画面上先后出现「红的已经有了，减一下就是蓝的：」；「也写成（I-xxT)y；拿xT量它，是O：和x垂直」；「y拆成了两份：冲着曹营的，和跟x垂直的」；「曹营不动，x就不动，这张表也就定死了」；「不管来的是什么风，往这张表里一乘」。同一时段口播说到「有了减一下就是蓝的也就是I减XX转制和X垂直Y拆成两份冲着曹营的和垂直的」；「单独算XX转制十张表曹营不动这张表就定死了不管什么风往表里一秤」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>金融：股票涨跌投到大盘上，量出来的就是β</h3><p>01:41到02:32，画面上先后出现「金融：股票涨跌投到大盘上，量出来的就是β」；「偏光墨镜：光只有顺着镜片振的那份过得去」；「游戏：撞上墙，去掉朝墙的那份，就贴着墙滑」；「词向量：职业词减掉&quot;性别&quot;那份，减少偏见」；「u:最主要的方向（主成分），长度1；x：一个点（减掉平均）」。同一时段口播说到「推船走偏光墨镜只有顺着镜片震的光过得去游戏撞墙去掉朝墙那份」；「贴着墙滑词项亮直页词剪掉性别那份去偏见机器学习点头到最主要的方向上」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">可风是会变的：，只欠东风<br/>红的已经有了，减一下就是蓝的：<br/>金融：股票涨跌投到大盘上，量出来的就是β</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">线性代数</span><span class="tag tag-blue">数学</span><span class="tag tag-blue">投影</span>
+    <span class="tag tag-gray">2分33秒</span>
+    <span class="tag tag-purple">理性分析 · 线性代数</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>可风是会变的：，只欠东风</p></div>
-  <p class="footer">来源：小红书 · 城北朱公 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/5HEV4fhfyli">原视频链接</a>
+  <div class="summary-line">核心问题：x 是单位方向时，xxᵀ 乘到向量 y 上在做什么？结论：xxᵀy 取出 y 沿 x 的那一份（投影），(I−xxᵀ)y 是与 x 垂直的那一份；xxᵀ 是只由方向决定的投影表，方向不变表就不变。沿 n 个两两垂直的单位方向各投一次，各份相加还原 y、各表相加等于 I——这就是正交分解，傅里叶、JPEG、主成分都这样切。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">借东风：只关心风里冲着曹营的那份</div></div><div class="timeline-item"><div class="timeline-time">00:26</div><div class="timeline-text">抛出问题：xxᵀ 到底在干什么</div></div><div class="timeline-item"><div class="timeline-time">00:38</div><div class="timeline-text">先算 xᵀy = |y|cosθ：一个数</div></div><div class="timeline-item"><div class="timeline-time">00:46</div><div class="timeline-text">再乘 x 带方向：红的那份</div></div><div class="timeline-item"><div class="timeline-time">00:53</div><div class="timeline-text">剩下的 (I−xxᵀ)y 与 x 垂直</div></div><div class="timeline-item"><div class="timeline-time">01:00</div><div class="timeline-text">单独算 xxᵀ：一张定死的表</div></div><div class="timeline-item"><div class="timeline-time">01:14</div><div class="timeline-text">斜面木块：uuᵀ 拆出 6 牛与 8 牛</div></div><div class="timeline-item"><div class="timeline-time">01:39</div><div class="timeline-text">金融 β、帆船、墨镜、游戏、词向量、降维</div></div><div class="timeline-item"><div class="timeline-time">02:03</div><div class="timeline-text">三维、n 维：各表相加等于 I</div></div><div class="timeline-item"><div class="timeline-time">02:27</div><div class="timeline-text">结论：正交分解</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>问题</div><div style="font-size:12px;font-weight:600;margin-top:4px">风里多少冲着曹营</div></div><div class="arrow">→</div><div class="node-orange"><div>拆算</div><div style="font-size:12px;font-weight:600;margin-top:4px">xᵀy 量长度 → 乘 x 带方向</div></div><div class="arrow">→</div><div class="node-purple"><div>转折</div><div style="font-size:12px;font-weight:600;margin-top:4px">xxᵀ 是固定的表</div></div><div class="arrow">→</div><div class="node-purple"><div>推广</div><div style="font-size:12px;font-weight:600;margin-top:4px">Σuᵢuᵢᵀ = I</div></div><div class="arrow">→</div><div class="node-green"><div>结论</div><div style="font-size:12px;font-weight:600;margin-top:4px">正交分解</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：xxᵀ 和 xᵀx 差不多。纠偏：xᵀx 是长度的平方（一个数），xxᵀ 是投影矩阵。</p><p>误解：xxᵀy 算出的是一个长度。纠偏：xᵀy 才是长度，再乘 x 得到的是带方向的向量分量。</p><p>误解：任何 x 都能直接用 xxᵀ 投影。纠偏：x 必须是单位向量，否则要除以 xᵀx。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>两步读懂 xxᵀy</h3><p>先算 xᵀy：拿 x 量 y，得到沿 x 的长度；再乘 x：把长度放回 x 的方向。</p><div class="quote">拿 x 量一下 y，量出冲着曹营有多少，只是个数</div><div class="relation">数（有多长）× 方向 = 投影向量</div></div>
+<div class="card card-green"><h3>剩下的那份与 x 垂直</h3><p>y − xxᵀy = (I−xxᵀ)y，与 x 垂直（补充验证：用 xᵀ 量它得 0）；y 被拆成沿 x 和垂直于 x 两份。</p><div class="quote">红加蓝就是风……减一下就是蓝的</div><div class="relation">xxᵀ 保留方向，I−xxᵀ 去掉方向</div></div>
+<div class="card card-purple"><h3>方向不变，表就不变</h3><p>xxᵀ 只由 x 决定。曹营不动、坡不变，表就定死，任何向量乘表即得分量。</p><div class="quote">坡不变表就不变，多重都乘它</div><div class="relation">从每次重算投影到查一张固定的表</div></div>
+<div class="card card-orange"><h3>推广：正交分解</h3><p>一组两两垂直的单位方向，各表相加等于 I，y 被完整切成互不干扰的几份。</p><div class="quote">三份加起来是 y，三张表加起来是 I</div><div class="relation">傅里叶 / JPEG / 主成分 = 换一组方向来切</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>场景</th><th>方向</th><th>用 xxᵀ（保留）</th><th>用 I−xxᵀ（去掉）</th></tr><tr><td>借东风</td><td>指向曹营</td><td>冲着曹营的风</td><td>与曹营方向垂直的风</td></tr><tr><td>斜面木块</td><td>顺坡 u</td><td>顺坡分力 6 牛</td><td>压向斜面 8 牛</td></tr><tr><td>金融</td><td>大盘方向 m</td><td>β（未归一化需除 mᵀm）</td><td>—</td></tr><tr><td>游戏贴墙</td><td>墙的法向</td><td>—</td><td>去掉朝墙速度</td></tr><tr><td>词向量</td><td>性别方向</td><td>—</td><td>去偏见</td></tr><tr><td>降维</td><td>主方向</td><td>投影到主方向</td><td>—</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>XX转制 / X转制Y</td><td>xxᵀ / xᵀy</td><td>画面公式</td></tr><tr><td>或烧回 / 再乘方向</td><td>会烧回 / 带上方向</td><td>上下文与画面字幕</td></tr><tr><td>外是风</td><td>y 是风</td><td>画面字幕</td></tr><tr><td>十张表 / 一秤</td><td>这张表 / 一乘</td><td>画面字幕</td></tr><tr><td>翻船</td><td>帆船</td><td>画面卡片</td></tr><tr><td>词项亮直页词</td><td>词向量里职业词</td><td>画面字幕</td></tr><tr><td>复理业 / JPG</td><td>傅里叶 / JPEG</td><td>画面卡片</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>xᵀy 量长度，再乘 x 带方向，xxᵀy 就是沿 x 的分量。</li><li>xxᵀ 是只由方向决定的表；I−xxᵀ 给出垂直的那份。</li><li>两两垂直的单位方向各表相加等于 I：正交分解。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>自己算一遍 x = (−0.707, 0.707) 的 xxᵀ，再乘东风 (−2, 0)，验证得到 (−1, 1)。</li><li>用 u = (0.8, −0.6) 和 g = (0, −10) 验证 6 牛与 8 牛。</li><li>读代码看到 x @ x.T 时，先查 x 是否已经归一化。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把 xᵀy（数）和 xxᵀy（向量）混为一谈。</li><li>x 没归一化就直接用 xxᵀ，结果被放大 |x|² 倍。</li><li>以为任意一组方向的表相加都等于 I——必须两两垂直且长度为 1。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：把 xxᵀ 当成要硬算的矩阵乘法 → 现在：读作沿 x 方向的投影表</li><li>以前：分解力要建坐标、画平行四边形 → 现在：找到单位方向，乘一张表</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

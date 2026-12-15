@@ -69,12 +69,14 @@
   {
     "date": "2026-12-12",
     "title": "xxᵀ 你会算，但它在干什么？",
-    "summary": "可风是会变的：，只欠东风；东北风，顺着江跑了；x是从联军指向曹营的方向。",
+    "summary": "xxᵀ 是一张只由方向决定的投影表：乘上去留下沿 x 的那份，I−xxᵀ 留下垂直的那份；推广到 n 维就是正交分解。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "线性代数",
+      "数学",
+      "投影"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/5HEV4fhfyli",
@@ -85,18 +87,20 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 106,
-    "svg_height": 2427,
+    "svg_height": 5355,
     "slug": "b72-ef3bcfcd"
   },
   {
     "date": "2026-12-12",
     "title": "唱歌｜高音不能“挤喉咙”",
-    "summary": "主演及导演歌剧十余部；高音”不能“挤喉咙，一到高声区；其实这个是不对的。",
+    "summary": "高音不是靠喉咙使劲：气息压力更积极、声音更集中，喉咙反而越高越松；一挤就没有头腔共鸣，变成大白嗓。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "声乐",
+      "唱歌",
+      "高音"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/9wsF1SL8GRC",
@@ -107,7 +111,7 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 24,
-    "svg_height": 1995,
+    "svg_height": 4683,
     "slug": "b72-ef04fc33"
   },
   {

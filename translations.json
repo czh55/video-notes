@@ -15069,5 +15069,21 @@
   "[00:24] 下坠：职业选手球拍几乎落到地面": "the drop: the pro's racket falls almost to the ground",
   "落地：3.5落到侧面，职业选手落在场内": "the landing: the 3.5 falls to the side, the pro lands inside the court",
   "[00:29] 落地：3.5落到侧面，职业选手落在场内": "the landing: the 3.5 falls to the side, the pro lands inside the court",
-  "[00:33] 落地：3.5落到侧面，职业选手落在场内": "the landing: the 3.5 falls to the side, the pro lands inside the court"
+  "[00:33] 落地：3.5落到侧面，职业选手落在场内": "the landing: the 3.5 falls to the side, the pro lands inside the court",
+  "片头：高音不能「挤喉咙」，老师为男中音、北大硕士": "Opening: don't squeeze your throat on high notes — the teacher is a baritone with a master's from Peking University",
+  "判断反过来：高声区其实更该放松": "The twist: the high range actually calls for more relaxation",
+  "双手指向上方：声音要在高位置上更集中": "Pointing upward: the voice should be more focused in a high position",
+  "到不了头腔，高音就会挤卡、上不去": "Without reaching the head cavity, high notes get stuck and won't rise",
+  "正确示范：喉咙放松，声音往头腔走": "Correct demo: throat relaxed, voice heading to the head cavity",
+  "口诀：放松喉咙，增加气压，声音集中送出": "The formula: relax the throat, add breath pressure, send the voice out focused",
+  "赤壁地图：东北风顺江而去，问题是 xxᵀy 是什么": "Chibi map: the northeast wind runs along the river — what is xxᵀy?",
+  "标题卡：xxᵀ 到底在干什么？": "Title card: what is xxᵀ actually doing?",
+  "先算 xᵀy=|y|cosθ，再乘 x 带上方向，得红色那份": "First xᵀy = |y|cosθ, then multiply by x to restore direction: the red part",
+  "xxᵀ 算成一张表，东风乘表得到冲着曹营的那份": "xxᵀ becomes a fixed table; the east wind times the table gives the part toward Cao's camp",
+  "斜面木块：uuᵀ 乘重力，得顺坡 6 牛、压坡 8 牛": "Block on a slope: uuᵀ times gravity gives 6 N along the slope and 8 N into it",
+  "应用卡片：帆船推力 kkᵀF，金融 β 是投到大盘上的那份": "Application cards: sail thrust kkᵀF; finance β is the part projected onto the market",
+  "n 维：y = Σuᵢuᵢᵀy，傅里叶、JPEG、主成分都这样切": "In n dimensions: y = Σuᵢuᵢᵀy — Fourier, JPEG and PCA all slice this way",
+  "双拳抵在喉咙下方：这里太用力的话，声音就会发僵": "Fists just below the throat: if you push too hard here, the voice stiffens",
+  "指着喉咙：声音全部挤卡在这儿，没有头腔共鸣": "Pointing at the throat: the whole voice is stuck right here, with no head resonance",
+  "三维：x 仍是长度 1 的方向，灰色平面与 x 垂直": "In 3D: x is still a direction of length 1; the gray plane is perpendicular to x"
 }
