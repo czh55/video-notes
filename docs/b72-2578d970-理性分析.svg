@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
-  <foreignObject x="0" y="0" width="1320" height="2340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5076" viewBox="0 0 1320 5076">
+  <foreignObject x="0" y="0" width="1320" height="5076">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>长脑子最快的方式，是去做这五件事</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">苹果/BM/惠普/迪土尼等企业顾问</p>
-  <div class="card"><h3>苹果/BM/惠普/迪土尼等企业顾问</h3><p>00:00到00:58，画面上先后出现「苹果/BM/惠普/迪土尼等企业顾问」；「他们总能在会议上一针见血地」；「三分钟就能理清复杂的逻辑」；「别人还在苦思冥想时」；「他们已经说出了让人拍案叫绝」。同一时段口播说到「有没有发现有些人比其他人想得更快他们可以直接到会议中并解决关键问题」；「他们可以在三分钟内解决更多的想法而其他人仍然不断地想他们已经分享了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>比如公开表达、主动请教</h3><p>00:58到01:57，画面上先后出现「比如公开表达、主动请教」；「都是一次认知成长」；「第二，做反直觉的深度对话」；「不要只和认同自己的人聊天」；「观点不同的人」。同一时段口播说到「例如在公司说话向别人提出建议或挑战每次你超过你目前的能力」；「你都会让你的思想增长第二谈判你的思想谈判你的思想不要只谈谈」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>把每天的所见所闻</h3><p>01:57到02:55，画面上先后出现「把每天的所见所闻」；「你会发现」；「真正写出来才知道自己并没有」；「第五，每月打碎一次自我标签」；「不要总说自己不擅长、不适合」。同一时段口播说到「计划明星计划明星计划明星计划明星计划明星计划明星计划明星」；「计划明星你不需要做出新的目标或改变你只需要每天做一个事情」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">苹果/BM/惠普/迪土尼等企业顾问<br/>比如公开表达、主动请教<br/>把每天的所见所闻</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">认知</span><span class="tag tag-blue">学习方法</span><span class="tag tag-blue">NLP</span><span class="tag tag-blue">自我提升</span>
+    <span class="tag tag-gray">2分56秒</span>
+    <span class="tag tag-purple">理性分析 · 认知训练</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>苹果/BM/惠普/迪土尼等企业顾问</p></div>
-  <p class="footer">来源：小红书 · 罗伯特迪尔茨国际NLP大师 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/9sLW6CTp9qk">原视频链接</a>
+  <div class="summary-line">核心问题：有人三分钟理清复杂逻辑，是天赋还是方法？短片结论是方法——离开舒适区、异见深聊、带问题阅读、写作复盘、打碎自我标签；你不是不聪明，是缺练脑方式。证据形式为二次包装的观点清单与双语字幕，非对照实验。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">对比：有人三分钟理清逻辑</div></div><div class="timeline-item"><div class="timeline-time">00:18</div><div class="timeline-text">翻转：不是纯天赋，是训练方式</div></div><div class="timeline-item"><div class="timeline-time">00:33</div><div class="timeline-text">你不是不聪明</div></div><div class="timeline-item"><div class="timeline-time">00:48</div><div class="timeline-text">第一：不适区行动</div></div><div class="timeline-item"><div class="timeline-time">01:10</div><div class="timeline-text">第二：反直觉深度对话</div></div><div class="timeline-item"><div class="timeline-time">01:38</div><div class="timeline-text">第三：带着问题阅读</div></div><div class="timeline-item"><div class="timeline-time">02:00</div><div class="timeline-text">第四：写作练脑</div></div><div class="timeline-item"><div class="timeline-time">02:22</div><div class="timeline-text">第五：打碎自我标签</div></div><div class="timeline-item"><div class="timeline-time">02:44</div><div class="timeline-text">收束：每天做一件</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>翻转</div><div style="font-size:12px;font-weight:600;margin-top:4px">方法 &gt; 纯天赋</div></div><div class="arrow">→</div><div class="node-orange"><div>①不适</div><div style="font-size:12px;font-weight:600;margin-top:4px">害怕／陌生的事</div></div><div class="arrow">→</div><div class="node-purple"><div>②对话</div><div style="font-size:12px;font-weight:600;margin-top:4px">找异见者深聊</div></div><div class="arrow">→</div><div class="node-purple"><div>③阅读</div><div style="font-size:12px;font-weight:600;margin-top:4px">带问题，不比数量</div></div><div class="arrow">→</div><div class="node-purple"><div>④写作</div><div style="font-size:12px;font-weight:600;margin-top:4px">最低成本练脑</div></div><div class="arrow">→</div><div class="node-green"><div>⑤标签</div><div style="font-size:12px;font-weight:600;margin-top:4px">打碎「我不适合」</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：想得快＝读书更多或智商更高。纠偏：短片强调方法与训练，并点名「不要只追求阅读数量」。</p><p>误解：五件事要同一天全做。纠偏：收束是每天做一件挑战大脑的事。</p><p>误解：内容等于 Dilts 亲授原话。纠偏：片内声明为整理阐释，仅供学习参考。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-green"><h3>翻转：缺的是方法不是聪明</h3><p>会议上一针见血的人，往往不是最博学，而是会训练思维；观众被直接改口为「你不是不聪明」。</p><div class="quote">你不是不聪明</div><div class="relation">落差现象 → 方法归因</div></div>
+<div class="card card-purple"><h3>行动轴：不适 + 异见</h3><p>去做害怕陌生的事，并找观点不同的人深聊，用碰撞代替舒适区回音。</p><div class="quote">去做那些你害怕、陌生</div><div class="relation">舒适区外行动 ↔ 反直觉对话</div></div>
+<div class="card card"><h3>读写轴：问题进、写作出</h3><p>阅读要比问题不比册数；写作是低成本练脑，写出来才暴露没想清的部分。</p><div class="quote">写作是最低成本的大脑锻炼</div><div class="relation">带问题读 → 写作见底</div></div>
+<div class="card card-orange"><h3>边界：包装观点，不是实验</h3><p>头衔与「三个月」承诺是短视频包装；页脚已写明整理阐释、仅供参考。</p><div class="relation">学习清单 ≠ 因果证明</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>常见做法</th><th>短片主张</th></tr><tr><td>能力归因</td><td>天赋／最博学</td><td>用对方法训练思维</td></tr><tr><td>社交</td><td>只和认同者聊</td><td>找异见者深度对话</td></tr><tr><td>阅读</td><td>比数量</td><td>带着问题读</td></tr><tr><td>复盘</td><td>想想就算</td><td>写下来才知没想清</td></tr><tr><td>自我叙事</td><td>我不擅长／不适合</td><td>定期打碎标签</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>这五个组织</td><td>这五件事</td><td>标题与主旨</td></tr><tr><td>把它们放进组织</td><td>把它们放进日常</td><td>习惯／三个月语境</td></tr><tr><td>你并不是不智慧的人</td><td>你不是不聪明</td><td>画面字幕</td></tr><tr><td>谈判你的思想</td><td>挑战你的思想</td><td>第二节深度对话语境</td></tr><tr><td>苹果/BM/惠普/迪土尼（旧摘要）</td><td>苹果/IBM/惠普/迪士尼</td><td>画面底部介绍文字</td></tr><tr><td>Robert Deertz（页脚英文）</td><td>Robert Dilts</td><td>中文名与通行拼写；页脚拼写错误</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>想得快被解释为训练方式，而不是纯天赋。</li><li>五件事：不适区、异见对话、带问题阅读、写作、打碎标签。</li><li>执行门槛被降到每天一件，而不是一次重塑人生。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>今天只选五件事里的一件做，并写三行反馈。</li><li>下次读书先写问题再翻页。</li><li>月末划掉一条「我不适合」的自我标签，找一个反例。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把舒适区挑战做成逞能或伤害性冒险。</li><li>用阅读打卡代替提问与写作。</li><li>把短视频头衔与三个月承诺当成已验证疗效。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：觉得是别人更聪明 → 现在：先检查有没有练脑方法</li><li>以前：只和同温层聊天、只追阅读量 → 现在：找异见、带问题读、写出来验真</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>
