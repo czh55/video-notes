@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
-  <foreignObject x="0" y="0" width="1320" height="2340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4760" viewBox="0 0 1320 4760">
+  <foreignObject x="0" y="0" width="1320" height="4760">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>香港和上海排外吗？</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">香港和上海的这两个城市啊</p>
-  <div class="card"><h3>香港和上海的这两个城市啊</h3><p>00:00到00:56，画面上先后出现「香港和上海的这两个城市啊」；「网上一直有很多争议」；「我在上海住过三年，长期都住过」；「为什么很多人感觉这两个城市排外呢」；「其实社会学里面有有一句话用」。同一时段口播说到「香港和上海的这两个城市,往上一直有很多争议我正好在这两个城市长期都住过」；「我在上海住过三年,在香港住了17年为什么很多人感觉这两个城市排外呢?」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>上海也让很多人感觉好像有些排外</h3><p>00:56到01:53，画面上先后出现「上海也让很多人感觉好像有些排外」；「但现在上海可是有3，000多万人口了」；「就现在你讲上海话的」；「最多不到1，000万了吧」；「基本上也被慢慢的边缘化了」。同一时段口播说到「上海也让很多人感觉好像有些排外首先上海肯定让人感觉比泰州排外吧」；「但是上海呢我当时记得上海早期它只有1000多万人口但现在上海可是有3000多万人口了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>或者你让我去某个村里</h3><p>01:53到02:50，画面上先后出现「或者你让我去某个村里」；「你对当地人是带来的这个经济」；「带来收入啊」；「这个人性中温良好客」；「就会啊毫无保留的展现出来了」。同一时段口播说到「或者你让我去某个村里它也没有这种移民制度所以说你过去旅游那你就是贵客」；「你对当地人是带来的经济带来收入没有生存危机的前提下人性中温良好客淳朴的一面」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">香港和上海的这两个城市啊<br/>上海也让很多人感觉好像有些排外<br/>或者你让我去某个村里</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">城市</span><span class="tag tag-blue">移民</span><span class="tag tag-blue">香港</span><span class="tag tag-blue">上海</span>
+    <span class="tag tag-gray">2分51秒</span>
+    <span class="tag tag-purple">理性分析 · 城市观察</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>香港和上海的这两个城市啊</p></div>
-  <p class="footer">来源：小红书 · 港漂戴哥 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/8gFFExrOVL6">原视频链接</a>
+  <div class="summary-line">核心问题：为何沪港显得排外、澳门与小城更显好客？结论：制度越开放移民，人际越易因抢工作而显排外；制度进不去则外来者多为游客、带来收入，温情更好表现。证据为港漂作者的制度对比与亲历体感，非统计调查。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">开场：沪港争议 + 亲历年限</div></div><div class="timeline-item"><div class="timeline-time">00:15</div><div class="timeline-text">悖论：越排外越不排外</div></div><div class="timeline-item"><div class="timeline-time">00:25</div><div class="timeline-text">港澳：制度关门 vs 优才高才</div></div><div class="timeline-item"><div class="timeline-time">00:53</div><div class="timeline-text">上海人口摊薄、本地边缘化</div></div><div class="timeline-item"><div class="timeline-time">01:28</div><div class="timeline-text">游客增收 vs 移民抢饭碗</div></div><div class="timeline-item"><div class="timeline-time">01:41</div><div class="timeline-text">能去说明制度不排外</div></div><div class="timeline-item"><div class="timeline-time">02:16</div><div class="timeline-text">移民压力 → 个别不满</div></div><div class="timeline-item"><div class="timeline-time">02:36</div><div class="timeline-text">亲证：未感整体排外</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>悖论</div><div style="font-size:12px;font-weight:600;margin-top:4px">制度排外 ↔ 人际好客</div></div><div class="arrow">→</div><div class="node-orange"><div>港澳</div><div style="font-size:12px;font-weight:600;margin-top:4px">进不去 vs 大量移民</div></div><div class="arrow">→</div><div class="node-purple"><div>上海</div><div style="font-size:12px;font-weight:600;margin-top:4px">人口涨、本地占比降</div></div><div class="arrow">→</div><div class="node-purple"><div>态度差</div><div style="font-size:12px;font-weight:600;margin-top:4px">游客增收 / 移民竞争</div></div><div class="arrow">→</div><div class="node-green"><div>亲证</div><div style="font-size:12px;font-weight:600;margin-top:4px">能去 + 未感排外</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：感觉排外 = 制度不许外人进。纠偏：视频认为沪港制度上更开放，排外感来自人际与竞争。</p><p>误解：好客的小城/澳门人品更好。纠偏：作者归因于进不去、外来者主要是游客带来收入。</p><p>误解：作者没感到排外，所以别人的遭遇都是矫情。纠偏：那是个人样本；视频也承认个别不满会写在脸上。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-purple"><h3>悖论：开放制度 ↔ 排外观感</h3><p>制度上能大量移民的地方，当地人更容易对移民显危机感；制度进不去的地方，表面更不排外。</p><div class="quote">越排外的地方它越不排外</div><div class="relation">制度开放 → 移民竞争 → 人际紧张感</div></div>
+<div class="card card-green"><h3>港澳对照：进得去还是进不去</h3><p>澳门几乎无移民途径，很少人说排外；香港优才高才等制度放人进来，观感更排外。</p><div class="quote">很少有人说澳门排外的</div><div class="relation">关门好客 / 开门显排外</div></div>
+<div class="card card"><h3>游客与移民，不是同一种外人</h3><p>旅游增加收入；移民一定程度上抢饭碗——态度差在经济利益，不在地理标签。</p><div class="quote">对游客的态度，他对移民的态度它是不一样的</div><div class="relation">增收贵客 vs 竞争者</div></div>
+<div class="card card-orange"><h3>边界：亲历体感，不是普查</h3><p>作者称长期生活未感排外；同时承认个别不满会表现在脸上。个人样本不能覆盖所有外来者。</p><div class="quote">没有感觉到任何排外或者任何不友好的地方</div><div class="relation">个体经历 ≠ 总体结论</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>制度较开放的大城（沪港）</th><th>制度难进入的地方（澳门/村）</th></tr><tr><td>外来者角色</td><td>移民 + 游客</td><td>多为游客</td></tr><tr><td>对本地利益</td><td>移民挤占部分机会</td><td>游客带来收入</td></tr><tr><td>人际观感</td><td>更易被说「排外」</td><td>更显好客温情</td></tr><tr><td>作者能否进入</td><td>能去工作生活</td><td>去不了 / 无移民制度</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>往上一直有很多争议</td><td>网上一直有很多争议</td><td>语境与旧摘要</td></tr><tr><td>嫁国去</td><td>嫁过去</td><td>语境：移民途径</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>排外感往往来自开放移民后的竞争，而非制度关门。</li><li>游客与移民触发的本地态度不同。</li><li>能选沪港生活，本身说明制度设计上不排外；亲感友好仍是个人样本。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>下次感到「排外」时，先分清对方针对的是游客还是竞争者。</li><li>对比自己在旅游目的地与移居城市的待遇差异，检验视频框架。</li><li>把人口与政策数字当口播约数，需要时查官方统计再引用。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>用个别冷脸概括整座城市制度。</li><li>用「我没碰到」否定他人的排斥经历。</li><li>把好客小城浪漫化，忽略「进不去所以无竞争」这一前提。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：排外 = 当地人坏 / 制度关门 → 现在：先看制度开不开、外来者是游客还是移民</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

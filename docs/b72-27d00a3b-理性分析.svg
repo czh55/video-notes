@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2427" viewBox="0 0 1320 2427">
-  <foreignObject x="0" y="0" width="1320" height="2427">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5195" viewBox="0 0 1320 5195">
+  <foreignObject x="0" y="0" width="1320" height="5195">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>辛普森悖论</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">年终考核·从夯到拉</p>
-  <div class="card"><h3>年终考核·从夯到拉</h3><p>00:00到00:42，画面上先后出现「年终考核·从夯到拉」；「先看难啃的客户：你夯，同事顶级」；「年终考核·从夯到拉，每一类：你夯」；「合起来：他夯，你拉完了！，年终考核·从夯到拉」；「每一样都夯，为什么总的拉完了？」。同一时段口播说到「瑞萍年终考核 从夯到拉先看南肯的客户你夯 同是顶级好谈的 还是你夯 他顶级」；「每一样你都比他强合起来 他夯 你拉完了每一样都夯 为什么总得拉完了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>难啃的80个，好谈的20个</h3><p>00:42到01:25，画面上先后出现「难啃的80个，好谈的20个」；「p 是这一类的成交率；乘完加起来」；「人们管它叫辛普森论，合起来的成交率」；「难啃的为啥总派给你？多半因为你能啃」；「只看总数：越能干，活越难，排得越后」。同一时段口播说到「W是这一类的分量P是成交率 成完加起来每一类都夯 合起来 却拉」；「人们管他叫辛普森悖论南肯的为啥总派给你多半因为你能肯只看总数 越能干 活越难 排得越后」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>三分进一个=1.5个，三分投得多</h3><p>01:25到02:08，画面上先后出现「三分进一个=1.5个，三分投得多」；「送外卖：晴天、雨天都更准时」；「晴天、雨天各排一张榜：，雨天的单抢得多」；「医生：每种病都治得更好」；「只排治愈率，谁还敢收重病号？」。同一时段口播说到「送外卖 晴天 雨天 都更准时准时率却低 雨天的单抢得多晴天 雨天 分开排 你都在他前面」；「医生 每种病都治得更好治愈率 却低重病号都转给了他只排治愈率 谁还敢受重病号」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">年终考核·从夯到拉<br/>难啃的80个，好谈的20个<br/>三分进一个=1.5个，三分投得多</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">统计直觉</span><span class="tag tag-blue">辛普森悖论</span><span class="tag tag-blue">加权平均</span>
+    <span class="tag tag-gray">2分08秒</span>
+    <span class="tag tag-purple">理性分析 · 统计直觉</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>年终考核·从夯到拉</p></div>
-  <p class="footer">来源：小红书 · 城北朱公 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/3qEveGOymEk">原视频链接</a>
+  <div class="summary-line">核心问题：每一类都比同事强，为什么合起来更弱？结论：总分是加权平均 p_总=Σw_k p_k；难啃八成压在你这边时，分项全赢也会总分输（50% vs 70%）。对齐派单或给难单加权后，分项优势回到总分；锐评前先问活怎么分。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">年终考核：每一类你都夯</div></div><div class="timeline-item"><div class="timeline-time">00:10</div><div class="timeline-text">合起来：他夯你拉</div></div><div class="timeline-item"><div class="timeline-time">00:18</div><div class="timeline-text">病因：派单权重不同</div></div><div class="timeline-item"><div class="timeline-time">00:29</div><div class="timeline-text">杠杆：你50% vs 他70%</div></div><div class="timeline-item"><div class="timeline-time">00:52</div><div class="timeline-text">点名：辛普森悖论</div></div><div class="timeline-item"><div class="timeline-time">01:05</div><div class="timeline-text">对齐派单→你80%</div></div><div class="timeline-item"><div class="timeline-time">01:16</div><div class="timeline-text">难单顶两单：82 vs 76</div></div><div class="timeline-item"><div class="timeline-time">01:20</div><div class="timeline-text">投篮 eFG / 外卖 / 医生</div></div><div class="timeline-item"><div class="timeline-time">01:49</div><div class="timeline-text">人均涨了≠岗位涨了</div></div><div class="timeline-item"><div class="timeline-time">02:01</div><div class="timeline-text">先问：活是怎么分的</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>悖论</div><div style="font-size:12px;font-weight:600;margin-top:4px">分项赢、总分输</div></div><div class="arrow">→</div><div class="node-orange"><div>病因</div><div style="font-size:12px;font-weight:600;margin-top:4px">派单权重不同</div></div><div class="arrow">→</div><div class="node-purple"><div>公式</div><div style="font-size:12px;font-weight:600;margin-top:4px">p_总=Σw_k p_k</div></div><div class="arrow">→</div><div class="node-purple"><div>对策</div><div style="font-size:12px;font-weight:600;margin-top:4px">对齐权重 / 难单加权</div></div><div class="arrow">→</div><div class="node-purple"><div>同构</div><div style="font-size:12px;font-weight:600;margin-top:4px">投篮·外卖·医生·工资</div></div><div class="arrow">→</div><div class="node-green"><div>口令</div><div style="font-size:12px;font-weight:600;margin-top:4px">先问活怎么分</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：合起来更低说明你其实每类都更差。纠偏：每一摞你都高 10 个点，输在权重。</p><p>误解：总数低就是能力差。纠偏：越能啃难单，越容易被派难活、总数被拖垮。</p><p>误解：82 和 76 是成交率。纠偏：那是「难啃成一单顶两单」后的加权成功次数。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>悖论长什么样</h3><p>难啃 40%＞30%，好谈 90%＞80%，合起来 50%＜70%。</p><div class="quote">每一样都夯，为什么总的拉完了</div><div class="relation">分项优势 ≠ 总分优势</div></div>
+<div class="card card-green"><h3>权重在捣鬼</h3><p>你 80 难+20 易→50%；他 20 难+80 易→70%。每一摞你都在他右边。</p><div class="quote">你的分量全压在难啃的那头</div><div class="relation">w 不同 → 加权平均反转</div></div>
+<div class="card card-purple"><h3>对齐或加权</h3><p>派单一样→你 80% 仍高 10 点；难单顶两单→你 82、他 76。</p><div class="quote">比他高 10 个点，跟每一类差的一样</div><div class="relation">规则对齐后，分项优势回到总分</div></div>
+<div class="card card-orange"><h3>锐评前先问结构</h3><p>投篮三分多、外卖雨天多、医生收重病、人均构成变——都先拆结构。</p><div class="quote">活，是怎么分的</div><div class="relation">先问权重，再谈谁夯谁拉</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>场景</th><th>分项</th><th>权重陷阱</th><th>怎么比才公平</th></tr><tr><td>客户成交</td><td>难啃/好谈都更高</td><td>难啃八成给你</td><td>对齐派单或难单加权</td></tr><tr><td>投篮</td><td>两分三分都更准</td><td>三分投得多</td><td>eFG：三分进一个=1.5</td></tr><tr><td>外卖</td><td>晴天雨天都更准时</td><td>雨天单抢得多</td><td>晴天/雨天分开排</td></tr><tr><td>医生</td><td>每种病都治得更好</td><td>重病号都转给他</td><td>病情轻重计入排名</td></tr><tr><td>工资</td><td>各岗位都没涨</td><td>低薪外包拉高人均</td><td>问这个岗位涨了吗</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>瑞萍 / 瑞评</td><td>锐评</td><td>画面「下回锐评」</td></tr><tr><td>南肯</td><td>难啃</td><td>画面字幕</td></tr><tr><td>同是顶级 / 每一落</td><td>同事顶级 / 每一摞</td><td>画面「同事」「每一摞」</td></tr><tr><td>成完加起来</td><td>加权加起来</td><td>公式语境</td></tr><tr><td>能肯 / 受重病号</td><td>能啃 / 收重病号</td><td>画面字幕</td></tr><tr><td>别听人君 / 不是你啦</td><td>别听人均 / 不是你拉</td><td>语境与夯拉对仗</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>总分是加权平均；权重不同时，分项全赢可以总分全输。</li><li>难活总派给能者，只看总数会惩罚能干的人。</li><li>对齐权重或给难单加权后，再谈谁夯谁拉。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>用画面数字自己算一遍：80×0.4+20×0.9 与 20×0.3+80×0.8。</li><li>把你和同事的派单结构画成两摞，先对齐再比。</li><li>下次考核前书面约定：难单权重、重病号如何计分。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>只盯合起来的百分比，不看每类样本量。</li><li>把「能啃难单」当成总数低的原因去骂人。</li><li>事后才改计分规则——接单前就要说好怎么算。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：总数低＝能力差 → 现在：先问难活是不是压在同一个人身上</li><li>以前：直接排行成交率/治愈率 → 现在：分项比完，再按权重或难度加权汇总</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

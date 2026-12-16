@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2340" viewBox="0 0 1320 2340">
-  <foreignObject x="0" y="0" width="1320" height="2340">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5195" viewBox="0 0 1320 5195">
+  <foreignObject x="0" y="0" width="1320" height="5195">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>伯克森悖论，为什么越帅越渣？</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">隔壁装修漂亮的，空着</p>
-  <div class="card"><h3>隔壁装修漂亮的，空着</h3><p>00:00到00:44，画面上先后出现「隔壁装修漂亮的，空着」；「网上还有一句更狠的：帅的都渣」；「好吃的馆子，为什么环境都差？」；「一座城里，开过200家馆子」；「好吃的店，有破的，也有漂亮的」。同一时段口播说到「排队排到街角的是这家破馆子隔壁装修漂亮的空着网上还有一句更狠的」；「帅的都渣好吃的馆子为什么环境都差一座城里开过两百家馆子每家打两个分」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>在这里头，一样高，另一样就低</h3><p>00:44到01:29，画面上先后出现「在这里头，一样高，另一样就低」；「把店换成人，两样换成：颜值、人品」；「又帅又好的」；「你碰得上的这一批：越帅越渣」；「1946年，伯克森在医院里就碰上过它：」。同一时段口播说到「把店换成人两样换成颜值 人品又丑又渣的你看不上又帅又好的」；「早被人挑走了你碰得上的这一批越帅越渣1946年伯克森在医院里就碰上过他」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>挑出来的里，本事越差，运气越好</h3><p>01:29到02:14，画面上先后出现「挑出来的里，本事越差，运气越好」；「挑出来的40个：回测平均14.3%，实盘平均5.1%」；「回归里常说“控制一个变量”：」；「就是在它一样的那批里，各比各的」；「好吃和环境，本来没关系」。同一时段口播说到「运气越好运气一走时盘就不如回测发表过的97个选古因子出了论文的样本期」；「收益平均少了26%回归里常说控制一个变量就是在他一样的那批里」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">隔壁装修漂亮的，空着<br/>在这里头，一样高，另一样就低<br/>挑出来的里，本事越差，运气越好</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">统计直觉</span><span class="tag tag-blue">伯克森悖论</span><span class="tag tag-blue">选择偏差</span>
+    <span class="tag tag-gray">2分14秒</span>
+    <span class="tag tag-purple">理性分析 · 统计直觉</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>隔壁装修漂亮的，空着</p></div>
-  <p class="footer">来源：小红书 · 城北朱公 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/OtXbsIZulP">原视频链接</a>
+  <div class="summary-line">核心问题：为什么筛选后的世界里「好吃的都破」「帅的都渣」？结论：全体里两样可以无关（相关 0）；去掉两样都差与两样都好之后，中间带子显出负相关（约 −0.46）。「看不看得上」是共同结果，控制它会控出假关系（β ≈ −0.48）。不是两样真有关系，是你看到的被筛过。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">破馆子排队 vs 漂亮店空着</div></div><div class="timeline-item"><div class="timeline-time">00:08</div><div class="timeline-text">甩出：帅的都渣</div></div><div class="timeline-item"><div class="timeline-time">00:20</div><div class="timeline-text">全体：好吃⊥环境，相关 0</div></div><div class="timeline-item"><div class="timeline-time">00:36</div><div class="timeline-text">不看左下角；右上角订不上</div></div><div class="timeline-item"><div class="timeline-time">00:44</div><div class="timeline-text">中间带子：相关 −0.46</div></div><div class="timeline-item"><div class="timeline-time">00:50</div><div class="timeline-text">换成颜值×人品</div></div><div class="timeline-item"><div class="timeline-time">01:03</div><div class="timeline-text">伯克森 1946 病房</div></div><div class="timeline-item"><div class="timeline-time">01:25</div><div class="timeline-text">回测选策略：相关 −0.76</div></div><div class="timeline-item"><div class="timeline-time">01:44</div><div class="timeline-text">控制共同结果</div></div><div class="timeline-item"><div class="timeline-time">02:06</div><div class="timeline-text">结论：看到的被筛过</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>现象</div><div style="font-size:12px;font-weight:600;margin-top:4px">好吃都破 / 帅的都渣</div></div><div class="arrow">→</div><div class="node-orange"><div>基线</div><div style="font-size:12px;font-weight:600;margin-top:4px">全体相关 0</div></div><div class="arrow">→</div><div class="node-purple"><div>筛选</div><div style="font-size:12px;font-weight:600;margin-top:4px">切掉两角→负相关带</div></div><div class="arrow">→</div><div class="node-purple"><div>同构</div><div style="font-size:12px;font-weight:600;margin-top:4px">病房·录取·回测</div></div><div class="arrow">→</div><div class="node-purple"><div>因果</div><div style="font-size:12px;font-weight:600;margin-top:4px">共同结果不可乱控</div></div><div class="arrow">→</div><div class="node-green"><div>结论</div><div style="font-size:12px;font-weight:600;margin-top:4px">样本被筛过</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：帅导致渣、好吃导致环境差。纠偏：全体里可以无关，负相关来自筛选。</p><p>误解：控制变量总是让结论更干净。纠偏：控制共同结果会制造假相关。</p><p>误解：回测过线＝真有本事。纠偏：过线样本里运气被筛成与本事负相关。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>全体可以无关</h3><p>两百馆子散点相关 0：好吃的有破的，也有漂亮的。</p><div class="quote">这两样本来各是各的</div><div class="relation">全体相关 ≠ 筛选后相关</div></div>
+<div class="card card-green"><h3>切两角，出负带</h3><p>忽略又差又破，少碰又好又漂亮；中间带子里一样高、另一样低（−0.46）。</p><div class="quote">没有哪家店变了，只是你不看左下角</div><div class="relation">选择偏差 → 假负相关</div></div>
+<div class="card card-purple"><h3>病房与回测同构</h3><p>病房里没 A 则必有 B；回测过线策略里本事越差运气越好（−0.76）。</p><div class="quote">挑出来的里，本事越差，运气越好</div><div class="relation">入选条件制造相关</div></div>
+<div class="card card-orange"><h3>共同结果别乱控</h3><p>看不看得上是两样共同的结果；控制打开后 β ≈ −0.48。</p><div class="quote">这种变量，控了反而坏事</div><div class="relation">碰撞结构 → 控制有害</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>场景</th><th>两样</th><th>怎么被筛</th><th>筛后表象</th></tr><tr><td>馆子</td><td>好吃 × 环境</td><td>看不上 / 订不上</td><td>相关约 −0.46</td></tr><tr><td>相亲</td><td>颜值 × 人品</td><td>看不上 / 早被挑走</td><td>越帅越渣</td></tr><tr><td>病房</td><td>病 A × 病 B</td><td>只观察住院病人</td><td>没 A 则全有 B</td></tr><tr><td>录取</td><td>笔试 × 面试</td><td>按总分录取</td><td>笔试高则面试偏低</td></tr><tr><td>量化</td><td>本事 × 运气</td><td>回测过门槛</td><td>相关约 −0.76</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>法饮</td><td>法眼</td><td>成语</td></tr><tr><td>比试 / 时盘</td><td>笔试 / 实盘</td><td>录取与量化术语</td></tr><tr><td>选古因子</td><td>选股因子</td><td>量化语境</td></tr><tr><td>帅的都扎</td><td>帅的都渣</td><td>开篇字幕</td></tr><tr><td>碰上过他 / 在他一样</td><td>碰上过它 / 在它一样</td><td>指悖论与被控变量</td></tr><tr><td>出了论文的样本期</td><td>出了论文的样本期外</td><td>收益衰减语境</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>筛选会在无关的两样之间制造负相关。</li><li>你常看的是中间带子，不是全体。</li><li>共同结果型变量，控制可能坏事。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>下次想抱怨「帅的都渣」时，先问：我有没有把两样都好的和两样都差的排除在外。</li><li>画一张两轴图，把「看不上」与「够不着」两角涂灰，看中间是否倾斜。</li><li>准备控制某协变量前，先问它是不是结果变量的共同下游。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把筛选样本里的相关当成总体因果。</li><li>对碰撞变量做控制，还以为更「严谨」。</li><li>回测过线后不做样本外验证，把运气当本事。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：看见负相关就信两样互相拖累 → 现在：先问样本是不是被「看得上」筛过</li><li>以前：回归里能控的变量越多越好 → 现在：共同结果型变量，控了可能造假关系</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

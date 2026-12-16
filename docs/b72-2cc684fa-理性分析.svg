@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2384" viewBox="0 0 1320 2384">
-  <foreignObject x="0" y="0" width="1320" height="2384">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5381" viewBox="0 0 1320 5381">
+  <foreignObject x="0" y="0" width="1320" height="5381">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>英式IPA和美式IPA的区别是什么？</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">同样叫IPA美式和英式的区别在哪</p>
-  <div class="card"><h3>同样叫IPA美式和英式的区别在哪</h3><p>00:00到01:05，画面上先后出现「同样叫IPA美式和英式的区别在哪」；「18世纪英国人在印度殖民」；「船绕好望角在海上晃四到六个月」；「经过赤道普通啤酒运到印度就容易变质」；「那地方地下水里石膏特别多水很硬」。同一时段口播说到「同样叫IPA 美式和英式的区别在哪18世纪英国人在印度殖民 想喝家乡的啤酒」；「从英国运过去 船让好望角在海上晃四到六个月经过赤道 普通啤酒运到印度就容易变质」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>战后粮食配给还持续了很久</h3><p>01:05到02:10，画面上先后出现「战后粮食配给还持续了很久」；「在英国本土很少有人做了」；「剩下的都变成了三四度的日常苦啤酒」；「加州几个酒厂开始试着」；「但美国人有自己的酒花」。同一时段口播说到「到1960年代那种八度九度的老式IPA在英国本土很少有人做了」；「剩下的都变成了三四度的日常苦啤酒Bitter1970年代美国精酿复兴」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>双倍IPA酒精度拉到8到10度</h3><p>02:10到03:16，画面上先后出现「双倍IPA酒精度拉到8到10度」；「2010年代又出来新英格兰IPA」；「酒体浑浊像果汁苦度很低」；「英式IPA酒花是煮进去的煮得久苦味出」；「香气散掉不少喝着苦得克制麦芽甜托」。同一时段口播说到「2010年代又出来新英格兰IPA酒体混着像果汁苦度很低还有加了乳糖的奶昔IPA」；「喝着像甜品英式IPA酒花是煮进去的煮的酒苦味出来的多香气散掉不少」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">同样叫IPA美式和英式的区别在哪<br/>战后粮食配给还持续了很久<br/>双倍IPA酒精度拉到8到10度</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">精酿</span><span class="tag tag-blue">啤酒</span><span class="tag tag-blue">IPA</span>
+    <span class="tag tag-gray">3分16秒</span>
+    <span class="tag tag-purple">理性分析 · 精酿啤酒</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>同样叫IPA美式和英式的区别在哪</p></div>
-  <p class="footer">来源：小红书 · 一杯沧海精酿啤酒🌊 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/5TmKwSIDzOF">原视频链接</a>
+  <div class="summary-line">核心问题：英式与美式 IPA 差在哪？英式为海运防腐提度加花，苦完回麦甜、木头花香；美式用新世界酒花与干投把果香做满。辨认看香气与回味；风格已融合。证据为口述啤酒史与感官对照。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">海运变质难题</div></div><div class="timeline-item"><div class="timeline-time">00:30</div><div class="timeline-text">霍奇森提度多加花</div></div><div class="timeline-item"><div class="timeline-time">00:52</div><div class="timeline-text">得名印度淡色艾尔</div></div><div class="timeline-item"><div class="timeline-time">01:03</div><div class="timeline-text">战后英国降度</div></div><div class="timeline-item"><div class="timeline-time">01:21</div><div class="timeline-text">美国精酿复兴</div></div><div class="timeline-item"><div class="timeline-time">01:48</div><div class="timeline-text">干投放大香气</div></div><div class="timeline-item"><div class="timeline-time">01:55</div><div class="timeline-text">Liberty Ale：美式起点</div></div><div class="timeline-item"><div class="timeline-time">02:15</div><div class="timeline-text">NEIPA 等分支</div></div><div class="timeline-item"><div class="timeline-time">02:23</div><div class="timeline-text">英式 vs 美式口感</div></div><div class="timeline-item"><div class="timeline-time">03:00</div><div class="timeline-text">防腐 vs 香满 + 辨认</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>海运</div><div style="font-size:12px;font-weight:600;margin-top:4px">提度 + 酒花防腐</div></div><div class="arrow">→</div><div class="node-orange"><div>命名</div><div style="font-size:12px;font-weight:600;margin-top:4px">印度中转 → IPA</div></div><div class="arrow">→</div><div class="node-purple"><div>英国</div><div style="font-size:12px;font-weight:600;margin-top:4px">政策逼降度</div></div><div class="arrow">→</div><div class="node-purple"><div>美国</div><div style="font-size:12px;font-weight:600;margin-top:4px">新酒花 + 干投</div></div><div class="arrow">→</div><div class="node-purple"><div>对照</div><div style="font-size:12px;font-weight:600;margin-top:4px">回甜收着 vs 果香冲</div></div><div class="arrow">→</div><div class="node-green"><div>今日</div><div style="font-size:12px;font-weight:600;margin-top:4px">概率辨认、已融合</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：IPA 只有一种味道。纠偏：英式偏木头花香与回甜，美式偏新世界果香；还有 NEIPA 等分支。</p><p>误解：酒花加得多只是为了更苦。纠偏：历史上先为防腐；美式干投更强调提香、苦不按同比例涨。</p><p>误解：标签写 IPA 就能按英/美一刀切。纠偏：视频收尾说风格互相融合，只是大概率辨认。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>英式起点：活着运到印度</h3><p>长航过赤道易坏；提酒精度、多加酒花，让苦物质和酒精当防腐剂。</p><div class="quote">那会儿酒花加进去首先是为了防腐</div><div class="relation">海运风险 → 高酒花淡色艾尔</div></div>
+<div class="card card-green"><h3>美式拐点：干投把香气做满</h3><p>新世界酒花更冲；发酵罐里泡、不煮，香气溶进酒、苦增不多。</p><div class="quote">让香气整个溶进酒里</div><div class="relation">干投 → 果香主导</div></div>
+<div class="card card-purple"><h3>喝感对照：收着 vs 直冲</h3><p>英式苦完留麦甜、口感收着；西海岸柑橘松针直冲；NEIPA 更柔浑低苦。</p><div class="quote">苦完嘴里留麦甜，口感是收着的</div><div class="relation">煮花回甜 / 干投香气 / 浑浊果汁</div></div>
+<div class="card card-orange"><h3>边界：口述史 + 概率标签</h3><p>「第一杯美式 IPA」等是口播共识压缩；今日融合后没有百分百分界。</p><div class="quote">也不是百分百分得开</div><div class="relation">科普叙事 ≠ 严格分类学</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>英式 IPA</th><th>美式（西海岸）IPA</th></tr><tr><td>历史目的</td><td>海运防腐、扛航程</td><td>酒花香气做满</td></tr><tr><td>酒花用法</td><td>多煮进去</td><td>干投猛、不煮提香</td></tr><tr><td>香气</td><td>木头花香、蜂蜜感</td><td>柑橘、西柚、松针</td></tr><tr><td>口感</td><td>苦克制、留麦甜、收着</td><td>香主打、苦也不低、麦芽干净</td></tr><tr><td>常见酒度</td><td>约 4.5–5.5%</td><td>约 6–7% 起</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>船让好望角</td><td>船绕好望角</td><td>旧摘要与地理</td></tr><tr><td>Sentennial</td><td>Centennial</td><td>酒花品种专名</td></tr><tr><td>干头</td><td>干投</td><td>画面：丢发酵罐泡</td></tr><tr><td>苦鸡鸡</td><td>苦唧唧</td><td>口语</td></tr><tr><td>Cierra Nevada</td><td>Sierra Nevada</td><td>酒厂专名</td></tr><tr><td>稀柚</td><td>西柚</td><td>前文 Cascade 西柚</td></tr><tr><td>嘴里流麦甜</td><td>嘴里留麦甜</td><td>画面字幕</td></tr><tr><td>无起步</td><td>度起步</td><td>语境 6–7 度</td></tr><tr><td>爱达河</td><td>爱达荷</td><td>Idaho</td></tr><tr><td>百分百分的开</td><td>百分百分得开</td><td>语法</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>英式 IPA 的酒花与酒精度，历史上首先服务于防腐。</li><li>美式差异关键在新世界酒花品种 + 放大干投。</li><li>今日用香气与回甜大概率分辨，风格已融合。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>点一杯标注 English IPA 与 West Coast IPA 的酒，只闻不喝先对比。</li><li>咽后注意是否「苦完留麦甜」还是「果香压过麦芽」。</li><li>看到 Hazy / NEIPA 时改用柔浑低苦预期，不套老英式标准。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>以为酒花多 = 一定更苦，忽略干投提香逻辑。</li><li>用单一清澈金黄画面想象所有 NEIPA 酒体。</li><li>死磕英/美标签，忽略口播已说互相融合。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：IPA 就是特别苦的啤酒 → 现在：先分防腐传统与香气路线，再闻再辨</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

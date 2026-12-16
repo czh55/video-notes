@@ -1698,13 +1698,15 @@
   {
     "date": "2026-12-12",
     "title": "咖啡新手拉花打奶泡技巧🌹新手必备法压壶",
-    "summary": "今天试试用法压壶打奶泡；用它打奶泡；可以说是我练习拉花路上的。",
+    "summary": "法压壶打奶泡：上往下进气 5 次→滤网埋液面下抽拉约 60–70 下→倒入拉花缸震掉粗泡；拉玫瑰口诀「右左右左勾、横推疤三点」。",
     "primary": "coffee",
     "skills": [],
     "tags": [
+      "小红书",
       "咖啡",
-      "冲煮",
-      "技巧"
+      "拉花",
+      "法压壶",
+      "奶泡"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/t32OiLR3eV",
@@ -1715,19 +1717,20 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 33,
-    "svg_height": 1995,
+    "svg_height": 4872,
     "slug": "b72-4456b1bc"
   },
   {
     "date": "2026-12-12",
     "title": "咖啡萃取率和浓度的区别是什么",
-    "summary": "这杯咖啡颜色很深，就萃取很多？；就萃取很多？，咖啡很浓；粒子与质量关系为概念示意。",
+    "summary": "浓度与萃取率分母不同：前者是溶解物/饮料，后者是取出量/原粉。粉已移开再加水只降浓度、不改萃取；品尝时先分清浓淡还是风味。",
     "primary": "coffee",
     "skills": [],
     "tags": [
+      "小红书",
       "咖啡",
-      "冲煮",
-      "技巧"
+      "萃取率",
+      "浓度"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/8oxurDwE5MQ",
@@ -1738,18 +1741,20 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 11,
-    "svg_height": 2081,
+    "svg_height": 4755,
     "slug": "b72-3c35a2a5"
   },
   {
     "date": "2026-12-12",
     "title": "为何iPhone锐化的照片这么丑？",
-    "summary": "不知道你有没有放大看过；同一棵树；树枝是一团一团软软的。",
+    "summary": "iPhone 丑锐化：先抹噪点带掉细节，再描边补「清楚」；里面糊、外面硬线就是油画感，小屏看不出来。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "影像",
+      "iPhone",
+      "锐化"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/1wIISfd4g38",
@@ -1760,19 +1765,20 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 129,
-    "svg_height": 3032,
+    "svg_height": 4908,
     "slug": "b72-377a9d63"
   },
   {
     "date": "2026-12-12",
     "title": "咖啡小白必看！世界3大产区风味差异秒懂",
-    "summary": "搞明白不同产区咖啡为啥味道差这么多？整理了超实用的产区风味总结，新手直接对号入座选豆子～；🌍三大产区核心特点。",
+    "summary": "三大产区速查：非洲花果香明亮酸，美洲柔和平衡偏巧克力坚果，亚洲醇厚土味甜感；总览加分国表，按口感选豆。",
     "primary": "coffee",
     "skills": [],
     "tags": [
+      "小红书",
       "咖啡",
-      "冲煮",
-      "技巧"
+      "产区",
+      "风味"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/8E7SxYPh5Tm",
@@ -1783,18 +1789,20 @@
     },
     "screenshot_count": 4,
     "transcript_segments": 4,
-    "svg_height": 2816,
+    "svg_height": 4371,
     "slug": "b72-3761e9f2"
   },
   {
     "date": "2026-12-12",
     "title": "英式IPA和美式IPA的区别是什么？",
-    "summary": "同样叫IPA美式和英式的区别在哪；18世纪英国人在印度殖民；船绕好望角在海上晃四到六个月。",
+    "summary": "英式 IPA 为扛海运而生，苦完回麦甜、木头花香；美式靠新世界酒花和干投把果香做满。闻香可大致分辨。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "精酿",
+      "啤酒",
+      "IPA"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/5TmKwSIDzOF",
@@ -1805,7 +1813,7 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 101,
-    "svg_height": 2384,
+    "svg_height": 5381,
     "slug": "b72-2cc684fa"
   },
   {
@@ -1834,12 +1842,14 @@
   {
     "date": "2026-12-12",
     "title": "伯克森悖论，为什么越帅越渣？",
-    "summary": "隔壁装修漂亮的，空着；网上还有一句更狠的：帅的都渣；好吃的馆子，为什么环境都差？",
+    "summary": "「帅的都渣」「好吃的都破」往往不是真负相关，而是样本被筛过：中间带子里一样高、另一样就低。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "统计直觉",
+      "伯克森悖论",
+      "选择偏差"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/OtXbsIZulP",
@@ -1850,18 +1860,21 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 74,
-    "svg_height": 2340,
+    "svg_height": 5195,
     "slug": "b72-2ab2fc1f"
   },
   {
     "date": "2026-12-12",
     "title": "香港和上海排外吗？",
-    "summary": "香港和上海的这两个城市啊；网上一直有很多争议；我在上海住过三年，长期都住过。",
+    "summary": "沪港给人排外感，往往因为制度开放、移民挤工作；进不去的地方只迎游客更显好客。作者亲历称未感整体排外。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "城市",
+      "移民",
+      "香港",
+      "上海"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/8gFFExrOVL6",
@@ -1872,18 +1885,20 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 55,
-    "svg_height": 2340,
+    "svg_height": 4760,
     "slug": "b72-2829e6d8"
   },
   {
     "date": "2026-12-12",
     "title": "辛普森悖论",
-    "summary": "年终考核·从夯到拉；先看难啃的客户：你夯，同事顶级；年终考核·从夯到拉，每一类：你夯。",
+    "summary": "分项全赢、总分却输，往往是派单权重不同：难啃压在你这边就会拖垮加权平均；比总数前先对齐活怎么分。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "统计直觉",
+      "辛普森悖论",
+      "加权平均"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/3qEveGOymEk",
@@ -1894,18 +1909,21 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 48,
-    "svg_height": 2427,
+    "svg_height": 5195,
     "slug": "b72-27d00a3b"
   },
   {
     "date": "2026-12-12",
     "title": "长脑子最快的方式，是去做这五件事",
-    "summary": "苹果/BM/惠普/迪土尼等企业顾问；他们总能在会议上一针见血地；三分钟就能理清复杂的逻辑。",
+    "summary": "想得快靠练不是靠纯天赋：不适区行动、异见对话、带问题阅读、写作复盘、打破自我标签；不必大改，每天挑战一件。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "认知",
+      "学习方法",
+      "NLP",
+      "自我提升"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/9sLW6CTp9qk",
@@ -1916,18 +1934,21 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 88,
-    "svg_height": 2340,
+    "svg_height": 5076,
     "slug": "b72-2578d970"
   },
   {
     "date": "2026-12-12",
     "title": "香港买房还是深圳买房？",
-    "summary": "哪里买房更好？，香港和深圳；哪里买房更好？，但是如果说呢；选择买一个房子呢，哪里买房更好？",
+    "summary": "深港二选一买房，作者按租金账选香港：千万元级预算下港约3万月租、深约1万，买港出租再租深圳可月多约2万；涨跌难判时别只赌升值。",
     "primary": "other",
     "skills": [],
     "tags": [
       "小红书",
-      "笔记"
+      "港漂",
+      "买房",
+      "租金回报",
+      "深港"
     ],
     "platform": "xiaohongshu",
     "url": "https://xhslink.com/o/4EiuhrOEiqk",
@@ -1938,7 +1959,7 @@
     },
     "screenshot_count": 8,
     "transcript_segments": 11,
-    "svg_height": 2469,
+    "svg_height": 4746,
     "slug": "b72-1e270c78"
   },
   {

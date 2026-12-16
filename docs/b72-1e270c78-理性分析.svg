@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2469" viewBox="0 0 1320 2469">
-  <foreignObject x="0" y="0" width="1320" height="2469">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4746" viewBox="0 0 1320 4746">
+  <foreignObject x="0" y="0" width="1320" height="4746">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>香港买房还是深圳买房？</h1>
-  <div><span class="tag">小红书</span><span class="tag">笔记</span></div>
-  <p class="summary-line">哪里买房更好？，香港和深圳</p>
-  <div class="card"><h3>哪里买房更好？，香港和深圳</h3><p>00:00到00:45，画面上先后出现「哪里买房更好？，香港和深圳」；「哪里买房更好？，但是如果说呢」；「选择买一个房子呢，哪里买房更好？」；「其实这个道理很简单，哪里买房更好？」；「比如说你预算1000万，哪里买房更好？」。同一时段口播说到「前两天呢,我说到啊,我那个朋友把香港的房子卖了,套现了1000万,然后持有现金什么都不买,但是如果说呢,一定要在深圳或香港两个地方选择买一个房子呢,我还是会选择买在香港」；「其实这个道理很简单,这个账也非常容易算,比如说你预算1000万,你买香港的房子呢,1000万你去掉管理费,去掉一些杂费」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>你每个月手头还能多出两万块钱来</h3><p>00:45到01:31，画面上先后出现「你每个月手头还能多出两万块钱来」；「而且都已经够花了」；「17年了有动过很多次心思」；「不管是投资也好呢」；「但是呢每次只要一跟香港对比」。同一时段口播说到「其实我在香港啊,17年了,有动过很多次心思,就是在深圳啊,也买一套住宅,不管是投资也好,自住也好」；「但是呢,每次只要一跟香港对比或者一算账呢,我就放弃了这个念头,就像我刚才说的,这个账一算咱就买不下去了」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>这个上涨还是下跌</h3><p>01:31到02:17，画面上先后出现「这个上涨还是下跌」；「谁也看不准呢」；「这个学区是不是一定会贬值呢」；「这个是不是一个也是一个共识呢」；「我一定要买」。同一时段口播说到「然后另外,学区来说,这个学区是不是一定会贬值呢,这个是不是也是一个共识呢」；「当然还有一种情况,就有些人是有个执念的,我一定要住在自己买的房子里面,我在深圳我也要买一套,我不看别人,我就是喜欢住在自己房子里面,然后好好装修,好好打理,不被房东赶出来」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">哪里买房更好？，香港和深圳<br/>你每个月手头还能多出两万块钱来<br/>这个上涨还是下跌</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">港漂</span><span class="tag tag-blue">买房</span><span class="tag tag-blue">租金回报</span><span class="tag tag-blue">深港</span>
+    <span class="tag tag-gray">2分17秒</span>
+    <span class="tag tag-purple">理性分析 · 深港买房</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>哪里买房更好？，香港和深圳</p></div>
-  <p class="footer">来源：小红书 · 港漂戴哥 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/4EiuhrOEiqk">原视频链接</a>
+  <div class="summary-line">核心问题：预算约 1000 万且必须在香港与深圳二选一买房时买哪边？作者结论是买香港——港约 3 万月租回报对深约 1 万月租，买港出租再租深圳可月多约 2 万；旧逻辑靠涨价与学区掩盖租金，当下涨跌与学区都不再稳。证据形式为创作者口述量级与个人经历，非统计抽样。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">朋友套现持币；二选一仍买香港</div></div><div class="timeline-item"><div class="timeline-time">00:16</div><div class="timeline-text">开始算 1000 万租金账</div></div><div class="timeline-item"><div class="timeline-time">00:28</div><div class="timeline-text">港约 3 万 vs 深约 1 万；买港租深</div></div><div class="timeline-item"><div class="timeline-time">00:52</div><div class="timeline-text">在港 17 年多次想买深圳</div></div><div class="timeline-item"><div class="timeline-time">01:02</div><div class="timeline-text">一对账就放弃</div></div><div class="timeline-item"><div class="timeline-time">01:12</div><div class="timeline-text">旧因：涨价抵消租金 + 学区</div></div><div class="timeline-item"><div class="timeline-time">01:25</div><div class="timeline-text">现在涨跌难判</div></div><div class="timeline-item"><div class="timeline-time">01:44</div><div class="timeline-text">自住执念 vs 搬家无所谓</div></div><div class="timeline-item"><div class="timeline-time">02:04</div><div class="timeline-text">收束：理性选香港不选深圳</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>立场</div><div style="font-size:12px;font-weight:600;margin-top:4px">二选一买香港</div></div><div class="arrow">→</div><div class="node-orange"><div>算法</div><div style="font-size:12px;font-weight:600;margin-top:4px">港租≈3万，深租≈1万</div></div><div class="arrow">→</div><div class="node-purple"><div>组合</div><div style="font-size:12px;font-weight:600;margin-top:4px">买港出租 + 租深圳</div></div><div class="arrow">→</div><div class="node-purple"><div>旧逻辑</div><div style="font-size:12px;font-weight:600;margin-top:4px">涨价与学区掩盖租金</div></div><div class="arrow">→</div><div class="node-purple"><div>例外</div><div style="font-size:12px;font-weight:600;margin-top:4px">执念住自有房</div></div><div class="arrow">→</div><div class="node-green"><div>收束</div><div style="font-size:12px;font-weight:600;margin-top:4px">别跟钱过不去</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：持币观望等于永远不该买房。纠偏：视频比较的是「必须二选一买」时买哪边，不是讨论该不该空仓。</p><p>误解：买香港是因为一定还会大涨。纠偏：作者主论据是租金现金流差，并明确说涨跌谁也看不准。</p><p>误解：所有人都该按这个结论买港不买深。纠偏：自住执念被单列为例外；目标若是住自己的房，尺子不同。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-green"><h3>主尺子：租金回报差</h3><p>同等约 1000 万预算，港约 3 万月租、深约 1 万；买港出租再租深圳，月多约 2 万。</p><div class="quote">每个月手头还能多出2万块钱来</div><div class="relation">预算相同 → 比净租金 → 组合持有</div></div>
+<div class="card card"><h3>亲测：算账会杀掉买深圳的冲动</h3><p>在港 17 年多次想买深圳住宅，一对香港的账就买不下去。</p><div class="quote">这个账一算咱就买不下去了</div><div class="relation">冲动买深 → 对比港租 → 放弃</div></div>
+<div class="card card-purple"><h3>旧逻辑为何失效</h3><p>过去涨价抵消租金、房子绑学区；现在涨跌难判，学区是否保值也成疑问。</p><div class="quote">谁也看不准呢</div><div class="relation">涨价叙事弱化 → 租金重新可见</div></div>
+<div class="card card-orange"><h3>边界：自住执念另算</h3><p>若目标是住自有房、不被房东赶，视频承认这是另一套偏好，不强行用租金账覆盖。</p><div class="quote">我就是喜欢住在自己房子里面</div><div class="relation">效用目标 ≠ 现金流目标</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>买香港</th><th>买深圳</th></tr><tr><td>口述月租量级（约1000万）</td><td>约 3 万（扣管理费杂费后）</td><td>约 1 万</td></tr><tr><td>作者倾向组合</td><td>买下出租</td><td>改租住（省下首付差去收港租）</td></tr><tr><td>月现金流差（作者口述）</td><td>多约 2 万</td><td>—</td></tr><tr><td>升值／学区</td><td>当下也看不准</td><td>当下也看不准</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>不管是香港还是真正这个上涨还是下跌</td><td>不管是香港还是深圳，这个上涨还是下跌</td><td>对仗结构与后文深港对比</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>二选一时作者选香港，主因是租金回报差而非笃定涨价。</li><li>口述量级：港约 3 万／深约 1 万，买港租深约月多 2 万。</li><li>涨价与学区曾掩盖租金；当下这两条都不再稳。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>用目标楼盘自己估净租金，不要直接套用视频里的约数。</li><li>把「自住执念」和「租金套利」分成两列，避免混谈。</li><li>回看 00:16–00:52 的算账段，核对管理费是否已被扣进你的表。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把约数当成成交保证。</li><li>忽略税费、空置、汇率和跨境持有成本。</li><li>用升值故事把负现金流说成「暂时没关系」，却不写假设。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：靠涨价和学区，可以不看租金 → 现在：涨跌难判，先把租金账算清</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

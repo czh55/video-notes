@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2816" viewBox="0 0 1320 2816">
-  <foreignObject x="0" y="0" width="1320" height="2816">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4371" viewBox="0 0 1320 4371">
+  <foreignObject x="0" y="0" width="1320" height="4371">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>咖啡小白必看！世界3大产区风味差异秒懂</h1>
-  <div><span class="tag">咖啡</span><span class="tag">冲煮</span><span class="tag">技巧</span></div>
-  <p class="summary-line">搞明白不同产区咖啡为啥味道差这么多？整理了超实用的产区风味总结，新手直接对号入座选豆子～</p>
-  <div class="card"><h3>世界三大咖啡产区</h3><p>第1/4页能读到的文字是：世界三大咖啡产区。埃塞俄比亚。风味特征：。肯尼亚。水果花香、低醇厚度。卢旺达。乌干达。主要/代表品种：。也门。耶加雪菲、西达摩花魁。非洲 Africa。巴</p></div><div class="card"><h3>醇厚度圆润、明亮酸度、花香、果香</h3><p>第2/4页能读到的文字是：非洲。(Africa)。醇厚度圆润、明亮酸度、花香、果香。作为咖啡的发源地，非洲有着得天独厚的种植地理位。置-赤道南北纬25°之间是咖啡种植带，周国的地形</p></div><div class="card"><h3>柔和平衡、橘子、花香、焦糖甜度</h3><p>第3/4页能读到的文字是：美洲。(America)。柔和平衡、橘子、花香、焦糖甜度。美洲产区是指美国以南的美洲地区，这里肥沃的火山。土、多雨湿润气候与高海拔，很适合咖啡豆的栽植。此</p></div><div class="card"><h3>醇厚度圆润、土味、巧克力、甜味</h3><p>第4/4页能读到的文字是：亚洲。(Asia)。醇厚度圆润、土味、巧克力、甜味。在亚洲产区你可以找到世界上最与众不同的。咖啡风味具有浓都芳香，带着草本调性和温。和香料风味。例如中国云</p></div><div class="card"><h3>把各页收成结论</h3><p>这篇图文围绕「咖啡小白必看！世界3大产区风味差异秒懂」。笔记正文的核心是：搞明白不同产区咖啡为啥味道差这么多？整理了超实用的产区风味总结，新手直接对号入座选豆子～。图上读不清的内容</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">搞明白不同产区咖啡为啥味道差这么多？整理了超实用的产区风味总结，新手直接对号入座选豆子～<br/>🌍三大产区核心特点<br/>风味标签：花果香爆炸！明亮果酸＋葡萄柚／柑橘调<br/>代表豆：埃塞耶加雪菲（蓝莓香＋草本调）、肯尼亚SL28（花香＋柑橘）<br/>➡️喜欢清爽酸甜口的直接冲非洲豆！</div>
-  <div class='pitfall'>不要把封面标题当成图内已经写全的步骤；笔记正文与图上文字分开看。</div>
-  <div class='bound'>图文轮播笔记。图上文字以逐页识别为准，读不清处标为无法确认。</div>
+  <div class="meta">
+    <span class="tag tag-blue">咖啡</span><span class="tag tag-blue">产区</span><span class="tag tag-blue">风味</span>
+    <span class="tag tag-gray">4页图文</span>
+    <span class="tag tag-purple">理性分析 · 咖啡产区</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>搞明白不同产区咖啡为啥味道差这么多？整理了超实用的产区风味总结，新手直接对号入座选豆子～</p></div>
-  <p class="footer">来源：小红书 · 石家庄咖啡探店之王 · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/8E7SxYPh5Tm">原视频链接</a>
+  <div class="summary-line">核心问题：三大产区风味差在哪、小白怎么选豆？结论：非洲偏花果香与明亮酸；美洲偏柔和平衡（橘／花／焦糖甜）并常带巧克力坚果；亚洲偏醇厚土甜与草本香料。证据为 4 页图文总览 + 分国表，无口播。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/4</div><div class="timeline-text">三列总览：风味标签 + 代表名</div></div><div class="timeline-item"><div class="timeline-time">2/4</div><div class="timeline-text">非洲：种植带说明 + 五国表</div></div><div class="timeline-item"><div class="timeline-time">3/4</div><div class="timeline-text">美洲：火山土水洗 + 六国表</div></div><div class="timeline-item"><div class="timeline-time">4/4</div><div class="timeline-text">亚洲：土甜醇厚 + 云南 + 六国表</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>总览</div><div style="font-size:12px;font-weight:600;margin-top:4px">三洲标签并排速记</div></div><div class="arrow">→</div><div class="node-orange"><div>非洲</div><div style="font-size:12px;font-weight:600;margin-top:4px">明亮酸、花果香</div></div><div class="arrow">→</div><div class="node-purple"><div>美洲</div><div style="font-size:12px;font-weight:600;margin-top:4px">柔和平衡、焦糖甜</div></div><div class="arrow">→</div><div class="node-purple"><div>亚洲</div><div style="font-size:12px;font-weight:600;margin-top:4px">醇厚、土味、甜感</div></div><div class="arrow">→</div><div class="node-green"><div>用法</div><div style="font-size:12px;font-weight:600;margin-top:4px">先选洲，再查国表</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：一个大洲只有一种味道。纠偏：详表同一洲内各国风味差很大，总览只是入口标签。</p><p>误解：总览「代表品种」= 该洲必买清单。纠偏：那是记忆钩子；下单看详表产区与品种。</p><p>误解：产区标签能单独决定一杯咖啡。纠偏：处理法与烘焙度同样关键；笔记未展开冲煮参数。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-orange"><h3>非洲：花果香与明亮酸</h3><p>发源地叙事 + 南北纬 25° 种植带；详页强调花果、柑橘葡萄柚、莓果与香料。</p><div class="quote">醇厚度圆润、明亮酸度、花香、果香</div><div class="relation">总览低醇厚度 ↔ 详页圆润醇厚（标签不完全同）</div></div>
+<div class="card card-green"><h3>美洲：水洗出来的平衡甜感</h3><p>火山土、湿润、高海拔；多水洗、低瑕疵；口感柔和平衡，橘香花香焦糖甜。</p><div class="quote">柔和平衡、橘子、花香、焦糖甜度</div><div class="relation">地理与加工 → 平衡巧克力醇厚</div></div>
+<div class="card card-purple"><h3>亚洲：醇厚土甜与香料草本</h3><p>圆润醇厚度、土味、巧克力、甜味；云南小粒被单独写成浓而不苦、香而不烈。</p><div class="quote">醇厚度圆润、土味、巧克力、甜味</div><div class="relation">草本香料调 + 厚口感 → 亚洲速记</div></div>
+<div class="card card-red"><h3>边界：总览≠详表，图文≠杯测</h3><p>只有四页标签与表格；总览代表名有地理混写风险，不能当购豆唯一依据。</p><div class="relation">速记入口 ≠ 单支豆子结论</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>非洲</th><th>美洲</th><th>亚洲</th></tr><tr><td>总览标签</td><td>水果花香、低醇厚度</td><td>巧克力坚果、高醇厚度</td><td>甘草木香、口感醇厚</td></tr><tr><td>详页标签</td><td>圆润醇厚、明亮酸、花果香</td><td>柔和平衡、橘／花／焦糖甜</td><td>圆润醇厚、土味、巧克力、甜</td></tr><tr><td>结构线索</td><td>发源地、种植带</td><td>火山土、水洗</td><td>草本香料、云南小粒</td></tr><tr><td>表内例子</td><td>耶加雪菲；SL28／SL34</td><td>瑰夏；卡杜拉／卡图艾</td><td>曼特宁；卡帝莫／波旁</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>先用三洲标签判断偏好，再进详表按国选产区与品种。</li><li>非洲偏明亮花果酸；美洲偏平衡焦糖巧克力；亚洲偏醇厚土甜香料。</li><li>总览与详页用词不完全一致，以详表行为准。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>对照第 1 页三列，写下自己更想要的口感词。</li><li>只打开对应洲那一页，圈 1–2 个国家行再搜豆。</li><li>下单时把「产区 + 品种 + 处理法」三列信息对齐商家标注。（整理者建议）</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把「蓝山、牙买加安提瓜」或「摩卡」总览词当成精确地理结论。</li><li>忽略美洲页末句像非洲模板残留，误读成美洲卖点。</li><li>只记大洲名，不看同一国内的产区差异。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：只记住国名或网红豆名 → 现在：先选洲的口感线，再查产区表</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>

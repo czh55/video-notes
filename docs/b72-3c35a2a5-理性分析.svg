@@ -1,41 +1,77 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="2081" viewBox="0 0 1320 2081">
-  <foreignObject x="0" y="0" width="1320" height="2081">
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4755" viewBox="0 0 1320 4755">
+  <foreignObject x="0" y="0" width="1320" height="4755">
     <div xmlns="http://www.w3.org/1999/xhtml">
       <style>*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
 .container{max-width:1200px;margin:0 auto}
-h1{font-size:36px;font-weight:900;background:linear-gradient(135deg,#1e40af,#3b82f6);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
-h2{font-size:26px;font-weight:700;color:#1e40af;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
-p,li{font-size:16px;line-height:1.8;color:#475569;margin-bottom:10px}
-ul{padding-left:24px}
-.tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600;margin-right:8px;background:#dbeafe;color:#1e40af}
-.summary-line{font-size:18px;line-height:1.7;color:#334155;padding:20px 24px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin:20px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
-.card{background:#fff;border-radius:16px;padding:28px;margin-bottom:20px;box-shadow:0 4px 24px rgba(0,0,0,.06);border-left:5px solid #3b82f6}
-.card h3{font-size:20px;font-weight:700;color:#1e40af;margin-bottom:12px}
-.card .action{background:#eff6ff;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#1e40af;border-left:4px solid #3b82f6}
-.card .pitfall{background:#fef2f2;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#991b1b;border-left:4px solid #ef4444}
-.card .bound{background:#f0fdf4;padding:12px 16px;border-radius:10px;margin:12px 0;font-size:15px;color:#166534;border-left:4px solid #22c55e}
-table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px}
-th{background:#f1f5f9;padding:12px 16px;text-align:left;font-weight:700;color:#1e40af}
-td{padding:12px 16px;border-bottom:1px solid #e2e8f0;color:#475569;vertical-align:top}
-.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:20px;padding:36px;margin-top:32px}
-.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2)}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
 .conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
-.footer{text-align:center;color:#94a3b8;font-size:13px;padding:32px 0 16px}</style>
-      
-<div class="container">
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
   <h1>咖啡萃取率和浓度的区别是什么</h1>
-  <div><span class="tag">咖啡</span><span class="tag">冲煮</span><span class="tag">技巧</span></div>
-  <p class="summary-line">这杯咖啡颜色很深，就萃取很多？</p>
-  <div class="card"><h3>这杯咖啡颜色很深，就萃取很多？</h3><p>00:00到00:30，画面上先后出现「这杯咖啡颜色很深，就萃取很多？」；「就萃取很多？，咖啡很浓」；「粒子与质量关系为概念示意」；「咖啡粉已移开，再加水，会怎样？」；「饮料变多一浓度降低，咖啡的工艺与科学：01」。同一时段口播说到「这杯咖啡颜色很深,所以一定萃取很多先别急,我们把两个容易混淆的概念拆开」；「浓度,问的是,这杯饮料里溶解的咖啡物质占多大比例萃取率,问的是,原本的咖啡粉有多少质量被水带进的饮料」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div><div class="card"><h3>所以浓不等于萃取得多</h3><p>00:30到01:01，画面上先后出现「所以浓不等于萃取得多」；「淡也不等于萃取得少，从粉里取出多少」；「品尝时先分清你不喜欢的是浓淡」；「还是风味本身。两个问题分开看」；「先分清不喜欢什么，从粉里取出多少」。同一时段口播说到「所以,浓,不等于萃取得多,淡,也不等于萃取得少品尝时,先分清你不喜欢的是浓淡,还是风味本身」；「两个问题分开看,调整才更有方向不过,实际冲煮时,浓度和萃取率可能一起变化」。画面句子和口播分开保留，避免把听写误差写成画面原句。</p></div>
-  <div class="card"><h3>行动清单</h3><div class="action">这杯咖啡颜色很深，就萃取很多？<br/>所以浓不等于萃取得多</div>
-  <div class='pitfall'>口播已转简体。听不清或识别不稳的句子没有改写成原文没有的结论。</div>
-  <div class='bound'>短视频观点整理。字幕和口播不一致时，正文分开写画面字幕与口播。</div>
+  <div class="meta">
+    <span class="tag tag-blue">咖啡</span><span class="tag tag-blue">萃取率</span><span class="tag tag-blue">浓度</span>
+    <span class="tag tag-gray">1分01秒</span>
+    <span class="tag tag-purple">理性分析 · 咖啡</span>
   </div>
-  <div class="conclusion"><h2>结论</h2><p>这杯咖啡颜色很深，就萃取很多？</p></div>
-  <p class="footer">来源：小红书 · 1分钟咖啡小课堂（够钟饮啡) · 2026-12-12</p>
-</div>
+  <a class="source-link" href="https://xhslink.com/o/8oxurDwE5MQ">原视频链接</a>
+  <div class="summary-line">核心问题：很浓/颜色深是否等于萃取得多？结论是浓度与萃取率分母不同——浓度=溶解物/饮料，萃取率=取出量/原粉；粉移开后再加水只降浓度、不改已取出量，故浓≠萃取得多。证据形式为概念图解加思想实验，并点到 Folmer 2017 第15章。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">误区：颜色深=萃取很多</div></div><div class="timeline-item"><div class="timeline-time">00:08</div><div class="timeline-text">浓度：溶解物占饮料比例</div></div><div class="timeline-item"><div class="timeline-time">00:14</div><div class="timeline-text">萃取率：原粉有多少进饮料</div></div><div class="timeline-item"><div class="timeline-time">00:20</div><div class="timeline-text">粉移开再加水的思想实验</div></div><div class="timeline-item"><div class="timeline-time">00:32</div><div class="timeline-text">浓≠萃得多，淡≠萃得少</div></div><div class="timeline-item"><div class="timeline-time">00:38</div><div class="timeline-text">品尝先分清浓淡还是风味</div></div><div class="timeline-item"><div class="timeline-time">00:47</div><div class="timeline-text">实际冲煮可能一起变化</div></div><div class="timeline-item"><div class="timeline-time">00:57</div><div class="timeline-text">参考：浓度≠萃取率</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>误区</div><div style="font-size:12px;font-weight:600;margin-top:4px">很浓=萃取很多</div></div><div class="arrow">→</div><div class="node-orange"><div>浓度</div><div style="font-size:12px;font-weight:600;margin-top:4px">溶解物/饮料</div></div><div class="arrow">→</div><div class="node-purple"><div>萃取率</div><div style="font-size:12px;font-weight:600;margin-top:4px">取出量/原粉</div></div><div class="arrow">→</div><div class="node-purple"><div>加水实验</div><div style="font-size:12px;font-weight:600;margin-top:4px">变淡≠少萃</div></div><div class="arrow">→</div><div class="node-purple"><div>品尝</div><div style="font-size:12px;font-weight:600;margin-top:4px">先分清浓淡或风味</div></div><div class="arrow">→</div><div class="node-green"><div>边界</div><div style="font-size:12px;font-weight:600;margin-top:4px">实际可能一起变</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>误解：颜色深、味道浓=萃取得多。纠偏：浓是饮料里的比例，萃取是从粉里取出多少，二者分母不同。</p><p>误解：兑水变淡说明萃取变少了。纠偏：粉已移开后加水，溶解物总量不变，只是被稀释。</p><p>误解：分清概念后冲煮时互不影响。纠偏：视频明确说实际冲煮中浓度和萃取率可能一起变化。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-red"><h3>误区：用「浓」代替「萃」</h3><p>看见颜色深或口感厚，就直接断定从粉里取出很多——把两个比例当成一个。</p><div class="quote">这杯咖啡颜色很深，所以一定萃取很多</div><div class="relation">感官印象 ≠ 萃取率</div></div>
+<div class="card card-green"><h3>定义：同样是比例，分母不同</h3><p>浓度用饮料质量做分母；萃取率用原咖啡粉质量做分母。</p><div class="quote">同样是比例，分母不同</div><div class="relation">溶解物/饮料 vs 取出量/原粉</div></div>
+<div class="card card-purple"><h3>实验：粉移开再加水</h3><p>味道变淡、浓度下降，但没有再从粉里拿出东西，杯中溶解物不变。</p><div class="quote">杯中溶解物：不变</div><div class="relation">稀释只动浓度，不动已完成的萃取</div></div>
+<div class="card card-orange"><h3>边界：概念分开，现实常联动</h3><p>分清是为了调整有方向，不是宣称二者互不相关。</p><div class="quote">浓度和萃取率可能一起变化</div><div class="relation">分析分开 ≠ 冲煮独立</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th></th><th>浓度（浓淡）</th><th>萃取率</th></tr><tr><td>在问什么</td><td>饮料里有多「厚」</td><td>粉被取出了多少</td></tr><tr><td>分子</td><td>咖啡溶解物质量</td><td>进入饮料的溶解物质量</td></tr><tr><td>分母</td><td>饮料质量</td><td>原咖啡粉质量</td></tr><tr><td>粉移开再加水</td><td>下降（变淡）</td><td>不变</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>想像</td><td>想象</td><td>通行简体用字</td></tr><tr><td>被水带进的饮料</td><td>被水带进了饮料</td><td>画面字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>浓度与萃取率是两个不同分母的比例。</li><li>粉移开后再加水：变淡≠萃取得少。</li><li>品尝先分清不喜欢浓淡还是风味；实际冲煮中二者可能一起变。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>下次觉得「太浓/太淡」时，先写一句：这是比例问题还是风味问题。</li><li>用已过滤的咖啡兑一点热水，体会「只变淡、不改已取出量」。（整理者补充）</li><li>回看 00:08–00:19 的两个公式图，记住分母分别是谁。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>只用杯面颜色判断萃取是否过度。</li><li>把分清概念当成冲煮变量互不影响。</li><li>把示意粒子图当成实验室测量值。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以前：很浓就当作萃得多 → 现在：先问分母是饮料还是原粉</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
     </div>
   </foreignObject>
 </svg>
