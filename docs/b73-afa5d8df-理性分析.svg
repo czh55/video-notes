@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4229" viewBox="0 0 1320 4229">
+  <foreignObject x="0" y="0" width="1320" height="4229">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>马斯克:未来十年预测时间表</h1>
+  <div class="meta">
+    <span class="tag tag-blue">未来预测</span><span class="tag tag-blue">人工智能</span><span class="tag tag-blue">人形机器人</span><span class="tag tag-blue">年表</span>
+    <span class="tag tag-gray">1页图文</span>
+    <span class="tag tag-purple">标题里的十年预测 → 图上2026到2036的原句</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/6yGWg1VRftv">原视频链接</a>
+  <div class="summary-line">这页年表从2026写到2036并缺2028，先写超智能和岗位，再写机器人和经济，最后写工作和金钱的位置下降。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/1</div><div class="timeline-text">2026到2030：超智能、数字工作、医疗和硅基智能</div></div><div class="timeline-item"><div class="timeline-time">1/1</div><div class="timeline-text">2031到2032：机器人保有量和全球经济总量</div></div><div class="timeline-item"><div class="timeline-time">1/1</div><div class="timeline-text">2033到2036：储蓄、工作与丰裕时代</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>图面</div><div style="font-size:12px;font-weight:600;margin-top:4px">只有年份和预测内容两列</div></div><div class="arrow">→</div><div class="node-orange"><div>前段</div><div style="font-size:12px;font-weight:600;margin-top:4px">能力和岗位被人工智能改写</div></div><div class="arrow">→</div><div class="node-purple"><div>中段</div><div style="font-size:12px;font-weight:600;margin-top:4px">11亿台机器人与经济总量翻倍</div></div><div class="arrow">→</div><div class="node-purple"><div>后段</div><div style="font-size:12px;font-weight:600;margin-top:4px">工作不再是生存刚需，进入丰裕时代</div></div><div class="arrow">→</div><div class="node-green"><div>边界</div><div style="font-size:12px;font-weight:600;margin-top:4px">标题有人名，图上没有出处</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>这是已经发生的十年日程,这是图上的预测句</p><p>表是完整的连续十年,表从2026到2036，并缺2028</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>能力段</h3><p>2026到2030从超智能写到数字工作、医疗冲击和硅基超级智能。</p><div class="quote">硅基超级智能到来</div><div class="relation">1/1</div></div>
+<div class="card card-orange"><h3>机器与经济</h3><p>2031年机器人进入工厂、办公、家庭；2032年全球经济总量实现翻倍。</p><div class="quote">保有量突破11亿台</div><div class="relation">1/1</div></div>
+<div class="card card-green"><h3>生活段</h3><p>后四年把储蓄、工作和金钱的位置一路改写，收在丰裕时代。</p><div class="quote">人类进入丰裕时代</div><div class="relation">1/1</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>年份</th><th>图上原句要点</th><th>页</th></tr><tr><td>2026</td><td>出现超智能人工智能</td><td>1/1</td></tr><tr><td>2030</td><td>硅基超级智能到来</td><td>1/1</td></tr><tr><td>2031</td><td>机器人保有量突破11亿台</td><td>1/1</td></tr><tr><td>2032</td><td>全球经济总量实现翻倍</td><td>1/1</td></tr><tr><td>2036</td><td>人类进入丰裕时代</td><td>1/1</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>保有量家破11亿台</td><td>保有量突破11亿台</td><td>原图2031行</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>图上是预测表，不是已发生的日程。</li><li>年份从2026到2036，中间缺2028。</li><li>标题有人名，图内没有另附出处。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>引用时连年份一起抄。</li><li>把缺年单独标出来。</li><li>大数字只注明来自这页图。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>自行补上2028。</li><li>把11亿台读成已经实现的保有量。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以为标题等于十年整表 → 图上实际排到2036并缺2028</li><li>以为图上有出处 → 图上只有年份和预测内容</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

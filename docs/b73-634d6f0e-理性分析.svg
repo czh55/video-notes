@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5027" viewBox="0 0 1320 5027">
+  <foreignObject x="0" y="0" width="1320" height="5027">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>看完你就懂了，为什么领导欺软怕硬</h1>
+  <div class="meta">
+    <span class="tag tag-blue">上下级</span><span class="tag tag-blue">职场边界</span><span class="tag tag-blue">欺软怕硬</span><span class="tag tag-blue">职场漫画</span>
+    <span class="tag tag-gray">9页图文</span>
+    <span class="tag tag-purple">风险不对称 → 态度策略</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/6t8PDB36zwz">原视频链接</a>
+  <div class="summary-line">作者用员工和领导的最坏结果不对称，解释欺软怕硬：员工被说成开除后还能再找，领导怕从高位摔下，所以怕敢亮出光脚不怕穿鞋架势的人。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/9</div><div class="timeline-text">普通员工最坏的结果就是被开除</div></div><div class="timeline-item"><div class="timeline-time">2/9</div><div class="timeline-text">被开除也没关系，大不了重新找工作</div></div><div class="timeline-item"><div class="timeline-time">3/9</div><div class="timeline-text">领导不一样，爬到高位太难</div></div><div class="timeline-item"><div class="timeline-time">4/9</div><div class="timeline-text">他绝对接受不了摔下来被开除</div></div><div class="timeline-item"><div class="timeline-time">5/9</div><div class="timeline-text">所以领导本质都是欺软怕硬</div></div><div class="timeline-item"><div class="timeline-time">6/9</div><div class="timeline-text">他们最怕自爆型员工</div></div><div class="timeline-item"><div class="timeline-time">7/9</div><div class="timeline-text">当你敢表现出光脚不怕穿鞋的架势</div></div><div class="timeline-item"><div class="timeline-time">8/9</div><div class="timeline-text">他反而会立刻收起那副嘴脸</div></div><div class="timeline-item"><div class="timeline-time">9/9</div><div class="timeline-text">账号收尾，不加新论据</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>员工底</div><div style="font-size:12px;font-weight:600;margin-top:4px">最坏被说成开除，再去找工作</div></div><div class="arrow">→</div><div class="node-orange"><div>领导底</div><div style="font-size:12px;font-weight:600;margin-top:4px">高位难爬，怕摔下来</div></div><div class="arrow">→</div><div class="node-purple"><div>态度</div><div style="font-size:12px;font-weight:600;margin-top:4px">对软的吼，对硬的缩</div></div><div class="arrow">→</div><div class="node-purple"><div>怕什么</div><div style="font-size:12px;font-weight:600;margin-top:4px">自爆型、敢翻脸的下属</div></div><div class="arrow">→</div><div class="node-purple"><div>动作</div><div style="font-size:12px;font-weight:600;margin-top:4px">露出光脚不怕穿鞋的架势</div></div><div class="arrow">→</div><div class="node-green"><div>结果</div><div style="font-size:12px;font-weight:600;margin-top:4px">对方收起不可一世的嘴脸</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>不想丢工作就该忍,帖文反对把安稳上班变成忍气吞声的理由。</p><p>所有领导都欺软怕硬,「本质都是」是漫画夸张，笔记没有给出比例。</p><p>硬就是举拳或当面顶回去,画面用按纸指人和跷脚表现架势，文字落点是不怕丢工作，不是人身攻击。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>员工侧的底</h3><p>前两页把最坏结果收成开除和再找工作，后面的「光脚」才站得住。</p><div class="quote">大不了重新找工作</div><div class="relation">第 1–2 页</div></div>
+<div class="card card-purple"><h3>领导侧的底</h3><p>爬山和抱头坐台阶，说明作者认为领导更输不起位置。</p><div class="quote">他爬到高位太难了</div><div class="relation">第 3–4 页</div></div>
+<div class="card card-orange"><h3>欺软怕硬</h3><p>第5页领导吼的是左侧抱本子的员工；举手冒汗的是桌子中央的人，不是领导。领导举手冒汗出现在第8页。</p><div class="quote">都是欺软怕硬</div><div class="relation">第 5 页</div></div>
+<div class="card card-green"><h3>架势与收脸</h3><p>先亮出不怕丢工作，再画对方鞠躬。顺序不能倒过来读成无条件忍让。</p><div class="quote">光脚不怕穿鞋的架势</div><div class="relation">第 7–8 页</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>一方</th><th>画面里的最坏结果</th><th>页码</th></tr><tr><td>普通员工</td><td>被开除，抱箱离开，再找工作</td><td>1/9–2/9</td></tr><tr><td>领导</td><td>从高位摔下，抱头坐在台阶上</td><td>3/9–4/9</td></tr><tr><td>软的下属</td><td>被怒吼、低头冒汗</td><td>5/9</td></tr><tr><td>硬的下属</td><td>第8页领导坐着举手冒汗，随后弯腰</td><td>8/9</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>帖文忍气吞声之问</td><td>标明来自笔记说明</td><td>九页画面未出现</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>欺软怕硬被解释成双方最坏结果不对等。</li><li>作者给出的动作是亮出不怕丢工作的架势。</li><li>第九页是人设收尾，不是新结论。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>被甩脸色时先重复事实和请求。</li><li>评估最坏结果时把空窗和家庭负担算进去。</li><li>强硬只针对越界态度，不针对正常工作要求。</li><li>保留原话和时间记录。</li><li>不把自爆理解成摔砸或人身攻击。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把漫画夸张读成所有领导的定律。</li><li>当众翻脸却没有退路。</li><li>把批评工作等同于欺软怕硬。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>领导发火是因为我不够忍 → 作者把原因放在双方输得起什么</li><li>安稳上班就该咽下脸色 → 帖文认为不想丢工作不是随便被甩脸色的理由</li><li>硬起来就是掀桌子 → 笔记要的是光脚不怕穿鞋的架势，不是伤人</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据笔记原图文字与画面</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

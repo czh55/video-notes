@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="3990" viewBox="0 0 1320 3990">
+  <foreignObject x="0" y="0" width="1320" height="3990">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>🎾超简洁发球🎾</h1>
+  <div class="meta">
+    <span class="tag tag-blue">网球</span><span class="tag tag-blue">发球</span><span class="tag tag-blue">动作展示</span><span class="tag tag-blue">室内场</span>
+    <span class="tag tag-gray">16秒</span>
+    <span class="tag tag-purple">无讲解展示 → 只记录看得见的两次发球</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/9JiP3phBkdL">原视频链接</a>
+  <div class="summary-line">十六秒短片从身后拍了两次发球，没有口播步骤，标题里的简洁没有被拆开。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00–00:03</div><div class="timeline-text">标题与第一次落地</div></div><div class="timeline-item"><div class="timeline-time">00:03–00:09</div><div class="timeline-text">跳起击球</div></div><div class="timeline-item"><div class="timeline-time">00:09–00:16</div><div class="timeline-text">第二次上挥后走向场内</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>标题</div><div style="font-size:12px;font-weight:600;margin-top:4px">超简洁发球</div></div><div class="arrow">→</div><div class="node-orange"><div>第一次</div><div style="font-size:12px;font-weight:600;margin-top:4px">送球后跳起击出</div></div><div class="arrow">→</div><div class="node-purple"><div>第二次</div><div style="font-size:12px;font-weight:600;margin-top:4px">球在头顶，左手张开</div></div><div class="arrow">→</div><div class="node-green"><div>收尾</div><div style="font-size:12px;font-weight:600;margin-top:4px">走向场内，片尾关注提示</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>这是带步骤的发球课,这是无讲解的动作展示</p><p>简洁已被拆成若干改法,画面没有给出简洁的定义</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>机位</h3><p>镜头在球员身后，能看到送球、上挥和落地。</p><div class="quote">超简洁发球</div><div class="relation">00:00–00:03</div></div>
+<div class="card card-orange"><h3>第二次</h3><p>球再次出现在头顶时，左手张开对球，拍子举过肩侧。</p><div class="quote">记得关注点赞哦</div><div class="relation">00:12–00:15</div></div>
+<div class="card card-green"><h3>边界</h3><p>没有口播，也没有落点和球速。</p><div class="quote">超简洁发球</div><div class="relation">全片</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>时刻</th><th>画面事实</th><th>时间</th></tr><tr><td>开场</td><td>标题叠在发球画面上</td><td>00:01</td></tr><tr><td>第一次</td><td>跳起后拍子举过头顶</td><td>00:07</td></tr><tr><td>第二次</td><td>球在头顶，左手张开</td><td>00:13</td></tr><tr><td>片尾</td><td>黑底关注提示</td><td>00:16</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>宇宙研究 fin</td><td>无有效口播</td><td>全片几乎无语音</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>无有效口播。</li><li>能看清两次发球动作。</li><li>标题没有被解释成步骤。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>只记录自己看得见的送球和落地。</li><li>不要从标题补写技术定义。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把展示片当成分解课。</li><li>把无意义听写写进正文。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以为短片会讲解简洁在哪里 → 画面只重复了两次发球</li><li>以为听写能提供步骤 → 听写没有有效语句</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

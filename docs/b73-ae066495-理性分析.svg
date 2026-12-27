@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4995" viewBox="0 0 1320 4995">
+  <foreignObject x="0" y="0" width="1320" height="4995">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>面了个很强的男生，他对Agent产品理解顶级</h1>
+  <div class="meta">
+    <span class="tag tag-blue">Agent</span><span class="tag tag-blue">产品面试</span><span class="tag tag-blue">智能助手</span><span class="tag tag-blue">决策边界</span>
+    <span class="tag tag-gray">1页图文</span>
+    <span class="tag tag-purple">先问边界 → 再做取舍</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/5Bw1FKFICTF">原视频链接</a>
+  <div class="summary-line">作者认为强项不在背名词，而在先问清任务边界，并为失败、记忆和评价标准做出可执行的取舍。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/1</div><div class="timeline-text">封面只有面试场面，简历无法辨认</div></div><div class="timeline-item"><div class="timeline-time">说明</div><div class="timeline-text">先问固定流程还是开放探索，并划决策边界</div></div><div class="timeline-item"><div class="timeline-time">说明</div><div class="timeline-text">工具连败先归因，再决定断连或停重试</div></div><div class="timeline-item"><div class="timeline-time">说明</div><div class="timeline-text">记忆按诉求、结论和未完成任务优先保留</div></div><div class="timeline-item"><div class="timeline-time">说明</div><div class="timeline-text">好坏要看误触发、成本和用户纠错</div></div><div class="timeline-item"><div class="timeline-time">说明</div><div class="timeline-text">多角色只适用于低耦合、可并行的任务</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>问题</div><div style="font-size:12px;font-weight:600;margin-top:4px">凭什么说他对 Agent 产品理解强</div></div><div class="arrow">→</div><div class="node-orange"><div>反差</div><div style="font-size:12px;font-weight:600;margin-top:4px">先问任务类型，不先堆框架名词</div></div><div class="arrow">→</div><div class="node-purple"><div>边界</div><div style="font-size:12px;font-weight:600;margin-top:4px">设计阶段划决策边界，并准备出错兜底</div></div><div class="arrow">→</div><div class="node-purple"><div>失败</div><div style="font-size:12px;font-weight:600;margin-top:4px">外部不稳则降级人工；入参错误则停重试</div></div><div class="arrow">→</div><div class="node-purple"><div>评价</div><div style="font-size:12px;font-weight:600;margin-top:4px">完成率之外还看误触发、成本和纠错</div></div><div class="arrow">→</div><div class="node-green"><div>收束</div><div style="font-size:12px;font-weight:600;margin-top:4px">稀缺的是权衡判断力</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>理解强就是术语多,说明把先背名词写成普通候选人的做法</p><p>多角色一定更强,原文只在任务低耦合且可并行时才认可</p><p>封面能看出履历,简历字迹无法辨认</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-orange"><h3>先问任务</h3><p>他先问这套助手是固定流程闭环，还是开放自由探索，而不是先报框架名称。</p><div class="quote">业务上是走固定流程闭环，还是承接开放自由探索的任务？</div><div class="relation">笔记说明</div></div>
+<div class="card card"><h3>失败要分类</h3><p>连续三次工具失败时，先区分外部不稳和入参写错，再决定降级人工还是停止重试。</p><div class="quote">他先做归因分类</div><div class="relation">第一题</div></div>
+<div class="card card-red"><h3>评价不只完成率</h3><p>好坏还要叠加误触发、单次成本和用户纠错。演示亮眼，上线仍可能乱调工具。</p><div class="quote">不能只盯任务完成率</div><div class="relation">第三题</div></div>
+<div class="card card-green"><h3>收束</h3><p>名词背熟的人不少。作者认为更稀缺的是知道什么该落地、什么要克制。</p><div class="quote">权衡判断力，才是真正稀缺的东西</div><div class="relation">说明末段</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>题目</th><th>他怎么答</th><th>说明里的对照</th></tr><tr><td>开场</td><td>先问任务是闭环还是开放探索</td><td>普通人先堆框架名词</td></tr><tr><td>工具连败</td><td>先归因，再降级或停重试</td><td>不让循环重试空耗算力</td></tr><tr><td>记忆将满</td><td>按业务优先级分层保留</td><td>不直接一句截断</td></tr><tr><td>多角色</td><td>只在低耦合可并行时使用</td><td>不把它说成一定更强</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>meta 说明截断</td><td>以完整笔记说明为准</td><td>desc-full.txt</td></tr><tr><td>简历正文</td><td>无法确认</td><td>1/1 画面模糊</td></tr><tr><td>Agent</td><td>说明正文多写作智能助手</td><td>标题与说明对照</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>封面不提供问答，论证在笔记说明里。</li><li>开放场景的重点被放在管住乱动。</li><li>失败、记忆和评价都被写成具体取舍。</li><li>多角色协作要先看任务能不能拆开并行。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>先问清任务边界，再听框架名称。</li><li>给工具失败写分类和停损。</li><li>压缩记忆前列出必须保留的三类信息。</li><li>评估演示时补记成本、误触发和纠错。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把术语密度当成产品理解。</li><li>把多角色当成默认升级。</li><li>从模糊简历补写候选人经历。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>先展示会多少名词 → 先问清业务是闭环还是开放探索</li><li>失败就继续重试 → 先分清外部不稳还是入参写错</li><li>完成率高就算好 → 还要看误触发、成本和用户纠错</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据笔记原图文字与画面</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

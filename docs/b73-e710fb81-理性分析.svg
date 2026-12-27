@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4967" viewBox="0 0 1320 4967">
+  <foreignObject x="0" y="0" width="1320" height="4967">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>马斯克25分钟汇报完一年的工作进展？！</h1>
+  <div class="meta">
+    <span class="tag tag-blue">特斯拉</span><span class="tag tag-blue">股东大会</span><span class="tag tag-blue">AI5</span><span class="tag tag-blue">Terafab</span><span class="tag tag-blue">Megapack</span>
+    <span class="tag tag-gray">1分23秒</span>
+    <span class="tag tag-purple">16项清单 → 已发生与明年时间表</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/45F1f8AOU0m">原视频链接</a>
+  <div class="summary-line">剪辑把一场被说成25分钟的发言收成16项：前半报工厂、产量和储能，后半报驾驶辅助、AI5、机器人和Terafab工地。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00–00:09</div><div class="timeline-text">25分钟与16项的片头设定</div></div><div class="timeline-item"><div class="timeline-time">00:09–00:29</div><div class="timeline-text">锂工厂到Powercore，共7项</div></div><div class="timeline-item"><div class="timeline-time">00:29–00:45</div><div class="timeline-text">超充、磷酸铁锂和一座Megapack工厂</div></div><div class="timeline-item"><div class="timeline-time">00:45–01:02</div><div class="timeline-text">v15、170万付费用户和新制造方法</div></div><div class="timeline-item"><div class="timeline-time">01:02–01:22</div><div class="timeline-text">AI5、机器人季度和Terafab工地</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>场合</div><div style="font-size:12px;font-weight:600;margin-top:4px">12月4日股东大会，片头说只给25分钟</div></div><div class="arrow">→</div><div class="node-orange"><div>已报进展</div><div style="font-size:12px;font-weight:600;margin-top:4px">锂工厂、Semi投产、1000万辆、会飞的车、Powercore</div></div><div class="arrow">→</div><div class="node-purple"><div>产线与补能</div><div style="font-size:12px;font-weight:600;margin-top:4px">超充网络、Megacharger、自产磷酸铁锂、一座Megapack工厂</div></div><div class="arrow">→</div><div class="node-purple"><div>驾驶与制造</div><div style="font-size:12px;font-weight:600;margin-top:4px">v15更安全的说法、170万付费用户、更快的生产节拍</div></div><div class="arrow">→</div><div class="node-green"><div>时间表</div><div style="font-size:12px;font-weight:600;margin-top:4px">AI5在2027年第二季度，机器人大约在2027年第四季度</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>本片就是25分钟原片,本片约82秒，25分钟是片头说法</p><p>第9项是多座Megapack工厂,字幕写的是德州一座</p><p>机器人就是某个具体型号,字幕只写机器人，没有产品名</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>前7项</h3><p>从锂工厂、自动驾驶汽车、Semi投产，说到1000万辆、会飞的车、太阳能和Powercore。</p><div class="quote">造出1000万辆车</div><div class="relation">00:09–00:29</div></div>
+<div class="card card-orange"><h3>电池与超充</h3><p>全球扩展超级充电网络，并给Semi配Megacharger；自产磷酸铁锂，德州新建一座Megapack工厂。</p><div class="quote">在德州新建了一座Megapack工厂</div><div class="relation">00:29–00:45</div></div>
+<div class="card card-red"><h3>驾驶辅助</h3><p>v15被说成安全性远超人类；付费辅助驾驶用户写成170万。车内屏幕只是演示画面。</p><div class="quote">它的安全性远远超过人类</div><div class="relation">00:45–00:56</div></div>
+<div class="card card-green"><h3>明年与工地</h3><p>AI5有望在2027年第二季度量产，机器人大约在第四季度实现规模化；Terafab已在吉本斯溪启动早期建设。</p><div class="quote">启动了Terafab的早期建设</div><div class="relation">01:02–01:18</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>项目</th><th>片中说法</th><th>时间</th></tr><tr><td>整车产量</td><td>造出1000万辆车</td><td>00:18</td></tr><tr><td>付费用户</td><td>170万付费辅助驾驶用户</td><td>00:54</td></tr><tr><td>AI5芯片</td><td>有望在2027年第二季度量产</td><td>01:02</td></tr><tr><td>机器人</td><td>大约在2027年第四季度实现</td><td>01:12</td></tr><tr><td>Terafab</td><td>得州吉本斯溪早期建设已启动</td><td>01:15</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>1.7亿的购买财产</td><td>170万付费辅助驾驶用户</td><td>画面字幕</td></tr><tr><td>明年Q2发行</td><td>2027年第二季度实现量产；Q2与画面一致</td><td>f-066、f-067 字幕「第二季度实现量产」</td></tr><tr><td>加特利的厂</td><td>正极材料工厂</td><td>画面字幕</td></tr><tr><td>德州超级充电工厂</td><td>吉本斯溪Terafab早期建设</td><td>画面字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>片头把发言说成25分钟报完16项，本片是约82秒的剪辑。</li><li>前半报工厂、产量、太阳能和储能，后半报驾驶辅助、芯片、机器人和工地。</li><li>两个明年季度是时间表；工地航拍对应的是早期建设已经启动。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>把16项分成已发生和明年时间表两列。</li><li>核对1000万辆和170万时，注明来源是这段剪辑。</li><li>听写与字幕冲突时，以画面字幕为准。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把25分钟读成本片时长。</li><li>采用听写里的1.7亿，或把画面上的第二季度改成别的季度。</li><li>给会飞的车或机器人补上字幕没有的型号。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>听写说德州又建了超级充电厂 → 字幕写的是吉本斯溪的Terafab早期建设</li><li>用户规模被听成1.7亿 → 字幕写的是170万付费辅助驾驶用户</li><li>听写把量产说成明年Q2发行 → 字幕写的是2027年第二季度实现量产，季度与听写一致</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

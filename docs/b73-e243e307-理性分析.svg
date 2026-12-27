@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4503" viewBox="0 0 1320 4503">
+  <foreignObject x="0" y="0" width="1320" height="4503">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>打它没用，猫只认代码</h1>
+  <div class="meta">
+    <span class="tag tag-blue">养猫</span><span class="tag tag-blue">猫咪行为</span><span class="tag tag-blue">磨爪</span><span class="tag tag-blue">乱尿</span>
+    <span class="tag tag-gray">1分36秒</span>
+    <span class="tag tag-purple">打骂无效 → 改后果和感觉</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/j8nvW67bwt">原视频链接</a>
+  <div class="summary-line">六个养猫麻烦被收成不靠打骂的做法：舔毛、气味、抓板、后颈、铝箔声和梳子刮齿。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00–00:08</div><div class="timeline-text">别打，猫不认错</div></div><div class="timeline-item"><div class="timeline-time">00:08–00:24</div><div class="timeline-text">打湿毛，让它去舔</div></div><div class="timeline-item"><div class="timeline-time">00:24–00:48</div><div class="timeline-text">橘皮和柠檬水加抓板</div></div><div class="timeline-item"><div class="timeline-time">00:48–01:24</div><div class="timeline-text">后颈、铝箔纸、梳子刮齿</div></div><div class="timeline-item"><div class="timeline-time">01:24–01:36</div><div class="timeline-text">大声只会让它怕人</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>推杯子</div><div style="font-size:12px;font-weight:600;margin-top:4px">打湿毛，让它转去舔</div></div><div class="arrow">→</div><div class="node-orange"><div>乱尿</div><div style="font-size:12px;font-weight:600;margin-top:4px">橘皮放回尿过的地方</div></div><div class="arrow">→</div><div class="node-purple"><div>抓沙发</div><div style="font-size:12px;font-weight:600;margin-top:4px">柠檬水，并留下抓板</div></div><div class="arrow">→</div><div class="node-purple"><div>剪指甲</div><div style="font-size:12px;font-weight:600;margin-top:4px">别硬按，按住后颈皮</div></div><div class="arrow">→</div><div class="node-purple"><div>挠门</div><div style="font-size:12px;font-weight:600;margin-top:4px">贴一碰就响的铝箔纸</div></div><div class="arrow">→</div><div class="node-green"><div>咬线</div><div style="font-size:12px;font-weight:600;margin-top:4px">别抠嗓子，用梳子刮齿</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>打骂能改掉这些行为,片子说猫不认错，只认后果</p><p>大声能让猫记住规矩,片子说大声只会让它学会怕人</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>舔毛</h3><p>毛被打湿后，片子写它一舔一小时，顾不上刚才的事。</p><div class="quote">先打湿它毛</div><div class="relation">00:08–00:22</div></div>
+<div class="card card-orange"><h3>气味</h3><p>乱尿被写成嫌味不对，橘皮放回原处。</p><div class="quote">放它尿过的地方</div><div class="relation">00:24–00:36</div></div>
+<div class="card card-green"><h3>语气</h3><p>收尾说猫不记仇，只记得人当时的语气。</p><div class="quote">只记得你的语气</div><div class="relation">01:24–01:36</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>麻烦</th><th>片子给的做法</th><th>时间</th></tr><tr><td>推杯子</td><td>打湿毛让它舔</td><td>00:08</td></tr><tr><td>乱尿</td><td>切碎橘皮放回原处</td><td>00:32</td></tr><tr><td>抓沙发</td><td>柠檬水加抓板</td><td>00:42</td></tr><tr><td>剪指甲</td><td>按住后颈皮</td><td>00:51</td></tr><tr><td>咬线</td><td>梳子刮齿</td><td>01:18</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>帮他尿过的地方</td><td>放它尿过的地方</td><td>画面字幕</td></tr><tr><td>是在抹爪</td><td>是在磨爪</td><td>画面字幕</td></tr><tr><td>简直像打仗</td><td>剪指甲像打仗</td><td>画面字幕</td></tr><tr><td>多收束时候</td><td>多数时候</td><td>画面字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>开场先否定打骂。</li><li>六个麻烦各有一条替代做法。</li><li>收尾把大声写成让猫怕人。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>先停手，再看它正在做什么。</li><li>抓沙发时给它留下抓板。</li><li>嘴里有线时不要往深处推。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把短剧做法当成兽医方案。</li><li>把听写错词写进步骤。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以为猫是在故意报复 → 乱尿被写成嫌原来的味道不对</li><li>以为骂得更凶就能改 → 片子说它只记得语气，会学会怕人</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

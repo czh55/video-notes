@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4445" viewBox="0 0 1320 4445">
+  <foreignObject x="0" y="0" width="1320" height="4445">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>冻货解冻别用热水！加对东西口感翻倍</h1>
+  <div class="meta">
+    <span class="tag tag-blue">解冻</span><span class="tag tag-blue">厨房</span><span class="tag tag-blue">冻虾</span><span class="tag tag-blue">冻鱼</span>
+    <span class="tag tag-gray">1分钟</span>
+    <span class="tag tag-purple">热水伤冻货 → 五种冷水搭配</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/646HcOIuOJw">原视频链接</a>
+  <div class="summary-line">五种冻货都反对热水，冷水添加物分别是白糖、白醋、白醋加盐、盐，以及鱼的抹盐套袋。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00–00:11</div><div class="timeline-text">冻虾：冷水加白糖</div></div><div class="timeline-item"><div class="timeline-time">00:11–00:24</div><div class="timeline-text">冻排骨：冷水加白醋</div></div><div class="timeline-item"><div class="timeline-time">00:24–00:35</div><div class="timeline-text">冻猪肉：白醋加盐，5分钟</div></div><div class="timeline-item"><div class="timeline-time">00:35–00:48</div><div class="timeline-text">冻鸡肉：冷水加盐</div></div><div class="timeline-item"><div class="timeline-time">00:48–01:00</div><div class="timeline-text">冻鱼：抹盐套袋再泡冷水</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>共同禁令</div><div style="font-size:12px;font-weight:600;margin-top:4px">不要用热水，鱼也不要直接冲水</div></div><div class="arrow">→</div><div class="node-orange"><div>虾</div><div style="font-size:12px;font-weight:600;margin-top:4px">冷水加白糖</div></div><div class="arrow">→</div><div class="node-purple"><div>排骨</div><div style="font-size:12px;font-weight:600;margin-top:4px">冷水加白醋</div></div><div class="arrow">→</div><div class="node-purple"><div>猪肉</div><div style="font-size:12px;font-weight:600;margin-top:4px">冷水加白醋和食盐，5分钟</div></div><div class="arrow">→</div><div class="node-purple"><div>鸡肉</div><div style="font-size:12px;font-weight:600;margin-top:4px">冷水加盐</div></div><div class="arrow">→</div><div class="node-green"><div>鱼</div><div style="font-size:12px;font-weight:600;margin-top:4px">先抹盐套袋，再放冷水</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>五种冻货可以共用一种泡法,添加物按食材分开</p><p>鱼也可以直接冲水解冻,片子要求先抹盐套袋</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>虾和排骨</h3><p>虾配白糖，排骨配白醋，都先否定热水。</p><div class="quote">你用冷水加白糖泡我</div><div class="relation">00:00–00:24</div></div>
+<div class="card card-orange"><h3>猪肉和鸡肉</h3><p>猪肉要白醋加盐并写了5分钟；鸡肉只加盐求均匀化开。</p><div class="quote">泡我5分钟</div><div class="relation">00:24–00:48</div></div>
+<div class="card card-green"><h3>鱼</h3><p>不能直接冲水，要先抹盐套袋再泡冷水。</p><div class="quote">你先给我抹盐套袋</div><div class="relation">00:48–01:00</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>食材</th><th>热水或冲水的结果</th><th>片子给的冷水做法</th></tr><tr><td>冻虾</td><td>缩起来、又老又柴、鲜甜全没</td><td>冷水加白糖，化透再煮</td></tr><tr><td>冻排骨</td><td>外软内冻，腥味锁在肉里</td><td>冷水加白醋</td></tr><tr><td>冻猪肉</td><td>外面发白，里头仍冻硬</td><td>冷水加白醋和食盐，5分钟</td></tr><tr><td>冻鸡肉</td><td>外皮发白，里面仍是冰</td><td>冷水加盐，均匀化开</td></tr><tr><td>冻鱼</td><td>软硬不匀，又腥又散</td><td>先抹盐套袋，再放冷水</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>锅成虾米</td><td>缩成虾米</td><td>画面字幕</td></tr><tr><td>鲜甜全美</td><td>鲜甜全没</td><td>画面字幕</td></tr><tr><td>不行也不散</td><td>不腥也不散</td><td>画面字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>共同提醒是别用热水。</li><li>五种添加物不能互换。</li><li>猪肉是唯一写出5分钟的一种。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>先认清是哪一种冻货。</li><li>按对应添加物准备冷水。</li><li>鱼先套袋，不要直接冲洗。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>五种冻货共用一种泡法。</li><li>把听写错词原样写进做法。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以为解冻越快越好，热水最省事 → 片子把热水写成口感变坏的原因</li><li>以为冷水本身就够 → 每种食材还要加不同的东西</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

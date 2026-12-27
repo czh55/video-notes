@@ -100,7 +100,7 @@ const body = `<div class="root-wrap"><div class="container">
     <h3>避坑（整理者建议）</h3><ul>${d.pitfalls.map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
     <h3>关键认知转变（整理者归纳）</h3><ul>${d.shifts.map(([a, b]) => `<li>${esc(a)} → ${esc(b)}</li>`).join('')}</ul>
   </div>
-  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+  <div class="footer">${esc(d.footer || '理性分析 · 依据原视频口播转录与画面字幕')}</div>
 </div></div>`;
 
 const { svg, height } = await buildSvg({ css: CSS, body, width: 1320 });

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4157" viewBox="0 0 1320 4157">
+  <foreignObject x="0" y="0" width="1320" height="4157">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>奖杯姿势一摆，ACE已在路上。🏆</h1>
+  <div class="meta">
+    <span class="tag tag-blue">网球</span><span class="tag tag-blue">发球</span><span class="tag tag-blue">奖杯姿势</span><span class="tag tag-blue">动作分解</span>
+    <span class="tag tag-gray">22秒</span>
+    <span class="tag tag-purple">六条画面提示 → 一次发球的顺序</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/4Fk0cBGZ69P">原视频链接</a>
+  <div class="summary-line">无口播示范用六条标注拆发球，从拍面朝地、肘打开，到内旋、盯球和随挥。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00–00:09</div><div class="timeline-text">拍面朝地，肘打开约90度</div></div><div class="timeline-item"><div class="timeline-time">00:09–00:19</div><div class="timeline-text">肘先朝球，触球前内旋并盯球</div></div><div class="timeline-item"><div class="timeline-time">00:19–00:22</div><div class="timeline-text">随挥换力量</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>准备</div><div style="font-size:12px;font-weight:600;margin-top:4px">拍面指向地面，肘打开</div></div><div class="arrow">→</div><div class="node-orange"><div>上挥</div><div style="font-size:12px;font-weight:600;margin-top:4px">肘先朝着球带出</div></div><div class="arrow">→</div><div class="node-purple"><div>触球</div><div style="font-size:12px;font-weight:600;margin-top:4px">手腕内旋，眼睛盯球</div></div><div class="arrow">→</div><div class="node-purple"><div>收尾</div><div style="font-size:12px;font-weight:600;margin-top:4px">随挥换力量</div></div><div class="arrow">→</div><div class="node-green"><div>标题</div><div style="font-size:12px;font-weight:600;margin-top:4px">ACE只出现在笔记标题，不在六条标注里</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>这段视频已经打出ACE,六条标注没有报告ACE结果</p><p>90度是测量数据,90度是画面标注</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>准备</h3><p>拍面指向地面，肘向外打开约90度。</p><div class="quote">拍面指向地面</div><div class="relation">00:03–00:08</div></div>
+<div class="card card-orange"><h3>上挥与触球</h3><p>肘先朝球，触球前内旋，眼睛盯住球。</p><div class="quote">肘先朝着球带出去</div><div class="relation">00:09–00:19</div></div>
+<div class="card card-green"><h3>随挥</h3><p>第6条只要求随挥换力量。</p><div class="quote">随挥换力量</div><div class="relation">00:19–00:22</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>编号</th><th>画面提示</th><th>时间</th></tr><tr><td>1</td><td>拍面指向地面</td><td>00:03</td></tr><tr><td>2</td><td>肘向外打开约90度</td><td>00:06</td></tr><tr><td>3</td><td>肘先朝着球带出</td><td>00:10</td></tr><tr><td>4</td><td>触球前手腕内旋</td><td>00:14</td></tr><tr><td>5</td><td>触球过程中盯住球</td><td>00:17</td></tr><tr><td>6</td><td>随挥换力量</td><td>00:21</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>by bwd6</td><td>无有效口播，改用画面标注</td><td>Whisper与画面</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>教学内容在六条画面标注里。</li><li>顺序从准备、上挥、触球到随挥。</li><li>标题中的ACE不是片中给出的结果。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>按六条顺序对照自己的发球录像。</li><li>先看准备时拍面和肘位。</li><li>把标题说法和画面提示分开。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把杂音听写当成讲解。</li><li>把ACE写成这段视频已经完成的结果。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以为短片有口播讲解 → 有效信息在六条画面提示里</li><li>以为标题等于片中结果 → 画面只拆动作，没有报告ACE</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

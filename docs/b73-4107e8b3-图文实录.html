@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta name="description" content="产品老曾把字节这次组织调整收成三个意向：对 AI 进度不满、让年轻人上位，画面第三条写的是 AI 对内容制作产生影响。他判断会是大换血，跟 AI 沾边的人要迎接洗礼。">
+<title>字节组织大调整，原因是什么？｜图文实录</title>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8;color:#292524;background:#fafaf9}
+.container{width:min(960px,100%);margin:0 auto;padding:48px 32px 80px}
+header h1{font-size:32px;font-weight:900;color:#1c1917;margin:0 0 12px;line-height:1.3}
+.meta-row{display:flex;gap:16px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.meta-tag{display:inline-block;padding:4px 14px;border-radius:20px;font-size:13px;font-weight:600}
+.tag-platform{background:#ff2442;color:#fff}.tag-duration{background:#f1f5f9;color:#64748b}.tag-topic{background:#dbeafe;color:#1e40af}
+.source-link{color:#3b82f6;font-size:14px;text-decoration:none}
+.toc{background:#fff;border-radius:16px;padding:20px 24px;margin-bottom:32px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.toc h3{font-size:16px;color:#1e40af;margin:0 0 12px}.toc a{display:block;color:#475569;font-size:14px;text-decoration:none;padding:4px 0;border-bottom:1px solid #f1f5f9}
+.story-section{margin:48px 0}
+.story-section h2{font-size:24px;font-weight:700;color:#1c1917;margin:0 0 16px;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.story-section p{margin:0 0 14px;color:#44403c}
+.time-marker{display:inline-block;padding:2px 8px;background:#fef3c7;border-radius:6px;font-size:13px;font-weight:700;color:#b45309;margin-right:6px;font-variant-numeric:tabular-nums}
+img{display:block;max-width:100%;height:auto}
+figure{margin:28px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 20px rgba(41,37,36,.1)}
+figcaption{padding:14px 18px;color:#57534e;font-size:14px}
+.summary-row{display:flex;gap:12px;padding:16px 20px;background:#fff;border-radius:12px;margin-bottom:12px;box-shadow:0 2px 12px rgba(0,0,0,.04);align-items:flex-start}
+.summary-row .time-marker{flex-shrink:0;margin-top:2px}
+.summary-row strong{display:block;font-size:16px;color:#1c1917;margin-bottom:4px}
+.summary-row p{color:#57534e;margin:0;font-size:15px}
+.takeaway-box{background:#eff6ff;border-left:4px solid #3b82f6;border-radius:12px;padding:16px 20px;margin-top:20px}
+.takeaway-box strong{display:block;font-size:16px;color:#1e40af;margin-bottom:6px}
+.takeaway-box p{color:#3b82f6;margin:0;font-size:15px}
+.warn{background:#fff7ed;border-left:4px solid #f59e0b;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#9a3412}
+.bound{background:#f0fdf4;border-left:4px solid #22c55e;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#166534}
+.pitfall{background:#fef2f2;border-left:4px solid #ef4444;padding:12px 16px;border-radius:8px;margin:16px 0;font-size:14px;color:#991b1b}
+.steps{background:#fff;border-radius:12px;padding:16px 20px;margin:16px 0;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.steps ol{margin:8px 0 0;padding-left:22px;color:#44403c}
+.steps li{margin-bottom:8px}
+.param{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f1f5f9;padding:1px 6px;border-radius:4px;font-size:13px}
+.transcript-section{margin-top:48px}
+.transcript-note{font-size:14px;color:#78716c;margin-bottom:24px}
+.transcript-list{list-style:none;padding:0;margin:0}
+.transcript-row{display:grid;grid-template-columns:72px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #e7e5e4}
+.transcript-row time{font-variant-numeric:tabular-nums;color:#b45309;font-weight:700}.transcript-row p{margin:0}
+.transcript-collapsible{border:none;margin:0;padding:0}
+.transcript-collapsible summary{display:flex;align-items:center;gap:10px;cursor:pointer;list-style:none;user-select:none;font-size:24px;font-weight:700;color:#1c1917;margin:0;padding-bottom:8px;border-bottom:2px solid #e7e5e4}
+.transcript-collapsible summary::-webkit-details-marker,.transcript-collapsible summary::marker{display:none}
+.transcript-collapsible summary::before{content:"▶";font-size:12px;color:#b45309;transition:transform .2s;flex-shrink:0}
+.transcript-collapsible[open] summary::before{transform:rotate(90deg)}
+.transcript-collapsible[open] summary{margin-bottom:16px}
+@media(max-width:640px){.container{padding:28px 18px 56px}header h1{font-size:24px}.transcript-row{grid-template-columns:56px 1fr;gap:10px}}</style>
+<style id="cap-en-style">
+.cap-bilingual{padding:14px 18px}.cap-bilingual .cap-zh{color:#57534e;font-size:14px;line-height:1.7}.cap-bilingual .cap-zh .time-badge{font-weight:700;color:#b45309;margin-right:6px}.cap-bilingual .cap-en{display:flex;align-items:flex-start;gap:10px;margin-top:8px;padding-top:8px;border-top:1px dashed #e7e5e4;color:#0f766e;font-size:14px;line-height:1.7}.cap-speak{flex:none;width:34px;height:34px;border:none;border-radius:50%;background:#0f766e;color:#fff;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,background .2s}.cap-speak:hover{background:#115e59;transform:scale(1.08)}.cap-speak.playing{background:#b45309;animation:capPulse 1s infinite}@keyframes capPulse{0%,100%{opacity:1}50%{opacity:.55}}
+</style>
+</head>
+<body><main class="container">
+<header>
+  <h1>字节组织大调整，原因是什么？</h1>
+  <div class="meta-row">
+    <span class="meta-tag tag-platform">小红书</span>
+    <span class="meta-tag tag-duration">3分16秒</span>
+    <span class="meta-tag tag-topic">小红书 · 组织与 AI</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/8SnmVvcEeAP" target="_blank" rel="noopener">→ 原视频链接</a>
+</header>
+<nav class="toc"><h3>内容导航</h3>
+<a href="#ch1">三个意向里，第一条是 AI 进度不够</a>
+<a href="#ch2">高位仍是老臣，变动时更有理由让年轻人上</a>
+<a href="#ch3">老板又想自己上，又想在幕后听，前台就得有人镇场</a>
+<a href="#ch4">内容产业碰上 AI，先写造坟墓，后写掘坟</a>
+<a href="#ch5">上市被写成重新定价，策略收成虚实一起走</a>
+<a href="#ch6">整了很久仍落后，他收成换血和洗礼</a>
+<a href="#transcript">口述/画面要点</a>
+</nav>
+<article>
+<div class="content-points">
+  <h2>内容要点</h2>
+  <p>这条三分钟口播要回答的是：字节这次组织调整，讲者认为原因在哪里。产品老曾先报三个意向。第一条，高层尤其是背后的操盘手不满意公司 AI 的进度，他据此预判 Seed 团队要大调整。第二条，字幕先写这个公司里面比较高的位置上，下一句是都是过去的那些老臣呢，再下一句是功臣们在把持着。老臣容易凭经验求稳，大变动时就更有理由让年轻人上位。开场没有把第三条口述清楚。后半段画面列出第三条「AI对内容制作产生影响」；约 01:44 的字幕是「就是给自己造坟墓」，约 01:58 才写成「就是我们在给自己掘坟」。他拿阿里更早走出的实体化路径作对照，并把 Anthropic 上市写成全球重新定价的信号。收束时，他把结果说成大动荡、大换血，跟 AI 沾边的同学要迎接一波洗礼。这些是他的口头判断，片子没有出示内部文件。</p>
+  <h3>论证脉络</h3>
+  <div class="summary-row"><span class="time-marker">[00:00–00:12]</span><div><strong>先报三个意向，第一条落到 Seed</strong><p>字幕写出对 AI 进度和发展不满，并预判 Seed 团队要大调整。</p></div></div>
+<div class="summary-row"><span class="time-marker">[00:12–01:01]</span><div><strong>老臣求稳，变动时更有理由换血</strong><p>高位被说成仍由老臣把持。年轻人被写成无所畏惧。讲者称梁汝波发第一封信时，自己已预告过调整。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:01–01:31]</span><div><strong>着急之后，前台要有人镇场</strong><p>老板既想自己上场，又想在幕后听政。腾讯、京东、阿里也被点到。字节的机会被写成有钱有人才。</p></div></div>
+<div class="summary-row"><span class="time-marker">[01:31–02:22]</span><div><strong>内容产业碰上 AI，先写造坟墓，后写掘坟</strong><p>约 01:44 字幕是给自己造坟墓；约 01:58 才写成我们在给自己掘坟。阿里被对照成更早走出实体化路径。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:22–02:53]</span><div><strong>上市带来重新定价，策略是虚实一起走</strong><p>Anthropic 上市被说成带动沾边和不沾边的公司都要重新定价。Claude code 的字幕写到 5.2；内部还有一个 7，中间还有个 6 代都还没发，这两句也有烧录字幕。</p></div></div>
+<div class="summary-row"><span class="time-marker">[02:53–03:16]</span><div><strong>整了很久仍落后，收成换血和洗礼</strong><p>钱、人才和耗时被拿来追问为何仍落后。结论是大动荡大换血，沾 AI 的同学要迎接洗礼。</p></div></div>
+  <div class="steps"><strong>怎么用（整理者建议）</strong><ol><li>读这类调整解读时，先分开三件事：讲者的三个意向、他点名的外部公司、他对员工的后果判断。</li><li>看到 Seed、梁汝波、Anthropic、Claude code 时，以画面字幕为准，不要沿用听写里的近音词。</li><li>「一两个月内倒闭」只当作他形容跟不上车的狠话，不写成已经发生的经营事实。</li><li>内部还有未发布的代际，按烧录字幕记下 7 和 6 代都还没发，不补产品页上没有的版本说明。</li><li>若自己所在团队也在做内容和 AI，先问清楚：现在考核的是旧内容体系，还是新的模型进度。</li></ol></div>
+  <div class="takeaway-box"><strong>总结</strong><p>讲者认为，字节这次调整不是单一人事新闻。开场他说了大概三个意向，但当时只把前两条说清：对 AI 进度不满，所以预判 Seed 要动；老臣求稳，所以要让年轻人上位。第三条标题「AI对内容制作产生影响」是后半段画面列出来的。口播同时讲内容制作可能被颠覆，以及一边 All in AI、一边给自己掘坟。收束时他判断会大换血，跟 AI 沾边的人要迎接洗礼。</p></div>
+  <div class="bound"><strong>适用边界</strong>：这是职场博主的口头分析，不是字节官方通报。Seed 调整、上市和模型代际都按他的字幕记录。一两个月倒闭是修辞。帖文只有话题标签，没有补充论证。</div><div class="pitfall"><strong>踩坑（整理者补充）</strong>：把三个意向收成「就是裁员」。片子把动因放在 AI 进度、接班和内容产业被冲击上，换血是他推出的结果。另一头是把听写里的近音词写成事实，例如把操盘手听成别的称呼，或把 Claude code 听成普通的 Code。</div>
+</div>
+<section class="story-section" id="ch1"><h2><span class="time-marker">00:00–00:12</span>三个意向里，第一条是 AI 进度不够</h2><p>开场字幕先给出数量：这次调整，他看成大概三个意向。第一条落在高层，字幕特别点出背后的操盘手。不满的对象写得很具体，是公司 AI 的进度和发展。他随即给出自己的预判：Seed 团队肯定要做大调整。这一步还没有展开人事名单，只把不满和团队调整绑在一起。</p><figure><img src="assets/b73-4107e8b3/shot-01.jpg" alt="字幕先写这次调整有大概三个意向" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:02] 字幕先写这次调整有大概三个意向</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/c928c96fad30.mp3" type="button" aria-label="Play English audio">🔊</button><span>The subtitle first says there are roughly three intentions behind the reshuffle</span></div>
+<audio class="cap-audio" src="audio/c928c96fad30.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b73-4107e8b3/shot-02.jpg" alt="右侧打出第一条：对 AI 发展不满" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:08] 右侧打出第一条：对 AI 发展不满</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/4fc3cdb86e0b.mp3" type="button" aria-label="Play English audio">🔊</button><span>The first on-screen point reads: dissatisfaction with AI progress</span></div>
+<audio class="cap-audio" src="audio/4fc3cdb86e0b.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch2"><h2><span class="time-marker">00:12–01:01</span>高位仍是老臣，变动时更有理由让年轻人上</h2><p>第二条意向在画面右侧写成扶持年轻人上位。理由不是简单说老人不好。字幕先写这个公司里面比较高的位置上，接着是「都是过去的那些老臣呢」，下一句是「功臣们在把持着」。问题被放在经验主义上：人容易按旧经验求稳。年轻人则被写成无所畏惧。碰上较大的市场变化，比如金融和 AI 带来的改动，他就认为更有理由大换血，并把这说成常见的企业机制。随后他提到梁汝波发第一封信的时候，自己已经预告过字节的调整；那条视频被投诉下架，对方的说法是没有这回事。他让观众自己看现在有没有发生。这是他在为自己此前的判断作证，不是片子出示的下架通知。</p><figure><img src="assets/b73-4107e8b3/shot-03.jpg" alt="字幕写都是过去的那些老臣呢" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:18] 字幕写都是过去的那些老臣呢</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/00e1a03fb4cb.mp3" type="button" aria-label="Play English audio">🔊</button><span>The subtitle says these are all the old officials from the past</span></div>
+<audio class="cap-audio" src="audio/00e1a03fb4cb.mp3" preload="none"></audio>
+</figcaption></figure><figure><img src="assets/b73-4107e8b3/shot-04.jpg" alt="字幕写他已经预告过字节的调整" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[00:56] 字幕写他已经预告过字节的调整</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/f1631f4975c2.mp3" type="button" aria-label="Play English audio">🔊</button><span>The subtitle says he had already predicted ByteDance’s reshuffle</span></div>
+<audio class="cap-audio" src="audio/f1631f4975c2.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch3"><h2><span class="time-marker">01:01–01:31</span>老板又想自己上，又想在幕后听，前台就得有人镇场</h2><p>他把今天这件事直接叫作变阵，并说不只字节，腾讯、京东、阿里也刚发了相关的信。着急之后，字幕给出一对动作：老板想御驾亲征，他又想垂帘听政。两边同时成立，前台就需要有一个人来镇场。后面那句被他说成所有公司都在讲的问题：一旦跟不上，或者决策错了，公司大概一两个月内就会倒闭。这是他用来加压的判断，正文不把它写成已经发生的倒闭。转到字节时，他承认有很大危机，也说仍可能有机会。机会的依据很短：有钱，有人才，就有可能在这场竞争里胜出。</p><figure><img src="assets/b73-4107e8b3/shot-05.jpg" alt="字幕写前台需要有一个人来镇场" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:12] 字幕写前台需要有一个人来镇场</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/b7201ac07455.mp3" type="button" aria-label="Play English audio">🔊</button><span>The subtitle says someone must hold the front of house</span></div>
+<audio class="cap-audio" src="audio/b7201ac07455.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch4"><h2><span class="time-marker">01:31–02:22</span>内容产业碰上 AI，先写造坟墓，后写掘坟</h2><p>危机被他具体化。字节所有产业都被说成围绕内容制作；内容制作在 AI 时代到来后，很有可能被颠覆，所以现在会非常紧张。他接着描述做 AI 的人的一种状态。侧栏约 01:37 已经列出第三条「AI对内容制作产生影响」。约 01:44 字幕写的是「就是给自己造坟墓」，随后是把自己的工作用自己做出来的东西亲手埋葬掉，还停不下来，还乐在其中。字节被写成一方面要疯狂地 All in AI，公司里同时出现两个声音。约 01:58 的字幕才写成「就是我们在给自己掘坟」。一旦做得特别好，旧的内容体系和靠它赚钱的盘子就要崩。阿里被拿来对照。他说阿里现在也在面对同类问题，但布局更早，已经走出一条实体化路径。</p><figure><img src="assets/b73-4107e8b3/shot-06.jpg" alt="画面列出第三条：AI对内容制作产生影响；字幕写就是我们在给自己掘坟" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[01:58] 画面列出第三条：AI对内容制作产生影响；字幕写就是我们在给自己掘坟</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/03e66fcc7f7f.mp3" type="button" aria-label="Play English audio">🔊</button><span>The screen lists a third point, AI affecting content production; the subtitle says we are digging our own grave</span></div>
+<audio class="cap-audio" src="audio/03e66fcc7f7f.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch5"><h2><span class="time-marker">02:22–02:53</span>上市被写成重新定价，策略收成虚实一起走</h2><p>外部信号他点了 Anthropic 的上市。字幕说，这件事导致全球沾边 AI 的公司重新定价，连不沾边的公司也得重新定价。对公司立场，他认为相对坚定的做法是实跟虚同时发展。理由是 AI 再怎么虚，也要基于基建；虚的越强，实的还得跟得上。他还判断，未来的世界一定是 AI 化的，这件事已经回不了头。版本进度上，字幕写 Anthropic 发的 Claude code 现在是 5.2，内部还有一个 7，中间还有个 6 代都还没发。各家 AI 公司被他概括成发布一代、内部使用一代、再往后预告一代。内部的 7 和尚未发布的 6 代都打在烧录字幕上，画面没有另给产品页。</p><figure><img src="assets/b73-4107e8b3/shot-07.jpg" alt="字幕写现在是 5.2" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[02:42] 字幕写现在是 5.2</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/e4f1b5b743ca.mp3" type="button" aria-label="Play English audio">🔊</button><span>The subtitle says the current version is 5.2</span></div>
+<audio class="cap-audio" src="audio/e4f1b5b743ca.mp3" preload="none"></audio>
+</figcaption></figure></section><section class="story-section" id="ch6"><h2><span class="time-marker">02:53–03:16</span>整了很久仍落后，他收成换血和洗礼</h2><p>他把此前领先的国产模型和海外模型都放进同一种发布节奏，再转回来问字节、腾讯这些相对落后的公司着不着急。追问用的是资源：公司这么多钱，这么多优秀人才，整了这么长时间，画面上的进度仍被他说成停在原处。字幕写「还就这个屌样」，意思就是进度没有离开原点。接着字幕写「老板不得御驾亲征」。结论句写在字幕上：所以肯定是大动荡大换血。最后落到人。如果现在还在字节，又刚好跟 AI 沾边，他估计这些人要迎接一波洗礼。片子到这里结束，没有再解释洗礼具体指调岗、考核还是离开。</p><figure><img src="assets/b73-4107e8b3/shot-08.jpg" alt="收束字幕写肯定是大动荡大换血" loading="lazy"><figcaption class="cap-bilingual">
+<div class="cap-zh">[03:08] 收束字幕写肯定是大动荡大换血</div>
+<div class="cap-en"><button class="cap-speak" data-audio="audio/142b6521a8f4.mp3" type="button" aria-label="Play English audio">🔊</button><span>The closing subtitle says the result will surely be upheaval and a reshuffle</span></div>
+<audio class="cap-audio" src="audio/142b6521a8f4.mp3" preload="none"></audio>
+</figcaption></figure></section>
+<section class="transcript-section" id="transcript">
+<details class="transcript-collapsible"><summary>详细文字转录（118段）</summary>
+<div class="transcript-body">
+<p class="transcript-note">以下保留 Whisper 分段顺序和时间戳。展示文本已按该段画面上实际出现的烧录中文字幕改写。同一张字幕卡跨过多段时，各段都写这张卡上的全文；同一段里字幕换卡时，按出现顺序用分号连接。段末下一张卡若要到下一段起点才出现，不提前写入本行。已按画面改正的包括：这个也都是比较常见的、现在这些之前在比较领先的、而现在比较落后的、字节这一次的调整、操盘手、seed团队、字节、都是过去的那些老臣呢、功臣们在把持着、梁汝波、变阵、御驾亲征、垂帘听政、镇场、就是给自己造坟墓、还乐在其中、All in AI、就是我们在给自己掘坟、一旦我们做的特别好、必须构建在实的东西上、实的东西要跟得上越强、Anthropic、Claude code、还有再是未来预言一代、还就这个屌样、老板不得御驾亲征、大动荡大换血和洗礼。原始 Whisper JSON 仍保留繁体听写。段首若上一张烧录卡仍停在画面上，先写这张卡，再写本段内换上的卡。本段结束前已经上屏的卡也写入本行，不留给下一段。据此补上的段包括 00:28、01:48、01:49、01:54、02:08、02:33、02:58、03:03。 01:21 段首仍停在「目前来看」，本行先写这张卡，再写「反正字节」和「它有很大的危机」。</p>
+<div class="transcript-list"><div class="transcript-row"><time>00:00</time><p>字节这一次的调整；有大概三个意向吧</p></div><div class="transcript-row"><time>00:02</time><p>有大概三个意向吧；第一个意向就是说公司的高层</p></div><div class="transcript-row"><time>00:04</time><p>第一个意向就是说公司的高层；特别是背后的操盘手</p></div><div class="transcript-row"><time>00:06</time><p>特别是背后的操盘手；对公司的AI的进度和发展非常不满</p></div><div class="transcript-row"><time>00:09</time><p>对公司的AI的进度和发展非常不满；所以我可以预见到；seed团队肯定要做大调整</p></div><div class="transcript-row"><time>00:12</time><p>seed团队肯定要做大调整；第二个就是公司；需要一些新陈代谢了</p></div><div class="transcript-row"><time>00:15</time><p>需要一些新陈代谢了；这个公司里面比较高的位置上</p></div><div class="transcript-row"><time>00:17</time><p>这个公司里面比较高的位置上；都是过去的那些老臣呢；功臣们在把持着</p></div><div class="transcript-row"><time>00:20</time><p>功臣们在把持着；但是对一家公司来讲</p></div><div class="transcript-row"><time>00:21</time><p>但是对一家公司来讲；他如果要面向未来并且不断的发展</p></div><div class="transcript-row"><time>00:24</time><p>他如果要面向未来并且不断的发展；他一定要有一个；传承接班的一个过程</p></div><div class="transcript-row"><time>00:27</time><p>传承接班的一个过程；就是让年轻人上位</p></div><div class="transcript-row"><time>00:28</time><p>就是让年轻人上位；像字节这样突然一下这么快的变的</p></div><div class="transcript-row"><time>00:30</time><p>像字节这样突然一下这么快的变的；就是因为他遇到了比较；大的市场的变化和驱动</p></div><div class="transcript-row"><time>00:34</time><p>大的市场的变化和驱动；比如说金融市场；还有AI带来的对所有的</p></div><div class="transcript-row"><time>00:36</time><p>还有AI带来的对所有的；社会的方方面面的改变</p></div><div class="transcript-row"><time>00:38</time><p>社会的方方面面的改变；不是这些老人不好</p></div><div class="transcript-row"><time>00:39</time><p>不是这些老人不好；老人有一个重大的问题；就是他会容易出现叫做经验主义</p></div><div class="transcript-row"><time>00:41</time><p>就是他会容易出现叫做经验主义</p></div><div class="transcript-row"><time>00:44</time><p>就是他会容易出现叫做经验主义；甚至会开始求稳</p></div><div class="transcript-row"><time>00:46</time><p>甚至会开始求稳；反而是年轻人无所畏惧</p></div><div class="transcript-row"><time>00:47</time><p>反而是年轻人无所畏惧；所以趁着大变动；也更有理由大换血</p></div><div class="transcript-row"><time>00:50</time><p>也更有理由大换血；这个也都是比较常见的</p></div><div class="transcript-row"><time>00:52</time><p>这个也都是比较常见的；企业运作的一些机制了</p></div><div class="transcript-row"><time>00:53</time><p>企业运作的一些机制了；梁汝波发第一封信的时候</p></div><div class="transcript-row"><time>00:55</time><p>梁汝波发第一封信的时候；我就已经预告了字节的调整了</p></div><div class="transcript-row"><time>00:57</time><p>我就已经预告了字节的调整了；只是我那个视频被他们投诉下架了</p></div><div class="transcript-row"><time>00:59</time><p>只是我那个视频被他们投诉下架了；说他们家没这个东西 对吧</p></div><div class="transcript-row"><time>01:00</time><p>说他们家没这个东西 对吧</p></div><div class="transcript-row"><time>01:00</time><p>说他们家没这个东西 对吧；那现在你们看有没有了</p></div><div class="transcript-row"><time>01:01</time><p>那现在你们看有没有了；也不只是字节了</p></div><div class="transcript-row"><time>01:02</time><p>也不只是字节了；所有的这些公司都在调整</p></div><div class="transcript-row"><time>01:04</time><p>所有的这些公司都在调整；腾讯也刚刚发了信</p></div><div class="transcript-row"><time>01:05</time><p>腾讯也刚刚发了信；京东也发了</p></div><div class="transcript-row"><time>01:06</time><p>京东也发了；阿里也发了</p></div><div class="transcript-row"><time>01:07</time><p>阿里也发了；所以今天这个变阵呢</p></div><div class="transcript-row"><time>01:08</time><p>所以今天这个变阵呢；着急了老板就想御驾亲征</p></div><div class="transcript-row"><time>01:09</time><p>着急了老板就想御驾亲征</p></div><div class="transcript-row"><time>01:10</time><p>着急了老板就想御驾亲征；他又想垂帘听政</p></div><div class="transcript-row"><time>01:11</time><p>他又想垂帘听政；所以呢</p></div><div class="transcript-row"><time>01:11</time><p>所以呢；他前台就需要有一个人来镇场</p></div><div class="transcript-row"><time>01:13</time><p>他前台就需要有一个人来镇场；这个就是所有的公司都在讲的问题</p></div><div class="transcript-row"><time>01:15</time><p>这个就是所有的公司都在讲的问题；就是一旦跟不上这个车；或者是决策错误</p></div><div class="transcript-row"><time>01:18</time><p>或者是决策错误；公司大概在一两个月之内就会倒闭</p></div><div class="transcript-row"><time>01:20</time><p>公司大概在一两个月之内就会倒闭；目前来看</p></div><div class="transcript-row"><time>01:21</time><p>目前来看；反正字节；它有很大的危机</p></div><div class="transcript-row"><time>01:23</time><p>它有很大的危机；但是呢他确实好像也有可能有机会</p></div><div class="transcript-row"><time>01:26</time><p>但是呢他确实好像也有可能有机会；为什么我说他有机会；就是有钱有人才</p></div><div class="transcript-row"><time>01:27</time><p>就是有钱有人才</p></div><div class="transcript-row"><time>01:28</time><p>就是有钱有人才；那么你就有可能在这个竞争中胜出</p></div><div class="transcript-row"><time>01:31</time><p>那么你就有可能在这个竞争中胜出；危机是什么东西呢</p></div><div class="transcript-row"><time>01:32</time><p>危机是什么东西呢；字节它所有的产业</p></div><div class="transcript-row"><time>01:34</time><p>字节它所有的产业；全部围绕着内容制作产业</p></div><div class="transcript-row"><time>01:36</time><p>全部围绕着内容制作产业；但是内容制作产业；在AI时代来临之后</p></div><div class="transcript-row"><time>01:38</time><p>在AI时代来临之后；它很有可能被颠覆</p></div><div class="transcript-row"><time>01:40</time><p>它很有可能被颠覆；所以现在他们会非常紧张</p></div><div class="transcript-row"><time>01:41</time><p>所以现在他们会非常紧张；现在有很多做AI的人</p></div><div class="transcript-row"><time>01:43</time><p>现在有很多做AI的人；有一个特别搞笑的状态</p></div><div class="transcript-row"><time>01:44</time><p>有一个特别搞笑的状态；就是给自己造坟墓</p></div><div class="transcript-row"><time>01:45</time><p>就是给自己造坟墓；把自己的工作；用自己做出来的东西</p></div><div class="transcript-row"><time>01:46</time><p>用自己做出来的东西</p></div><div class="transcript-row"><time>01:47</time><p>用自己做出来的东西；亲手埋葬掉</p></div><div class="transcript-row"><time>01:48</time><p>亲手埋葬掉；而且他们还停不下来</p></div><div class="transcript-row"><time>01:49</time><p>而且他们还停不下来；还乐在其中</p></div><div class="transcript-row"><time>01:50</time><p>还乐在其中；字节现在比较有趣的地方在哪呢</p></div><div class="transcript-row"><time>01:52</time><p>字节现在比较有趣的地方在哪呢；他一方面要疯狂的All in AI</p></div><div class="transcript-row"><time>01:54</time><p>他一方面要疯狂的All in AI；同时；在公司里面会出现两个声音；就是我们在给自己掘坟</p></div><div class="transcript-row"><time>01:57</time><p>就是我们在给自己掘坟</p></div><div class="transcript-row"><time>01:58</time><p>就是我们在给自己掘坟；一旦我们做的特别好</p></div><div class="transcript-row"><time>01:59</time><p>一旦我们做的特别好；我们原有的所有的旧的</p></div><div class="transcript-row"><time>02:00</time><p>我们原有的所有的旧的；内容的体系的东西就要崩盘</p></div><div class="transcript-row"><time>02:03</time><p>内容的体系的东西就要崩盘；我们所有的依赖于它的</p></div><div class="transcript-row"><time>02:04</time><p>我们所有的依赖于它的；特别赚钱的这个商业帝国就要崩塌</p></div><div class="transcript-row"><time>02:07</time><p>特别赚钱的这个商业帝国就要崩塌；那么阿里巴巴现在也是</p></div><div class="transcript-row"><time>02:08</time><p>那么阿里巴巴现在也是；但是阿里巴巴比较早布局</p></div><div class="transcript-row"><time>02:09</time><p>但是阿里巴巴比较早布局；反而当下的时代比较早的</p></div><div class="transcript-row"><time>02:11</time><p>反而当下的时代比较早的；走出来了一个实体化的一个路径</p></div><div class="transcript-row"><time>02:12</time><p>走出来了一个实体化的一个路径</p></div><div class="transcript-row"><time>02:14</time><p>走出来了一个实体化的一个路径；因为Anthropic的上市</p></div><div class="transcript-row"><time>02:15</time><p>因为Anthropic的上市；导致了一个全球的AI</p></div><div class="transcript-row"><time>02:17</time><p>导致了一个全球的AI；沾边的公司的重新定价</p></div><div class="transcript-row"><time>02:19</time><p>沾边的公司的重新定价；甚至于说跟AI不沾边的；公司也得重新定价</p></div><div class="transcript-row"><time>02:21</time><p>公司也得重新定价</p></div><div class="transcript-row"><time>02:21</time><p>公司也得重新定价；对于公司的立场和战略来讲</p></div><div class="transcript-row"><time>02:23</time><p>对于公司的立场和战略来讲；相对来讲比较坚定的</p></div><div class="transcript-row"><time>02:25</time><p>相对来讲比较坚定的；就是实跟虚同时发展</p></div><div class="transcript-row"><time>02:26</time><p>就是实跟虚同时发展；因为AI再怎么虚</p></div><div class="transcript-row"><time>02:27</time><p>因为AI再怎么虚；你都得基于基建</p></div><div class="transcript-row"><time>02:29</time><p>你都得基于基建；你所有的虚的东西；必须构建在实的东西上</p></div><div class="transcript-row"><time>02:30</time><p>必须构建在实的东西上</p></div><div class="transcript-row"><time>02:31</time><p>必须构建在实的东西上；虚的东西越强</p></div><div class="transcript-row"><time>02:32</time><p>虚的东西越强；实的东西要跟得上越强</p></div><div class="transcript-row"><time>02:33</time><p>实的东西要跟得上越强；你才能最终达到胜利</p></div><div class="transcript-row"><time>02:35</time><p>你才能最终达到胜利；因为现在以AI来加持世界</p></div><div class="transcript-row"><time>02:37</time><p>因为现在以AI来加持世界；未来的世界一定是AI化的</p></div><div class="transcript-row"><time>02:38</time><p>未来的世界一定是AI化的；这个东西已经回不了头了</p></div><div class="transcript-row"><time>02:40</time><p>这个东西已经回不了头了；Anthropic发的Claude code；现在是5.2嘛</p></div><div class="transcript-row"><time>02:42</time><p>现在是5.2嘛；然后在他们内部还有一个7</p></div><div class="transcript-row"><time>02:44</time><p>然后在他们内部还有一个7；中间还有个6代都还没发</p></div><div class="transcript-row"><time>02:46</time><p>中间还有个6代都还没发；然后各个AI公司现在都是发布一代</p></div><div class="transcript-row"><time>02:49</time><p>然后各个AI公司现在都是发布一代；内部使用一代</p></div><div class="transcript-row"><time>02:51</time><p>内部使用一代；还有再是未来预言一代</p></div><div class="transcript-row"><time>02:52</time><p>还有再是未来预言一代；现在这些之前在比较领先的</p></div><div class="transcript-row"><time>02:55</time><p>现在这些之前在比较领先的；国产模型和海外模型</p></div><div class="transcript-row"><time>02:56</time><p>国产模型和海外模型；他们都是这个现状</p></div><div class="transcript-row"><time>02:57</time><p>他们都是这个现状；而现在比较落后的</p></div><div class="transcript-row"><time>02:58</time><p>而现在比较落后的；像字节啊腾讯这些</p></div><div class="transcript-row"><time>03:00</time><p>像字节啊腾讯这些；你说他着不着急</p></div><div class="transcript-row"><time>03:01</time><p>你说他着不着急；公司这么多钱</p></div><div class="transcript-row"><time>03:02</time><p>公司这么多钱；这么多优秀人才</p></div><div class="transcript-row"><time>03:03</time><p>这么多优秀人才；整了这么长时间；还就这个屌样</p></div><div class="transcript-row"><time>03:03</time><p>还就这个屌样</p></div><div class="transcript-row"><time>03:04</time><p>还就这个屌样；老板不得御驾亲征</p></div><div class="transcript-row"><time>03:05</time><p>老板不得御驾亲征；赶紧去整一下嘛</p></div><div class="transcript-row"><time>03:06</time><p>赶紧去整一下嘛；所以肯定是大动荡大换血</p></div><div class="transcript-row"><time>03:08</time><p>所以肯定是大动荡大换血；如果现在在字节的同学</p></div><div class="transcript-row"><time>03:10</time><p>如果现在在字节的同学；刚好又跟AI沾边的同学</p></div><div class="transcript-row"><time>03:12</time><p>刚好又跟AI沾边的同学；估计你们要迎接一波洗礼了</p></div></div>
+</div></details></section>
+</article></main>
+<script>(function(){var d=document.querySelector(".transcript-collapsible");if(!d)return;function open(){d.setAttribute("open","")}document.querySelectorAll('a[href="#transcript"]').forEach(function(a){a.addEventListener("click",open)});if(location.hash==="#transcript")open()})();</script>
+<script id="cap-en-script">
+(function(){
+  function stopOthers(except){
+    document.querySelectorAll('.cap-audio').forEach(function(a){
+      if(a!==except){a.pause();a.currentTime=0;}
+    });
+    document.querySelectorAll('.cap-speak.playing').forEach(function(b){
+      if(!except||b.dataset.audio!==except.dataset.audio){b.classList.remove('playing');}
+    });
+  }
+  document.addEventListener('click',function(e){
+    var btn=e.target.closest('.cap-speak');
+    if(!btn)return;
+    var cap=btn.closest('.cap-bilingual');
+    if(!cap)return;
+    var au=cap.querySelector('.cap-audio');
+    if(!au)return;
+    if(au.paused){
+      stopOthers(au);
+      btn.classList.add('playing');
+      au.play();
+    }else{
+      au.pause();au.currentTime=0;btn.classList.remove('playing');
+    }
+  });
+  ['pause','ended'].forEach(function(ev){
+    document.addEventListener(ev,function(e){
+      if(e.target.classList&&e.target.classList.contains('cap-audio')){
+        var cap=e.target.closest('.cap-bilingual');
+        if(cap){var b=cap.querySelector('.cap-speak');if(b)b.classList.remove('playing');}
+      }
+    },true);
+  });
+})();
+</script>
+</body></html>

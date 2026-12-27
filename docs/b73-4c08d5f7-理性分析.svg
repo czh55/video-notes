@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4575" viewBox="0 0 1320 4575">
+  <foreignObject x="0" y="0" width="1320" height="4575">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>大厂高管对上班的理解，真的领先我太多</h1>
+  <div class="meta">
+    <span class="tag tag-blue">职场成长</span><span class="tag tag-blue">偷师</span><span class="tag tag-blue">跳槽准备</span><span class="tag tag-blue">稀有能力</span>
+    <span class="tag tag-gray">8页图文</span>
+    <span class="tag tag-purple">默认承担 → 可带走的能力</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/70gvb75EWk4">原视频链接</a>
+  <div class="summary-line">转述火山老师：技能要带到下一份工作；别做默认承担者，向同事偷师并把真问题问清，离开之前就准备跳槽。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/8–2/8</div><div class="timeline-text">技能要去下一处开花</div></div><div class="timeline-item"><div class="timeline-time">2/8–3/8</div><div class="timeline-text">每次冲上去，变成默认承担者</div></div><div class="timeline-item"><div class="timeline-time">3/8–5/8</div><div class="timeline-text">偷师，并用语言问清真问题</div></div><div class="timeline-item"><div class="timeline-time">6/8–7/8</div><div class="timeline-text">跳槽倒计时与稀有能力</div></div><div class="timeline-item"><div class="timeline-time">8/8</div><div class="timeline-text">有积累就继续，只剩消耗就准备</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>承担</div><div style="font-size:12px;font-weight:600;margin-top:4px">别人未必不会，只是没主动做</div></div><div class="arrow">→</div><div class="node-orange"><div>偷师</div><div style="font-size:12px;font-weight:600;margin-top:4px">旧文件只有结果，决策要问亲历者</div></div><div class="arrow">→</div><div class="node-purple"><div>语言</div><div style="font-size:12px;font-weight:600;margin-top:4px">讲清目标、边界和真正的问题</div></div><div class="arrow">→</div><div class="node-purple"><div>准备</div><div style="font-size:12px;font-weight:600;margin-top:4px">面试露出岗位要求之外的解法</div></div><div class="arrow">→</div><div class="node-green"><div>去留</div><div style="font-size:12px;font-weight:600;margin-top:4px">有积累就继续，只剩消耗就走下一步</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>能者多劳就是成长,文中把它写成默认承担者的入口</p><p>看完共享盘就学会了,决策过程和失败尝试要问当年的人</p><p>跳槽倒计时等于马上离职,原文写提前准备，有积累仍继续做好眼前工作</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-orange"><h3>默认承担者</h3><p>创意会越开越多，准备点子要三四个小时，后来开始躲会。老板让他先问问题为何反复出现。</p><div class="quote">久而久之就成了默认的承担者</div><div class="relation">第 2–3 页</div></div>
+<div class="card card"><h3>偷师</h3><p>方案和数据看得到，为什么这样做、哪些尝试失败，只有亲历者知道。</p><div class="relation">第 3–4 页</div></div>
+<div class="card card-red"><h3>架构事实</h3><p>人工智能需求可能是在外移不想做的工作；数据源头乱了，要重新建立大家认可的来处。</p><div class="relation">第 5 页</div></div>
+<div class="card card-green"><h3>稀有能力</h3><p>可以是人工智能加运营或销售，也可以是销售、法律和知识产权放在同一个人身上。</p><div class="relation">第 7 页</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>思路</th><th>文中做法</th><th>页码</th></tr><tr><td>别做默认承担者</td><td>先问问题为何反复出现</td><td>2/8–3/8</td></tr><tr><td>偷师</td><td>看旧项目，再问亲历者</td><td>3/8–4/8</td></tr><tr><td>把话说清</td><td>守边界，追问真需求</td><td>4/8–5/8</td></tr><tr><td>提前准备</td><td>跳槽倒计时，露出额外解法</td><td>6/8–7/8</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>访谈画面字幕</td><td>只作画面事实</td><td>第 1 页仅一句可见字幕</td></tr><tr><td>跨页断句</td><td>按下页原文衔接</td><td>第 1–2、3–4、4–5、5–6 页</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>总判断是技能要带到下一份工作。</li><li>三条思路分别处理承担、学习和准备。</li><li>第 1 页画面不能代替八页文字。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>标出自己最近接下的额外活。</li><li>为一个旧项目写下两个要问亲历者的为什么。</li><li>写一张目标岗位的缺口清单。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把守边界理解成推掉本职。</li><li>把跳槽倒计时读成立刻离职。</li><li>把作者转述当成访谈逐字稿。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>被反复叫去开会就是被认可 → 文中后半段写成开始躲会、变成默认承担者</li><li>共享盘看完就算学会 → 决策和失败尝试还在同事那里</li><li>面试把做过的事讲全就够 → 经历都在预期之内，对方看不见额外解法</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据笔记原图文字与画面</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

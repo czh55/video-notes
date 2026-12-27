@@ -163,5 +163,61 @@
  "b72-a0adaf0d": "放下杂活，饭桌上偷学专家",
  "b72-abd71c8a": "黄仁勋把摔坑的5%捞回来",
  "b72-e0505306": "中层汇报直接递上拍板选项",
- "b72-f23ec28b": "领导的屁股坐在设计稿上"
+ "b72-f23ec28b": "领导的屁股坐在设计稿上",
+ "b73-871eca04": {
+  "hook": "催骂盯审批把下属养成只会敷衍",
+  "room": "workplace"
+ },
+ "b73-634d6f0e": {
+  "hook": "穿鞋领导被光脚下属吓得后退",
+  "room": "workplace"
+ },
+ "b73-1bf8267f": {
+  "hook": "当众被顶时先停两秒拉回任务",
+  "room": "workplace"
+ },
+ "b73-a2508ad3": {
+  "hook": "忠臣守门会来事的学生做缓冲",
+  "room": "workplace"
+ },
+ "b73-9bb305e9": {
+  "hook": "吼完之后责任又被扔回桌上",
+  "room": "workplace"
+ },
+ "b73-4107e8b3": {
+  "hook": "字节会议室里年轻人挤走老人",
+  "room": "workplace"
+ },
+ "b73-ae066495": {
+  "hook": "面试官追问失败时系统怎么收",
+  "room": "workplace"
+ },
+ "b73-4c08d5f7": {
+  "hook": "技能装进行李才能带去下家",
+  "room": "workplace"
+ },
+ "b73-8936d4bb": {
+  "hook": "晋升梯子断在只会自己干完",
+  "room": "workplace"
+ },
+ "b73-cb6e07d4": {
+  "hook": "软性格经理把原则钉在门框",
+  "room": "workplace"
+ },
+ "b73-b9a1f55d": {
+  "hook": "中层被提拔去管旧活没人教",
+  "room": "workplace"
+ },
+ "b73-749783a0": {
+  "hook": "四十页幻灯片翻完问题仍在",
+  "room": "workplace"
+ },
+ "b73-ff5e37fe": {
+  "hook": "身后空无一网的人只跑一条线",
+  "room": "workplace"
+ },
+ "b73-061d86df": {
+  "hook": "两小时会上老板手机被按进抽屉",
+  "room": "workplace"
+ }
 }

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4112" viewBox="0 0 1320 4112">
+  <foreignObject x="0" y="0" width="1320" height="4112">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>MKBHD停更CEO专访，点名库克是&quot;打太极高手&quot;</h1>
+  <div class="meta">
+    <span class="tag tag-blue">MKBHD</span><span class="tag tag-blue">库克</span><span class="tag tag-blue">CEO专访</span><span class="tag tag-blue">科技评论</span>
+    <span class="tag tag-gray">3页图文</span>
+    <span class="tag tag-purple">停更标题 → 头衔不够，转向贴近产品的人</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/1j7TqPUmH42">原视频链接</a>
+  <div class="summary-line">笔记把停更写成 CEO 会回避问题；最后一次专访落到库克，之后更想问能讲产品如何运作的人。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/3</div><div class="timeline-text">封面提出停更并点名库克</div></div><div class="timeline-item"><div class="timeline-time">2/3</div><div class="timeline-text">日期、订阅数和回避问题</div></div><div class="timeline-item"><div class="timeline-time">3/3</div><div class="timeline-text">未发布专访与转向产品人员</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>事件</div><div style="font-size:12px;font-weight:600;margin-top:4px">12月19日宣布停更科技公司 CEO 专访</div></div><div class="arrow">→</div><div class="node-orange"><div>理由</div><div style="font-size:12px;font-weight:600;margin-top:4px">只凭头衔不够，CEO 会回避问题</div></div><div class="arrow">→</div><div class="node-purple"><div>例子</div><div style="font-size:12px;font-weight:600;margin-top:4px">最后一次落到2024年 WWDC 采访库克</div></div><div class="arrow">→</div><div class="node-purple"><div>未发</div><div style="font-size:12px;font-weight:600;margin-top:4px">特努斯专访因没有有趣内容而未发布</div></div><div class="arrow">→</div><div class="node-green"><div>转向</div><div style="font-size:12px;font-weight:600;margin-top:4px">更想问贴近产品和技术的人</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>停更等于离开科技评论,笔记只写停更这类 CEO 专访</p><p>拼贴图另有结论,拼贴只出现人像和公司标志</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>理由</h3><p>笔记转述，只凭 CEO 头衔已不足以认定对方有值得听的科技见解。</p><div class="quote">仅凭 CEO 头衔，已不足以认定对方有值得倾听的科技见解</div><div class="relation">2/3</div></div>
+<div class="card card-orange"><h3>库克</h3><p>最后一次科技 CEO 采访被写成2024年 WWDC，并称其避而不答。</p><div class="quote">避而不答的终极高手</div><div class="relation">2/3–3/3</div></div>
+<div class="card card-green"><h3>转向</h3><p>他更想问产品如何运作、如何制造、如何被决定推向市场。</p><div class="quote">很难从台前的 CEO 口中听到</div><div class="relation">3/3</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>页</th><th>这一页能核对的内容</th><th>页码</th></tr><tr><td>封面</td><td>停更与点名库克</td><td>1/3</td></tr><tr><td>正文上</td><td>日期、订阅数、回避问题</td><td>2/3</td></tr><tr><td>正文下</td><td>未发布专访与转向</td><td>3/3</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>第2页末句断开</td><td>接到第3页的终极高手</td><td>原图跨页</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>这是转述，不是独立调查。</li><li>停更理由落在头衔不够和回避问题。</li><li>转向对象是贴近产品和技术的人。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>跨页句子先接上再引用。</li><li>数字和时间点注明来自笔记。</li><li>特努斯的职衔按笔记原句记录。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把断开的句子当成写完。</li><li>把笔记评价写成已核实结论。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>以为停更是不再做科技内容 → 笔记只写停更 CEO 专访这类节目</li><li>以为最后一次采访已经写完库克评价 → 终极高手四个字跨到了下一页</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

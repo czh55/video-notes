@@ -58,10 +58,23 @@ def editorial(d: dict) -> str:
 
 
 def fix_transcript(page: str, fixes: list[list[str]]) -> str:
+    by_index: dict[int, str] = {}
+    regexes: list[tuple[str, str]] = []
+    for pat, to in fixes:
+        if pat.startswith("#") and pat[1:].isdigit():
+            by_index[int(pat[1:])] = to
+        else:
+            regexes.append((pat, to))
+    seen = {"i": -1}
+
     def repl(m: re.Match) -> str:
-        text = html.unescape(m.group(2))
-        for pat, to in fixes:
-            text = re.sub(pat, to, text)
+        seen["i"] += 1
+        if seen["i"] in by_index:
+            text = by_index[seen["i"]]
+        else:
+            text = html.unescape(m.group(2))
+            for pat, to in regexes:
+                text = re.sub(pat, to, text)
         return f"{m.group(1)}{e(text, quote=False)}</p>"
 
     return re.sub(r'(<div class="transcript-row"><time>[^<]*</time><p>)(.*?)</p>', repl, page)

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="4337" viewBox="0 0 1320 4337">
+  <foreignObject x="0" y="0" width="1320" height="4337">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>断崖式分手后，马斯克G20再次牵手齐利斯</h1>
+  <div class="meta">
+    <span class="tag tag-blue">马斯克</span><span class="tag tag-blue">齐利斯</span><span class="tag tag-blue">公开同框</span><span class="tag tag-blue">情感评论</span>
+    <span class="tag tag-gray">4页图文</span>
+    <span class="tag tag-purple">同框照片与截图 → 帖文解释</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/9mV14x8HehB">原视频链接</a>
+  <div class="summary-line">四页能核对分手长文、删帖回关和再度同框；高功能伴侣与晚宴地点来自帖文，照片里两人并肩，未见牵手。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">1/4</div><div class="timeline-text">白花前正装同框，无事件文字</div></div><div class="timeline-item"><div class="timeline-time">2/4</div><div class="timeline-text">10月3日报道与分手长文</div></div><div class="timeline-item"><div class="timeline-time">3/4</div><div class="timeline-text">帖文删除、重新关注、11月28日转发</div></div><div class="timeline-item"><div class="timeline-time">4/4</div><div class="timeline-text">红毯再次同框</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>照片</div><div style="font-size:12px;font-weight:600;margin-top:4px">两次正装并肩，未见牵手</div></div><div class="arrow">→</div><div class="node-orange"><div>报道</div><div style="font-size:12px;font-weight:600;margin-top:4px">分手日期、四个孩子、删帖回关</div></div><div class="arrow">→</div><div class="node-purple"><div>长文</div><div style="font-size:12px;font-weight:600;margin-top:4px">安全空间、想念、共同抚养</div></div><div class="arrow">→</div><div class="node-green"><div>帖文</div><div style="font-size:12px;font-weight:600;margin-top:4px">晚宴地点与高功能伴侣判断</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>同框就是复合,照片只证明再次一起出现</p><p>图上写了晚宴地点,地点只出现在笔记说明</p><p>第 2 页报道是完整的,末句停在「想念马」</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>能核对的事实</h3><p>分手日期、四个孩子、长文、删帖、回关和转发，都写在第 2、3 页。</p><div class="quote">此前的分手帖文已删除</div><div class="relation">第 2–3 页</div></div>
+<div class="card card-orange"><h3>照片能证明什么</h3><p>两次都是正装并肩。标题里的牵手，照片上没有出现。</p><div class="relation">第 1、4 页</div></div>
+<div class="card card-green"><h3>作者的解释</h3><p>高功能伴侣和三重绑定写在帖文，用来解释为何还会再出现。</p><div class="relation">笔记说明</div></div>
+<div class="card card-red"><h3>读的时候停住</h3><p>截断句不补全；特朗普那一句没有展开，也不替它补细节。</p><div class="relation">第 2–3 页页边</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>层次</th><th>内容</th><th>来源</th></tr><tr><td>画面</td><td>同框、长文截图</td><td>四页原图</td></tr><tr><td>报道</td><td>分手、删帖、回关、转发</td><td>第 2–3 页文字</td></tr><tr><td>帖文</td><td>晚宴地点、高功能伴侣</td><td>笔记说明</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>标题牵手</td><td>图上改为并肩行走</td><td>第 1、4 页照片</td></tr><tr><td>G20 / 海湖庄园</td><td>标明来自帖文</td><td>四张图无此字样</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>同框照片不能单独证明复合。</li><li>分手与回关的文字证据在中间两页。</li><li>地点和关系模式判断属于帖文。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>把照片事实和帖文判断分开记。</li><li>截断句保持截断。</li><li>标题用词对照原图再写。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把牵手写进图注。</li><li>把帖文地点写成画面事实。</li><li>从转发股票消息推出已经复合。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>标题说牵手，就按牵手写 → 先看照片里两只手有没有交握</li><li>同框等于复合 → 同框只证明再次一起出现</li><li>帖文解释就是图上结论 → 高功能伴侣是作者评论</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据笔记原图文字与画面</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

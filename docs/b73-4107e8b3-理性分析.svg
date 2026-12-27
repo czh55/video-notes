@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5171" viewBox="0 0 1320 5171">
+  <foreignObject x="0" y="0" width="1320" height="5171">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>字节组织大调整，原因是什么？</h1>
+  <div class="meta">
+    <span class="tag tag-blue">字节</span><span class="tag tag-blue">组织调整</span><span class="tag tag-blue">Seed</span><span class="tag tag-blue">人工智能</span>
+    <span class="tag tag-gray">3分16秒</span>
+    <span class="tag tag-purple">开场两条意向，画面第三条 → 换血与洗礼</span>
+  </div>
+  <a class="source-link" href="https://xhslink.com/o/8SnmVvcEeAP">原视频链接</a>
+  <div class="summary-line">开场说有三个意向，但只口述了前两条。画面后来列出第三条。他预判大换血，沾 AI 的人要迎接洗礼。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00–00:12</div><div class="timeline-text">三个意向；Seed 团队要大调整</div></div><div class="timeline-item"><div class="timeline-time">00:12–00:53</div><div class="timeline-text">老臣求稳，扶持年轻人上位</div></div><div class="timeline-item"><div class="timeline-time">00:53–01:31</div><div class="timeline-text">御驾亲征与垂帘听政，前台要镇场</div></div><div class="timeline-item"><div class="timeline-time">01:31–02:22</div><div class="timeline-text">内容制作可能被颠覆，一边 All in 一边掘坟</div></div><div class="timeline-item"><div class="timeline-time">02:22–02:53</div><div class="timeline-text">Anthropic 上市；虚实同时发展；Claude code 到 5.2</div></div><div class="timeline-item"><div class="timeline-time">02:53–03:16</div><div class="timeline-text">大动荡大换血；沾 AI 的人迎接洗礼</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>问题</div><div style="font-size:12px;font-weight:600;margin-top:4px">字节组织大调整，原因是什么</div></div><div class="arrow">→</div><div class="node-orange"><div>意向一</div><div style="font-size:12px;font-weight:600;margin-top:4px">对 AI 进度不满，Seed 要动</div></div><div class="arrow">→</div><div class="node-purple"><div>意向二</div><div style="font-size:12px;font-weight:600;margin-top:4px">老臣求稳，年轻人上位</div></div><div class="arrow">→</div><div class="node-purple"><div>画面第三条</div><div style="font-size:12px;font-weight:600;margin-top:4px">后半段画面列出：AI对内容制作产生影响</div></div><div class="arrow">→</div><div class="node-purple"><div>对照</div><div style="font-size:12px;font-weight:600;margin-top:4px">阿里更早走出实体化路径</div></div><div class="arrow">→</div><div class="node-green"><div>后果</div><div style="font-size:12px;font-weight:600;margin-top:4px">大换血；沾 AI 的人迎接洗礼</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>调整只是普通换人,片子把动因放在 AI 进度、接班和内容产业被冲击</p><p>字节已经没有机会,他同时说有钱有人才，仍可能在竞争中胜出</p><p>一两个月倒闭是事实,这是他形容跟不上车的口头判断</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-orange"><h3>意向一</h3><p>高层和背后操盘手不满意 AI 的进度和发展，他预判 Seed 团队要大调整。</p><div class="quote">seed团队肯定要做大调整</div><div class="relation">00:08–00:12</div></div>
+<div class="card card"><h3>意向二</h3><p>高位仍是老臣。老臣易经验主义求稳，年轻人无所畏惧，变动时更有理由换血。</p><div class="quote">都是过去的那些老臣呢</div><div class="relation">00:18–00:50</div></div>
+<div class="card card-red"><h3>画面第三条</h3><p>后半段画面列出「AI对内容制作产生影响」。同期口播讲内容制作可能被颠覆，以及一边 All in AI、一边给自己掘坟。</p><div class="quote">就是我们在给自己掘坟</div><div class="relation">01:31–02:05</div></div>
+<div class="card card-green"><h3>收束</h3><p>整了很久仍被他说成落后。结论是大动荡大换血，沾 AI 的同学要迎接洗礼。</p><div class="quote">所以肯定是大动荡大换血</div><div class="relation">03:08–03:13</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对象</th><th>讲者怎么说</th><th>时间</th></tr><tr><td>字节</td><td>有危机，也有钱有人才</td><td>01:21–01:30</td></tr><tr><td>阿里</td><td>面对同类问题，但更早走出实体化路径</td><td>02:07–02:14</td></tr><tr><td>Anthropic</td><td>上市带动重新定价；Claude code 字幕写到 5.2</td><td>02:15–02:42</td></tr><tr><td>沾 AI 的员工</td><td>要迎接一波洗礼</td><td>03:10–03:13</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>我覺得這次的調整有大概三個意向吧</td><td>字节这一次的调整；有大概三个意向吧</td><td>00:00 画面先出现前一句</td></tr><tr><td>老陳工程們</td><td>都是过去的那些老臣呢；功臣们在把持着</td><td>00:17 起两张字幕卡</td></tr><tr><td>造墳墓被改成掘坟</td><td>就是给自己造坟墓</td><td>01:44 画面；掘坟是 01:58 的另一句</td></tr><tr><td>留在其中</td><td>还乐在其中</td><td>01:49 画面</td></tr><tr><td>過於 / 再跟得上 / 在是</td><td>构建 / 要跟得上 / 再是</td><td>02:30、02:32、02:51 画面</td></tr><tr><td>C的團隊 / 辯證 / Astopic</td><td>seed团队 / 变阵 / Anthropic</td><td>00:12、01:07、02:15 画面</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>开场口述清楚的是 AI 不满和年轻人上位；第三条标题出现在后半段画面上。</li><li>老板着急时，前台仍需要有人镇场。</li><li>策略被收成实跟虚同时发展。</li><li>对员工的后果，他只说到洗礼，没有展开具体动作。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>先把三个意向和员工后果分开记。</li><li>专名以字幕为准：Seed、梁汝波、Anthropic、Claude code。</li><li>把一两个月倒闭只当作加压的说法。</li><li>内部未发布代际不补画面没有的说明。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把调整只理解成裁员新闻。</li><li>沿用听写近音词，写错操盘手或 Claude。</li><li>把讲者口述的代际写成已发布产品。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>调整原因只有人事斗争 → 他口述了 AI 进度和接班，内容冲击的第三条标题先出现在画面上</li><li>做 AI 只有加码 → 片子同时写出给自己掘坟的另一声</li><li>有钱有人就不会动 → 他承认资源，仍判断会大换血</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>
