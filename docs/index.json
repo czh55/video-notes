@@ -1,5 +1,180 @@
 [
   {
+    "date": "2027-01-02",
+    "title": "法拉利：把富豪变乙方，年销仅一万多辆，凭什么这么值钱？",
+    "summary": "法拉利一年只交付一万三千多辆，市值却接近大众加宝马。作者认为它真正经营的是跃马向往，再用产量、配额和资格做成稀缺，从而拿到奢侈品级定价权；电动化时代的考验，是新增的每一辆还像不像法拉利。",
+    "primary": "auto-digital",
+    "skills": [],
+    "tags": [
+      "法拉利",
+      "稀缺",
+      "定价权",
+      "恩佐",
+      "电动化"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117765486681533",
+    "duration": "20分02秒",
+    "outputs": {
+      "html": "ferrari-scarcity-value-图文实录.html",
+      "svg": "ferrari-scarcity-value-理性分析.svg"
+    },
+    "screenshot_count": 12,
+    "transcript_segments": 618,
+    "svg_height": 6566,
+    "slug": "ferrari-scarcity-value"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "致命认知陷阱: 你的人生，有多少是运气？",
+    "summary": "人生结果是技能和运气混在一起翻出的牌。单次成败不能证明决策质量；把人生看成多次博弈，拉长样本并复盘时先剥离结果，决策质量才会慢慢显现。",
+    "primary": "other",
+    "skills": [],
+    "tags": [
+      "运气",
+      "技能",
+      "德州扑克",
+      "结果偏见",
+      "概率思维"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117726798421350",
+    "duration": "16分42秒",
+    "outputs": {
+      "html": "luck-skill-poker-result-图文实录.html",
+      "svg": "luck-skill-poker-result-理性分析.svg"
+    },
+    "screenshot_count": 12,
+    "transcript_segments": 517,
+    "svg_height": 7023,
+    "slug": "luck-skill-poker-result"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "德国进退两难：老牌工业强国的黄昏与悲歌？",
+    "summary": "德国对外净资产画面排到第一，2026年科技榜却几乎只剩SAP。作者把下半场卡点收成同一套求稳秩序：主银行认抵押，短合同和慢授权留不住人，南北输电又拖了十六年。结尾把先改哪一项交给观众。",
+    "primary": "geo",
+    "skills": [],
+    "tags": [
+      "德国",
+      "工业",
+      "债务刹车",
+      "人才外流",
+      "基础设施"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117800383350609",
+    "duration": "18分03秒",
+    "outputs": {
+      "html": "germany-industry-dusk-图文实录.html",
+      "svg": "germany-industry-dusk-理性分析.svg"
+    },
+    "screenshot_count": 15,
+    "transcript_segments": 577,
+    "svg_height": 6557,
+    "slug": "germany-industry-dusk"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "越南：泼天富贵为何它接住了？挑夫经济背后的越南制造",
+    "summary": "越南2025年出口涨了17%，外资赚下近500亿顺差，本土却背着近300亿逆差。它靠贴着中国的供应链和东亚式人力资本接住订单，挑夫经济里近一半增加值仍在国外。人口窗口正在关上，2045年要看篮子里有多少真正属于自己。",
+    "primary": "geo",
+    "skills": [],
+    "tags": [
+      "越南",
+      "制造业",
+      "供应链",
+      "双轨经济",
+      "人口红利"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117577682524313",
+    "duration": "24分43秒",
+    "outputs": {
+      "html": "vietnam-factory-split-books-图文实录.html",
+      "svg": "vietnam-factory-split-books-理性分析.svg"
+    },
+    "screenshot_count": 12,
+    "transcript_segments": 719,
+    "svg_height": 5615,
+    "slug": "vietnam-factory-split-books"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "日本失落了三十年，它却赢了：堂吉诃德的乱与序",
+    "summary": "堂吉诃德把乱货架做成寻宝。压缩陈列、手写架签和深夜营业是被逼出来的。便宜水负责引流，作者要人记住创造需求；一线自己进货定价，总部用三个月和六个月追责。乱在货架，序在底子里。",
+    "primary": "workplace",
+    "skills": [],
+    "tags": [
+      "堂吉诃德",
+      "零售",
+      "日本",
+      "折扣店",
+      "授权"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117789075509751",
+    "duration": "21分08秒",
+    "outputs": {
+      "html": "donki-chaos-and-order-图文实录.html",
+      "svg": "donki-chaos-and-order-理性分析.svg"
+    },
+    "screenshot_count": 11,
+    "transcript_segments": 835,
+    "svg_height": 5739,
+    "slug": "donki-chaos-and-order"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "嘴笨自救：甩锅、背刺、被抢功，优雅反击指南",
+    "summary": "席瑞把开场改成素质低更重要。饭局私事玩笑第一次就要治好；同事抢功讲来时路，+1拿走方向功劳则证明不可替代。当众甩锅先揽责任，吵架核心是底层信念，亲密关系里赢也是输。",
+    "primary": "workplace",
+    "skills": [],
+    "tags": [
+      "吵架",
+      "职场边界",
+      "抢功",
+      "甩锅",
+      "善意预设"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117879605300555",
+    "duration": "18分22秒",
+    "outputs": {
+      "html": "kani-argue-comeback-图文实录.html",
+      "svg": "kani-argue-comeback-理性分析.svg"
+    },
+    "screenshot_count": 11,
+    "transcript_segments": 690,
+    "svg_height": 5748,
+    "slug": "kani-argue-comeback"
+  },
+  {
+    "date": "2027-01-02",
+    "title": "6分钟看懂我国国务院架构全景",
+    "summary": "税务总局和医保局名字都带局，规格却差半级；烟草局上缴再多，仍是工信部管的副部级。片子用法定席位和行政级别两把尺子，把国务院六十七个机构排成四圈，并指出发改委与财政部、外交部平级。",
+    "primary": "geo",
+    "skills": [],
+    "tags": [
+      "国务院",
+      "机构改革",
+      "组成部门",
+      "行政级别",
+      "国务院组织法"
+    ],
+    "platform": "bilibili",
+    "url": "https://www.bilibili.com/video/av117784847586785",
+    "duration": "6分47秒",
+    "outputs": {
+      "html": "china-state-council-map-图文实录.html",
+      "svg": "china-state-council-map-理性分析.svg"
+    },
+    "screenshot_count": 8,
+    "transcript_segments": 279,
+    "svg_height": 5535,
+    "slug": "china-state-council-map"
+  },
+  {
     "date": "2026-12-12",
     "title": "老曾清华演讲：为什么正确建议老板不听",
     "summary": "职场里经常出现一种让人抓狂的情况：你辛辛苦苦做了一套方案，逻辑严密、技术先进，怎么看都是对的，老板和业务线却死活不采纳；其实不是他们看不懂，而是你们俩算的根本不是同一本账。",

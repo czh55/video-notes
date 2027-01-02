@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5615" viewBox="0 0 1320 5615">
+  <foreignObject x="0" y="0" width="1320" height="5615">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>越南：泼天富贵为何它接住了？挑夫经济背后的越南制造</h1>
+  <div class="meta">
+    <span class="tag tag-blue">越南</span><span class="tag tag-blue">制造业</span><span class="tag tag-blue">供应链</span><span class="tag tag-blue">双轨经济</span><span class="tag tag-blue">人口红利</span>
+    <span class="tag tag-gray">24分43秒</span>
+    <span class="tag tag-purple">越南制造 · 出口暴涨，两本账</span>
+  </div>
+  <a class="source-link" href="https://www.bilibili.com/video/av117577682524313">原视频链接</a>
+  <div class="summary-line">越南接住制造业转移，靠的是贴着中国供应链的地理位置、东亚式人力资本，以及1986年后持续打开的国门。可2025年出口涨了17%的同时，外资顺差、本土逆差，近一半出口增加值仍在国外。挑夫经济两头都不完全由越南说了算。人口红利窗口正在关上，2045年要看红利结束前能留下多少自己的产业能力。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">扁担今天挑的是鞋服、电子元件和供应链；2025年出口涨17%，本土出口降6%。</div></div><div class="timeline-item"><div class="timeline-time">01:24</div><div class="timeline-text">S形国土两头：南边鞋服纺织，北边三星富士康；华南供应链约10小时连上越南工厂。</div></div><div class="timeline-item"><div class="timeline-time">04:10</div><div class="timeline-text">城市化约39%；PISA数学469、科学472；科举从1075年到1919年。</div></div><div class="timeline-item"><div class="timeline-time">08:52</div><div class="timeline-text">1986年通胀冲破400%后革新开放；出口从486亿到2151亿美元，人均GDP站上5000美元。</div></div><div class="timeline-item"><div class="timeline-time">12:16</div><div class="timeline-text">出口4750亿美元，外资贡献约77%；三星约占12%；外国增加值近一半。</div></div><div class="timeline-item"><div class="timeline-time">15:44</div><div class="timeline-text">双轨经济，98%小微企业；物流成本近17%；靠近中国也削弱本地供应链重建动力。</div></div><div class="timeline-item"><div class="timeline-time">18:40</div><div class="timeline-text">研发约0.4%；信贷流向房地产；河内房价收入比近30倍；泰国是镜子。</div></div><div class="timeline-item"><div class="timeline-time">21:16</div><div class="timeline-text">红利窗口到2034–2036年关闭；2045年要看篮子里有多少真正属于自己。</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>为什么是越南</div><div style="font-size:12px;font-weight:600;margin-top:4px">位置、人力、打开的国门</div></div><div class="arrow">→</div><div class="node-orange"><div>繁荣是谁的</div><div style="font-size:12px;font-weight:600;margin-top:4px">外资顺差，本土逆差</div></div><div class="arrow">→</div><div class="node-purple"><div>卡在哪里</div><div style="font-size:12px;font-weight:600;margin-top:4px">双轨经济，研发和物流</div></div><div class="arrow">→</div><div class="node-green"><div>时间还剩多少</div><div style="font-size:12px;font-weight:600;margin-top:4px">红利窗口与2045</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>全国出口涨17%，不等于本土企业也在涨。片中明确说本土企业出口下降了6%。</p><p>靠近中国是接订单的优势，也会降低跨国公司在越南重建整套供应链的必要性。</p><p>出口规模大，不等于增加值留在国内。中国出口的外国增加值约17%，越南仍近一半。</p><p>口播两处都说进入老年社会；画面把2034年标成老龄社会，2050年标成60岁以上超过四分之一。</p><p>开场近500亿、近300亿是约数；画面新闻写的是顺差494.6亿美元、逆差294.3亿美元。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-purple"><h3>接住订单，先靠位置和人</h3><p>南边更早做鞋服纺织，北边扎堆三星、富士康和电子零部件。2025年从中国进口超过1800亿美元，占全年进口四成以上。PISA画面写越南数学469、科学472，接近OECD平均。1986年革新开放后，国门再也没有关上。</p><div class="quote">它既离中国够近，又离世界够近。</div><div class="relation">（整理者归纳）对应地理、人力资本和1986年那几段，回答为什么偏偏是越南。</div></div>
+<div class="card card-orange"><h3>一个国家，两本账</h3><p>2025年出口涨了17%，本土企业出口反而下降6%。外资企业贡献约77%，本土只贡献23%。画面新闻写外资部门顺差494.6亿美元、本土部门逆差294.3亿美元。三星一家就占出口约12%。</p><div class="quote">一个国家，两本账。一场繁荣，也许两种命运。</div><div class="relation">（整理者归纳）对应开场和出口拆账那两段，也是片子从奇迹转向追问的转折。</div></div>
+<div class="card card-green"><h3>挑夫经济两头都不完全由自己说了算</h3><p>一头挑进中日韩的零部件和设备，一头把组装好的手机、电脑、鞋服挑给欧美。近一半出口增加值来自国外，机械电子甚至超过60%。美国约占出口近三成。中国出口的外国增加值约17%，越南仍近一半。</p><div class="quote">一个是更多的在自己的产业生态里生产，而另一个是更多的在别人的产业生态里生产。</div><div class="relation">（整理者归纳）对应挑夫经济和中越纵深对照那一段。</div></div>
+<div class="card card-purple"><h3>红利窗口关上前，要先长出自己的能力</h3><p>98%企业仍是小型或非正规。研发约占GDP 0.4%，房地产信贷增长42%，工业贷款只增长12%。泰国证明外资组装能送到中高收入，不会自动送进发达国家。人口红利窗口到2034到2036年渐渐关闭。</p><div class="quote">决定越南命运的，将不再是这根扁担还能挑多重的货物。</div><div class="relation">（整理者归纳）对应双轨经济、信贷流向、泰国镜子和人口窗口那几段。</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对照项</th><th>外资企业 / 中国路径</th><th>越南本土</th><th>片子怎么判断</th></tr><tr><td>出口贡献</td><td>外资约77%，一年增长26%</td><td>本土约23%，下降6%</td><td>同一年两本账</td></tr><tr><td>增加值</td><td>中国外国增加值约17%</td><td>越南近一半，机电超60%</td><td>一个在自己生态里，一个在别人生态里</td></tr><tr><td>供应链</td><td>贴着中国，约10小时连上</td><td>本土参与全球供应链从35%降到18%</td><td>近是优势，也削弱本地重建</td></tr><tr><td>资本流向</td><td>中国研发占GDP 2.7%</td><td>越南约0.4%，房地产信贷涨42%</td><td>稀缺资本更多流向房子</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>扁蛋 / 鞭蛋</td><td>扁担</td><td>标题挑夫与上下文</td></tr><tr><td>斜幅 / 平阳铜内 / 海方</td><td>鞋服 / 平阳、同奈 / 海防</td><td>画面字幕与后文</td></tr><tr><td>中元王朝 / 湛泊 / 战魄</td><td>中原王朝 / 占婆</td><td>上下文与历史常识</td></tr><tr><td>挑肤经济 / 服食 / 工度</td><td>挑夫经济 / 扶持 / 公路</td><td>画面字幕</td></tr><tr><td>到2050年进入老年社会</td><td>转录保留口播；画面写2050年60岁以上超过四分之一</td><td>口播与画面老龄化时间轴不一致</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>越南接住订单，靠的是贴着中国供应链的位置、东亚式人力资本和持续打开的国门。</li><li>2025年出口涨17%，本土出口却降6%；外资顺差，本土逆差。</li><li>挑夫经济一头挑进零部件，一头挑出组装货，近一半增加值仍在国外。</li><li>双轨经济、物流割裂、研发约0.4%和信贷流向房地产，让本土产业长不厚。</li><li>人口红利窗口到2034到2036年关闭；2045年要看红利结束前留下多少自己的能力。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>看越南出口新闻时，先问外资企业贡献多少、本土企业是涨还是跌。</li><li>看到Made in Vietnam时，再问增加值有多少是在越南以外创造的。</li><li>评价靠近中国这个优势时，同时问跨国公司有没有必要在当地重建供应链。</li><li>看产业升级时，把研发占比、物流成本和信贷流向放在一起看。</li><li>讨论人口红利时，同时看窗口关闭年份和人均收入，不要只看年轻人还多不多。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>不要把全国出口增长听成本土企业也在增长。</li><li>不要把靠近中国只当成纯优势。</li><li>不要把出口规模直接读成产业纵深。</li><li>不要把2034年老龄社会和2050年60岁以上超过四分之一混成同一个节点。</li><li>不要把作者提到的越南朋友个例，读成对全部家庭的判断。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>出口涨了，整个国家都在涨 → 同一年可以是外资顺差、本土逆差</li><li>工厂搬来了，产业能力就留下了 → 工厂落地不等于本土企业接住订单</li><li>年轻人还多，升级就还有时间 → 人均刚到5000美元时，红利窗口已经在关上</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

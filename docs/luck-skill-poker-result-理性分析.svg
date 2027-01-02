@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="7023" viewBox="0 0 1320 7023">
+  <foreignObject x="0" y="0" width="1320" height="7023">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>致命认知陷阱: 你的人生，有多少是运气？</h1>
+  <div class="meta">
+    <span class="tag tag-blue">运气</span><span class="tag tag-blue">技能</span><span class="tag tag-blue">德州扑克</span><span class="tag tag-blue">结果偏见</span><span class="tag tag-blue">概率思维</span>
+    <span class="tag tag-gray">16分42秒</span>
+    <span class="tag tag-purple">结果质量 · 技能与运气要分开记账</span>
+  </div>
+  <a class="source-link" href="https://www.bilibili.com/video/av117726798421350">原视频链接</a>
+  <div class="summary-line">人生结果是技能和运气混在一起翻出的牌。大脑天生要确定性，现代社会仍会低估运气，并用单次成败倒推决策。德州扑克把隐藏信息和下一张未知牌摊开；拿着大约74%的胜率仍可能输掉。拉长样本、复盘时先剥离结果，可控的决策质量才会显现。正视随机是为了提高可控部分，片子明确否定躺平看命。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:12</div><div class="timeline-text">回到十万年前的远古大草原，草丛一响，要在跑与不跑之间做决定。</div></div><div class="timeline-item"><div class="timeline-time">00:56</div><div class="timeline-text">字幕写这里大概有20%的可能是狮子，活下来的往往是立刻跑开的人。</div></div><div class="timeline-item"><div class="timeline-time">01:56</div><div class="timeline-text">运气被解释成不可控，不可控又连到未来无法预测。</div></div><div class="timeline-item"><div class="timeline-time">03:04</div><div class="timeline-text">模式性 Patternicity：人会在随机信息中寻找并不存在的规律。</div></div><div class="timeline-item"><div class="timeline-time">05:48</div><div class="timeline-text">两张J加上翻牌J、Q、7，构成三条J，画面标 Three of a kind。</div></div><div class="timeline-item"><div class="timeline-time">07:00</div><div class="timeline-text">国际象棋棋盘公开，输了通常能复盘到哪一步。</div></div><div class="timeline-item"><div class="timeline-time">08:26</div><div class="timeline-text">公式写出：结果 = 技能（决策质量）+ 运气（随机性）。</div></div><div class="timeline-item"><div class="timeline-time">09:38</div><div class="timeline-text">转牌翻出红桃K，对手的9与10凑成顺子。</div></div><div class="timeline-item"><div class="timeline-time">11:00</div><div class="timeline-text">画面写我方胜率大约74%、对方大约26%。</div></div><div class="timeline-item"><div class="timeline-time">12:10</div><div class="timeline-text">技能被压缩后出现技能悖论 Paradox of Skill。</div></div><div class="timeline-item"><div class="timeline-time">13:12</div><div class="timeline-text">Lucky Idiot：被一次随机选中的幸运儿。</div></div><div class="timeline-item"><div class="timeline-time">14:00</div><div class="timeline-text">用平行世界观把同一决策展开1000次、1万次。</div></div><div class="timeline-item"><div class="timeline-time">14:50</div><div class="timeline-text">字幕写偏离目的地数英里之远；画面写大约是60英里（97公里）。</div></div><div class="timeline-item"><div class="timeline-time">16:30</div><div class="timeline-text">四句姿态：不盲目自恋，不过度自责，不轻易审判，不假装确定。</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>草原测试</div><div style="font-size:12px;font-weight:600;margin-top:4px">排斥随机，先求确定</div></div><div class="arrow">→</div><div class="node-orange"><div>现代误区</div><div style="font-size:12px;font-weight:600;margin-top:4px">低估运气，强寻因果</div></div><div class="arrow">→</div><div class="node-purple"><div>扑克对照</div><div style="font-size:12px;font-weight:600;margin-top:4px">信息不全，下一张未知</div></div><div class="arrow">→</div><div class="node-purple"><div>结果公式</div><div style="font-size:12px;font-weight:600;margin-top:4px">技能加运气，单次会骗人</div></div><div class="arrow">→</div><div class="node-green"><div>长线博弈</div><div style="font-size:12px;font-weight:600;margin-top:4px">拉长样本，剥离结果</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>开场稳定画面是 TOP 0.1%，字幕写前0.1%的人身上学到的；不要把倒计动画里的 TOP 48.0% 当成结论。</p><p>74%与26%在11:00画面写大约，口播写大概；11:00这一帧对应跟注当时的胜率，转牌和河牌尚未发出。</p><p>船的偏差不要合成一个数：字幕写数英里之远，画面写大约是60英里（97公里）。</p><p>06:24假设底牌是10♦、9♦，后文实际亮出的是9♦、10♣，不要并成同一手。</p><p>12:06字幕写高阶经济场，不要改写成别的词。</p><p>转牌口播被识别成老K；画面能确认的是红桃K，烧录字幕未见老K。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>排斥随机先是生存能力</h3><p>在讲什么：草原测试把两种误判的代价摊开。关键理解：把风误判成狮子只是白跑，把狮子误判成风可能没命，所以活下来的人习惯立刻消除模糊。怎么用：先承认大脑要确定性，再看这套本能到现代会不会误伤判断。原文依据：00:32字幕；00:56的20%；01:02草丛响了。</p><div class="quote">我们大脑天生排斥随机。</div><div class="relation">20%是字幕给出的约数；必须跑是作者对这套反射的判断。</div></div>
+<div class="card card-purple"><h3>现代社会仍在低估运气</h3><p>在讲什么：狮子少了，掌控欲还在。模式性、系统一和动机性推理，解释人为什么会给单次结果找干净原因。关键理解：大脑并非不知道运气，只是把重要结果归结为运气会难受。怎么用：面试落选、视频爆了、股票短涨时，先单列随机因素。原文依据：01:56运气意味着不可控；03:04模式性；04:38动机性推理。</p><div class="quote">真实的世界，偏偏不是这么转的。</div><div class="relation">情绪流动性是04:24字幕原词。</div></div>
+<div class="card card-orange"><h3>扑克摊开隐藏信息，象棋代表可复盘</h3><p>在讲什么：三条J之后对手全押，底牌和下一张都看不见；象棋则棋盘公开。关键理解：offer条件再漂亮，新老板和行业冷暖仍是隐藏信息。怎么用：先问自己看见了多少，再评价当时的选择。原文依据：05:48三条J；06:24同花假设；07:00棋盘；07:28薪水更高、离家更近、更有发展空间。</p><div class="quote">你永远看不见全部的信息，也无法控制下一张牌。</div><div class="relation">06:24的10♦、9♦是假设听牌，后文实际对手牌是9♦、10♣。</div></div>
+<div class="card card-green"><h3>单次输赢改不了当时的决策质量</h3><p>在讲什么：公式把结果拆成技能和运气。同一手牌里，大约74%仍可能输掉，大约26%也可能赢。关键理解：酒驾没事、绿灯被撞，结果都不能给决策盖章。怎么用：复盘时先写当时胜率和信息，再看最后翻出了什么。原文依据：08:26公式；09:38顺子；11:00胜率；10:46结果偏见。</p><div class="quote">结果只是技能和运气混在一起之后，最终翻出来的那张牌。</div><div class="relation">74%与26%以11:00画面的大约数为准。</div></div>
+<div class="card card-red"><h3>拉长样本之后，可控的那一度才会显现</h3><p>在讲什么：技能悖论、Lucky Idiot、替代历史，都要求把同一决策重复许多次再评价。关键理解：人生由许多次决定组成，出发偏一度，短期内不明显。怎么用：复盘时先剥离结果，用带概率的把握说话，并把眼光放长远。原文依据：12:21的1,000人；14:00展开1000次、1万次；14:50船；15:48三条做法。</p><div class="quote">因为人生绝对不是只玩一把的游戏。</div><div class="relation">数英里与60英里（97公里）两处并列，不合成一个数。</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对照项</th><th>片子给出的这一侧</th><th>片子给出的另一侧</th><th>读的时候不要混</th></tr><tr><td>误判代价</td><td>把风误判成狮子：白跑一趟</td><td>把狮子误判成风：代价可能是命</td><td>20%是字幕约数，反射仍是立刻跑</td></tr><tr><td>信息结构</td><td>德州扑克：底牌隐藏，下一张未知</td><td>国际象棋：位置公开，可复盘</td><td>offer更接近扑克这一侧</td></tr><tr><td>这手牌</td><td>我方三条J，胜率大约74%</td><td>对手9与10，胜率大约26%</td><td>11:00对应跟注当时，河牌后我方仍输掉</td></tr><tr><td>结果与决策</td><td>酒驾一路没事，不能证明酒驾正确</td><td>绿灯被闯红灯撞上，不能证明通行错误</td><td>结果偏见就是用结果倒推质量</td></tr><tr><td>船的偏差</td><td>口播和字幕：数英里之远</td><td>画面：大约是60英里（97公里）</td><td>两处并列，不合成一个数</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>考统讲了</td><td>草丛响了</td><td>01:02字幕</td></tr><tr><td>三个类似的</td><td>三条J</td><td>05:47字幕</td></tr><tr><td>卡这么大</td><td>打这么大</td><td>06:07字幕</td></tr><tr><td>铜花</td><td>同花</td><td>06:24字幕</td></tr><tr><td>棋牌</td><td>棋盘</td><td>07:00字幕</td></tr><tr><td>可覆盘 / 变料</td><td>可复盘 / 变量</td><td>08:44、08:56字幕</td></tr><tr><td>分了 / 跟住</td><td>跟了 / 跟注</td><td>09:32、10:08字幕</td></tr><tr><td>提出了随机因素</td><td>剔除了随机因素</td><td>10:38字幕</td></tr><tr><td>JQ73个牌面</td><td>J, Q, 7这三个牌面</td><td>10:50字幕</td></tr><tr><td>闯红中</td><td>闯红灯</td><td>11:52字幕</td></tr><tr><td>高阶经济厂</td><td>高阶经济场</td><td>12:06字幕</td></tr><tr><td>麦克尔·莫布森 / Nassim Tallem</td><td>Michael Mauboussin / Nassim Taleb</td><td>12:12、13:08画面</td></tr><tr><td>9合10全压 / 重仓压住</td><td>9和10全押 / 重仓押注</td><td>12:32、13:16字幕</td></tr><tr><td>纽约看往伦敦 / 负力 / 贪薄</td><td>纽约开往伦敦 / 复利 / 摊薄</td><td>14:40、14:58、16:02字幕</td></tr><tr><td>老K</td><td>未改写</td><td>烧录字幕未见老K，画面为红桃K</td></tr><tr><td>三个J</td><td>三个7</td><td>06:18字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>大脑天生排斥随机，远古时这是生存能力，现代社会仍会让人低估运气。</li><li>真实世界更像信息不全的扑克；象棋代表可复盘的透明棋局。</li><li>结果等于技能加运气。大约74%的胜率仍可能输掉，单次结果证明不了决策质量。</li><li>技能被压缩后，运气更容易改写排名；评价成功要把同一决策展开许多次。</li><li>人生是长线博弈。正视随机是为了提高可控部分，片子否定躺平看命。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>复盘一次成败时，先写下当时能控制的选择和看不见的随机因素，再看结果。</li><li>评价一手牌或一次跟注时，先核对当时胜率站在哪一边，再看河牌翻出了什么。</li><li>看到一次高风险押注赚到钱，把同一决策重复到一百次、一千次，问它是否还能成功。</li><li>表达判断时写出大概把握，并预先写下出现新信号后准备怎么改。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>不要用一次输赢给决策盖章：74%仍可能输掉，26%也可能赢。</li><li>不要把06:24的同花听牌假设，和后文实际的9与10并成同一手。</li><li>不要把数英里之远和60英里（97公里）合成一个数。</li><li>不要把正视随机读成躺平看命。</li><li>不要把转牌口播里的老K，写成已经出现在烧录字幕上的牌名。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>草丛响了就等于必须找到唯一原因 → 先承认随机，再区分能控制的部分和不能控制的部分</li><li>好结果证明决定正确，坏结果证明决定愚蠢 → 结果是技能和运气混在一起翻出的牌</li><li>只看这一条路径里赢没赢 → 把同一决策展开1000次、1万次，问它还能成功吗</li><li>运气不能控制，所以只能躺平看命 → 人生由许多次决定组成，提高决策质量就是修正那一度偏差</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

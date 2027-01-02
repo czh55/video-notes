@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="6557" viewBox="0 0 1320 6557">
+  <foreignObject x="0" y="0" width="1320" height="6557">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>德国进退两难：老牌工业强国的黄昏与悲歌？</h1>
+  <div class="meta">
+    <span class="tag tag-blue">德国</span><span class="tag tag-blue">工业</span><span class="tag tag-blue">债务刹车</span><span class="tag tag-blue">人才外流</span><span class="tag tag-blue">基础设施</span>
+    <span class="tag tag-gray">18分03秒</span>
+    <span class="tag tag-purple">把求稳秩序拆成资本、劳动和效率三张账单</span>
+  </div>
+  <a class="source-link" href="https://www.bilibili.com/video/av117800383350609">原视频链接</a>
+  <div class="summary-line">作者真正要解释的，不是德国突然变穷，而是账面净资产排到第一之后，本土仍孵不出像样的科技新贵、留不住顶尖人才、也交不出按时的基建。增长公式把这三件事分开查：资本卡在抵押偏好和债务刹车，劳动卡在短合同和慢授权，效率卡在多层级协调把工期拉长。汽车工业只是把三张账单叠到同一条赛道上。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:02</div><div class="timeline-text">00:01日本仍第一；00:02对外净资产表翻成德国第一，字幕写反超日本</div></div><div class="timeline-item"><div class="timeline-time">00:20</div><div class="timeline-text">2026年科技榜美国计数定格18；随后德国计数1，对应SAP</div></div><div class="timeline-item"><div class="timeline-time">01:22</div><div class="timeline-text">画面给出Y=A(K,L)，准备按资本、劳动、效率查账</div></div><div class="timeline-item"><div class="timeline-time">04:18</div><div class="timeline-text">《基本法》和社会市场经济被收成防失控的安全锁</div></div><div class="timeline-item"><div class="timeline-time">06:12</div><div class="timeline-text">Leaping AI案例：早期高风险项目在德国几乎融不到钱</div></div><div class="timeline-item"><div class="timeline-time">07:46</div><div class="timeline-text">债务刹车于2009年5月29日写入基本法</div></div><div class="timeline-item"><div class="timeline-time">09:04</div><div class="timeline-text">2025年3月13日修宪画面出现5000亿欧元基础设施特别基金</div></div><div class="timeline-item"><div class="timeline-time">11:18</div><div class="timeline-text">画面写出#IchBinHanna，对应短合同抗议</div></div><div class="timeline-item"><div class="timeline-time">12:32</div><div class="timeline-text">弗劳恩霍夫调研：授权平均18.4个月，跨度3到54个月</div></div><div class="timeline-item"><div class="timeline-time">14:16</div><div class="timeline-text">SuedLink施工画面：预计2028年才能正式投运</div></div><div class="timeline-item"><div class="timeline-time">15:14</div><div class="timeline-text">Colossus页与字幕都写122天建成超级计算机及配套</div></div><div class="timeline-item"><div class="timeline-time">16:42</div><div class="timeline-text">大众劳资只谈两个小时便散会，下一轮在12月15日</div></div><div class="timeline-item"><div class="timeline-time">17:52</div><div class="timeline-text">三选一交给观众：改财政、留人才或砍流程</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>反差</div><div style="font-size:12px;font-weight:600;margin-top:4px">净资产第一，科技榜几乎只剩SAP</div></div><div class="arrow">→</div><div class="node-orange"><div>来路</div><div style="font-size:12px;font-weight:600;margin-top:4px">两次崩盘后把稳定写成底线</div></div><div class="arrow">→</div><div class="node-purple"><div>资本K</div><div style="font-size:12px;font-weight:600;margin-top:4px">认抵押，不认早期股权</div></div><div class="arrow">→</div><div class="node-purple"><div>劳动L</div><div style="font-size:12px;font-weight:600;margin-top:4px">短合同加慢授权</div></div><div class="arrow">→</div><div class="node-purple"><div>效率A</div><div style="font-size:12px;font-weight:600;margin-top:4px">协调把工期拉长</div></div><div class="arrow">→</div><div class="node-green"><div>收束</div><div style="font-size:12px;font-weight:600;margin-top:4px">同一套秩序先救命后成坎</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>科技榜不要把动画中间帧当成定格：00:21字幕写11家、计数卡一度到8；00:22定格计数卡11，与字幕一致。列表同时出现中国与中国台湾。整理者按该帧点数，中国6家、中国台湾5家，合计11。</p><p>对外净资产画面不要混时点：00:01日本第一；00:02德国$3,611,191,703,704；08:18德国$3,486,567,212,963；08:20约数德国$3,623,000,000,000。</p><p>赔偿不要把口播约850亿欧元和财政部表€87,039,000,000合成一个数。</p><p>5000亿不要只记口播里的气候二字：画面中译写特别基金用于基础设施投资，德文写基础设施特别财产。</p><p>哈重对照不要把开工到投运不到两年，和新闻页上2010年构想、提出到落定8年，收成同一个工期。</p><p>中国专利页写7（每周）+15（公示）=22天左右；若把每周理解成7周，字面加总对不上，不替画面改数。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>反差先于归因</h3><p>在讲什么：开场两张成绩单。关键理解：有钱和有隐形冠军，只能说明底子还在，不能直接说明下半场还跟得上。怎么用：先分开记账，再听作者用公式归因。原文依据：00:02净资产表；00:20至00:23科技榜计数；01:02隐形冠军气泡；01:22增长公式。</p><div class="quote">明明坐拥顶尖人才和工业体系，为什么德国在新能源和AI时代却频频交不出答卷。</div><div class="relation">事实是画面排名和计数；「玩不转」是作者随后展开的判断。</div></div>
+<div class="card card-purple"><h3>求稳秩序先解释莱茵奇迹</h3><p>在讲什么：从工业起飞写到两次崩盘，再写到《基本法》、社会市场经济和双元制。关键理解：稳定不是抽象性格，而是战后被写成保命底线的制度选择。怎么用：后文批评这套秩序时，不要抹掉它曾经把国家拉起来的那一段。原文依据：02:12制造业比重图；04:18《基本法》；05:05双元制字幕；05:19莱茵奇迹。</p><div class="quote">稳定秩序规则，帮德国干出了莱茵奇迹。</div><div class="relation">历史叙述是作者的因果链，不是本篇另做的史学考证。</div></div>
+<div class="card card-orange"><h3>资本账单：抵押和黑零同时在场</h3><p>在讲什么：Leaping AI本土融不到钱，迁到旧金山后一周拿到种子轮；政府又被债务刹车按住。关键理解：财政规则可以改，融资习惯不会自动变成硅谷。怎么用：看到2025年5000亿修宪画面时，仍要回头看主银行认什么抵押。原文依据：06:12融资字幕；07:30赔偿表；07:46债务刹车；09:04修宪页。</p><div class="quote">但财政规则可以改，一个国家几十年形成的融资习惯、资本市场结构，却没法一夜之间变成硅谷。</div><div class="relation">470万美元种子轮和1320亿金马克来自口播；850亿欧元与财政部表€87,039,000,000分开记。</div></div>
+<div class="card card-green"><h3>劳动账单：合同和授权是两道门</h3><p>在讲什么：特伦、巴布什金出走，国内则是一年一续的短合同，以及把成果变成公司时的授权等待。关键理解：留人失败不只是薪资问题，还有舞台能不能把想法尽快放大。怎么用：读18.4个月时，同时看跨度3到54个月；读22天时，保留页上的7（每周）原文。原文依据：09:30特伦字幕条；10:12 xAI字幕；11:18我是汉娜；12:00与12:32对照页。</p><div class="quote">顶尖人才不只需要一份体面的工作，更需要一个能快速把想法变成现实、放大价值的舞台。</div><div class="relation">80%短合同、近六成等一年以上来自口播。</div></div>
+<div class="card card-red"><h3>效率账单：三种打法比的是交卷速度</h3><p>在讲什么：SuedLink、哈重直流和Colossus被放进同一场效率竞赛。关键理解：德国慢，作者归到多层级协调，而不是否认工程还在推进。怎么用：比较任何两个工期前，先写下各自的起算点。原文依据：13:45经合组织报告字幕；14:05与14:18的SuedLink时间；14:42哈重新闻页；15:14的122天。</p><div class="quote">你看到的其实是效率竞赛的三种不同打法。</div><div class="relation">哈重「不到两年」对应开工到投运；新闻页另有更早构想，不能拿来改口播对照。</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对照项</th><th>德国这一侧</th><th>片子给出的另一侧</th><th>读的时候不要混</th></tr><tr><td>科技榜</td><td>计数1，SAP第387名</td><td>美国计数18；中国字幕11、00:22定格计数卡11</td><td>00:21动画中间的8不要当成定格；中国与中国台湾条目要分开看</td></tr><tr><td>早期融资</td><td>Leaping AI本土几乎融不到钱</td><td>迁到旧金山后，画面中译与字幕都写一周拿到470万美元</td><td>470万同时见于口播、画面中译和字幕</td></tr><tr><td>衍生企业</td><td>2019年公共科研机构58家</td><td>加州大学系统102家</td><td>2017–2019另有81、61对287</td></tr><tr><td>授权等待</td><td>平均18.4个月，跨度3到54个月</td><td>哈佛页写几个月缩到几天；中国页写22天左右</td><td>近六成一年以上来自口播</td></tr><tr><td>大型工程</td><td>SuedLink：2012年规划，预计2028年投运</td><td>哈重：2023年8月开工、2025年6月投运；Colossus：122天</td><td>哈重新闻页另写2010年构想</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>登领全球第一大净债全国</td><td>登顶全球第一大净债权国</td><td>08:20字幕</td></tr><tr><td>科姆翻开2016年</td><td>可我们翻开2026年</td><td>shot-02来源2026</td></tr><tr><td>巴伐利亚特高压直流</td><td>哈密—重庆特高压直流</td><td>口播哈密重庆；新闻页哈重直流</td></tr><tr><td>2018年（SuedLink投运）</td><td>2028年</td><td>14:16字幕与TransnetBW页</td></tr><tr><td>2013年（创立年份）</td><td>2023年</td><td>06:01与10:12字幕</td></tr><tr><td>孝顺竞赛</td><td>效率竞赛</td><td>15:22字幕</td></tr><tr><td>CORUSAS</td><td>Colossus</td><td>shot-13字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>对外净资产排到第一，只说明账面财富和资本外流可以同时成立，不能直接推出本土创新已经跟上。</li><li>资本、劳动、效率三张账单共用同一套求稳逻辑：认抵押、求稳定合同、凡事反复协调。</li><li>2025年修宪说明财政规则能松，作者仍判断融资习惯变不成硅谷。</li><li>结尾三选一是互动，不是作者已经选定的药方。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>先把三张净资产表的德国数字分别抄下来，再引用「全球第一」。</li><li>引用科技榜中国家数时，写出字幕11和00:22定格计数卡11；若提到8，标明那是00:21动画中间帧。</li><li>比较SuedLink、哈重直流和Colossus时，先写清各自起算点和画面工期。</li><li>读赔偿、专利22天和80%短合同这类数字时，先核画面有没有写出同一句。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>把08:20的约数当成00:02的完整美元数，或把00:01日本仍第一的表当成德国已经第一。</li><li>用哈重2010年构想去否定片子自己的开工到投运对照。</li><li>把口播850亿欧元直接改成财政部表的870.39亿，或反过来抹掉其中一处。</li><li>把画面「转性」或三选一读成作者已经给出的改革顺序。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>德国有钱，所以不该在科技上掉队 → 净资产第一和本土早期融资失败可以同时成立</li><li>稳定秩序永远是优势 → 同一套秩序能做出莱茵奇迹，也会在快节奏赛道上变成坎</li><li>工期只看最终投运年 → 先问从规划、构想还是开工起算</li><li>结尾提问等于作者已有答案 → 三选一只把选择交给观众</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

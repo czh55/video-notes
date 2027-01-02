@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5535" viewBox="0 0 1320 5535">
+  <foreignObject x="0" y="0" width="1320" height="5535">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>6分钟看懂我国国务院架构全景</h1>
+  <div class="meta">
+    <span class="tag tag-blue">国务院</span><span class="tag tag-blue">机构改革</span><span class="tag tag-blue">组成部门</span><span class="tag tag-blue">行政级别</span><span class="tag tag-blue">国务院组织法</span>
+    <span class="tag tag-gray">6分47秒</span>
+    <span class="tag tag-purple">机构位阶 · 席位与级别分开量</span>
+  </div>
+  <a class="source-link" href="https://www.bilibili.com/video/av117784847586785">原视频链接</a>
+  <div class="summary-line">判断国务院机构谁大谁小，不能看名字里有没有局或委。先看法定席位：只有二十六个组成部门的一把手加上总理、副总理、国务委员和秘书长，才是组成人员，开全体会议坐正席。再看行政级别：组成部门全员正部，直属机构七正七副，部管国家局全员副部。发改委与财政部平级，烟草局上缴再多仍是副部。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">先问发改委和财政部谁大，再摆出税务总局正部、医保局副部、烟草局副部。</div></div><div class="timeline-item"><div class="timeline-time">00:32</div><div class="timeline-text">六十七个机构排成四圈：办公厅、二十六组成部门、特设直属办事、部管局与事业单位。</div></div><div class="timeline-item"><div class="timeline-time">00:57</div><div class="timeline-text">组织法第五条划出组成人员，正部级直属机构全体会议只能列席。</div></div><div class="timeline-item"><div class="timeline-time">01:26</div><div class="timeline-text">组成部门二十一部三委一行一署，发改委与财政部、外交部平级。</div></div><div class="timeline-item"><div class="timeline-time">02:29</div><div class="timeline-text">国资委单独成类；十四直属七正七副；金融监管总局新组建、证监会转行政编制、两局升格直属。</div></div><div class="timeline-item"><div class="timeline-time">03:51</div><div class="timeline-text">十七部管国家局全员副部；药监局实际归市场监管总局；两块牌子不占国务院名额。</div></div><div class="timeline-item"><div class="timeline-time">05:18</div><div class="timeline-text">三句口诀加看病买药三层分工，收成全景图。</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>两把尺子</div><div style="font-size:12px;font-weight:600;margin-top:4px">席位看正席，级别看楼高</div></div><div class="arrow">→</div><div class="node-orange"><div>四圈层</div><div style="font-size:12px;font-weight:600;margin-top:4px">六十七家从内到外</div></div><div class="arrow">→</div><div class="node-purple"><div>组成人员</div><div style="font-size:12px;font-weight:600;margin-top:4px">二十六部门一把手坐正席</div></div><div class="arrow">→</div><div class="node-green"><div>外环与例外</div><div style="font-size:12px;font-weight:600;margin-top:4px">副部国家局、高配、两块牌子</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>发改委被俗称小国务院，不等于比财政部大半级；法定级别仍是正部。</p><p>税务总局和医保局同属直属机构，名字都带局，一个正部、一个副部。</p><p>烟草局上缴万亿利税，机构规格仍是工信部管的副部级。</p><p>民航局、烟草局一把手可以高配正部长级，机构法定规格不变。</p><p>药监局写在部管国家局名单里，实际由直属机构市场监管总局管理。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-purple"><h3>法定席位先于楼高</h3><p>组织法第五条把组成人员限定为二十六个组成部门一把手，加上总理、副总理、国务委员和秘书长。部门负责人须由全国人大或常委会决定任免，国家主席签发主席令。其他正部级机构负责人由国务院任免，全体会议列席。</p><div class="quote">行政级别看的是楼有多高；进不进组成部门，看的是开董事会时你是正座还是列席。</div><div class="relation">（整理者归纳）这是作者给出的第一把尺子，后面判断谁大谁小都先过这一关。</div></div>
+<div class="card card-orange"><h3>组成部门四种叫法，规格同一档</h3><p>二十一部、三委、一行、一署，全员正部级。叫委是因为跨领域综合协调，不是级别更高。人民银行行长被写进组成人员条款，审计署由宪法单设并独立审计财政收支。要害部门一把手可由国务委员兼任，机构仍是正部。</p><div class="relation">（整理者归纳）对应开场「发改委和财政部到底谁大」。</div></div>
+<div class="card card-green"><h3>直属机构直接向国务院负责，级别却分成两档</h3><p>十四个直属机构七正七副。正部七家名字多带总署、总局或会；副部七家包括统计局、医保局、知识产权局、信访局等。他们都不用隔着部委汇报。2023 年金融监管总局新组建，证监会改行政编制，知识产权局和信访局升格直属。</p><div class="relation">（整理者归纳）对应开场税务总局与医保局为何差半级。</div></div>
+<div class="card card-purple"><h3>外环国家局管一线，规格却统一副部</h3><p>十七个部管国家局法定规格全员副部，由对应部委归口。粮食能源数据、烟草国防科工、铁路民航邮政、移民林草、中医药疾控、矿山安监消防、外汇与文物，都落在这一层。高配改变的是一把手职务，不是机构规格。</p><div class="relation">（整理者归纳）对应开场烟草局为何上缴再多仍是副部。</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对照项</th><th>组成部门</th><th>直属机构</th><th>部管国家局</th></tr><tr><td>数量</td><td>26</td><td>14</td><td>17</td></tr><tr><td>法定席位</td><td>一把手是组成人员，全体会议正席</td><td>负责人列席</td><td>由部委或总局归口，全体会议列席</td></tr><tr><td>行政级别</td><td>全员正部级</td><td>七正七副</td><td>全员副部级</td></tr><tr><td>任免</td><td>人大或常委会决定，主席令</td><td>国务院直接任免</td><td>国务院直接任免</td></tr><tr><td>例子</td><td>发改委、财政部、卫健委、央行、审计署</td><td>税务总局、医保局、证监会</td><td>烟草局、民航局、药监局、数据局</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>橘子 / 公信不管</td><td>局字 / 工信部管</td><td>画面字幕</td></tr><tr><td>特赦 / 表学席 / 练习</td><td>特设 / 表决席 / 列席</td><td>画面与上下文</td></tr><tr><td>卫建委 / 为建委 / 文律部</td><td>卫健委 / 文旅部</td><td>画面</td></tr><tr><td>七正七负 / 负部</td><td>七正七副 / 副部</td><td>画面</td></tr><tr><td>二是一个部 / 全部在表里</td><td>21个部 / 全不在表里</td><td>画面字幕</td></tr><tr><td>全大职 专单开会列席</td><td>权大职专但开会列席</td><td>画面字幕</td></tr><tr><td>参工事业边 / 资产信访</td><td>参公事业编 / 知产信访</td><td>画面与口诀</td></tr><tr><td>药监局罢官 / 直署 / Char</td><td>药监局把关 / 直属 / Chr</td><td>画面字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>名字带局或委，判断不了规格；要同时看法定席位和行政级别。</li><li>六十七个机构分成办公厅、二十六组成部门、特设直属办事、部管局与事业单位四层。</li><li>只有组成人员开全体会议坐正席；其他正部级机构也可以只列席。</li><li>发改委与财政部、外交部平级；显得更重是因为综合统筹，不是大半级。</li><li>直属机构七正七副；部管国家局全员副部，高配不改变机构规格。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>遇到新机构名称，先查它在不在二十六个组成部门名单，再查正部或副部。</li><li>把「国家某某局」拆成国务院直属和部委代管两类，避免一律当成同一规格。</li><li>读新闻里的正部长级时，分开记录个人职务和机构法定规格。</li><li>对照片子全景图，把看病、报销、药品准入分别落到卫健委、医保局、药监局。</li><li>版权局、网信办这类名称，先确认是否已纳入党中央机构序列、不再占国务院名额。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>不要把「小国务院」读成发改委比财政部大半级。</li><li>不要以为直属机构级别都一样，医保局是副部，税务总局是正部。</li><li>不要因为药监局出现在部管名单，就忽略它实际归市场监管总局。</li><li>不要把一把手高配正部长级，理解成民航局或烟草局升为正部级机构。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>凭单位名字和俗称判断谁更大 → 先量法定席位，再量行政级别</li><li>叫委、叫局就自动更高或更低 → 组成部门全员正部，直属可正可副，部管国家局全员副部</li><li>一把手职务等于机构规格 → 高配只抬个人椅子，楼本身的法定规格可以不变</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

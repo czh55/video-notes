@@ -7061,6 +7061,18 @@
      "key": "b72-f23ec28b",
      "kind": "note",
      "hook": "领导的屁股坐在设计稿上"
+    },
+    {
+     "slot": "W-2-4",
+     "key": "kani-argue-comeback",
+     "kind": "note",
+     "hook": "会议室里把功劳退给上司"
+    },
+    {
+     "slot": "W-2-5",
+     "key": "donki-chaos-and-order",
+     "kind": "note",
+     "hook": "乱货架底下藏着清楚账本"
     }
    ],
    "parent": "workplace"
@@ -7682,6 +7694,12 @@
      "key": "b72-ef3bcfcd",
      "kind": "note",
      "hook": "东风乘一张表，只剩冲曹营那份"
+    },
+    {
+     "slot": "E-3-4",
+     "key": "luck-skill-poker-result",
+     "kind": "note",
+     "hook": "三条J摊开后运气仍能翻盘"
     }
    ]
   },
@@ -10016,6 +10034,18 @@
      "key": "b72-a68d7d6e",
      "kind": "note",
      "hook": "【待补】马东这段讲AI对创作冲击很值得思考"
+    },
+    {
+     "slot": "E-1-4",
+     "key": "germany-industry-dusk",
+     "kind": "note",
+     "hook": "净债权国的种子轮却要去旧金山"
+    },
+    {
+     "slot": "E-1-5",
+     "key": "ferrari-scarcity-value",
+     "kind": "note",
+     "hook": "跃马闸门只放出一万三千辆"
     }
    ],
    "parent": "auto-digital"
@@ -10351,6 +10381,18 @@
      "key": "b72-cd17efb5",
      "kind": "note",
      "hook": "【待补】纽约华人厨师遇害案：未成年之恶，惩罚"
+    },
+    {
+     "slot": "N-3-6",
+     "key": "china-state-council-map",
+     "kind": "note",
+     "hook": "六十七栋积木楼按四圈推倒排队"
+    },
+    {
+     "slot": "E-3-1",
+     "key": "vietnam-factory-split-books",
+     "kind": "note",
+     "hook": "扁担两头挑着别人的零件"
     }
    ]
   },

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="5739" viewBox="0 0 1320 5739">
+  <foreignObject x="0" y="0" width="1320" height="5739">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>日本失落了三十年，它却赢了：堂吉诃德的乱与序</h1>
+  <div class="meta">
+    <span class="tag tag-blue">堂吉诃德</span><span class="tag tag-blue">零售</span><span class="tag tag-blue">日本</span><span class="tag tag-blue">折扣店</span><span class="tag tag-blue">授权</span>
+    <span class="tag tag-gray">21分08秒</span>
+    <span class="tag tag-purple">零售乱与序 · 货架乱，底子清楚</span>
+  </div>
+  <a class="source-link" href="https://www.bilibili.com/video/av117789075509751">原视频链接</a>
+  <div class="summary-line">堂吉诃德能在日本失落的三十年里做大，片子收成乱在货架上、序在看不见的底子里。早期活路是收尾货、堆高、手写架签和深夜开门；后来购物被做成可以逛一小时的寻宝。便宜水负责引流，机会商品和自有品牌撑起利润。一线员工自己进货定价，总部用三个月和六个月盯着结果。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:00</div><div class="timeline-text">1989年府中市开出寒酸店；后来连续37个财年双增长，股价图标到84倍。</div></div><div class="timeline-item"><div class="timeline-time">01:54</div><div class="timeline-text">安田隆夫靠小偷市场逼出压缩陈列、手写架签和深夜营业。</div></div><div class="timeline-item"><div class="timeline-time">05:27</div><div class="timeline-text">第一家堂吉诃德撞上泡沫破裂；标准化便利店讲效率，这家店专接寻宝。</div></div><div class="timeline-item"><div class="timeline-time">07:27</div><div class="timeline-text">一半销售额发生在晚上8点以后；尾货采购变成机会商品体系。</div></div><div class="timeline-item"><div class="timeline-time">10:45</div><div class="timeline-text">大型超市净利率1.8%，PPIH集团4.5%；便宜水是Lost leader，核心是创造需求。</div></div><div class="timeline-item"><div class="timeline-time">13:35</div><div class="timeline-text">赤羽T恤、成增巧克力、涩谷行李箱，都是一线自己做的决定。</div></div><div class="timeline-item"><div class="timeline-time">16:20</div><div class="timeline-text">三个月卖不掉就是兴趣期限已过，六个月列为不动销。</div></div><div class="timeline-item"><div class="timeline-time">17:35</div><div class="timeline-text">年收入超过2万亿日元；长崎屋等老店被改成Mega Donki，企鹅出海。</div></div><div class="timeline-item"><div class="timeline-time">19:45</div><div class="timeline-text">管理层电话不到一小时问完一整页：店面乱，脑子清楚。</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>先活下来</div><div style="font-size:12px;font-weight:600;margin-top:4px">尾货、堆高、架签、深夜</div></div><div class="arrow">→</div><div class="node-orange"><div>再卖时间</div><div style="font-size:12px;font-weight:600;margin-top:4px">寻宝、洗脑歌、睡帽企鹅</div></div><div class="arrow">→</div><div class="node-purple"><div>利润结构</div><div style="font-size:12px;font-weight:600;margin-top:4px">亏本引流，篮子赚钱</div></div><div class="arrow">→</div><div class="node-green"><div>组织内核</div><div style="font-size:12px;font-weight:600;margin-top:4px">一线授权，结果追责</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>乱货架不是没有管理。总部不管过程，但三个月和六个月的库存结果要看。</p><p>八十多日元的矿泉水不是主要利润来源，它是用来把人带进门的Lost leader。</p><p>口播说股价涨了八十多倍，画面以1996年底为1倍后标出84倍，两者是约数和精确数。</p><p>一线授权不等于总部什么都不管。背后仍有采购体系、物流网络和销售数据。</p><p>作者自述这是自己的长期投资，整理时只记录片中说法，不把它读成买卖建议。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card-purple"><h3>三件标志最早是活路，不是设计</h3><p>1978年安田隆夫攒下大约800万日元，租下60平米门面。生意冷下来后，他走后门收尾货，货堆到天花板，用手写红黄架签，夜里理货时发现深夜也有人买，于是开到午夜。压缩陈列、手写架签、深夜营业，被说成没钱小老板为了活下去被逼出来的生存哲学。</p><div class="quote">就是一个没钱的小老板为了活下去被逼出来的生存哲学。</div><div class="relation">（整理者归纳）对应小偷市场那一段，也是后面堂吉诃德店招的来源。</div></div>
+<div class="card card-orange"><h3>别的店卖三分钟，它卖一小时</h3><p>便利店和连锁超市讲究秩序和效率，进去三分钟买完走人。堂吉诃德故意让人找不到上次那包零食，货架乱到转角有惊喜，店歌踩着步子，一半销售额发生在晚上8点以后。泡沫破裂后，预算变紧的人仍需要地方消磨时间。</p><div class="quote">而堂吉诃德做的是时间消费。</div><div class="relation">（整理者归纳）对应寻宝体验那一段，也解释为什么乱货架会被保留下来。</div></div>
+<div class="card card-green"><h3>便宜水开门，篮子才赚钱</h3><p>画面写大型超市净利率1.8%、PPIH集团4.5%。口播说这儿只要八十多；画面失败水价签是78日元。作者说真不指望它赚钱，甚至可能亏钱，角色是Lost leader。真正赚钱的是机会商品、自有品牌，以及进门后多出来的那六七件东西。作者要求记住的四个字是创造需求。</p><div class="quote">优秀的消费品公司是可以创造需求的。</div><div class="relation">（整理者归纳）对应利润和飞轮那一段，也是作者自称这集最重要的点。</div></div>
+<div class="card card-purple"><h3>授权看结果，不看过程</h3><p>佐藤春香自己进了1428日元的赤羽T恤，成增店零食担当自己把巧克力从355日元降到301日元，涩谷店长扩大行李箱卖场。总部不管这些过程，但三个月卖不掉就是兴趣期限已过，六个月列为不动销。表面上是连锁店，内核是同一个屋檐下的小商人。</p><div class="quote">不管的是过程，但做出来的结果是要看的。</div><div class="relation">（整理者归纳）对应授权和考核那一段，也是乱与序分开的地方。</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对照项</th><th>便利店和连锁超市</th><th>堂吉诃德</th><th>总部怎么管</th></tr><tr><td>购物节奏</td><td>三分钟买完走人</td><td>可以逛上一个小时</td><td>不管怎么摆，只看卖没卖掉</td></tr><tr><td>货从哪来</td><td>讲秩序效率、货架整齐、三分钟买完</td><td>尾货和机会商品，货堆到天花板</td><td>提供采购、物流和销售数据</td></tr><tr><td>价格角色</td><td>熟悉商品按常规卖</td><td>熟悉商品可以亏本引流</td><td>允许试错，不允许一直犯同样的错</td></tr><tr><td>谁做决定</td><td>按标准执行</td><td>一线员工自己进货定价</td><td>三个月兴趣过期，六个月不动销</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>唐吉赫德</td><td>堂吉诃德</td><td>画面招牌与视频标题</td></tr><tr><td>37个才年 / 日净指数</td><td>37个财年 / 日经指数</td><td>画面字幕</td></tr><tr><td>左腾春香 / 城增店</td><td>佐藤春香 / 成增店</td><td>画面报道与员工字幕</td></tr><tr><td>秋叶园 / 夏丁老街</td><td>秋叶原 / 下町老街</td><td>画面字幕与地名</td></tr><tr><td>假签 / 眨眼 / 税帽</td><td>架签 / 扎眼 / 睡帽</td><td>上下文与画面</td></tr><tr><td>自由品牌 / 购物栏</td><td>自有品牌 / 购物篮</td><td>上下文</td></tr><tr><td>参天大数 / 正宠 / 逃货</td><td>参天大树 / 正统 / 淘货</td><td>画面字幕与上下文</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>压缩陈列、手写架签、深夜营业，最早是小偷市场活下去的办法。</li><li>堂吉诃德卖的是时间消费：乱货架用来延长寻找，一半销售额发生在晚上8点以后。</li><li>便宜水是Lost leader；赚钱的是机会商品、自有品牌和整只购物篮。</li><li>一线员工可以自己进货定价，总部用三个月和六个月看结果。</li><li>乱在货架，序在看不见的底子里；作者用管理层电话印证这一点。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>下次进折扣店，先找出哪件熟悉商品被压到亏本，再看篮子里另外几件在补什么。</li><li>看见乱货架时，分开记货怎么摆、结果由谁负责、多久考核一次。</li><li>听人讲授权，先问进货、定价、陈列交给谁，再问总部看过程还是看卖出结果。</li><li>给自己负责的存货设一个兴趣期限，超过约定时间还没卖掉就追问原因。</li><li>判断一家公司不要只看店面齐不整齐，多问两句，看对面能不能把账讲清楚。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>不要把乱货架听成没有管理，片中明确说结果是要看的。</li><li>不要把八十多日元的矿泉水当成主要利润来源。</li><li>不要把一线授权理解成总部什么都不管。</li><li>不要把口播的八十多倍和画面的84倍当成互相打架的两个结论。</li><li>不要把作者自述的长期投资，直接读成现在该买的建议。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>折扣店越乱，管理就越差 → 乱可以留在货架上，序要落在考核和授权里</li><li>卖得便宜就很难赚钱 → 熟悉商品可以亏本引流，利润看整只购物篮</li><li>连锁店必须统一标准才能复制 → 难复制的是一线创造需求和结果追责这套机制</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>

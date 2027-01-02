@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="6566" viewBox="0 0 1320 6566">
+  <foreignObject x="0" y="0" width="1320" height="6566">
+    <div xmlns="http://www.w3.org/1999/xhtml">
+      <style>*{margin:0;padding:0;box-sizing:border-box}
+.root-wrap{font-family:"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(135deg,#f8fafc,#e2e8f0);padding:48px 60px;color:#1e293b}
+.container{max-width:1200px;margin:0 auto}
+h1{font-size:32px;font-weight:900;color:#1e40af;margin-bottom:8px}
+h2{font-size:24px;font-weight:700;color:#1e40af;margin:28px 0 14px;padding-bottom:8px;border-bottom:2px solid #e2e8f0}
+h3{font-size:18px;font-weight:700;color:#334155;margin-bottom:10px}
+p,li{font-size:15px;line-height:1.75;color:#475569;margin-bottom:6px}
+ul,ol{padding-left:22px}
+.tag{display:inline-block;padding:4px 12px;border-radius:18px;font-size:12px;font-weight:600;margin-right:6px}
+.tag-blue{background:#dbeafe;color:#1e40af}.tag-purple{background:#ede9fe;color:#6b21a8}.tag-gray{background:#f1f5f9;color:#64748b}
+.meta{margin:10px 0 16px}
+.summary-line{font-size:17px;line-height:1.7;padding:18px 22px;background:#fff;border-radius:12px;border-left:4px solid #3b82f6;margin-bottom:18px;color:#334155;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline{background:#fff;border-radius:14px;padding:20px 24px;margin-bottom:18px;box-shadow:0 2px 12px rgba(0,0,0,.04)}
+.timeline-item{display:flex;gap:12px;padding:6px 0;border-bottom:1px solid #f1f5f9}
+.timeline-time{font-size:13px;font-weight:700;color:#3b82f6;min-width:64px;font-variant-numeric:tabular-nums}
+.timeline-text{font-size:14px;color:#475569}
+.map{background:#fff;border-radius:18px;padding:28px;margin-bottom:20px;box-shadow:0 4px 20px rgba(0,0,0,.05)}
+.map h2{margin-top:0;border:none;padding:0}
+.diagram{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;padding:16px 0}
+.node{background:linear-gradient(135deg,#eff6ff,#dbeafe);border:2px solid #93c5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#1e40af}
+.node-green{background:linear-gradient(135deg,#ecfdf5,#d1fae5);border:2px solid #6ee7b7;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#065f46}
+.node-orange{background:linear-gradient(135deg,#fff7ed,#ffedd5);border:2px solid #fdba74;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#9a3412}
+.node-purple{background:linear-gradient(135deg,#f5f3ff,#ede9fe);border:2px solid #c4b5fd;border-radius:14px;padding:14px 18px;text-align:center;min-width:140px;font-weight:700;font-size:14px;color:#5b21b6}
+.arrow{font-size:22px;color:#94a3b8}
+.correction{background:linear-gradient(135deg,#fef3c7,#fef9c3);border-left:4px solid #f59e0b;padding:16px 20px;border-radius:12px;margin-bottom:18px}
+.correction h3,.correction p{color:#92400e}
+.sec-title{font-size:20px;font-weight:700;color:#1e40af;margin:8px 0 14px;padding-left:12px;border-left:4px solid #3b82f6;border-bottom:none}
+.card{background:#fff;border-radius:14px;padding:22px;margin-bottom:14px;border-left:5px solid #3b82f6;box-shadow:0 3px 16px rgba(0,0,0,.04)}
+.card.card-green{border-left-color:#10b981}.card.card-orange{border-left-color:#f59e0b}
+.card.card-purple{border-left-color:#8b5cf6}.card.card-red{border-left-color:#ef4444}
+.card h3{font-size:16px;color:#1e40af;margin-bottom:8px}
+.card .quote{background:#f8fafc;padding:10px 12px;border-radius:8px;margin:8px 0;font-size:13px;color:#64748b;border-left:3px solid #cbd5e1;font-style:italic}
+.card .relation{background:#f0fdf4;padding:10px 12px;border-radius:8px;font-size:13px;color:#166534;margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;color:#1e40af}
+td{padding:10px 12px;border-bottom:1px solid #e2e8f0;vertical-align:top;color:#475569}
+.conclusion{background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;border-radius:18px;padding:28px;margin-top:20px}
+.conclusion h2{color:#fff;border-bottom:1px solid rgba(255,255,255,.2);margin-top:0}
+.conclusion h3{color:rgba(255,255,255,.92);margin:14px 0 8px}
+.conclusion p,.conclusion li{color:rgba(255,255,255,.92)}
+.footer{text-align:center;color:#94a3b8;font-size:12px;padding:20px 0 8px}
+.source-link{color:#3b82f6;font-size:13px;text-decoration:none;display:inline-block;margin-bottom:12px}</style>
+      <div class="root-wrap"><div class="container">
+  <h1>法拉利：把富豪变乙方，年销仅一万多辆，凭什么这么值钱？</h1>
+  <div class="meta">
+    <span class="tag tag-blue">法拉利</span><span class="tag tag-blue">稀缺</span><span class="tag tag-blue">定价权</span><span class="tag tag-blue">恩佐</span><span class="tag tag-blue">电动化</span>
+    <span class="tag tag-gray">20分02秒</span>
+    <span class="tag tag-purple">把跃马向往、产量闸门和定价权拆成一条因果链</span>
+  </div>
+  <a class="source-link" href="https://www.bilibili.com/video/av117765486681533">原视频链接</a>
+  <div class="summary-line">作者要解释的，是一台一年只交付一万多辆的超跑，为什么能撑起接近大众加宝马的市值，还能让有钱人变成被挑选的一方。近百年赛场正统性先把欲望做大；产量、配额和老车主优先再把欲望收成稀缺；稀缺换来奢侈品级利润和市盈率。结尾两次股价冲击说明，这套模式既怕增长太慢，也怕变得不像法拉利。</div>
+  <div class="timeline"><h3>论证时间轴</h3><div class="timeline-item"><div class="timeline-time">00:17</div><div class="timeline-text">选配把成交价推高，字幕写200万选配够再提一台保时捷911</div></div><div class="timeline-item"><div class="timeline-time">00:52</div><div class="timeline-text">2025年交付对照：大众约900万、宝马约246万、法拉利13,640</div></div><div class="timeline-item"><div class="timeline-time">00:54</div><div class="timeline-text">2026年11月11日市值：大众加宝马768亿美元，法拉利729亿美元</div></div><div class="timeline-item"><div class="timeline-time">01:45</div><div class="timeline-text">296 GTB厂方数字：830 cv综合输出，0到100公里每小时2.9秒</div></div><div class="timeline-item"><div class="timeline-time">05:16</div><div class="timeline-text">公路车被卖给有钱客户，画面是早期黑色轿车AA-13</div></div><div class="timeline-item"><div class="timeline-time">07:16</div><div class="timeline-text">2008到2025年车队冠军不断换人，17个赛季没有法拉利车队冠军</div></div><div class="timeline-item"><div class="timeline-time">07:55</div><div class="timeline-text">1989年法拉利640拨片变速箱在巴西首秀夺冠</div></div><div class="timeline-item"><div class="timeline-time">12:11</div><div class="timeline-text">产品金字塔：92%常规、7%特殊系列、顶端1%</div></div><div class="timeline-item"><div class="timeline-time">13:25</div><div class="timeline-text">2025年新车84%卖给已经拥有法拉利的客户</div></div><div class="timeline-item"><div class="timeline-time">14:07</div><div class="timeline-text">4亿多车迷对照13,640辆交付，供给被严格控制</div></div><div class="timeline-item"><div class="timeline-time">16:17</div><div class="timeline-text">2015到2025年：交付1.78倍，营收2.5倍，营业利润4.75倍</div></div><div class="timeline-item"><div class="timeline-time">18:39</div><div class="timeline-text">上市后涨约700%，随后两次冲击：增长太慢，以及Luce亮相</div></div></div>
+  <div class="map"><h2>核心脉络</h2><div class="diagram"><div class="node"><div>反差</div><div style="font-size:12px;font-weight:600;margin-top:4px">销量是零头，市值接近两家巨头之和</div></div><div class="arrow">→</div><div class="node-orange"><div>来路</div><div style="font-size:12px;font-weight:600;margin-top:4px">恩佐先有车队，卖车是为了继续赢</div></div><div class="arrow">→</div><div class="node-purple"><div>飞轮</div><div style="font-size:12px;font-weight:600;margin-top:4px">赛场正统性把技术、记忆和红色做成崇拜</div></div><div class="arrow">→</div><div class="node-purple"><div>闸门</div><div style="font-size:12px;font-weight:600;margin-top:4px">产量、配额和资格把向往收成稀缺</div></div><div class="arrow">→</div><div class="node-purple"><div>结果</div><div style="font-size:12px;font-weight:600;margin-top:4px">定价权把利润和市盈率抬到奢侈品一侧</div></div><div class="arrow">→</div><div class="node-green"><div>考验</div><div style="font-size:12px;font-weight:600;margin-top:4px">增长太慢或变得不像法拉利，都会冲击估值</div></div></div></div>
+  <div class="correction"><h3>常见误解与纠偏</h3><p>特殊系列不要沿用Whisper的70%：12:06字幕和12:11图表都是7%。</p><p>第一次大跌年份以字幕2025年10月和图表OCT 9, 2025为准，Whisper写成2015年10月。</p><p>Luce跌幅不要合成一个数：口播和字幕写8%，图表写2026年5月26日纽约交易所跌5.3%。</p><p>利润率不要只记口播约数：画面大众2.8%、福特调整后3.6%、奔驰4.4%、宝马汽车5.3%、法拉利29.5%。</p><p>营业利润倍数不要只记接近5倍：16:17落定图写4.75倍。</p><p>市值以00:54落定帧为准：大众加宝马768亿美元，法拉利729亿美元。</p></div>
+  <h2 class="sec-title">观点卡片</h2>
+  <div class="card card"><h3>反差先于参数</h3><p>在讲什么：开场选配账单，加上销量和市值对照。关键理解：没人按标价买，一年只交付一万多辆，市值却接近大众加宝马，这门生意已经离开普通车企的账本。怎么用：先分开记交付量和市值时点，再听后面的归因。原文依据：00:17选配字幕；00:52交付图13,640；00:54市值图729亿美元对768亿美元。</p><div class="quote">法拉利一年只交付1万多辆车，连大众宝马销量的零头都不到。</div><div class="relation">销量和市值是画面事实；「凭什么」是作者随后要回答的问题。</div></div>
+<div class="card card-purple"><h3>恩佐把比赛放在卖车前面</h3><p>在讲什么：从10岁看赛车，到1929年创队、1947年125S、166 Inter筹油钱，再到福特收购谈崩。关键理解：先有车队，公路车是为了继续参赛；赛车控制权不能拿来换收购条件。怎么用：后文讲正统性和稀缺时，不要把法拉利先理解成一家普通汽车公司。原文依据：05:16卖给有钱客户；05:21字幕先有赛车队、18年后才有自己的车；06:17被拒的福特。</p><div class="quote">对我来说，最重要的胜利是我尚未取得的胜利。</div><div class="relation">创队年份和福特条款来自口播与字幕。06:40字幕是「生而为赢的执念」；09:13字幕是「生而未赢的偏执」，两处用字不同。</div></div>
+<div class="card card-orange"><h3>正统性飞轮不靠当下冠军</h3><p>在讲什么：2008年后车队冠军换人，拨片等技术从赛道回到公路，舒马赫五连冠和从未缺席的红色把记忆做成崇拜。关键理解：2025年排第四，并不能直接抹掉近百年积累。怎么用：看到冠军荒年时，先分开记成绩和品牌记忆。原文依据：07:16的17个赛季；07:55的1989年640；09:42瑞士调查图表。</p><div class="quote">冠军总会换人，但近百年积累的传奇，不会因为输掉几个赛季就消失。</div><div class="relation">冠军年表和调查百分比是画面事实；飞轮是作者的归纳。</div></div>
+<div class="card card-green"><h3>金字塔顶端由品牌挑人</h3><p>在讲什么：四亿车迷对上一年一万三千多辆交付，产品线从Amalfi排到F80，新车大多卖给老车主。关键理解：越往上走，钱越不够，还要看购买履历和资格。怎么用：听到限量车时，先问名额分给谁，再问标价。原文依据：12:11金字塔92%、7%、1%；13:25的84%；14:07的13,640对4亿多车迷。</p><div class="quote">法拉利永远要比市场需求少卖一辆车。</div><div class="relation">交付结构和买家比例来自画面；「乙方」是作者对富豪处境的判断。</div></div>
+<div class="card card-red"><h3>稀缺换成利润，也卡住增长</h3><p>在讲什么：普通车企利润只有几个点，法拉利毛利率超过一半；上市后交付涨得慢，利润涨得快，市盈率靠近奢侈品牌。两次大跌分别对应增长太慢和Luce亮相。关键理解：能定价的稀缺，同时也限制扩张，并要求变化后仍像法拉利。怎么用：读市盈率和股价冲击时，先问增长目标和产品是否还被认作跃马。原文依据：15:20利润率图；16:17的4.75倍；16:55的约35倍；18:39两次冲击。</p><div class="quote">法拉利制造的是汽车，但它真正经营的，是全世界对这匹跃马的向往。</div><div class="relation">利润率和市盈率是画面事实；「永远是法拉利吗」是作者留下的问题。</div></div>
+  <div class="card"><h3>横向对比</h3><table><tr><th>对照项</th><th>法拉利这一侧</th><th>片子给出的另一侧</th><th>读的时候不要混</th></tr><tr><td>2025年交付</td><td>13,640辆</td><td>大众集团约900万，宝马集团约246万</td><td>口播一万多辆和画面13,640是同一件事的约数与确数</td></tr><tr><td>2026年11月11日市值</td><td>729亿美元</td><td>大众加宝马768亿美元</td><td>以00:54落定帧为准</td></tr><tr><td>营业利润率</td><td>口播接近30%，画面29.5%</td><td>大众2.8%，福特调整后3.6%，奔驰4.4%，宝马汽车5.3%</td><td>口播约数和画面分项分开记</td></tr><tr><td>远期市盈率</td><td>约35倍</td><td>奔驰约6倍，宝马约8倍，保时捷约26倍，LVMH约17倍，爱马仕约29倍</td><td>保时捷图上注明利润受压</td></tr><tr><td>两次股价冲击</td><td>2025年10月9日一天跌15%</td><td>2026年5月26日Luce发布，图表纽约交易所跌5.3%，字幕写8%</td><td>跌幅两套数字都保留</td></tr></table></div>
+  <div class="card card-orange"><h3>转录纠错</h3><table><tr><th>原始识别</th><th>校正</th><th>依据</th></tr><tr><td>越马动标</td><td>跃马盾标</td><td>00:04字幕</td></tr><tr><td>宝石街911</td><td>保时捷911</td><td>00:17字幕</td></tr><tr><td>法银看的比钱还重要</td><td>把赢看得比钱还重要</td><td>02:55、02:56字幕</td></tr><tr><td>70%是特殊系列</td><td>7%是特殊系列</td><td>12:06字幕与12:11图表</td></tr><tr><td>2015年10月</td><td>2025年10月</td><td>18:00字幕与OCT 9, 2025图表</td></tr><tr><td>Luge</td><td>Luce</td><td>18:32、19:00字幕</td></tr><tr><td>取消资金</td><td>至少把那辆车上的跃马标志摘掉</td><td>18:52字幕</td></tr><tr><td>N左</td><td>恩佐</td><td>19:34字幕</td></tr></table></div>
+  <div class="conclusion">
+    <h2>总结与行动</h2>
+    <h3>核心要点</h3><ul><li>法拉利一年只交付一万三千多辆，市值却接近大众加宝马，这门生意已经离开普通车企账本。</li><li>恩佐先有车队，卖公路车是为了继续赢；近百年赛场正统性把欲望做大。</li><li>四亿向往碰上产量闸门、产品金字塔和老车主优先，有钱人也变成被挑选的一方。</li><li>稀缺换来奢侈品级利润和市盈率，也限制增长；电动化还要回答它还能不能像法拉利。</li></ul>
+    <h3>行动清单（整理者建议）</h3><ol><li>引用销量时，同时写下口播一万多辆和画面13,640。</li><li>引用市值时，使用00:54落定的729亿美元对768亿美元。</li><li>引用利润率和市盈率时，分开记口播约数和画面分项。</li><li>引用Luce跌幅时，同时写下字幕8%和图表纽约交易所5.3%。</li></ol>
+    <h3>避坑（整理者建议）</h3><ul><li>不要把Whisper的70%特殊系列或2015年10月大跌当成片子原意。</li><li>不要把冠军荒年直接读成跃马正统性已经失效。</li><li>不要把卖得贵直接等同于赚得多，阿斯顿马丁画面是负20.6%。</li><li>不要把Luce配额卖完读成电动化争议已经结束。</li></ul>
+    <h3>关键认知转变（整理者归纳）</h3><ul><li>法拉利贵，是因为参数和驾驶体验更好 → 参数解释不了四亿车迷的向往，价钱更多来自稀缺身份</li><li>有钱就能买到限量法拉利 → 越往金字塔顶端，越是品牌在挑人</li><li>赛车成绩差，品牌就会立刻贬值 → 冠军会换人，近百年正统性不会因为输掉几个赛季就消失</li><li>上市后一直涨，说明稀缺模式没有代价 → 增长太慢或变得不像法拉利，都会冲击估值</li></ul>
+  </div>
+  <div class="footer">理性分析 · 依据原视频口播转录与画面字幕</div>
+</div></div>
+    </div>
+  </foreignObject>
+</svg>
